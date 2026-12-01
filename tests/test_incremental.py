@@ -37,16 +37,24 @@ class IncrementalTests(unittest.TestCase):
    pages.append(dict(row,page_id=pid,crop_sha256=digest(path),path=str(path)))
   self.pages=pages;return pages
  def worker(self,cmd,**kw):
-  self.events.append('OCR');spec=self.cfg['models']['churro-8bit']
+  self.events.append('OCR')
   self.assertEqual(cmd[1:3],['-m','algeria_civil_records.transcribe'])
+  model=cmd[cmd.index('--model')+1]
+  spec=self.cfg['models'][model]
+  outputs={}
   for page in self.pages:
-   target=self.folder/'transcriptions/churro-8bit'/(page['page_id']+'-fixture.json')
-   write_json(target,{'image_sha256':page['crop_sha256'],'model_id':spec['repo'],'requested_revision':spec['revision'],'max_tokens':spec['max_tokens'],'system_prompt':spec['system_prompt'],'conversion':{'bits':8}})
+   target=self.folder/'transcriptions'/model/(page['page_id']+'-fixture.json')
+   system_prompt='Prompt loaded from the model snapshot' if spec.get('system_prompt_file') else spec['system_prompt']
+   write_json(target,{'page_id':page['page_id'],'image_sha256':page['crop_sha256'],'model_id':spec['repo'],
+                      'requested_revision':spec['revision'],'max_tokens':spec['max_tokens'],
+                      'system_prompt':system_prompt,'conversion':{'bits':spec['quantize_bits']}})
    target.with_suffix('.txt').write_text('OCR fixture')
- def run_stream(self,worker=None):
+   outputs[page['page_id']]=str(target)
+  write_json(Path(cmd[cmd.index('--result-manifest')+1]),outputs)
+ def run_stream(self,worker=None,model='churro-8bit'):
   with patch.object(runner,'Client',self.client_class()),patch.object(runner,'repeated_images',return_value=[]),patch('algeria_civil_records.preprocess.preprocess',self.prepare),patch('algeria_civil_records.compare.compare'),patch.object(runner.subprocess,'run',side_effect=worker or self.worker),contextlib.redirect_stdout(io.StringIO()):
    discovery=IncrementalDiscovery(self.cfg,runner)
-   runner._stream(self.cfg,Path('fixture.yaml'),'churro-8bit',discovery=discovery)
+   runner._stream(self.cfg,Path('fixture.yaml'),model,discovery=discovery)
    return discovery
  def test_transcribes_before_next_link_skips_missing_and_duplicates_then_resumes(self):
   found=self.run_stream()
@@ -65,6 +73,17 @@ class IncrementalTests(unittest.TestCase):
   with self.assertRaises(subprocess.CalledProcessError):self.run_stream(worker=lambda *a,**k:(_ for _ in ()).throw(subprocess.CalledProcessError(1,['fixture'])))
   self.assertEqual(len(list(Path(self.cfg['data']).rglob('*.jpg'))),1)
   self.assertEqual(len(list(Path(self.cfg['data']).rglob('*.png'))),2)
+
+ def test_checkpoints_worker_results_with_prompt_loaded_from_model_file(self):
+  self.run_stream(model='ocria-4bit')
+  checkpoints=[read_json(p) for p in (self.folder/'checkpoints').glob('*/*.json')]
+  completed=[item for item in checkpoints if item['status']=='completed_unverified']
+  self.assertEqual(len(completed),2)
+  for item in completed:
+   self.assertTrue(runner.valid_checkpoint(item,item['signature']))
+   results=[read_json(a['path']) for a in item['artifacts'] if a['path'].endswith('.json')]
+   self.assertEqual(len(results),2)
+   self.assertTrue(all(r['system_prompt']=='Prompt loaded from the model snapshot' for r in results))
 
 
 class MissingResourceTests(unittest.TestCase):

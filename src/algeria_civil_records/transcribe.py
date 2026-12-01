@@ -77,6 +77,15 @@ def full_scans(folder):
     write_jsonl(Path(folder)/'full-scans.jsonl', scans)
     return scans
 
+def ensure_text_artifact(result_path):
+    """Recreate the text file if a run stopped after saving its JSON."""
+    target=result_path.with_suffix('.txt')
+    if not target.is_file():
+        result=read_json(result_path)
+        text='' if result.get('transcription_status')=='reviewed_nontext' else result['text']+'\n'
+        atomic_text(target,text)
+
+
 def save_reviewed_nontext(cfg,model_key,page,validation):
     """An explicit empty result, never a model-generated reading of blank film."""
     folder=register_folder(cfg)
@@ -89,8 +98,10 @@ def save_reviewed_nontext(cfg,model_key,page,validation):
             'revision':'not_run_reviewed_nontext','verification_status':'unverified',
             'input_image_validation':validation,'note':'Visually reviewed non-text film frame; no OCR inference performed.'}
     if not target.exists():
-        write_json(target,result);atomic_text(target.with_suffix('.txt'),'')
+        write_json(target,result)
+    ensure_text_artifact(target)
     print(f'{model_key} {page["page_id"]}: reviewed non-text frame; inference skipped',flush=True)
+    return target
 
 
 def worker(cfg, model_key, limit=None, page_ids=None, whole_scans=False, page_manifest=None, offline=False):
@@ -110,7 +121,7 @@ def worker(cfg, model_key, limit=None, page_ids=None, whole_scans=False, page_ma
     if not pages:
         raise ValueError('No pages selected; check --page-id and --limit')
     from .image_quality import validate_scan
-    validations={};failures=[];to_transcribe=[]
+    validations={};failures=[];to_transcribe=[];outputs={}
     for page in pages:
         try:
             validation=validate_scan(page['path'],min_dimension=256,review_file=Path(cfg['data'])/'image-reviews.json')
@@ -122,13 +133,13 @@ def worker(cfg, model_key, limit=None, page_ids=None, whole_scans=False, page_ma
                        {'page_id':page['page_id'],'error':str(exc),'source':page,'stage':'image_validation','attempted_epoch':time.time()})
             failures.append(page['page_id']);continue
         if validation.get('reviewed_nontext'):
-            save_reviewed_nontext(cfg,model_key,page,validation)
+            outputs[page['page_id']]=str(save_reviewed_nontext(cfg,model_key,page,validation))
         else:
             validations[page['page_id']]=validation;to_transcribe.append(page)
     pages=to_transcribe
     if not pages:
         if failures:raise RuntimeError(f'{len(failures)} page(s) failed validation; inputs retained')
-        return
+        return outputs
     download_space_check(cfg, spec)
     try:
         import mlx.core as mx
@@ -171,6 +182,8 @@ def worker(cfg, model_key, limit=None, page_ids=None, whole_scans=False, page_ma
         run_id = stable_id(provenance)
         target = folder / 'transcriptions' / model_key / f'{page["page_id"]}-{run_id}.json'
         if target.exists():
+            ensure_text_artifact(target)
+            outputs[page['page_id']]=str(target)
             print(f'{model_key} {index}/{len(pages)} cached', flush=True)
             continue
         try:
@@ -194,6 +207,7 @@ def worker(cfg, model_key, limit=None, page_ids=None, whole_scans=False, page_ma
                           verification_status='unverified', source=page)
             write_json(target, result)
             atomic_text(target.with_suffix('.txt'), text + '\n')
+            outputs[page['page_id']]=str(target)
             speed = index / (time.perf_counter() - started)
             print(f'{model_key} {index}/{len(pages)} {elapsed:.1f}s peak={result["peak_mlx_bytes"]/1e9:.2f}GB ETA={(len(pages)-index)/speed:.0f}s', flush=True)
         except Exception as exc:
@@ -205,6 +219,7 @@ def worker(cfg, model_key, limit=None, page_ids=None, whole_scans=False, page_ma
             print(f'{model_key} failed {page["page_id"]}: {exc}', flush=True)
     if failures:
         raise RuntimeError(f'{len(failures)} page(s) failed; originals and crops retained. Re-run to retry.')
+    return outputs
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
@@ -214,6 +229,9 @@ if __name__ == '__main__':
     parser.add_argument('--page-id', action='append')
     parser.add_argument('--whole-scans', action='store_true', help='Use original JPEG scans; preserve existing page crops and readings')
     parser.add_argument('--page-manifest', help='Use a separate experimental crop manifest; preserve default page inputs')
+    parser.add_argument('--result-manifest',type=Path,help='Write the exact saved JSON path for each requested page')
     parser.add_argument('--offline',action='store_true',help='Use cached model files without HF Hub network requests')
     args = parser.parse_args()
-    worker(settings(args.config), args.model, args.limit, args.page_id, args.whole_scans, args.page_manifest,args.offline)
+    outputs=worker(settings(args.config), args.model, args.limit, args.page_id, args.whole_scans, args.page_manifest,args.offline)
+    if args.result_manifest:
+        write_json(args.result_manifest,outputs)

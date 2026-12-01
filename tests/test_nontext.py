@@ -4,7 +4,7 @@ from pathlib import Path
 from unittest.mock import patch
 from PIL import Image
 from algeria_civil_records.image_quality import validate_scan,ImageRejected
-from algeria_civil_records.transcribe import worker
+from algeria_civil_records.transcribe import ensure_text_artifact, worker
 from algeria_civil_records.utils import digest,write_json,write_jsonl,read_json
 
 
@@ -43,3 +43,21 @@ class NontextReviewTests(unittest.TestCase):
         result=read_json(outputs[0]);self.assertEqual(result['text'],'')
         self.assertFalse(result['inference_performed']);self.assertIsNone(result['model_id'])
         self.assertEqual(result['transcription_status'],'reviewed_nontext')
+
+    def test_blank_worker_recovers_after_interrupted_text_write(self):
+        page={'path':str(self.image),'page_id':'blank-page','image_id':'blank-scan','crop_sha256':digest(self.image)}
+        manifest=self.root/'pages.jsonl';write_jsonl(manifest,[page])
+        cfg={'data':str(self.root),'register':{'register_id':'register'},
+             'models':{'churro-8bit':{'repo':'example/churro','revision':'abc'}}}
+        with patch.dict('os.environ'):
+            with patch('algeria_civil_records.transcribe.atomic_text',side_effect=OSError('interrupted write')):
+                with self.assertRaises(OSError):
+                    worker(cfg,'churro-8bit',page_manifest=manifest,offline=True)
+            outputs=worker(cfg,'churro-8bit',page_manifest=manifest,offline=True)
+        self.assertEqual(Path(outputs['blank-page']).with_suffix('.txt').read_bytes(),b'')
+
+    def test_text_artifact_reuses_saved_reading(self):
+        result=self.root/'reading.json'
+        write_json(result,{'text':'Lecture sauvegardée  '})
+        ensure_text_artifact(result)
+        self.assertEqual(result.with_suffix('.txt').read_text(),'Lecture sauvegardée  \n')

@@ -5,6 +5,7 @@ This exports review JSON, not the verified-act publication/search dataset.
 Malformed pages and uncertain boundaries/matches leave entry text blank.
 """
 import argparse
+from bisect import bisect_left
 import difflib
 import re
 import xml.etree.ElementTree as ET
@@ -80,9 +81,15 @@ def act_note(text):
 
 
 def candidates(pages,relevant_images):
-    flat=[];notes=[];starts=[];page_states={}
+    flat=[];notes=[];starts=[];page_states={};scan_gaps=[]
     for page in pages:
         result=page['result'];source=result['source'];pid=result['page_id']
+        if result.get('transcription_status')=='missing_scan':
+            scan_gaps.append(len(flat))
+            flat.append({'bad_page':True,'page':page,'text':'','line':None})
+            page_states[pid]={'malformed':False,'missing_scan':True,'xml_error':None,
+                              'quality_flags':['Source scan unavailable']}
+            continue
         if source['image_id'] not in relevant_images:continue  # film leaders, not catalogue act pages
         flags=quality_flags(result)
         try:lines,margins=page_lines(result);error=None
@@ -100,14 +107,20 @@ def candidates(pages,relevant_images):
     output=[]
     for pos,start in enumerate(starts):
         end=starts[pos+1] if pos+1<len(starts) else len(flat)
+        gap_index=bisect_left(scan_gaps,start)
+        crosses_gap=gap_index<len(scan_gaps) and scan_gaps[gap_index]<end
+        if crosses_gap:
+            end=scan_gaps[gap_index]
         span=flat[start:end];body=[r for r in span if not r.get('bad_page') and not r.get('heading') and r['text'].strip()]
         text='\n'.join(r['text'] for r in body if r['text'])
         # Margins often precede the new act while the previous act's signature
         # lies in between. Keep them as separate metadata, not a splitting point.
-        near=[n for n in notes if start-10<=n['at']<=start]
+        after_gap=scan_gaps[gap_index-1]+1 if gap_index else 0
+        near=[n for n in notes if max(start-10,after_gap)<=n['at']<=start]
         if near:
             nearest=max(n['at'] for n in near);near=[n for n in near if n['at']==nearest]
         reasons=[]
+        if crosses_gap:reasons.append('missing_source_scan')
         if any(r.get('bad_page') for r in span):reasons.append('malformed_or_token_limited_source_page')
         if len(text.split())<60:reasons.append('too_short_or_incomplete_act')
         if len(text.split())>1100:reasons.append('possible_merged_acts_or_excessive_length')
@@ -133,11 +146,17 @@ def candidates(pages,relevant_images):
     return output,page_states
 
 
-def export(cfg,model='churro-8bit'):
-    folder=register_folder(cfg)
-    out=folder/'entry-exports'/model;out.mkdir(parents=True,exist_ok=True)
-    page_inputs=read_jsonl(folder/'pages.jsonl');pages=[]
-    for page in sorted(page_inputs,key=lambda p:(p['service_url'],0 if p['side']=='left' else 1)):
+def optional_rows(path):
+    return read_jsonl(path) if path.is_file() else []
+
+
+def reading_order(page):
+    return page['service_url'], page.get('side')=='right'
+
+
+def page_readings(folder,model):
+    pages=[]
+    for page in sorted(optional_rows(folder/'pages.jsonl'),key=reading_order):
         paths=[]
         for path in (folder/'transcriptions'/model).glob(page['page_id']+'-*.json'):
             r=read_json(path)
@@ -149,10 +168,43 @@ def export(cfg,model='churro-8bit'):
             # Keep a gap in physical order so neighboring acts cannot be joined
             # across a missing page result in an interrupted or partial run.
             pages.append({'result':missing_reading(page),'path':None,'sha256':None})
+    return pages
+
+
+def catalogue_rows(folder):
+    complete=folder/'catalogue-entries.jsonl'
+    if complete.is_file():
+        return read_jsonl(complete)
+    entries={row['ark']:row for row in optional_rows(folder/'catalogue-entries-partial.jsonl')}
+    # Earlier runs saved these links even when interrupted before writing the
+    # full list. Multiple links for the same ARK refer to one catalogue entry.
+    for link in optional_rows(folder/'catalogue-image-links.jsonl'):
+        entries.setdefault(link['ark'],{'ark':link['ark'],'manifest_url':link['manifest_url']})
+    return list(entries.values())
+
+
+def export(cfg,model='churro-8bit'):
+    folder=register_folder(cfg)
+    out=folder/'entry-exports'/model;out.mkdir(parents=True,exist_ok=True)
+    pages=page_readings(folder,model)
     by_page={p['result']['page_id']:p for p in pages}
-    indexed=[];relevant=set()
-    for row in read_jsonl(folder/'catalogue-entries.jsonl'):
-        path=folder/'manifests'/(row['ark'].removeprefix('ark--61561-')+'.json');manifest=read_json(path)
+    prepared_scans={p['result']['source']['image_id'] for p in pages}
+    missing_scans={s['image_id']:s for s in optional_rows(folder/'images.jsonl')
+                   if s['image_id'] not in prepared_scans}
+    ordered_pages=list(pages)
+    for scan in missing_scans.values():
+        result={'page_id':'missing-scan-'+scan['image_id'],'source':scan,'text':'',
+                'transcription_status':'missing_scan'}
+        ordered_pages.append({'result':result,'path':None,'sha256':None})
+    ordered_pages.sort(key=lambda p:reading_order(p['result']['source']))
+    indexed=[];relevant=set();missing_manifests=0
+    for row in catalogue_rows(folder):
+        path=folder/'manifests'/(row['ark'].removeprefix('ark--61561-')+'.json')
+        if not path.is_file():
+            missing_manifests+=1
+            indexed.append(dict(row,catalogue_metadata={},catalogue_canvases=[],manifest_missing=True))
+            continue
+        manifest=read_json(path)
         md={p['label']:p['value'] for p in manifest['metadata']};canvases=[]
         for canvas in manifest['sequences'][0]['canvases']:
             service=canvas['images'][0]['resource']['service']['@id']
@@ -161,10 +213,13 @@ def export(cfg,model='churro-8bit'):
         item=dict(row,catalogue_metadata=md,catalogue_canvases=canvases)
         indexed.append(item)
         if md.get('Nom principal'):relevant.update(c['image_id'] for c in canvases)
-    segments,page_states=candidates(pages,relevant)
+    segments,page_states=candidates(ordered_pages,relevant)
     assignments=[]
     for row in indexed:
         name=row['catalogue_metadata'].get('Nom principal');images={c['image_id'] for c in row['catalogue_canvases']}
+        if row.get('manifest_missing'):
+            assignments.append((None,['catalogue_manifest_unavailable'],None))
+            continue
         ranked=[]
         if name:
             for c in segments:
@@ -178,6 +233,7 @@ def export(cfg,model='churro-8bit'):
         if not name:assignments.append((None,['catalogue_entry_without_name'],None));continue
         if not ranked or ranked[0][0]<.78:
             reasons=['no_confident_name_and_boundary_match']
+            if images.intersection(missing_scans):reasons.append('missing_source_scan')
             if any(page_states.get(p['result']['page_id'],{}).get('malformed') for p in pages if p['result']['source']['image_id'] in images):
                 reasons.append('malformed_catalogue_linked_page')
             assignments.append((None,reasons,ranked[0][0] if ranked else None));continue
@@ -221,7 +277,11 @@ def export(cfg,model='churro-8bit'):
                         'candidate_id':candidate['candidate_id'] if candidate else None,
                         'pages':[] if blank else references,'fragments':[] if blank else candidate['fragments'],
                         'marginal_notes':[] if blank else [n for n in candidate['marginal_notes'] if name_score(row['catalogue_metadata']['Nom principal'],n['text'])>=.65]})
-    summary={'model':model,'source_pages':len(pages),'catalogue_entries':len(records),'filled_drafts':sum(bool(r['text']) for r in records),
+    catalogue_complete=(folder/'catalogue-entries.jsonl').is_file() and not missing_manifests
+    summary={'model':model,'source_pages':len(pages),'saved_page_readings':sum(bool(p['path']) for p in pages),
+             'missing_source_scans':len(missing_scans),'missing_catalogue_manifests':missing_manifests,
+             'catalogue_coverage':('complete' if catalogue_complete else 'partial') if records else 'unavailable',
+             'catalogue_entries':len(records),'filled_drafts':sum(bool(r['text']) for r in records),
              'blank_entries':sum(not r['text'] for r in records),'blank_reasons':dict(Counter(reason for r in records for reason in r['blank_reasons'])),
              'candidate_acts':len(segments),'scope_note':'One row per catalogue ARK; duplicate catalogue entries are preserved, not assumed to be distinct acts.',
              'verification_status':'unverified','page_states':page_states}
@@ -237,7 +297,7 @@ def export(cfg,model='churro-8bit'):
     write_json(out/'segmentation-candidates.json',segments)
     print({k:v for k,v in summary.items() if k!='page_states'})
     print(out/'entries.json')
-    register_markdown(cfg,model,records,summary)
+    register_markdown(cfg,model,records,summary,pages=pages)
     return records,summary
 
 
@@ -279,27 +339,27 @@ def md_text(text):
     return re.sub(r'([\\`*_{}\[\]<>#|])',r'\\\1',str(text))
 
 
-def register_markdown(cfg,model='churro-8bit',records=None,summary=None):
+def register_markdown(cfg,model='churro-8bit',records=None,summary=None,*,pages=None):
     folder=register_folder(cfg);out=folder/'entry-exports'/model
     records=read_json(out/'entries.json') if records is None else records
     summary=read_json(out/'summary.json') if summary is None else summary
-    inputs=sorted(read_jsonl(folder/'pages.jsonl'),key=lambda p:(p['service_url'],0 if p['side']=='left' else 1))
-    readings=[]
-    for page in inputs:
-        matches=[(path,read_json(path)) for path in sorted((folder/'transcriptions'/model).glob(page['page_id']+'-*.json'))]
-        matches=[(path,r) for path,r in matches if r['image_sha256']==page['crop_sha256']]
-        if len(matches)>1:raise ValueError('Multiple matching readings per page for Markdown export')
-        path,result=matches[0] if matches else (None,missing_reading(page))
-        readings.append((page,path,result))
+    pages=page_readings(folder,model) if pages is None else pages
+    readings=[(p['result']['source'],Path(p['path']) if p['path'] else None,p['result']) for p in pages]
     anchors={p['page_id']:f'page-{i:03}' for i,(p,_,_) in enumerate(readings,1)}
     r=cfg['register']
     parts=[f"# {r['municipality']} — {r['record_type'].title()} register, {r['register_year']}",
            f'CHURRO transcription (`{model}`). **Unverified draft; not a certified edition.**',
-           f'{len(readings)} page readings; {len(records)} catalogue records, including '+
+           f'{summary.get("saved_page_readings",len(readings))} saved page readings; {len(records)} catalogue records, including '+
            f'{sum(bool(r["text"]) for r in records)} assembled drafts and {sum(not r["text"] for r in records)} blank entries.',
            'Catalogue records can refer to the same act. The page section preserves all saved readings, including material not safely assigned to an entry.',
            '[Entry drafts](#entry-drafts) · [All page readings](#all-page-readings)',
            'Blank entry texts remain blank. Page readings are included for review even where XML is malformed or the model stopped early. Recognition errors and uncertain act boundaries remain unresolved.']
+    if summary.get('catalogue_coverage')=='partial':
+        parts.append('**Partial catalogue:** Entry drafts cover the locally available catalogue records.')
+    elif summary.get('catalogue_coverage')=='unavailable':
+        parts.append('**Page readings only:** No catalogue records are available for entry assembly.')
+    if summary.get('missing_source_scans'):
+        parts.append(f'**Scan coverage:** {summary["missing_source_scans"]} known scans have no prepared pages. Entry drafts that cross these gaps are left blank.')
     health=read_json(folder/'register-health.json') if (folder/'register-health.json').exists() else None
     if health:
         counts=health.get('scan_status_counts',{})
@@ -334,8 +394,9 @@ def register_markdown(cfg,model='churro-8bit',records=None,summary=None):
     for number,(page,path,result) in enumerate(readings,1):
         filename=page['service_url'].rsplit('/',1)[-1]
         flags=quality_flags(result)
-        try:ET.fromstring(result['text'])
-        except ET.ParseError:flags=flags+['Malformed/truncated XML: readable Body text recovered for review; completeness is unknown.']
+        if path and result.get('output_format','xml')=='xml' and result.get('transcription_status')!='reviewed_nontext':
+            try:ET.fromstring(result['text'])
+            except ET.ParseError:flags=flags+['Malformed/truncated XML: readable Body text recovered for review; completeness is unknown.']
         parts.extend([f'<a id="page-{number:03}"></a>',f'### Page {number} — {md_text(filename)} — {md_text(page["side"])}',
                       f'[Original scan]({page["source_url"]})'+(f' · [Raw OCR JSON](../../transcriptions/{model}/{path.name})' if path else ' · No saved transcription for this page'),
                       f'Page ID: `{page["page_id"]}`'])
