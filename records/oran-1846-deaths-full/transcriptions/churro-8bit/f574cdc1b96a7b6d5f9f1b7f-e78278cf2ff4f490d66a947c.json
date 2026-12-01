@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4c90125185d0af59611d2411363634bb059274821b9ebda962690e9d58c81f19",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e78278cf2ff4f490d66a947c",
+  "page_id": "f574cdc1b96a7b6d5f9f1b7f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings or declarations from Oran, Algeria, dated June 24, 1841.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 406</Line>\n        <Line>Antoine</Line>\n        <Line>Narse</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1841-06-24\">\n        <Paragraph>\n          <Line>des Basses-Pyrénées, est décédé dans</Line>\n          <Line>l'habitation du Second Comparant,</Line>\n          <Line>à l'âge de quatre ans. Dix mois</Line>\n          <Line>et après lecture du présent acte de décès les comparans</Line>\n          <Line>ont signé avec nous officier de l'état civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le Vingt</Line>\n          <Line>quatre Juin, à huit heures et Demie du matin, devant</Line>\n          <Line>nous Charles Pascal Lesseps, Maire de la ville d'Oran (Algérie),</Line>\n          <Line>officier de l'état civil sont comparus, les sieurs antoine Narse</Line>\n          <Line>natif de Vera, Département de l'Aude, âgé de trente</Line>\n          <Line>quatre ans, marchand de Vins, domicilié et demeurant</Line>\n          <Line>à Karghouthas, banlieue d'Oran; et antoine Bovagnet</Line>\n          <Line>âgé de trente six ans, tailleur de pierres, domicilié</Line>\n          <Line>et demeurant aussi à Karghouthas banlieue sus dite;</Line>\n          <Line>lesquels nous ont Déclaré qu'hier Vingt trois Juin,</Line>\n          <Line>présente auvée à onze heures du matin, le nommé</Line>\n          <Line>Antoine, natif d'Oran, fils légitime du premier</Line>\n          <Line>Déclarant, et de Marie Bouchet, native de Valence</Line>\n          <Line>Département de l'Aisne, âgée de Vingt quatre ans</Line>\n          <Line>Sans profession son épouse, est décédé au domicile de</Line>\n          <Line>ses auteurs à l'âge de dix mois et huit jours. –</Line>\n          <Line>Et lecture faite du présent acte de décès, le père</Line>\n          <Line>du défunt a déclaré ne savoir écrire, nous officier</Line>\n          <Line>de l'état civil avons signé avec le second comparant.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No. 407.</Line>\n        <Line>Marie Josephine</Line>\n        <Line>Catherine</Line>\n        <Line>Pastorino.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1841-06-24\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le Vingt quatre Juin à</Line>\n          <Line>une heure de relevée, devant nous Charles Pascal Lesseps Maire de</Line>\n          <Line>la ville d'Oran (Algérie) officier de l'état civil, sont comparus les sieurs</Line>\n          <Line>Giuseppe Pastorino, natif d'arbolita province de Gênes, royaume</Line>\n          <Line>de Sardaigne, âgé de cinquante trois ans, propriétaire</Line>\n          <Line>domicilié et demeurant à oran, rue du Marin</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/f574cdc1b96a7b6d5f9f1b7f.png",
+    "sha256": "4c90125185d0af59611d2411363634bb059274821b9ebda962690e9d58c81f19",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.178574,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "216befac9e8659d6b36ae8313e475538a95d2e193588bff8f6e062a1ef6cc6c8",
+    "visual_hash": "6b84025b16461514d6640ab9bb6e2c671ef4c68d5183dd39175f10c148c856cc",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.39785499998834,
+  "load_seconds": 2.203049583011307,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 915472384,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1034,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "38d1c6f93bb6cf8b0c37ee54",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0384.jpg",
+    "canvas_id": "ark:/61561/e11f9aabf781a7caf4a39046c798ad9a/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e11f9aabf781a7caf4a39046c798ad9a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e11f9aabf781a7caf4a39046c798ad9a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "CAUSSADE, ROSALIE, ANTOINETTE"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0384.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/38d1c6f93bb6cf8b0c37ee54.jpg",
+      "sha256": "aebbff9555df278a48e175bf52eb2717128d0207d471e91bee8286421931b637",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.186462,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "97daa39765fba1628587a9a1cd494fae2479dd9f38bbd463eb95a321d43fc618",
+      "visual_hash": "6691c26d8afa887160ef12be0760b01553c893133a2f11320f107f7e8c0ffdf6",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "aebbff9555df278a48e175bf52eb2717128d0207d471e91bee8286421931b637",
+    "bytes": 1174178,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/f574cdc1b96a7b6d5f9f1b7f.png",
+    "page_id": "f574cdc1b96a7b6d5f9f1b7f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/38d1c6f93bb6cf8b0c37ee54.jpg",
+    "crop_sha256": "4c90125185d0af59611d2411363634bb059274821b9ebda962690e9d58c81f19"
+  }
+}

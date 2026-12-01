@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ea59ebd610051e1505a2c5ac0b708fc2f6ba9951ce738a9d4f061e9282d3c8ee",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8a760c8e2b7546acd1b14fac",
+  "page_id": "0b2f882c45e5c6a310522801",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a declaration made before Charles Pascal Lesseps, official of the civil state in Oran, Algeria, concerning the death of Jean Baptiste Marty.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>devant nous, Charles Pascal Lesseps Maire de la Ville</Line>\n        <Line>d'Oran (Algérie) officier de l'état Civil, sont comparus</Line>\n        <Line>les sieurs Etienne Ambroise, âgé de trente ans maître</Line>\n        <Line>ferblantier Domicilié et demeurant à Oran place</Line>\n        <Line>Kleber, et Joseph parmentier, âgé de quarante</Line>\n        <Line>six ans, propriétaire, Domicilié et demeurant à</Line>\n        <Line>Oran place Kléber rue d'Orléans, lesquels nous</Line>\n        <Line>ont déclaré que ce jour d'hui Vingt Sept Octobre</Line>\n        <Line>prisente année à huit heures du matin, le</Line>\n        <Line>nommé Jean Baptiste Marty natif de Périgord</Line>\n        <Line>de Tourie commune de Salles sur l'Hers, arrondissem<Above>ent</Above></Line>\n        <Line>de Castelnaudary département de l'Aude</Line>\n        <Line>propriétaire maître serrurier, Domicilié et demeurant</Line>\n        <Line>à Oran immeuble Philippe, époux légitime</Line>\n        <Line>de Marie Jeanne Josephte Avril, native</Line>\n        <Line>d'agen département du Lot et Garonne, âgée de</Line>\n        <Line>Vingt huit ans, sans profession, est décédé dans</Line>\n        <Line>l'habitation Conjuguale à l'âge de trente six</Line>\n        <Line>ans. Et lecture faite du présent acte de décès</Line>\n        <Line>les Comparans ont signé avec nous officiers de</Line>\n        <Line>l'état Civil. approuvé par ces mots rayés nuls</Line>\n        <Line>Signé: L'Ambroise, Parmentier et Lesseps Maire</Line>\n        <Line>Pour Copy Conforme</Line>\n        <Line>Le maire</Line>\n        <Line>D. Lesseps</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 736</Line>\n        <Line>Josefa</Line>\n        <Line>Alvado</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-10-27\">\n        <Paragraph>\n          <Line>Oran mil huit cent quarante sept</Line>\n          <Line>le Vingt Sept Octobre à une heure et</Line>\n          <Line>demie se relevé, devant nous Charles Pascal</Line>\n          <Line>Lesseps Maire de la Ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état Civil les sieurs sont</Line>\n          <Line>Comparés les sieurs Domingo Dame, âgé</Line>\n          <Line>de cinquante ans boulanger, domicilié et</Line>\n          <Line>demeurant à Kerganthate barlieue d'Oran</Line>\n          <Line>et Francisco Cabot âgé de quarante ans</Line>\n          <Line>journalier domicilié et demeurant à Oran</Line>\n          <Line>même maison que le précédent lesquels</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/0b2f882c45e5c6a310522801.png",
+    "sha256": "ea59ebd610051e1505a2c5ac0b708fc2f6ba9951ce738a9d4f061e9282d3c8ee",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.107361,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "52a5513b46e94c49039e4184ac03358d6c81a522691f999f240495d7d5fca791",
+    "visual_hash": "bc6c4902d0905b0a6595c7e35e880a20823e141f22dbf6f27714b72a3c5d7488",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.57738608299405,
+  "load_seconds": 3.171911290992284,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1170784256,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 921,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c7599ff97af161aa4caae847",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0432.jpg",
+    "canvas_id": "ark:/61561/5a40dee3d70ec82f9f93c46c666024d8/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5a40dee3d70ec82f9f93c46c666024d8/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5a40dee3d70ec82f9f93c46c666024d8",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "ALVADO, JOSEFA"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0432.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/c7599ff97af161aa4caae847.jpg",
+      "sha256": "383b784bb4b38de4a1cfa22bcdbb6dd672fe2f6f6cf1b34ed1e9ae21947079e0",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.08522,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "eae205e8b88df0a48e4a65ac9b9a9b8b0a9c5d3baa55ecfddb6fb2d71cbf3c62",
+      "visual_hash": "f696bb6a28962bf402ba269b7c0aa027a0d412f37adf308e6de918227a128055",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "383b784bb4b38de4a1cfa22bcdbb6dd672fe2f6f6cf1b34ed1e9ae21947079e0",
+    "bytes": 795398,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/0b2f882c45e5c6a310522801.png",
+    "page_id": "0b2f882c45e5c6a310522801",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/c7599ff97af161aa4caae847.jpg",
+    "crop_sha256": "ea59ebd610051e1505a2c5ac0b708fc2f6ba9951ce738a9d4f061e9282d3c8ee"
+  }
+}

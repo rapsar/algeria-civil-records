@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a9f25ed7830527595e9416d14e2bfe3903115facfaaee28311a948afa6688ea8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2c58f830f9148e027d0c26b2",
+  "page_id": "1de8cad127d2b89846d84a29",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Page from a French historical register, likely from the late 19th century, detailing entries related to deaths and military personnel.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>il est décédé au susdit domicile le nommé</Line>\n        <Line>Eysa ben Thaby, âgé de vingt-cinq ans,</Line>\n        <Line>parent du déclarant, fils légitime de feu</Line>\n        <Line>Kassem, Mozzabite, &amp; de Lala ben aysa,</Line>\n        <Line>sa femme, âgée de cinquante ans, absente</Line>\n        <Line>d'Oran.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le présent acte de décès fait en</Line>\n        <Line>présence de Ahmed Kaouacha, âgé de trente</Line>\n        <Line>ans, marchand, rue de gânes, n° 9, qui a</Line>\n        <Line>concouru à ladite déclaration, &amp; également</Line>\n        <Line>en présence de Joseph Abraham, sous</Line>\n        <Line>inspecteur de police, faisant fonction</Line>\n        <Line>d'interprète lequel a signé avec nous,</Line>\n        <Line>officier de l'etat-civil, les comparant</Line>\n        <Line>ayant déclaré ne savoir signer, après lecture</Line>\n        <Line>faite.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 117.</Line>\n        <Line>Clémence</Line>\n        <Line>Josephine</Line>\n        <Line>marie</Line>\n        <Line>-Lécuyer.</Line>\n        <Line>approuvé les preuves,</Line>\n        <Line>marie louis hypolite</Line>\n        <Line>Palpatis, Paul Tibets</Line>\n        <Line>et Joseph Bernardin</Line>\n        <Line>aux quatrième et</Line>\n        <Line>septième lignes /.</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lefébure</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit Cent trente-sept, le vingt-six</Line>\n        <Line>août, à neuf heures du matin, devant nous,</Line>\n        <Line>Charles Pascal Lefébure, maire, officier de</Line>\n        <Line>l'Etat-civil à oran (afrigé), sont comparus :</Line>\n        <Line>M. M. Palpatis (t) marie louis hypolite,</Line>\n        <Line>sous-lieutenant au 2e régiment des chasseurs</Line>\n        <Line>d'afrique, âgé de vingt-huit ans, en garnison</Line>\n        <Line>oran, &amp; Apibet (t) paul Bernardin (t) joseph,</Line>\n        <Line>sous-lieutenant audit régiment, âgé de</Line>\n        <Line>trente-trois ans ; Lesquels ont déclaré que</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 41.158759749996534,
+  "load_seconds": 1.9663434579997556,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2419900416,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 850,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2be61c3bc5aa9f09562878b8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0659.jpg",
+    "canvas_id": "ark:/61561/8541a719f2ac70678ba461637c52c61e/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8541a719f2ac70678ba461637c52c61e/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8541a719f2ac70678ba461637c52c61e",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "LECUYER, CLEMENCE, JOSEPHINE, MARIE"
+    },
+    "declared_width": 4300,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0659.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4300,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "4dbaf0d061578cdc3851870a3257be0298c4d7520016dfc5033cb93ad885f94f",
+    "bytes": 927705,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/1de8cad127d2b89846d84a29.png",
+    "page_id": "1de8cad127d2b89846d84a29",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/2be61c3bc5aa9f09562878b8.jpg",
+    "crop_sha256": "a9f25ed7830527595e9416d14e2bfe3903115facfaaee28311a948afa6688ea8"
+  }
+}

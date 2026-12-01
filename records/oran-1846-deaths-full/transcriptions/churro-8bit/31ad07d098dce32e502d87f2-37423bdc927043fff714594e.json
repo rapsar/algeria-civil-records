@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9cf1fe41c2e6532ef3d85746e561f9b34328de751c8638b1f8bb9d852f0aa7f7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "37423bdc927043fff714594e",
+  "page_id": "31ad07d098dce32e502d87f2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated January 3, 1846, concerning Assencion Assensi and Franciscus David.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 9.</Line>\n        <Line>Assencion</Line>\n        <Line>Assensi</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-01-03\">\n        <Paragraph>\n          <Line>Officier de l'état-civil, avons signé avec le Sieur Hyppolite</Line>\n          <Line>Dumain, employé en cette Mairie lequel nous a Servi</Line>\n          <Line>d'interprète, après avoir prêté serment entre nos mains.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>W. Dumain</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'An mil huit cent quarante six le trois Janvier à</Line>\n          <Line>trois heures du Soir, Devant nous Charles Pascal Lesseps,</Line>\n          <Line>Maire de la ville d'Oran, (Algérie) Officier de l'état-civil</Line>\n          <Line>sont comparus les Sieurs Antonio Assensi, nati<Above>ve</Above></Line>\n          <Line>d'Alicante (Espagne) âgé de vingt cinq ans, marin do-</Line>\n          <Line>micilié et demeurant à Oran plateau de l'Arsenal, et</Line>\n          <Line>Antonio Blasco, âgé de trente quatre ans, menuisier</Line>\n          <Line>domicilié et demeurant rue de Berlin, à Oran, lesquels</Line>\n          <Line>nous ont déclaré qu'hier deux Janvier présente année</Line>\n          <Line>à quatre heures du Soir, la nommée Assencion, native</Line>\n          <Line>d'Oran, fille légitime du premier déclarant et de Dolores</Line>\n          <Line>Alcaraz, native d'Alicante, âgée de vingt deux ans,</Line>\n          <Line>sans profession, son épouse, est décédée au domicile</Line>\n          <Line>de ses auteurs à l'âge de Six mois; et lecture faite</Line>\n          <Line>du présent acte de décès, les comparans ont déclaré</Line>\n          <Line>ne savoir écrire, nous, Officier de l'état-civil, avons</Line>\n          <Line>signé avec le Sieur Hyppolite Dumain, employé en</Line>\n          <Line>cette Mairie lequel nous a Servi d'interprète après</Line>\n          <Line>avoir prêté serment entre nos mains.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>W. Dumain</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Lesseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 10.</Line>\n        <Line>Franciscus</Line>\n        <Line>David.</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-01-03\">\n        <Paragraph>\n          <Line>L'An mil huit cent quarante six, le trois Janvier</Line>\n          <Line>à trois heures et demie du Soir, nous, Charles Pascal</Line>\n          <Line>Lesseps, Maire de la ville d'Oran, (Algérie) Officier de</Line>\n          <Line>l'état-civil, sur l'avis qui nous a été donné par Madame</Line>\n          <Line>la Supérieure de l'hôpital civil d'Oran, que la nommée</Line>\n          <Line>Francisca David, native d'Elda, province d'Alicante</Line>\n          <Line>(Espagne) âgée de soixante ans <Addition>+</Addition> (vouma et prenons</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>veuve</Line>\n        <Line>du Sieur</Line>\n        <Line>Le maire</Line>\n        <Line>de l'hopital</Line>\n        <Line>Lesseps</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/31ad07d098dce32e502d87f2.png",
+    "sha256": "9cf1fe41c2e6532ef3d85746e561f9b34328de751c8638b1f8bb9d852f0aa7f7",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.211563,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3132c7570c31b6461682dc9812c9b07f5921bc2a313c31d9aa253765a04dca17",
+    "visual_hash": "d4472588f47451b89034d4ff2c88b91bbd3ffc68a2516dd10ae7dd1a751f98b1",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.257000667013926,
+  "load_seconds": 2.7513783750182483,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1291042816,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1144,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ad4aea1dd208e093f10d6eec",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0246.jpg",
+    "canvas_id": "ark:/61561/d62efbb50ec975dcf8d11511b3a30bae/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d62efbb50ec975dcf8d11511b3a30bae/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d62efbb50ec975dcf8d11511b3a30bae",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "DAVID, FRANCISCA"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0246.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/ad4aea1dd208e093f10d6eec.jpg",
+      "sha256": "831a619f22cda9f8802882b55cdd45c2f62c3ec9ec680fb675537c26c1550548",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.209122,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9c49b241a9a193e297210cc882ed86ef282e58feb4404f286fac0cbfbc04b178",
+      "visual_hash": "fb9f9211a7a39485969e7f184ad5b5a5c093e148a8c015de75e01ef99b93b1a2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "831a619f22cda9f8802882b55cdd45c2f62c3ec9ec680fb675537c26c1550548",
+    "bytes": 1239948,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/31ad07d098dce32e502d87f2.png",
+    "page_id": "31ad07d098dce32e502d87f2",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/ad4aea1dd208e093f10d6eec.jpg",
+    "crop_sha256": "9cf1fe41c2e6532ef3d85746e561f9b34328de751c8638b1f8bb9d852f0aa7f7"
+  }
+}

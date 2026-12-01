@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8e7923ef0e11d6b5a9e5309f1a0b1e2b0b40493eac6dc2fe5274c55cfa6f99c1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0e9207dc32f4a111aec516a7",
+  "page_id": "b3ce2818f3830df779aef4aa",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration or similar legal act, page 314.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>314</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>classe au dit hôpital y demeurant domicilié à</Line>\n        <Line>Besançon Département du Doubs et de françoise</Line>\n        <Line>Verha nature de Champagne arrondissement de</Line>\n        <Line>Poligny, Département du Jura âgée de Vingt</Line>\n        <Line>Cinq ans, sage femme domiciliée et demeurant</Line>\n        <Line>à Oran rue de l'hôpital est décidée dans l'habi=</Line>\n        <Line>tation maternelle à l'âge d'un mois et un</Line>\n        <Line>jour. Et, Lecture faite du présent acte de</Line>\n        <Line>décès les Comparans ont Signé avec Nous officiers</Line>\n        <Line>de l'état Civil.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Signé : Guillaume, Sauné et Périgny maire</Line>\n        <Line>Pour Cappie Conforme</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°878</Line>\n        <Line>Ramona</Line>\n        <Line>Berenguer</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>En mil huit cent quarante Sept le</Line>\n        <Line>Vingt huit novembre à dix heures du matin</Line>\n        <Line>devant nous Charles Pascal Lepesant maire de la</Line>\n        <Line>Ville d'Oran (Algérie) officier de l'état civil</Line>\n        <Line>sont comparus Les nommés Isabel Ferrano</Line>\n        <Line>nature de Monovar province d'Alicante</Line>\n        <Line>(Espagne) âgée de Vingt un ans sans profession</Line>\n        <Line>Domiciliée et demeurant à Oran faubourg de</Line>\n        <Line>Kergantthah, et Dominga Sanchez âgé de</Line>\n        <Line>Vingt quatre ans Cigarriès domicilié et demeurant</Line>\n        <Line>à Oran rue Napoléon, lesquels nous ont décla=</Line>\n        <Line>ré que ce jour d'hui Vingt huit novembre prés=</Line>\n        <Line>ente année à une heure du matin la nommée</Line>\n        <Line>Ramona nature de Salinas province d'Ali=</Line>\n        <Line>cante (Espagne) fille légitime de la déclarante</Line>\n        <Line>et de Salvador Berenguer natif de Monovar</Line>\n        <Line>Susdit âgé de trente ans journalier domicilié et</Line>\n        <Line>demeurant à Novelda province d'Alicante (Espagne)</Line>\n        <Line>Son époux légitime est décédée dans l'habitation</Line>\n        <Line>maternelle à l'âge d'un an et trois mois.</Line>\n        <Line>Et, lecture faite du présent acte de décès</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/b3ce2818f3830df779aef4aa.png",
+    "sha256": "8e7923ef0e11d6b5a9e5309f1a0b1e2b0b40493eac6dc2fe5274c55cfa6f99c1",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.078644,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9e298ff003aac08f30863dbeafc0d27d16deecbac173d617254b672912cc8197",
+    "visual_hash": "5e2d0122456bd4ba6e4d560ef37cd00cdbf8e9fa7d523235454b861ecad542fb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 37.49804999999469,
+  "load_seconds": 2.1643679999979213,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2534850560,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 873,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0d952344ba2bda91454eb802",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0486.jpg",
+    "canvas_id": "ark:/61561/2cfa0ba3bbb72526557b24019f1cc460/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2cfa0ba3bbb72526557b24019f1cc460/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2cfa0ba3bbb72526557b24019f1cc460",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "PREBIN, PAUL"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0486.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/0d952344ba2bda91454eb802.jpg",
+      "sha256": "708cd87f928b1636780436015a8ac902a9900822fb41b3c293aeeba915940d82",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.067169,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ef772e5b15883da7936b09141942df3b4bd8de1a766e91c7c9ed2a565e688f19",
+      "visual_hash": "d89918cdc54f2a03d5ea1a71deddd9373f0483e45c8b657647ca23fc16563ff2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "708cd87f928b1636780436015a8ac902a9900822fb41b3c293aeeba915940d82",
+    "bytes": 733145,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/b3ce2818f3830df779aef4aa.png",
+    "page_id": "b3ce2818f3830df779aef4aa",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/0d952344ba2bda91454eb802.jpg",
+    "crop_sha256": "8e7923ef0e11d6b5a9e5309f1a0b1e2b0b40493eac6dc2fe5274c55cfa6f99c1"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d476a40493d9d3fc46b3810c223f0b8d42b45186942c3b1d16395f47d5674370",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1dd8d4e82732a63ea56c6f4c",
+  "page_id": "bb47b189bda799463bd8e2cc",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from the Prud'hommes Court, Paris, 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>164</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 596.</Line>\n        <Line>François</Line>\n        <Line>David.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>noms Sommes transportés au lieu ci-dessus indiqué et <Emphasis type=\"underline\">164</Emphasis></Line>\n          <Line>il nom a été déclaré que la Dite Jeanne Salagot, en</Line>\n          <Line>viellement Décédé. D'après nous avons dressé le present</Line>\n          <Line>acte de décès que les Dits témoins ont signé avec nous</Line>\n          <Line>Officier de l'état Civil après lecture faite.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Lefebvre</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Sept, le dix Septembre</Line>\n          <Line>à une heure Dernière, devant nous Charles Pascal</Line>\n          <Line>Leroux, Maire de la Ville d'Oran (Algérie) Officier de</Line>\n          <Line>l'état civil, Sont comparus les Suivis Jacques François</Line>\n          <Line>David, natif d'Oran, arrondissement de Constantine,</Line>\n          <Line>Département de Tunis et Vio, née de Brute leur aîné,</Line>\n          <Line>marchand Boucher, domicilié à Oran rue</Line>\n          <Line>Philippe et Jacques Vardieu âgé de quarante quatre ans</Line>\n          <Line>présenté annuel, à onze heures Cinq minutes du matin</Line>\n          <Line>le nommé François, natif d'Oran, fils légitime du</Line>\n          <Line>premier déclarant, et de Dame Rose Elodie Thérèse Nor-</Line>\n          <Line>mand, natale de Bangui-sur-Mar, Canton d'Argiles,</Line>\n          <Line>Département des Pyrénées Orientales, âgé de dix huit ans</Line>\n          <Line>Sans profession, Son épouse légitime, est décédée dans</Line>\n          <Line>l'habitation de ses auteurs après avoir vécu Cinq</Line>\n          <Line>mois. D'après nous avons dressé le present</Line>\n          <Line>acte de décès que les Dits déclarants ont signé avec</Line>\n          <Line>nous Officier de l'état Civil, approuvé le mot</Line>\n          <Line>Oran S'ingénie.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Lefebvre</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 597.</Line>\n        <Line>antonio</Line>\n        <Line>Maxia.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Sept le dix Septembre</Line>\n          <Line>à une heure et Demie Dernière, devant nous Charles Pascal</Line>\n          <Line>Leroux, Maire de la ville d'Oran (Algérie) Officier de l'état</Line>\n          <Line>Civil Sont comparus les Suivis Antonio Maxia, natif d'Elbeuf</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/bb47b189bda799463bd8e2cc.png",
+    "sha256": "d476a40493d9d3fc46b3810c223f0b8d42b45186942c3b1d16395f47d5674370",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.197723,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "efdafe0cb4197ef3e32d5a6969b9a20955a801d9497737082a6f21c4d2a5f925",
+    "visual_hash": "e2e91d2a347925591c983f0aee287344eb7e67a080ddcf529f374b4681a0c1d7",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.2758003330091,
+  "load_seconds": 2.1325994589715265,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1873231872,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 966,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "1a5e75e40fc3534bfcecf52e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0039.jpg",
+    "canvas_id": "ark:/61561/571717d230be637bd5c7fbc7316f811a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-571717d230be637bd5c7fbc7316f811a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-571717d230be637bd5c7fbc7316f811a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DAVID, FRANCOIS"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0039.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/1a5e75e40fc3534bfcecf52e.jpg",
+      "sha256": "2f612df008daf2dfe5a274588db56fe7d7e8fa0e6ee9f87c7a4f24f6ad28c0d1",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.229813,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6094d3c36f608fb1fc7ef2396e6fab2719ffa1e40baa53c210a451c5c5c9921b",
+      "visual_hash": "6f99152e6d36ec94a67acdee0336bc9fc1724a56a0815376eb262fda1ac4a7d7",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2f612df008daf2dfe5a274588db56fe7d7e8fa0e6ee9f87c7a4f24f6ad28c0d1",
+    "bytes": 1367758,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/bb47b189bda799463bd8e2cc.png",
+    "page_id": "bb47b189bda799463bd8e2cc",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/1a5e75e40fc3534bfcecf52e.jpg",
+    "crop_sha256": "d476a40493d9d3fc46b3810c223f0b8d42b45186942c3b1d16395f47d5674370"
+  }
+}

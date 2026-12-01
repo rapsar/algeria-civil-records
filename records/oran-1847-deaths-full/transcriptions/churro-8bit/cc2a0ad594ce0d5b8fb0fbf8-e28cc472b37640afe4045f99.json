@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7afa5b4e55fde068fa59feee3b93665913ebbced82ca2a82edfde6adc3b4fc25",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e28cc472b37640afe4045f99",
+  "page_id": "cc2a0ad594ce0d5b8fb0fbf8",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of marriage declarations or similar official acts from Oran, Algeria, dated October 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>260</PageNumber>\n      <FolioNumber>260</FolioNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>nous ont déclaré, qu'hier Vingt six Octobre</Line>\n        <Line>présente année, à sept heures du soir la nommée</Line>\n        <Line>Josefa native de Kerganthak sur dit fille</Line>\n        <Line>légitime du sieur Juan Alvado, natif</Line>\n        <Line>d'Altea province d'Alicante (Espagne) âgé de</Line>\n        <Line>trente huit ans, journalier, domicilié et demeurant</Line>\n        <Line>au dit Kerganthak momentanément à Saint Benin</Line>\n        <Line>du Sig, et de Vicenta Broso native d'Altea</Line>\n        <Line>sur dit âgée de Vingt quatre ans sans profession</Line>\n        <Line>Son épouse est décédée dans l'habitation de ses</Line>\n        <Line>Auteurs à l'âge de trois ans Et, lecture faite</Line>\n        <Line>Du présent Acte de Décès les comparans ont</Line>\n        <Line>Déclaré ne savoir écrire nous offrirent</Line>\n        <Line>l'état Civil, avons signé avec le sieur</Line>\n        <Line>hyppolite Dumain, employé en cette</Line>\n        <Line>Mairie lequel ayant prêté serment nous a</Line>\n        <Line>Servi D'interprète. approuvé deux mots rayés nuls.</Line>\n        <Line>Signé : H. Dumain et P. Lescop Maire</Line>\n        <Line>Pour Copie Conforme</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lescop</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 737</Line>\n        <Line>Anna Burin</Line>\n        <Line>Epouse de Gaïtan</Line>\n        <Line>Ricca</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-10-29\">\n        <Paragraph>\n          <Line>D'un mil huit cent quarante Sept</Line>\n          <Line>le Vingt huit Octobre à neuf heures du</Line>\n          <Line>matin Devant nous Charles Pascal Lescop</Line>\n          <Line>Maire de la Ville d'Oran (Algérie) officier</Line>\n          <Line>de l'état Civil sont comparus les sieurs Don</Line>\n          <Line>Pedro Bandan âgé de Cinquante Cinq ans</Line>\n          <Line>Vice Consul d'Espagne en cette résidence</Line>\n          <Line>y demeurant rue Mont thabor et Ulisse Remy</Line>\n          <Line>âgé de trente un ans propriétaire domicilié et</Line>\n          <Line>demeurant à Oran même rue lesquels nous ont</Line>\n          <Line>déclaré qu'hier Vingt Sept Octobre présente année</Line>\n          <Line>à dix heures du soir la nommée Anna Burin</Line>\n          <Line>native de Cadix, née le quatre Novembre mil</Line>\n          <Line>huit cent quatre au dit lieu province de</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/cc2a0ad594ce0d5b8fb0fbf8.png",
+    "sha256": "7afa5b4e55fde068fa59feee3b93665913ebbced82ca2a82edfde6adc3b4fc25",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.086807,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e8551b8184a9587709236d391702cf23c3f7996f23207aee69a27644eaa734d0",
+    "visual_hash": "c9cf57bce93ae39bcb24a95aaa4772e566c6d7e333386c4bb1fc16a48c594a39",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.989035333012,
+  "load_seconds": 3.171911290992284,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 1170784256,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 905,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c7599ff97af161aa4caae847",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0432.jpg",
+    "canvas_id": "ark:/61561/5a40dee3d70ec82f9f93c46c666024d8/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5a40dee3d70ec82f9f93c46c666024d8/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5a40dee3d70ec82f9f93c46c666024d8",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "ALVADO, JOSEFA"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0432.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/c7599ff97af161aa4caae847.jpg",
+      "sha256": "383b784bb4b38de4a1cfa22bcdbb6dd672fe2f6f6cf1b34ed1e9ae21947079e0",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.08522,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "eae205e8b88df0a48e4a65ac9b9a9b8b0a9c5d3baa55ecfddb6fb2d71cbf3c62",
+      "visual_hash": "f696bb6a28962bf402ba269b7c0aa027a0d412f37adf308e6de918227a128055",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "383b784bb4b38de4a1cfa22bcdbb6dd672fe2f6f6cf1b34ed1e9ae21947079e0",
+    "bytes": 795398,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/cc2a0ad594ce0d5b8fb0fbf8.png",
+    "page_id": "cc2a0ad594ce0d5b8fb0fbf8",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/c7599ff97af161aa4caae847.jpg",
+    "crop_sha256": "7afa5b4e55fde068fa59feee3b93665913ebbced82ca2a82edfde6adc3b4fc25"
+  }
+}

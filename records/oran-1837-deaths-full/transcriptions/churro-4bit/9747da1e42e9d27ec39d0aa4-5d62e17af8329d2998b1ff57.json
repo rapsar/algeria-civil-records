@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0866298115484a0047f3ca67c38dc8cf524c4660115f5f942673c909d4dd38c8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5d62e17af8329d2998b1ff57",
+  "page_id": "9747da1e42e9d27ec39d0aa4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, likely from the Prud'hommes Court records.</PhysicalDescription>\n    <Description>Record of a declaration made by Sieur Rouyer concerning the death of his wife, Clémence Gaillot, on September 29th.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>73</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Clémence</Line>\n        <Line>Gaillot.</Line>\n        <Line>approuvé le mot</Line>\n        <Line>Rouyer à la -</Line>\n        <Line>quatrième ligne.</Line>\n        <Line>Divonis le maire</Line>\n        <Line>à la cinquième</Line>\n        <Line>ligne. S. Lesseps</Line>\n        <Line>Le</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-09-29\">\n        <DateLine>\n          <Line>le Vingt-neuf Septembre, à neuf heures</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>&amp; demie du matin, devant nous, Charles</Line>\n          <Line>Fascal Lesseps, maire, Officier de</Line>\n          <Line>l'Etat-civil à Oran (afrrique), est comparu</Line>\n          <Line>le Sieur Rouyer (Nicolas), maréchal de</Line>\n          <Line>Logis du train du génie, âgé de quarante</Line>\n          <Line>deux ans, demeurant à Oran, au Château</Line>\n          <Line>neuf; lequel a déclaré que hier, à quatre heures</Line>\n          <Line>du soir, il est décédé, au domicile de sa</Line>\n          <Line>nouvrice rue Fontebu N°. 14, un enfant</Line>\n          <Line>du sexe féminin, nommé Clémence</Line>\n          <Line>Gaillot, âgé de vingt mois, fille de</Line>\n          <Line>Jean Gaillot, mont en france, &amp; de</Line>\n          <Line>Dame. Assédie Lejeune, Veuve Gaillot,</Line>\n          <Line>présente<Emphasis type=\"underline\">ment</Emphasis> à paris.</Line>\n          <Line>Cette déclaration faite en présence</Line>\n          <Line>des sieurs Louis Savouro, âgé de</Line>\n          <Line>trente ans, Greffier du premier</Line>\n          <Line>Conseil de guerre à oran, &amp; Joseph</Line>\n          <Line>#<Emphasis type=\"underline\">Lierret</Emphasis>, âgé de trente-sept ans,</Line>\n          <Line>maréchal du Logis de Gendarmerie</Line>\n          <Line>à mers-el-Meknès, lesquels ont signé</Line>\n          <Line>avec le Comparant &amp; nous,</Line>\n          <Line>officier de l'Etat-civil, le présent</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line># Pierret: un mot</Line>\n        <Line>rayé nul à la -</Line>\n        <Line>vingtième ligne ;</Line>\n        <Line>Le maire</Line>\n        <Line>S. Lesseps</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 36.90465050000057,
+  "load_seconds": 1.8083226249946165,
+  "peak_mlx_bytes": 4524351290,
+  "process_peak_rss_bytes": 2794700800,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 867,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0bc59c12137a72990413f9ad",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0676.jpg",
+    "canvas_id": "ark:/61561/e3d33d05423c39592f20a525c2de70ad/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e3d33d05423c39592f20a525c2de70ad/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e3d33d05423c39592f20a525c2de70ad",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "GAILLOT, CLEMENCE"
+    },
+    "declared_width": 4300,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0676.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4300,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "773ef91e397a20359b5ce0dd8a4eaf4565ccb8b052952a523cdf7b213719afa7",
+    "bytes": 872065,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/9747da1e42e9d27ec39d0aa4.png",
+    "page_id": "9747da1e42e9d27ec39d0aa4",
+    "side": "right",
+    "crop_box": [
+      2070,
+      0,
+      4300,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/0bc59c12137a72990413f9ad.jpg",
+    "crop_sha256": "0866298115484a0047f3ca67c38dc8cf524c4660115f5f942673c909d4dd38c8"
+  }
+}

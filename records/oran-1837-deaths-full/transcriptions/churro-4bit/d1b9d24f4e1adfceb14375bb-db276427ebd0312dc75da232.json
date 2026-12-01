@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "44fb87b899aaf63d490ddd5dc4917d9039c8380eb1a50352b9f2347c86a342af",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "db276427ebd0312dc75da232",
+  "page_id": "d1b9d24f4e1adfceb14375bb",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, likely 19th century.</PhysicalDescription>\n    <Description>Record of a declaration made before Charles Pascal Lessep, Maire, concerning the death of Domenico Narizano.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>23</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>le Certificat de M<Emphasis type=\"underline\">e</Emphasis> le Docteur Perrotte, en date de</Line>\n        <Line>ce jour.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les comparant Signé avec nous le présent</Line>\n        <Line>acte de Décès, après qu’il leur en a été donné lecture,</Line>\n        <Line>excepté le Sieur Spinel (Joseph), qui a déclaré ne le</Line>\n        <Line>savoir.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Angelo</Line>\n        <Line>Gismuri</Line>\n        <Line>P. Lessep</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 46.</Line>\n        <Line>Narizano Domenico.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L’an mil huit Cent trente-sept, le Cinq Avril, à quatre</Line>\n        <Line>heures de relevée, Devant nous, Charles Pascal Lessep, Maire,</Line>\n        <Line>Officier de l’Etat-Civil à Oran (Afrique), Som Comparus les</Line>\n        <Line>Sieurs Lavarello (André), âgé de Cinquante-huit ans, Propriétaire,</Line>\n        <Line>Demeurant Impasse de la Douane, N<Emphasis type=\"underline\">o</Emphasis> 2; et Gaillard (Dominique)</Line>\n        <Line>Marin, âgé de Vingt-huit ans, Demeurant impasse de la</Line>\n        <Line>Douane, N<Emphasis type=\"underline\">o</Emphasis> 2;</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Lesquels nous ont déclaré qu’hier, à quatre heures et</Line>\n        <Line>demie du matin, est Décédé en son Domicile, Impasse de la</Line>\n        <Line>Douane, N<Emphasis type=\"underline\">o</Emphasis> 2, le Nommé Narizano (Domenico), âgé de</Line>\n        <Line>Quarante ans, Nativé de Gênes (Sarde), Maçon, fils de feu Pietro, Nativé</Line>\n        <Line>de Varazze (Sardaigne).</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et, après lecture faite du présent acte de Décès, ont déclaré</Line>\n        <Line>ne savoir Signer.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire,</Line>\n        <Line>P. Lessep</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 28.484242957998504,
+  "load_seconds": 1.3040568750002421,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 3593650176,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 791,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ac0108e96965d8ad4ece39bd",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0626.jpg",
+    "canvas_id": "ark:/61561/2734a59d482b8ab388212864339099cb/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2734a59d482b8ab388212864339099cb/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2734a59d482b8ab388212864339099cb",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "NARIZANO, DOMENICO"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0626.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "cc96c022c6a622bfa987155a3969a84917e21dc7d7412e469bd4704240867755",
+    "bytes": 799646,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/d1b9d24f4e1adfceb14375bb.png",
+    "page_id": "d1b9d24f4e1adfceb14375bb",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4313,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/ac0108e96965d8ad4ece39bd.jpg",
+    "crop_sha256": "44fb87b899aaf63d490ddd5dc4917d9039c8380eb1a50352b9f2347c86a342af"
+  }
+}

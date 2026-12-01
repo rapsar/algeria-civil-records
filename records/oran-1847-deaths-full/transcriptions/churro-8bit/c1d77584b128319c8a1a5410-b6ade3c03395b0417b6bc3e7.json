@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7d20a6feda816b56950098b9abead943c9e38f85aa8a846d814378f93e2ad850",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b6ade3c03395b0417b6bc3e7",
+  "page_id": "c1d77584b128319c8a1a5410",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries on a single page of a register.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry>\n        <Paragraph>\n          <Line>ne savoir écrire. Nous Officiers de l'état civil, avons</Line>\n          <Line>Signé avec le Sieur Vincenzo DeVincenzi les Comparans</Line>\n          <Line>parlent français.</Line>\n          <Line>Signé: Vincenzo DeVincenzi et P Lesseps Maire</Line>\n          <Line>Pour Copie Conforme</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lysseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 559</Line>\n        <Line>Elisabeth</Line>\n        <Line>Eiseldens</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-08-28\">\n        <Paragraph>\n          <Line>Et un mil huit cent quarante Sept le trente</Line>\n          <Line>août à une heure et demie de relevée devant nous</Line>\n          <Line>Charles Pascal Lesseps Maire de la Ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état civil, sont comparus les</Line>\n          <Line>Sieurs Pierre Eiseldens nati de Kertignan, royaume</Line>\n          <Line>De Prusse, âgé de quarante neuf ans, journalier domicilié</Line>\n          <Line>et demeurant à Oran rue de la Casbah et Frédé=</Line>\n          <Line>=rie Boukhé, âgé de quarante Cinq ans, terrassier</Line>\n          <Line>domicilié et demeurant à Oran même maison que</Line>\n          <Line>le précédent, lesquels nous ont déclaré qu'hier Vingt=</Line>\n          <Line>=neuf aout présente année à cinq heures du soir la</Line>\n          <Line>nommée Elisabeth, native de Kertignan, fille</Line>\n          <Line>Légitime des premier déclarant et de Suzanne</Line>\n          <Line>Klonke, native de Kertignan âgée de quarante sept</Line>\n          <Line>ans, sans profession son épouse est décédée dans —</Line>\n          <Line>l'habitation de ses auteurs à l'âge de Deux ans et</Line>\n          <Line>deux mois. Et lecture faite du présent acte de</Line>\n          <Line>décès le second comparans à déclaré ne savoir écrire</Line>\n          <Line>Nous Officiers de l'état civil avons signé avec le</Line>\n          <Line>père de la défunte, les Comparans parlent français</Line>\n          <Line>Signé Pierre Eiseldens et P Lesseps Maire</Line>\n          <Line>Pour Copie Conforme</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lysseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 560</Line>\n        <Line>Manuela</Line>\n        <Line>Vives</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-09-01\">\n        <Paragraph>\n          <Line>Et un mil huit cent quarante Sept le premier</Line>\n          <Line>Septembre à deux heures et demie de relevée devant</Line>\n          <Line>notre Charles Pascal Lesseps Maire de la Ville —</Line>\n          <Line>d'Oran (Algérie) officier de l'état civil, sont</Line>\n          <Line>Comparus les sieurs Pedro Vives nati d'Elche</Line>\n          <Line>province d'Alicante (Espagne) âgé de quarante huit</Line>\n          <Line>ans journalier domicilié et demeurant à Oran</Line>\n          <Line>plateau de l'Arsenal, et Antonio Serrano,</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/c1d77584b128319c8a1a5410.png",
+    "sha256": "7d20a6feda816b56950098b9abead943c9e38f85aa8a846d814378f93e2ad850",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.070221,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9d4b7b403e8b81a69d9ad67734e355136f1aca05de4da13a81bb6bd32f9c7a72",
+    "visual_hash": "9aa1cb2d61a7a0cfbe5ad9567160d6e752eb2c4c570f0b5b0baeb8d4523a4357",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.60300345800351,
+  "load_seconds": 2.129039291990921,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1692565504,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1066,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "332fc38a296bbcbc2fd4a1ed",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0374.jpg",
+    "canvas_id": "ark:/61561/4a5a271714ba5f8cec3f533004441f9a/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4a5a271714ba5f8cec3f533004441f9a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4a5a271714ba5f8cec3f533004441f9a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DEVINCENZI, NICOLAS"
+    },
+    "declared_width": 4316,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0374.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4316,
+    "info_height": 3168,
+    "width": 4316,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/332fc38a296bbcbc2fd4a1ed.jpg",
+      "sha256": "094ce64e68fee581613bd65975ac38c2ad33afb894080ce9471edc873e306864",
+      "width": 4316,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.054626,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3f58411330e81911aac2a169148eb29feeb1b5b4c69f684533a3619be4e463c3",
+      "visual_hash": "b3887435ca04db10fefcd8b7d32fc20522f225026120800e586b82505f5d04a1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "094ce64e68fee581613bd65975ac38c2ad33afb894080ce9471edc873e306864",
+    "bytes": 702000,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/c1d77584b128319c8a1a5410.png",
+    "page_id": "c1d77584b128319c8a1a5410",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2238,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/332fc38a296bbcbc2fd4a1ed.jpg",
+    "crop_sha256": "7d20a6feda816b56950098b9abead943c9e38f85aa8a846d814378f93e2ad850"
+  }
+}

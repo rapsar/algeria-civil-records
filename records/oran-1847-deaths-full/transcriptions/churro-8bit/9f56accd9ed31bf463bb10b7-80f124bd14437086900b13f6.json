@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "70dc5c198b8cc51f39dfea2f63f6ad64c69ac0ace4e8dc1be79b941c8fc3fbf1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "80f124bd14437086900b13f6",
+  "page_id": "9f56accd9ed31bf463bb10b7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a declaration made by Clara Sarbe regarding her mother, Marie Sarbe, and her father, Jacob Muller, in Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 432.</Line>\n        <Line>Clara</Line>\n        <Line>Sarbe.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Digo Mied, natté de Munic, âgé de vingt</Line>\n        <Line>Etuiy ans, journalier, domicilié et demeurant</Line>\n        <Line>à Oran, territoire de l'annal, momentanément</Line>\n        <Line>à Ménaghin, territoire d'Oran et de Mina</Line>\n        <Line>Gil, nattée de Munic, âgée de vingt trois</Line>\n        <Line>ans Sans profession, Concierge et Recré dans</Line>\n        <Line>l'habitation de son autre fils, âgé de quatre</Line>\n        <Line>mois et demie partie du premier acte de</Line>\n        <Line>Qués, les comparant on déclare ne Savoir aucun</Line>\n        <Line>Mons. Officier de l'etat Civil, avons Signé</Line>\n        <Line>avec le Suer Hippolyte Dinnan, employé</Line>\n        <Line>lequel ayant partie Sumer nous à Servi</Line>\n        <Line>d'interprète.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Cigué : H. Dinnan, et J. Lepep, Marie</Line>\n        <Line>Deux et jui Conforme</Line>\n        <Line>P<Emphasis type=\"underline\">re</Emphasis> de Marie empresse</Line>\n        <Line>Les S<Emphasis type=\"underline\">rs</Emphasis> adjoint Delegu<Emphasis type=\"underline\">es</Emphasis></Line>\n        <Line>Alfonsso</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'ané mil huit cent quarante Sept, le</Line>\n        <Line>Dix neuf Juillet, à trois heures et demie devant</Line>\n        <Line>Mons. Charles Pascal Pomp. Marin de la ville</Line>\n        <Line>d'Oran (Algérie) Officier de l'etat Civil, Sous</Line>\n        <Line>Compris les Suivs Joseph Salas, âgé de</Line>\n        <Line>Vingt trois ans, employé, domicilié et demeurant</Line>\n        <Line>à Oran, rue Philippe et Antoine Schacaluga</Line>\n        <Line>Assiseur Public, âgé de Vingt trois ans domi-</Line>\n        <Line>cilié et demeurant à Oran, place Kéliber</Line>\n        <Line>lesquels nous ont déclaré que le Dîx Sept</Line>\n        <Line>Juillet présente année, à vingt heures du</Line>\n        <Line>matin la nommée Clara Sarbe, nattée</Line>\n        <Line>de Houpe, département du Bas-Rhin</Line>\n        <Line>fille de Jacob et de Anne Muller demeurant à</Line>\n        <Line>Menaghin, territoire d'Oran, nattée et Vingt</Line>\n        <Line>et un ans, âgé de vingt trois ans, à l'hôpital civil d'Oran</Line>\n        <Line>est décédée.</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/9f56accd9ed31bf463bb10b7.png",
+    "sha256": "70dc5c198b8cc51f39dfea2f63f6ad64c69ac0ace4e8dc1be79b941c8fc3fbf1",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.188126,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "2ea8e189232d32258f8329c37af946493d2f6355b2c2bf725ab83aa297e1bcc8",
+    "visual_hash": "bda84a743af2638607821c43adc7810358802f1631e0f68a2788a77663c7fad5",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.01990370900603,
+  "load_seconds": 2.094590499997139,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 924745728,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 905,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "009847639b83b0de48ca9866",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0329.jpg",
+    "canvas_id": "ark:/61561/7023f547252bc2dc9b65e74279b78096/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7023f547252bc2dc9b65e74279b78096/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7023f547252bc2dc9b65e74279b78096",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "SARBE, CLARA"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0329.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/009847639b83b0de48ca9866.jpg",
+      "sha256": "6c74db55863f531d3708cb3895c4c02004ee4321fe9fcd2646ba165bfdd1de00",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.192215,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4b601b2ea823fca51d151e140f5ea389e72f63fa70dc4869f001a3304d8c3d97",
+      "visual_hash": "c7c3b50cf658a9206956cf8cf291f5b6026e48cadd733c21ff239fca38823ca9",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "6c74db55863f531d3708cb3895c4c02004ee4321fe9fcd2646ba165bfdd1de00",
+    "bytes": 1139832,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/9f56accd9ed31bf463bb10b7.png",
+    "page_id": "9f56accd9ed31bf463bb10b7",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/009847639b83b0de48ca9866.jpg",
+    "crop_sha256": "70dc5c198b8cc51f39dfea2f63f6ad64c69ac0ace4e8dc1be79b941c8fc3fbf1"
+  }
+}

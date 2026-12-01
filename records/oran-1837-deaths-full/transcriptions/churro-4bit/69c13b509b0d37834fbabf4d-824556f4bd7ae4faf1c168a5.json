@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "fec54627a69fa4b0c44be8aad91eee8eea6abfcbe2ace5f118daaedf94bbbcbb",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "824556f4bd7ae4faf1c168a5",
+  "page_id": "69c13b509b0d37834fbabf4d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from the Prud'hommes Court records.</PhysicalDescription>\n    <Description>Record of declarations and deaths from the Prud'hommes Court, likely from the 19th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Rue Dresde N<Emphasis type=\"underline\">o</Emphasis> 5.</Line>\n          <Line>Lesquels nous ont Déclaré qu'hier, à cinq heures</Line>\n          <Line>du Soir, est Décédé en Son Domicile, impasse Sédiman</Line>\n          <Line>N<Emphasis type=\"underline\">o</Emphasis> 2. un enfant du Sexe Masculin, Nommé</Line>\n          <Line>Joseph Bourlaire, âgé de Six Jours, fils naturel</Line>\n          <Line>de la Dame Sophie Bourlaire.</Line>\n          <Line>Et ont les Comparu<Emphasis type=\"underline\">e</Emphasis> Signé avec nous le</Line>\n          <Line>présent acte de Décès, après qu'il leur en a été</Line>\n          <Line>donné lecture.</Line>\n          <Line>M<Emphasis type=\"underline\">gr</Emphasis> Barthelin</Line>\n          <Line>P. Lesseps</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 13.</Line>\n        <Line>Charnoz-Françoise</Line>\n        <Line>née Verdun.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-09-30\">\n        <DateLine>\n          <Line>L'an Mil huit Cent trente-sept, le trente M<Emphasis type=\"underline\">bre</Emphasis>,</Line>\n          <Line>à trois heures de relevée, devant nous, Charles Pascal</Line>\n          <Line>Lesseps, Maire, officier de l'état-civil à Oran (T<Emphasis type=\"underline\">frique</Emphasis>),</Line>\n          <Line>Sont Comparus :</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>M<Emphasis type=\"underline\">M</Emphasis> Renard François, âgé de Trente un ans,</Line>\n          <Line>Marchand Libraire, demeurant rue Napoléon, N<Emphasis type=\"underline\">o</Emphasis> 74;</Line>\n          <Line>et Gillot Estienne, Marchand Boucher, demeurant</Line>\n          <Line>rue Philippe, N<Emphasis type=\"underline\">o</Emphasis> 62.</Line>\n          <Line>Lesquels nous ont Déclaré qu'aujourd'hui, à une heure</Line>\n          <Line>de relevée, est Décédé en Son Domicile, Six Place Napoléon</Line>\n          <Line>N<Emphasis type=\"underline\">o</Emphasis> 19, la Dame Charnoz (Françoise), Née Verdun,</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 29.182921917003114,
+  "load_seconds": 1.5424143749987707,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2329018368,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 795,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "be68a0fc47c72cd4075e057e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0625.jpg",
+    "canvas_id": "ark:/61561/b4df30ae53c63eabb51cc3bbce51cbb2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b4df30ae53c63eabb51cc3bbce51cbb2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b4df30ae53c63eabb51cc3bbce51cbb2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "VERDUN, FRANCOISE"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0625.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "66793b9fb471ad39df226f82498030acb01585d5f6f650d5103b94b2aafdf236",
+    "bytes": 800921,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/69c13b509b0d37834fbabf4d.png",
+    "page_id": "69c13b509b0d37834fbabf4d",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/be68a0fc47c72cd4075e057e.jpg",
+    "crop_sha256": "fec54627a69fa4b0c44be8aad91eee8eea6abfcbe2ace5f118daaedf94bbbcbb"
+  }
+}

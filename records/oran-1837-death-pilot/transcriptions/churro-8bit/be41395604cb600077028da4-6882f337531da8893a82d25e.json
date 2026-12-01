@@ -1,0 +1,92 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "65b73a9e69f92418a7dd51346da3d5f53325a77c8c92b0be45663817e54e05d6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6882f337531da8893a82d25e",
+  "page_id": "be41395604cb600077028da4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations and witness testimonies from a legal or administrative proceeding, likely 19th century French.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>Lesquels nous ont déclaré qu'hier, à huit heures</Line>\n        <Line>du soir, est décédé en son domicile, rue Napoléon, n°107,</Line>\n        <Line>le nommé Antoine Picone, âgé de quarante-quatre</Line>\n        <Line>ans, gérant, marchand de fruits, époux de</Line>\n        <Line>Bernardine Macare, domicilié à Vaudreviè<Emphasis type=\"underline\">re</Emphasis></Line>\n        <Line>de Genis. Le défunt est le beau-frère du premier</Line>\n        <Line>déclarant, et le beau-frère du second. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les déclarant dit en savoir signé, <Emphasis type=\"underline\">Le maire</Emphasis></Line>\n        <Line>qu'il leur a été donné lecture du présent</Line>\n        <Line>acte de Décès, que nous avons signé</Line>\n        <Line>D. Lefébure</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16° f.</Line>\n        <Line>Jean Bruter</Line>\n        <Line>Jubelin.</Line>\n        <Line>le dix Janvier,</Line>\n        <Line>1837</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent trente-sept, à trois heures</Line>\n        <Line>seuleve, devant Monsieur Charles Pascal Lefébure,</Line>\n        <Line>Maire, Officier de l'Etat civil à Oran (Afrique),</Line>\n        <Line>sont comparus les S<Emphasis type=\"underline\">rs</Emphasis> Cyprien Paudelle, âgé de</Line>\n        <Line>trente-cinq ans, maréchal des logis dans les Spahis</Line>\n        <Line>réguliers d'Oran, y demeurant rue de Tunis n°4;</Line>\n        <Line>et Sarradet, Vital, âgé de vingt six ans,</Line>\n        <Line>fusilier au quatrième régiment de</Line>\n        <Line>Ligues en garnison en cette ville; —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Lesquels nous ont déclaré qu'hier, à cinq heures</Line>\n        <Line>et demie du matin, et réunis, rue de Monsieur,</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 43.92494466700009,
+  "load_seconds": 2.94530791699799,
+  "peak_mlx_bytes": 6056697106,
+  "process_peak_rss_bytes": 877068288,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 714,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b332f706ad9aba431be95153",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0606.jpg",
+    "canvas_id": "ark:/61561/702d88bf432510c2e3961e8876b6e309/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-702d88bf432510c2e3961e8876b6e309/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-702d88bf432510c2e3961e8876b6e309",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "PICONE, ANTONIO"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0606.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "e4802dc5a62211637e763c65109dcd31741fe36b35cbc00f397e91b8c55bf1f6",
+    "bytes": 644803,
+    "cached": true,
+    "resumed": false,
+    "path": "records/oran-1837-death-pilot/layout/kraken-framed/be41395604cb600077028da4.png",
+    "page_id": "be41395604cb600077028da4",
+    "side": "left",
+    "crop_box": [
+      373,
+      386,
+      2235,
+      2920
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-death-pilot/b332f706ad9aba431be95153.jpg",
+    "crop_sha256": "65b73a9e69f92418a7dd51346da3d5f53325a77c8c92b0be45663817e54e05d6",
+    "framing": {
+      "method": "kraken-union-all-detections-v1",
+      "padding_pixels": 120,
+      "parent_page_id": "2f92264f8fdb20878bdd6027",
+      "parent_sha256": "75724f435d25ee69c3441379df5804f87bed415e694155750bbcf44ffaec4327",
+      "box_in_parent": [
+        373,
+        386,
+        2235,
+        2920
+      ],
+      "detection_sha256": "87c58fc71d14bdf698b031b1462119a83f09de88852f27c2c24f8fa3b0131efc"
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "dc1f919f72ac6a126b5b2ca20b6845b2731d4f71126eabee1a1ddde51e4818bb",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "610aaf3d0dda252d3fa93dc5",
+  "page_id": "470302abcd616fd8bac82f1f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from 19th-century Paris, detailing birth records.</PhysicalDescription>\n    <Description>Two birth records from the Prud'hommes Court, Paris, dated 1848 and 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>80</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 825.</Line>\n        <Line>Jean Jacques</Line>\n        <Line>Muller.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-11-24\">\n        <Paragraph>\n          <Line>L'An, mil huit cent quarante</Line>\n          <Line>vingt neuf, à quatre heures du matin</Line>\n          <Line>Van Charles Pascal Lepes, Maire de la</Line>\n          <Line>ville d'Oran, (Algérie) Officier de l'état civil.</Line>\n          <Line>Sur l'avis qui nous a été donné par Ma-</Line>\n          <Line>dame la Supérieure, directrice de l'hôpital</Line>\n          <Line>civil de cette ville, qu'elle nommée Jean Jac-</Line>\n          <Line>ques Muller, natif d'Oran, fils naturel de</Line>\n          <Line>puer incognito, et de Catherine Muller. -</Line>\n          <Line>né le quatre novembre courant au dit ho-</Line>\n          <Line>pital, y est décédé le quinze dudit mois</Line>\n          <Line>à l'âge de onze jours. Acomptagé des</Line>\n          <Line>Noms Antoine Schaaluga, âgé de</Line>\n          <Line>vente quatre ans, Affichon poulie domicilié</Line>\n          <Line>et demeurant à Oran, rue Philippe; et</Line>\n          <Line>Joseph Salas, âgé de vingt quatre ans -</Line>\n          <Line>employé, domicilié et demeurant à Oran, rue</Line>\n          <Line>Trum, Nous nous sommes transportés au lieu</Line>\n          <Line>ci-dessus indiqué, et il nous a été déclaré</Line>\n          <Line>que ledit Jean Jacques Muller, est réellement</Line>\n          <Line>décédé. De quoi nous avons dressé le present</Line>\n          <Line>acte de décès, que les dits témoins ont signé</Line>\n          <Line>avec Nous Officiers de l'état civil après lecture faite</Line>\n          <Line>et cacheté Salas Le Maire</Line>\n          <Line>P. Lefseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>à trois heures du matin</Line>\n        <Line>Salas P</Line>\n        <Line>soho Caluga</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lefseps</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 826</Line>\n        <Line>Isabel Alarcon.</Line>\n        <Line>epouse</Line>\n        <Line>Vera.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-08\">\n        <Paragraph>\n          <Line>L'An, mil huit cent quarante Sept, le Suje</Line>\n          <Line>novembre, à huit heures du matin, devant Nous</Line>\n          <Line>Charles Pascal Lepes, Maire de la ville d'Oran</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/470302abcd616fd8bac82f1f.png",
+    "sha256": "dc1f919f72ac6a126b5b2ca20b6845b2731d4f71126eabee1a1ddde51e4818bb",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.205307,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6d36d45c1b5c1f337891f6c4fdcd5ac1f23bf6a0cdd120b563561e4944dbff7e",
+    "visual_hash": "7dc9d2f6358d66f51410447172aec4eaf8751e5cc6f26f4cfc24fbcdfe1f0ddb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.721152749989415,
+  "load_seconds": 2.115725708019454,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2318548992,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 924,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "893e13234fe73bf0eb500704",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0148.jpg",
+    "canvas_id": "ark:/61561/cf14d4d9084f3dd966cd1840f2626c69/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-cf14d4d9084f3dd966cd1840f2626c69/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-cf14d4d9084f3dd966cd1840f2626c69",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DARMON, AICHA"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0148.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4301,
+    "info_height": 3168,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/893e13234fe73bf0eb500704.jpg",
+      "sha256": "f2ddfd8def091e1ba48dae3082041e27a2a02167341d731aa7cfe7e946b756a2",
+      "width": 4301,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.192154,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f98087acdb7bc144bc0ced72c7976b06eb0394f69a4ec514a5e798c32f2db5da",
+      "visual_hash": "6785f5a91b8a62c76206816d2971403ddf65962e5a03afd4171b1f71fe6f86e7",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f2ddfd8def091e1ba48dae3082041e27a2a02167341d731aa7cfe7e946b756a2",
+    "bytes": 1157644,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/470302abcd616fd8bac82f1f.png",
+    "page_id": "470302abcd616fd8bac82f1f",
+    "side": "right",
+    "crop_box": [
+      2070,
+      0,
+      4301,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/893e13234fe73bf0eb500704.jpg",
+    "crop_sha256": "dc1f919f72ac6a126b5b2ca20b6845b2731d4f71126eabee1a1ddde51e4818bb"
+  }
+}

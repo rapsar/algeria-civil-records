@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b5782fe81ceafc0334bc2ab8e89ee74570c2c2b3a13815ba1d6d23243291d262",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "104d3a9e9b4940a13431c843",
+  "page_id": "1e72c6f56172626895a55bed",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before notaries in Paris, dated 1757.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>153</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"Circular stamp with a figure of a standing woman, inscribed 'ROYAL' around the top edge and '125' below the figure.\"/>\n      <RecordEntry>\n        <Paragraph>\n          <Line>quels nous ont déclaré qu'hier, Etant un août présente année</Line>\n          <Line>adéjà treize du matin la nommée Manuela, née de l'elbe</Line>\n          <Line>Sans profession, célibataire, fille légitime du premier déclarant</Line>\n          <Line>et de Maria Antonia Blaser, née de l'elbe, âgée de quarante</Line>\n          <Line>huit ans, Sans profession, Son épouse, est décédée dans l'habita-</Line>\n          <Line>tion de ses auteurs, âgé de vingt ans. Et, l'acte faites</Line>\n          <Line>présent dedeux, les comparans ont déclaré ne savoir rien</Line>\n          <Line>Mons. Officier de l'état civil, avec Signé avec le sieur</Line>\n          <Line>Hippolyte Dumain, employé en cette Maison, lequel ayant</Line>\n          <Line>précédemment non à Servi d'interprète.</Line>\n          <Line>W. Dumas</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 561.</Line>\n        <Line>-</Line>\n        <Line>Louise</Line>\n        <Line>Schmidt</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'An, mil huit Cent quarante Sept, le deux</Line>\n          <Line>Septembre, âme treize de ce même mois, devant nous Charles Pascal</Line>\n          <Line>Leroux, Maire de la ville d'Oyon (algun) officier de l'état civil, sont</Line>\n          <Line>comparus les Sieurs Antoine Schmitt, natif de Selz, dépourvus</Line>\n          <Line>du Bas-Rhin, âgé de trente quatre ans, menuisier, domicilié</Line>\n          <Line>et demeurant à Oyon, par Mons. Thaler, et Charles Dorsauer,</Line>\n          <Line>âgé de vingt un ans, serrurier domicilié et demeurant à Oyon</Line>\n          <Line>même maison que le précédent, lesquels, nous ont déclaré</Line>\n          <Line>qu'hier premier Septembre présent année, la nommée</Line>\n          <Line>Louise, née de Selz, suis fille du premier déclarant</Line>\n          <Line>et de Elisabeth, Oler, née de Selz, âgée de quarante</Line>\n          <Line>ans, Sans profession, Son épouse, est décédée dans l'ha-</Line>\n          <Line>bitation de ses auteurs, âgé de dix ans, Et, l'acte fait</Line>\n          <Line>du présent acte dedeux, les comparans par leur procureur ont</Line>\n          <Line>Signé, avec, nom officier de l'état civil.</Line>\n          <Line>Antoine Schmitt &amp; Charles Dorsauer</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 562.</Line>\n        <Line>-</Line>\n        <Line>Haïssa</Line>\n        <Line>Yaya</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'An, mil huit Cent quarante Sept, le deux Septembre</Line>\n          <Line>âme treize et demi de ce même mois, devant nous Charles</Line>\n          <Line>Pascal, Leroux, Maire de la ville d'Oyon, (algun) officier de</Line>\n          <Line>l'état civil, sont comparus les Sieurs Jacob Ben Yaya, natalité</Line>\n          <Line>natif de Mascara, âgé de cinquante cinq ans, marchand de</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n    <Footer>\n      <CatchWord>Le Maire</CatchWord>\n      <CatchWord>P. Lepage</CatchWord>\n    </Footer>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/1e72c6f56172626895a55bed.png",
+    "sha256": "b5782fe81ceafc0334bc2ab8e89ee74570c2c2b3a13815ba1d6d23243291d262",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.253891,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0b02d7df2164c5c9503e7b3231796fffbce65fd2220376c3ee43e4e759762e50",
+    "visual_hash": "51ce89d1a942b538a54ef5a1fe1f62490801eb2b820a4da8d815ffeb71eb7034",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.107887792022666,
+  "load_seconds": 2.1086702499887906,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 924237824,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1147,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6a1e46185b6e7f5ddbc6aca5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0028.jpg",
+    "canvas_id": "ark:/61561/0cf678a5b36ec272e49b5f4ba7a629c1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0cf678a5b36ec272e49b5f4ba7a629c1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0cf678a5b36ec272e49b5f4ba7a629c1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "VIVES, MANUELA"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0028.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/6a1e46185b6e7f5ddbc6aca5.jpg",
+      "sha256": "466d5e1ece0e4e92cbd8896aa0dbf99b46a5cc1f07953374af1d805d00691f6b",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.255478,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "68242b436e96fdd6e5c3ffe350293ca1a0bd87cffcfcf85151001a1a00fdc898",
+      "visual_hash": "110d5894825166868b11b0c0e2e45c0e6de59f3d573cb827de6c907f19445cb1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "466d5e1ece0e4e92cbd8896aa0dbf99b46a5cc1f07953374af1d805d00691f6b",
+    "bytes": 1446021,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/1e72c6f56172626895a55bed.png",
+    "page_id": "1e72c6f56172626895a55bed",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/6a1e46185b6e7f5ddbc6aca5.jpg",
+    "crop_sha256": "b5782fe81ceafc0334bc2ab8e89ee74570c2c2b3a13815ba1d6d23243291d262"
+  }
+}

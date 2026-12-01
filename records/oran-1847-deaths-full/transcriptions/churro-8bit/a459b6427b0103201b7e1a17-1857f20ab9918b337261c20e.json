@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "664ca09c039ae90c6736297784dd3ba3413128c9a17640c0929ba3f46ff616a8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1857f20ab9918b337261c20e",
+  "page_id": "a459b6427b0103201b7e1a17",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Page from a French notarial register, likely from the 19th century, detailing declarations and attestations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 373.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>d'Oran, et José Benoll, âgé de trente cinq ans</Line>\n          <Line>marchand de lait domicilié et demeurant à Ergou=</Line>\n          <Line>thatz, banlieue d'Oran, lesquels nous ont déclaré qu'hier</Line>\n          <Line>onze Juin présente année à quatre heures du soir, la</Line>\n          <Line>nommée Josefa, née à Oran, le dit sept Octobre mil</Line>\n          <Line>huit cent quarante cinq, fille légitime du premier</Line>\n          <Line>déclarant, et de Josefa Benoll, native d'Oran, et</Line>\n          <Line>âgée de trente ans, sans profession, son épouse, demeurant</Line>\n          <Line>déclarant, et dix heures dans l'habitation de</Line>\n          <Line>ses parents, à l'âge d'un an sept mois vingt quatre</Line>\n          <Line>jours. Et lecture faite du présent acte de décès, les</Line>\n          <Line>Comparans ont déclaré ne pouvoir écrire. Nous Officier</Line>\n          <Line>d'Etat Civil, enregistré avec le duc de Hyppolite</Line>\n          <Line>Demain, employé en cette Maison, lequel ayant</Line>\n          <Line>prêté serment nous a servi d'interprète, approuvé en notre</Line>\n          <Line>main signé H. Demain et P. Lempes, Maire.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Maria</Line>\n        <Line>Carrasco.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Don Copie Conforme.</Line>\n          <Line>Le Maire.</Line>\n          <Line>P. Lempes</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'An mil huit cent quarante sept le douze</Line>\n          <Line>Juin à midi devant nous Charles Pascal Dupas</Line>\n          <Line>Maire de la Ville d'Oran (Algérie) officier d'Etat</Line>\n          <Line>Civil, sont comparus les Seuils Manuel Carrasco</Line>\n          <Line>nato de Coruiga province d'Alicante (Espagne)</Line>\n          <Line>âgé de trente cinq ans, journalier domicilié et</Line>\n          <Line>demeurant a Oran, plateau de l'arsenal, et Pedro</Line>\n          <Line>Lician, âgé de trente trois ans maçon, domicilié</Line>\n          <Line>et demeurant a Oran, rue de Mars et Rebir,</Line>\n          <Line>lesquels nous ont déclaré qu'hier onze Juin</Line>\n          <Line>présente année, à dix heures du soir, la nommée</Line>\n          <Line>Maria, native de Coruiga fille légitime du</Line>\n          <Line>premier déclarant, et de Franca Vera, native</Line>\n          <Line>du dit Coruiga, âgé de trente cinq ans, sans</Line>\n          <Line>profession, son épouse, est décédée dans l'habi=</Line>\n          <Line>tation de ses parents à l'âge d'un an et</Line>\n          <Line>seulement. Et lecture faite du présent acte</Line>\n          <Line>de décès, les comparans ont déclaré ne savoir.</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/a459b6427b0103201b7e1a17.png",
+    "sha256": "664ca09c039ae90c6736297784dd3ba3413128c9a17640c0929ba3f46ff616a8",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.18483,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "4274b795b6731667bb0b926990bf8a29ee8dfcc8ff7579bc4cfc60ad7519df42",
+    "visual_hash": "c604f3196c249085da21abcc7a984886bab8c3bfdb2b0fd7c4c91b40a936d10b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.222418124991236,
+  "load_seconds": 2.308968458994059,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1867907072,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1011,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "332ea501f56e54c79aff2001",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0285.jpg",
+    "canvas_id": "ark:/61561/e3d32b2b9d93582d731c74c5bd230ae9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e3d32b2b9d93582d731c74c5bd230ae9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e3d32b2b9d93582d731c74c5bd230ae9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "CARRASCO, MARIA"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0285.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/332ea501f56e54c79aff2001.jpg",
+      "sha256": "7560b931201918e4a7079934672af4c66289c7427b2c00c1e9ce7a7e4bb32e2f",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.190552,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e4709e5ae3358d7f860182fec90e68216350ff980173e7acc2c069b7c0ccf3d5",
+      "visual_hash": "fa8b345d0c18134918b8dd6785ba3ccfbeb19c82201a87e12ae4b56a66380ff9",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7560b931201918e4a7079934672af4c66289c7427b2c00c1e9ce7a7e4bb32e2f",
+    "bytes": 1161843,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/a459b6427b0103201b7e1a17.png",
+    "page_id": "a459b6427b0103201b7e1a17",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/332ea501f56e54c79aff2001.jpg",
+    "crop_sha256": "664ca09c039ae90c6736297784dd3ba3413128c9a17640c0929ba3f46ff616a8"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4bd02c2ea2516cef5adef890018a552619f4ea743cd3bdaa1f467fd72f654d53",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "cc8dfb2bacae143dfeec5368",
+  "page_id": "32c51b5fd56f47c8f2eb2361",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <Language>Arabic</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial or legal records from Oran, Algeria, dated March 1837.</Description>\n    <Script>Latin</Script>\n    <Script>Arabic</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>1</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 33.</Line>\n        <Line>Simon</Line>\n        <Line>Jacob-ben-yaya.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-03-16\">\n        <DateLine>\n          <Line>Au mil huit cent trente-sept, le seize mars, à huit</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>heures du matin, Devant nous, Charles-Lesseps, Maire,</Line>\n          <Line>Officier de l'Etat Civil à Oran, (Afrique,) Sont comparus :</Line>\n          <Line>les Sieurs Jacob ben-yaya, âgé de trente-cinq ans, natif de</Line>\n          <Line>Masara, Marchand de Tabac, demeurant rue Batiskhonne,</Line>\n          <Line>N° 6 ; et abraham azizah, âgé de vingt-deux ans, Rabbin,</Line>\n          <Line>demeurant rue Batiskhonne, N° 6 ;</Line>\n          <Line>Lesquels nous ont déclaré qu'hier, à dix heures du</Line>\n          <Line>matin, est décédé au domicile de son père et de sa mère, à</Line>\n          <Line>l'âge d'un an, le nommé Simon, fils du Susnommé</Line>\n          <Line>Jacob-ben-yaya, et de Massouda ben-Joseph-azizah. —</Line>\n          <Line>Et ont les comparans signé avec nous le présent acte</Line>\n          <Line>de Décès, après qu'il leur en a été donné lecture, ce que</Line>\n          <Line>nous avons fait avec le Sous-Inspecteur de Police, Joseph</Line>\n          <Line>abraham, qui nous a Servi d'interprète.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 34.</Line>\n        <Line>Doussaint</Line>\n        <Line>Lancemann.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-03-16\">\n        <DateLine>\n          <Line>Au mil huit cent trente-sept, le seize mars, à neuf</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>heures du matin, Devant nous, Charles-Lesseps, Maire,</Line>\n          <Line>Officier de L'Etat-civil à Oran, (Afrique.), Sont comparus :</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>לדרי</Line>\n        <Line>לדרי</Line>\n        <Line>לדרי</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Le Maire,</Line>\n        <Line>P. Lesseps</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 30.359057375000702,
+  "load_seconds": 1.454279375000624,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2422390784,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 840,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b8c077801611c74d35597820",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0621.jpg",
+    "canvas_id": "ark:/61561/68816bb3097647d4a815b884084480fe/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-68816bb3097647d4a815b884084480fe/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-68816bb3097647d4a815b884084480fe",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "SALOMON, MARIEM"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0621.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "44e5f6e41061a808dab9417e315acfc1dfb3a76860fc6c55fa345fdd5cb2fbb5",
+    "bytes": 745995,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/32c51b5fd56f47c8f2eb2361.png",
+    "page_id": "32c51b5fd56f47c8f2eb2361",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/b8c077801611c74d35597820.jpg",
+    "crop_sha256": "4bd02c2ea2516cef5adef890018a552619f4ea743cd3bdaa1f467fd72f654d53"
+  }
+}

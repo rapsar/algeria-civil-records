@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "adf3b5af503a411e41cf725824a29d0efcc193a2169a49ba1f9b4e97668e85b8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "142d67fe374bf7328c575dfb",
+  "page_id": "c59de452601746498fb73a95",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from the Prud'hommes Court records.</PhysicalDescription>\n    <Description>Record of testimony or declaration related to a labour dispute or official inquiry.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>5X</PageNumber>\n      <FolioNumber>56</FolioNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>negociant, demeurant rue Poiuville, n° 4. —</Line>\n        <Line>Les quels ont Déclaré que —</Line>\n        <Line>hier, à cinq heures du matin, il est</Line>\n        <Line>Décédé au Domicile sur Dit de M.</Line>\n        <Line>Galland, la nommée Josepha martinez,</Line>\n        <Line>femme De compagnie chez le Dit</Line>\n        <Line>lieur Galland, âgée De cinquante-</Line>\n        <Line>cinq ans, née à algesiras (Espagne).</Line>\n        <Line>Et ont les comparus signé avec nous,</Line>\n        <Line>officier De l'Etat-civil la présente déclaration</Line>\n        <Line>de Décès après lecture faite</Line>\n        <Line>De Galland</Line>\n        <Line>le 1er juin</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No. 120.</Line>\n        <Line>Leguerreau,</Line>\n        <Line>(Olivier</Line>\n        <Line>Guillaume)</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit Cent trente-sept le vingt-</Line>\n        <Line>neuf aout, à huit heures &amp; demie du matin,</Line>\n        <Line>devant nous, Charles-Sascal Lesseps, maire,</Line>\n        <Line>officier De l'Etat-civil à Oran (afrique),</Line>\n        <Line>sont comparus :</Line>\n        <Line>Les sieurs Bailluel (Claude), âgé de</Line>\n        <Line>vingt-six ans, Cordonnier, demeurant rue</Line>\n        <Line>de Napoléon, n° 60; &amp; Boviot Jean, âgé de</Line>\n        <Line>Vingt-cinq ans, marchand de mostaghames,</Line>\n        <Line>présentesment à Oran ; Lesquels ont Décédé</Line>\n        <Line>au Domicile du sieur Roberger, Cantinier,</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 37.17246333300136,
+  "load_seconds": 2.0493274170003133,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2162688000,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 668,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "875ca37e92ba2b9dee52423f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0660.jpg",
+    "canvas_id": "ark:/61561/e609514c54c3f46c43e7ebb30592e516/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e609514c54c3f46c43e7ebb30592e516/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e609514c54c3f46c43e7ebb30592e516",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "LEGUERREAU, OLIVIER, GUILLAUME"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0660.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "da68c1cf41b32dfdbb921f7cc546e3cf75392b7a27d9ca1e5f51c59f0c4715e2",
+    "bytes": 887776,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/c59de452601746498fb73a95.png",
+    "page_id": "c59de452601746498fb73a95",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/875ca37e92ba2b9dee52423f.jpg",
+    "crop_sha256": "adf3b5af503a411e41cf725824a29d0efcc193a2169a49ba1f9b4e97668e85b8"
+  }
+}

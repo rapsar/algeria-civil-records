@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ac0c33972d62d3397dade204c50102632babac3a0f1f2159a670e3a858464283",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ebbbe4d666b0689bd02c0a35",
+  "page_id": "a93b62fdf8f49585169d40f0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial record from Oran, Algeria, dated June 27, 1848, concerning the declaration of a widow and a marriage record.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Correspondance</Line>\n        <Line>de Moliain Arrondissement de Beauce Département de la Loire 1798</Line>\n        <Line>Correspondance</Line>\n        <Line>d'Or, Agé de vingt huit ans, Barbier, Demeurant rue Monthabor</Line>\n        <Line>rue d'Orléans à Oran, et l'autre donnée à Oran, lesquels nous ont déclaré que le</Line>\n        <Line>jeudi vingt deux juin courant à midi la nommée Marie Thérèse,</Line>\n        <Line>ans Le Maire</Line>\n        <Line>P. Lesteppe</Line>\n        <Line>fille légitime du premier déclarant et de Dame Francisca Garcia</Line>\n        <Line>nativé d'Elche province d'Alicante (Espagne) Agé de dix</Line>\n        <Line>huit ans sans profession est décédée dans l'habitation de ses</Line>\n        <Line>parents à l'âge de neuf mois. Et après lecture du présent acte</Line>\n        <Line>de décès la comparant ont signé avec Nous officier de l'Etat civil</Line>\n        <Line>et le sieur Charles Dumain Secrétaire de cette Maison, lequel</Line>\n        <Line>ayant prêté serment nous a servi d'interprète</Line>\n        <Line>Signé Catmot Jayme Juan, Dumain et P. Lesteppe Maire</Line>\n        <Line>Pour copie conforme</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lesteppe</Line>\n        <Line>N° 358.</Line>\n        <Line>Mimoun</Line>\n        <Line>Cohen.</Line>\n        <Line>-</Line>\n        <Line>Loi No 25</Line>\n        <Line>N° 354</Line>\n        <Line>Miguel</Line>\n        <Line>Barragan</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-06-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante sept, le vingt huit juin à midi</Line>\n          <Line>devant Nous Charles Pascal Lesteppe Maire de la ville d'Oran</Line>\n          <Line>(Algérie) officier de l'Etat civil sous comparu les sieurs Joseph Cohen</Line>\n          <Line>âgé de vingt quatre ans Postfais demeurant</Line>\n          <Line>rue Monthabor n°8 et Mathieu Cohen âgé de vingt deux ans cafetier demeurant</Line>\n          <Line>rue Monthabor n°41 tous et l'autre domiciliés en cette ville et</Line>\n          <Line>oncles maternels du défunt lequel nous ont déclaré que le vingt</Line>\n          <Line>sept juin courant à deux heures après midi le nommé Mimoun</Line>\n          <Line>Cohen notaire de cette ville praotitie domicilié à Oran</Line>\n          <Line>Libanaise fils de feu Israël Cohen et de Défunte Renouane Darmon</Line>\n          <Line>en décédé dans son habitation rue Napoléon n° 99 à l'âge de</Line>\n          <Line>vingt ans Et après leçent ans de décès les comparant</Line>\n          <Line>ont déclaré ne savoir rien. Nous officier de l'Etat civil avons</Line>\n          <Line>signé avec le sieur Joseph Cohen qui ayant prêté serment nous</Line>\n          <Line>a servi d'interprète</Line>\n          <Line>Signé Cohen et P. Lesteppe Maire</Line>\n          <Line>Pour copie conforme</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lesteppe</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1848-06-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent sept le vingt huit juin à midi à</Line>\n          <Line>Oran devant Nous Charles Pascal Lesteppe Maire de la ville d'Oran</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/a93b62fdf8f49585169d40f0.png",
+    "sha256": "ac0c33972d62d3397dade204c50102632babac3a0f1f2159a670e3a858464283",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.091812,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "eb780eb3a3e8878039fa81275d676483b36bd42fe9c7054c5191c712f63d094e",
+    "visual_hash": "1c0fa777781cebbd4f86859fe6f38b6edf0140d6b78931b726c3b3e3eff4b929",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.782335208001314,
+  "load_seconds": 2.2761857500008773,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2699804672,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1137,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0552fc40855e77f8981e01d2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0299.jpg",
+    "canvas_id": "ark:/61561/848e15ae454f577ce1a7e978247b677f/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-848e15ae454f577ce1a7e978247b677f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-848e15ae454f577ce1a7e978247b677f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "CATINOT, MARIE, THERESE"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0299.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/0552fc40855e77f8981e01d2.jpg",
+      "sha256": "585a5d31b10eca7c86ece8c7a0e5dd84a70166f6fcf0c7a0974dbd967a92c108",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.069321,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8e209676da5fa939d3e2188b690f53b8a077ae77be690d1f29538b6f3d10c5b1",
+      "visual_hash": "52d52a3295721b6d66e374224952132d66b9131c7d78efb65ea4e071aef2081b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "585a5d31b10eca7c86ece8c7a0e5dd84a70166f6fcf0c7a0974dbd967a92c108",
+    "bytes": 745638,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/a93b62fdf8f49585169d40f0.png",
+    "page_id": "a93b62fdf8f49585169d40f0",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/0552fc40855e77f8981e01d2.jpg",
+    "crop_sha256": "ac0c33972d62d3397dade204c50102632babac3a0f1f2159a670e3a858464283"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a76d0f19769561b8279e0bc488d9836102f57d662f0d68ac441d28b8093566fd",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b3246b53428888c03d216c40",
+  "page_id": "2ccde4c1376769819e438abc",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <Language>Hebrew</Language>\n    <Language>Yiddish</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, ink on paper.</PhysicalDescription>\n    <Description>Record of a death declaration and a subsequent administrative note concerning Honoré Robert.</Description>\n    <Script>Latin</Script>\n    <Script>Hebrew</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>69 V</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>le sieur Aron Issiro, âgé de trente</Line>\n        <Line>ans, Jardinier, demeurant rue d'austritz,</Line>\n        <Line>n°. Vi logué a déclaré que hier, à huit heures</Line>\n        <Line>du matin, il est décédé à son domicile, son</Line>\n        <Line>frère Isaac Issiro, âgé de quatorze</Line>\n        <Line>jours, fils de haïm Issiro, mort le vingt</Line>\n        <Line>de ce mois. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>La présente déclaration faite en présence</Line>\n        <Line>des sieurs Elias Barmon, âgé de</Line>\n        <Line>quarante six ans, tailleur, demeurant rue</Line>\n        <Line>de Zurich, n° 2; &amp; Moschi Herschman,</Line>\n        <Line>Journalier à la marine, âgé de vingt &amp;-</Line>\n        <Line>un ans, demeurant rue de Zurich, n° 2. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont le Comparant &amp; les témoins</Line>\n        <Line>signé avec nous, officier de l'etat-civil, le</Line>\n        <Line>présent acte de décès, après lecture faite. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>דעם קדש</Line>\n        <Line>דעם קדש</Line>\n        <Line>דעם קדש</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>המלך מלך</Line>\n        <Line>המלך מלך</Line>\n        <Line>המלך מלך</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire J.</Line>\n        <Line>P. Lefebvre</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>n° 143.</Line>\n        <Line>Adolphe hypolite</Line>\n        <Line>Robert.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-09-18\">\n        <DateLine>\n          <Line>L'an mil huit cent trente-sept, le</Line>\n          <Line>vingt-six septembre, à huit heures &amp; demie</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>du matin, devant nous, Charles Pascal Lefebre,</Line>\n          <Line>maire, officier de l'état-civil à Crans (afrigues),</Line>\n          <Line>est comparu le sieur honoré Robert,</Line>\n          <Line>âgé de quarante ans, Employé à l'administration</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/2ccde4c1376769819e438abc.png",
+    "sha256": "a76d0f19769561b8279e0bc488d9836102f57d662f0d68ac441d28b8093566fd",
+    "width": 2240,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.124054,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "32c7cf6fff11e39cc56a93bb94f402b1e6a8a938a4a19d49f38e9354a6ef3ef1",
+    "visual_hash": "733c1dc3a1c9354ecc3b8d0153a8c9bd22110eff4135f125443ad4c483760592",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.56481837500178,
+  "load_seconds": 2.0460014159907587,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2902376448,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 827,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "13bbbfc771de5629e9698349",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0672.jpg",
+    "canvas_id": "ark:/61561/9a4cc4bd87b4c656da199e70842d2026/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9a4cc4bd87b4c656da199e70842d2026/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9a4cc4bd87b4c656da199e70842d2026",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "ROBERT, ADOLPHE, HYPOLITE"
+    },
+    "declared_width": 4319,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0672.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4319,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "d146064f3c5f849be443b42923642e3b1c0f5e0f3323897c9c6c624907a33fa2",
+    "bytes": 856214,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/2ccde4c1376769819e438abc.png",
+    "page_id": "2ccde4c1376769819e438abc",
+    "side": "right",
+    "crop_box": [
+      2079,
+      0,
+      4319,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/13bbbfc771de5629e9698349.jpg",
+    "crop_sha256": "a76d0f19769561b8279e0bc488d9836102f57d662f0d68ac441d28b8093566fd"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7c9da6ed0f0159867b80a130e0e4b852dff902140782729d55e833bea6771556",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2c68e58b1016c3c2c68ec240",
+  "page_id": "6ba01a475b6e1624a85f7897",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Declaration by Charles Pascal Lefseps and witnesses regarding Dominique Corveille and his son.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N° 172.</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Lucile-clementine. Charles Pascal Lefseps, maire, officier de</Line>\n        <Line>Corveille. l'Etat-civil à oran (afrique), est comparu</Line>\n        <Line>le sieur Dominique Corveille, âgé de</Line>\n        <Line>quarante ans, menuisier, originaire de Luc,</Line>\n        <Line>département du Var, domicilié à oran,</Line>\n        <Line>y demeurant rue mouthabor N°9;</Line>\n        <Line>lequel nous a déclaré que hier à</Line>\n        <Line>cinq heures du soir, est décidée, au</Line>\n        <Line>domicile Paternel et maleruel, un enfant</Line>\n        <Line>du sexe féminin, nommé Lucile-clementine</Line>\n        <Line>âgé de dix mois, née le sept Janvier</Line>\n        <Line>Dernier en cette ville, fille de lui, déclarant</Line>\n        <Line>et de la dame Caroline lebre, âgée</Line>\n        <Line>de treize-sept ans son épouse légitime.</Line>\n        <Line>La décré est constaté par certificat</Line>\n        <Line>ci-cuméé de n. le docteur Blanc.</Line>\n        <Line>Cette déclaration faite en présence</Line>\n        <Line>Des sieurs Joseph Raybaud, âgé</Line>\n        <Line>de Vingt-neuf ans, maréchal des</Line>\n        <Line>logis à la 5e. Batterie du 5e. Régiment</Line>\n        <Line>d'artillerie, caserne à la mosquée de</Line>\n        <Line>Karghenta; et Silvestre Lannez, menuisier</Line>\n        <Line>âgé de trente-un ans, demeurant rue Nysolien</Line>\n        <Line>N°. 94. Et les dits témoins ont signé</Line>\n        <Line>avec nous, officier de l'Etat-civil, le présent acte</Line>\n        <Line>De décré; le dit sieur Corveille aprés lecture, a</Line>\n        <Line>déclaré ne savoir écrire.</Line>\n        <Line>Le maire</Line>\n        <Line>Silvestre Lannez. (Raybaud)</Line>\n        <Line>P. Lefseps</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 38.4579799169951,
+  "load_seconds": 2.018980624998221,
+  "peak_mlx_bytes": 4558490863,
+  "process_peak_rss_bytes": 2613526528,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 721,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c5a84b1cc03c48d320263d48",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0006.jpg",
+    "canvas_id": "ark:/61561/ec3b13181aea83c45da2c4ab7ae7089e/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ec3b13181aea83c45da2c4ab7ae7089e/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ec3b13181aea83c45da2c4ab7ae7089e",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "MONTAUDRY, [SANS]"
+    },
+    "declared_width": 4345,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0006.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4345,
+    "height": 3136,
+    "format": "JPEG",
+    "sha256": "0c5c895e6767eed73b683ed3d07c3d85efa5f00e92be1581bab8d5f9fdb4a191",
+    "bytes": 986128,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/6ba01a475b6e1624a85f7897.png",
+    "page_id": "6ba01a475b6e1624a85f7897",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2252,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/c5a84b1cc03c48d320263d48.jpg",
+    "crop_sha256": "7c9da6ed0f0159867b80a130e0e4b852dff902140782729d55e833bea6771556"
+  }
+}

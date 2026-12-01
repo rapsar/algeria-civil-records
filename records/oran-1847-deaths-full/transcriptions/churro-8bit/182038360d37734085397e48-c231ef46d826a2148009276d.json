@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "183d760ee70d726b63eb6634359fdfdb2744d2abae00573f6bc5aabc1594d978",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c231ef46d826a2148009276d",
+  "page_id": "182038360d37734085397e48",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a death declaration for Marius Jean Baptiste Brunet, dated July 17, 1847, Orléans.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>17e 891.</Line>\n        <Line>Marius Jean Baptiste</Line>\n        <Line>Brunet.</Line>\n        <Line>+</Line>\n        <Line>du Soir.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-07-17\">\n        <Paragraph>\n          <Line>Abraham Huziga, maître natif de Marseill<Emphasis type=\"underline\">e</Emphasis></Line>\n          <Line>âgé dixseize ans, marchand d'étapes, domicilié</Line>\n          <Line>et demeurant a Orléans, rue d'Assas n° 3. et de</Line>\n          <Line>Marina Ychou, maîtresse, natale de Marseill<Emphasis type=\"underline\">e</Emphasis>, âgée de</Line>\n          <Line>vingt six ans, Sans profession Son épouse, est décédée dans</Line>\n          <Line>l'habitation de ses parents, à l'âge d'un an et six mois</Line>\n          <Line>Et lettre faite au premier acte de décès, le premier Secra=</Line>\n          <Line>rant, cousin indéfini a déclaré ne Savoir ni<Emphasis type=\"underline\">me</Emphasis> Mons</Line>\n          <Line>Officier de l'état Civil, avoir Signé avec le Second et</Line>\n          <Line>le Suivant Joseph Salas, employé, lequel ayant protesté</Line>\n          <Line>Sommet nous à Souri et enregistré, approuvé un mort rayé</Line>\n          <Line>Signé: Kalfonn J. Salas et S. Joseph, Maire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Pour copié Conforme</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'An mil huit Cent quarante Sept, le Sept</Line>\n          <Line>Juillet, à une heure et demie Mons Charles Pascal</Line>\n          <Line>Deneps, Maire Delaville d'Oran, (Algérie) officier</Line>\n          <Line>de l'état Civil, Sur l'avis qu'il nous a été donné</Line>\n          <Line>par Mr. Adier, officier de l'état Civil d'administration</Line>\n          <Line>Comptable de l'hôpital militaire de cette Ville que</Line>\n          <Line>le Suis Marius Jean Baptiste Brunet natif</Line>\n          <Line>de Noyers, departement du Var, fils de Balthazar</Line>\n          <Line>et de Marie Anne Jean, Oculataire, maçon</Line>\n          <Line>domicilié et demeurant à Orléans rue Monscast, entré</Line>\n          <Line>au des Hôpital le Vingt huit Juin dernier et</Line>\n          <Line>décédé le deux Septembre présent année, à sept</Line>\n          <Line>heures du matin, à l'âge de vingt trois ans, accom=</Line>\n          <Line>pagné du Suis Antoine Schacaluga, âgé de trente</Line>\n          <Line>trois ans, officieux public, domicilié et demeurant</Line>\n          <Line>a Orléans, place Héber, et Joseph Salas, âgé de</Line>\n          <Line>vingt trois ans, employé, domicilié et demeurant</Line>\n          <Line>a Orléans, rue Philippe, nous Sommes trans=</Line>\n          <Line>portés a leur et demis indiqué, et il nous a</Line>\n          <Line>été déclaré que le dit Marius Jean Baptiste</Line>\n          <Line>Brunet, est reellement Décédé. Dequoi nous</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/182038360d37734085397e48.png",
+    "sha256": "183d760ee70d726b63eb6634359fdfdb2744d2abae00573f6bc5aabc1594d978",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.206711,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "fe192cc1c1edfa494cdaba78564765ab5ee3de15560907c94e06b2fd3a6b498e",
+    "visual_hash": "0da00718e5245ea79a248e1176cf1f9fe7913e827c5ba0412dbd835844e2f7d6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.436969500005944,
+  "load_seconds": 2.4239579169952776,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1270169600,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1056,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2eaefa185de4f9d698507ec8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0313.jpg",
+    "canvas_id": "ark:/61561/f86eef383832f2ef0f39104e26c378e2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f86eef383832f2ef0f39104e26c378e2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f86eef383832f2ef0f39104e26c378e2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "BRUNET, MARIUS, JEAN, BAPTISTE"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0313.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/2eaefa185de4f9d698507ec8.jpg",
+      "sha256": "375f4b3d374b762e8e86d5c02e186c111ae252fc30d4b435a83277970505e419",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.201782,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e46550d9260dc5265de25fef1166d07ef02f557822c511f8f291c845af8ce5e0",
+      "visual_hash": "8b5105a6e4d88188fc0a8a7ab7e6e9a15a250406a5f1f7847b60b74888e22934",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "375f4b3d374b762e8e86d5c02e186c111ae252fc30d4b435a83277970505e419",
+    "bytes": 1175743,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/182038360d37734085397e48.png",
+    "page_id": "182038360d37734085397e48",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/2eaefa185de4f9d698507ec8.jpg",
+    "crop_sha256": "183d760ee70d726b63eb6634359fdfdb2744d2abae00573f6bc5aabc1594d978"
+  }
+}

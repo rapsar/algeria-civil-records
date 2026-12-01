@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8b742e7bfd08ca4c5f48c9eab82dd449101c3939efb5f749d3ddabae11cf6234",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e7622a19b188396e2d9b0b79",
+  "page_id": "37b1154ca165e4dccf3f676d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a 19th-century French notarial register.</PhysicalDescription>\n    <Description>Record of a declaration made before the notary P. Lefébure in Oran, Algeria, dated February 17, 1858, concerning Giorgio Meleda and Antonia, and the appearance of Paul Peron.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>813.</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Les Sieurs Giorgio Meleda, natal de Ragusa</Line>\n        <Line>Dalmatie, âgé de cinquante ans, commerçant, demeu-</Line>\n        <Line>rant à Oran, rue d'Orléans n°35; et Natalé Palubesa,</Line>\n        <Line>âgé de trente-huit ans, marié, ayant même domicilt;</Line>\n        <Line>Lesquels nous ont déclaré qu'ici, à huit heures</Line>\n        <Line>du soir, est décédé, au domicile de son père P. de</Line>\n        <Line>sa mère, à l'âge de treize ans, la nommée Antonia,</Line>\n        <Line>fille du susdit Giorgio Meleda, et</Line>\n        <Line>de Demoiselle Antonia Recalalana, âgée de</Line>\n        <Line>trente-cinq ans.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les comparus, après lecture de ce</Line>\n        <Line>fait du présent acte de Décès, déclaré ne</Line>\n        <Line>savoir signer.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16. 17</Line>\n        <Line>Messagd</Line>\n        <Line>bon Jacob Perez.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'arrêté huit cent trente sept, le Six Fé-</Line>\n        <Line>vrier, à dix heures du matin, devant Monsr</Line>\n        <Line>Charles-Pascal Lefébure, Maire, Officier de</Line>\n        <Line>l'état-civil à Oran (Afrique), sont</Line>\n        <Line>comparus :</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Les Sieurs Paul Peron, âgé de cinquante deux</Line>\n        <Line>ans, horloger, demeurant en cette ville, impasse</Line>\n        <Line>N° 8, agrandie N° 6, natal d'Oran; et Madam</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 41.97745829100313,
+  "load_seconds": 2.730180082988227,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 3155443712,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 724,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e29f25940931f2938357f7f0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0611.jpg",
+    "canvas_id": "ark:/61561/a03dec94e52c72893c79d357adf64391/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a03dec94e52c72893c79d357adf64391/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a03dec94e52c72893c79d357adf64391",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "PEREZ, MESSAOUD"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0611.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "55c7f365a322dd18fb618454c2d4f774cd5ba5379deb1439b8e5f4083e2b9329",
+    "bytes": 622530,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/37b1154ca165e4dccf3f676d.png",
+    "page_id": "37b1154ca165e4dccf3f676d",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4313,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/e29f25940931f2938357f7f0.jpg",
+    "crop_sha256": "8b742e7bfd08ca4c5f48c9eab82dd449101c3939efb5f749d3ddabae11cf6234"
+  }
+}

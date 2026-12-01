@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "787edab4f14386d18b9007566981e7dd984a99b83b0278753ff8b2f6f342c0a9",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a1ce6ba0d08a955d43bcd985",
+  "page_id": "9a03b9114f747098c988d418",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>№ 204.</Line>\n        <Line>Demha</Line>\n        <Line>Laschkar</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-04-23\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Sept,</Line>\n          <Line>le Vingt Trois Avril, à neuf heures du matin Devant Mons</Line>\n          <Line>Charles Pascal Lescos, Maire de la ville d'Oran</Line>\n          <Line>(Algérie) Officier de l'état civil, Sous Comparu</Line>\n          <Line>les Jeunes Israël Laschkar, inaitte natif de cette</Line>\n          <Line>Ville, âgé de trente un ans, Vendeur, domicilié</Line>\n          <Line>et demeurant à Oran, rue de Zarieth, et Aaron</Line>\n          <Line>Atiach, âgé de Vingt neuf ans, marchand quin=</Line>\n          <Line>cailler, domicilié et demeurant à Oran même rue,</Line>\n          <Line>lesquels nous ont déclaré qu'hier Vingt deux</Line>\n          <Line>Avril, à Cinq heures du soir, la nommée Demha,</Line>\n          <Line>native d'Oran, inaitte fille légitime du premier</Line>\n          <Line>déclarant, et de dame Zara Sahia, inaitte native</Line>\n          <Line>de Blumen, âgé de Vingt un ans, Sans profession</Line>\n          <Line>son épouse, est décédé dans l'habitation de ses</Line>\n          <Line>parents, à l'âge de six mois. Et après lecture</Line>\n          <Line>du présent acte de décès, les comparons par la</Line>\n          <Line>première, ont déclaré ne savoir rien Mons Officier</Line>\n          <Line>de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Signé J. Lescos Maire.</Line>\n          <Line>Dem Ha</Line>\n          <Line>Le Mari</Line>\n          <Line>D. Lescos</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>№ 205.</Line>\n        <Line>Smail</Line>\n        <Line>Fredj</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-04-24\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Sept le</Line>\n          <Line>Vingt quatre Avril à neuf heures du soir Devant</Line>\n          <Line>Mons Charles Pascal Lescos, Maire de la ville</Line>\n          <Line>d'Oran (Algérie) Officier de l'état civil Sous</Line>\n          <Line>Comparu les Jeunes Israël ben Fredj, inaitte</Line>\n          <Line>âgé de Vingt un ans, marchand de Comestibles,</Line>\n          <Line>domicilié et demeurant à Oran, rue de Flauin</Line>\n          <Line>et Mordahai Ayasha inaitte, âgé de Vingt</Line>\n          <Line>trois ans, marchand de Légumes, domicilié et</Line>\n          <Line>demeurant à Oran, rue de Naples, lesquels nous</Line>\n          <Line>ont déclaré qu'hier Vingt trois Avril présente</Line>\n          <Line>année, à Cinq heures du soir, le nommé Ismail</Line>\n          <Line>inaitte natif d'Oran, fils légitime de Abraham</Line>\n          <Line>ben Fredj, inaitte natif de Blumen, âgé de</Line>\n          <Line>Trente ans marchand d'Effets, domicilié</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/9a03b9114f747098c988d418.png",
+    "sha256": "787edab4f14386d18b9007566981e7dd984a99b83b0278753ff8b2f6f342c0a9",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.26149,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f13aa9df563728b5c1e98603c48b01279be5d5b84f5266d7fcf1c6c550e229fd",
+    "visual_hash": "8660d9d486ef4346d10501ab5f0385f6830735c0a7dfb86edb1de0fbdeab297a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.386878624995006,
+  "load_seconds": 2.226067541021621,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2309570560,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1039,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "327dc1d85b64a6df4d5a8682",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0248.jpg",
+    "canvas_id": "ark:/61561/968ca0fd1a43943434a6f21886b271c9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-968ca0fd1a43943434a6f21886b271c9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-968ca0fd1a43943434a6f21886b271c9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "LASCHKAR, SEMHA"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0248.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/327dc1d85b64a6df4d5a8682.jpg",
+      "sha256": "702f46bf7d032ae8a80d7c119594b4422c35dee3c17397ea27f2adde72bc6f7b",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.249146,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6efcc65206a0f83724cdb988cd900d704a8c1fa477a6d40d80faaa77d51210d7",
+      "visual_hash": "f63d96572e1562f0f721178039d5066211c5d8dd6ff940e2d1bc22633ff4a029",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "702f46bf7d032ae8a80d7c119594b4422c35dee3c17397ea27f2adde72bc6f7b",
+    "bytes": 1276139,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/9a03b9114f747098c988d418.png",
+    "page_id": "9a03b9114f747098c988d418",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/327dc1d85b64a6df4d5a8682.jpg",
+    "crop_sha256": "787edab4f14386d18b9007566981e7dd984a99b83b0278753ff8b2f6f342c0a9"
+  }
+}

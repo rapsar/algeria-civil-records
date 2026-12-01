@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6e3eabe5a243a95ed6bb2c9ca569e49c417a9b67f5eef997099e8153f0825749",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f12ae9783700ad5eaf8b14ab",
+  "page_id": "bbe0a2dd08842ff38e26c6be",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial deed concerning the declaration of death and marriage of Cayetana Martinez and Pedro Ledo.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N°. 327.</Line>\n        <Line>-</Line>\n        <Line>Cayetana</Line>\n        <Line>femme</Line>\n        <Line>martinez</Line>\n        <Line>Ledo</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>âgé de trente un ans, Domicilié et demeurant</Line>\n        <Line>Empasse Philippe; lesquels nous ont déclaré, que ce</Line>\n        <Line>jour d'hier, vingt six mai présente année, à onze</Line>\n        <Line>heures du matin, la nommée Luisa, native d'oran</Line>\n        <Line>fille legitime du premier déclarant; et de Joseph</Line>\n        <Line>Carrea, native de Nado, sur dite province de Gênes</Line>\n        <Line>âgée de trente neuf ans, sans profession, son epouse</Line>\n        <Line>est décédée chez ses auteurs, à l'âge de quatre mois.</Line>\n        <Line>Et lecture faite du présent acte de décès, le père</Line>\n        <Line>de la défunte a déclaré ne savoir écrire, nous</Line>\n        <Line>Marie officier de l'état civil avons signé, avec</Line>\n        <Line>le sieur Guiseppe Soumariva, et le sieur</Line>\n        <Line>Hyppolite Dumaïn, employé en cette Maison</Line>\n        <Line>lequel ayant prêté serment nous a servi d'interprete.</Line>\n        <Line>W. Dumas Soumariva</Line>\n        <Line>P. Leffaply</Line>\n        <Line>Le Maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante six, le vingt</Line>\n        <Line>sept Mai, à une heure et demie de relevée, devant</Line>\n        <Line>nous, Charles Pascal LeSeps, Maire de la ville d'oran</Line>\n        <Line>(Algérie) officier de l'état civil, sont comparus les sieurs</Line>\n        <Line>Antonio Ledo, natif d'Orihuela, province d'alicante</Line>\n        <Line>(Espagne) âgé de cinquante cinq ans, fontainier, domicilié</Line>\n        <Line>et demeurant à oran rue Mers et Rebir, et Eusebio Sala</Line>\n        <Line>âgé de quarante huit ans, menuisier, domicilié et dem-</Line>\n        <Line>eurant à oran, même maison que le précédent, lesquels</Line>\n        <Line>nous ont déclaré qu'hier vingt six mai présente année,</Line>\n        <Line>à onze heures du soir, la nommée Cayetana Martinez</Line>\n        <Line>nature de lugas Nueva, province sus dite, sans profession</Line>\n        <Line>épouse legitime du premier déclarant, est décédée</Line>\n        <Line>au Domicile conjugal, à l'âge de cinquante un ans.</Line>\n        <Line>Et lecture faite du présent acte de décès, le mari</Line>\n        <Line>de la défunte a déclaré ne savoir écrire, nous officier</Line>\n        <Line>de l'état civil avons signé, avec le Secrétaire déclarant</Line>\n        <Line>et le sieur hyppolite Dumaïn, employé en cette Maison</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/bbe0a2dd08842ff38e26c6be.png",
+    "sha256": "6e3eabe5a243a95ed6bb2c9ca569e49c417a9b67f5eef997099e8153f0825749",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.197601,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e71786c0340700d69d6d1111525afc8b28030d71f97e75f25253d0e7f3de596a",
+    "visual_hash": "f5b6bcfd68218ba64dd1a3df84891c0827f1c85558e7a7b2bac8e676f4567be2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.24819254199974,
+  "load_seconds": 2.263309041998582,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 2027896832,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 965,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "4a7126a6dfc46ffdecc5cb8c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0356.jpg",
+    "canvas_id": "ark:/61561/345c02ab59f77343279c8d36e1329f6c/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-345c02ab59f77343279c8d36e1329f6c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-345c02ab59f77343279c8d36e1329f6c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "LLEDO, MARTINEZ"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0356.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/4a7126a6dfc46ffdecc5cb8c.jpg",
+      "sha256": "15ddbed442f9fc623b9607d8caf28aa9dec1653eac569e041f5a1aeba1b9f317",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.196381,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "17a2d74469f7bf81aecaf18384c2f735a135c4cb720f29c6db8b9de6ab1490a7",
+      "visual_hash": "b35cdf4f721ae593066b0ac5d52e388a442309168849975af7ff2dc203fbf5d8",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "15ddbed442f9fc623b9607d8caf28aa9dec1653eac569e041f5a1aeba1b9f317",
+    "bytes": 1222483,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/bbe0a2dd08842ff38e26c6be.png",
+    "page_id": "bbe0a2dd08842ff38e26c6be",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/4a7126a6dfc46ffdecc5cb8c.jpg",
+    "crop_sha256": "6e3eabe5a243a95ed6bb2c9ca569e49c417a9b67f5eef997099e8153f0825749"
+  }
+}

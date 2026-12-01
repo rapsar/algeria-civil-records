@@ -1,0 +1,82 @@
+{
+  "model_id": "Teklia/Qwen2.5-VL-7B-DAI-CReTDHI-RecordGold-ATR",
+  "revision": "2f757566643fc6b543b2435760a68aeff29cc5be",
+  "requested_revision": "2f757566643fc6b543b2435760a68aeff29cc5be",
+  "prompt": "Extrais le texte de ce document.\nMétadonnées disponibles :\n- période : 1837\n- paroisse : inconnue\n- commune : Oran\n- type : registre civil de décès.",
+  "max_tokens": 4096,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "39b4ab915cd3d42b9d69aff9e0182718cd06275f3dc269a4853128a497067da0",
+  "system_prompt": "Tu es un assistant archiviste. Tu dois lire des actes issus de registres paroissiaux franiçais, du 16è au 18è siècle. Extrais le texte de la marge, du corps de l’acte, et éventuellement les signatures.",
+  "output_format": "text",
+  "image_preprocessing": {},
+  "conversion": {
+    "source_model": "Teklia/Qwen2.5-VL-7B-DAI-CReTDHI-RecordGold-ATR",
+    "source_revision": "2f757566643fc6b543b2435760a68aeff29cc5be",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 2,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "max_image_width": 1500,
+  "inference_image_dimensions": [
+    1500,
+    2126
+  ],
+  "inference_image_sha256": "99b1df4b4eb9332d719fc9e9416fb1682be974b1ff7a090bbec8b8e475eddcf6",
+  "run_id": "6017e43d50e9a0ec02526fdc",
+  "page_id": "c263752512966688d66138c0",
+  "text": "N° 4 à l’âge de trente neuf ans, le nommé Jean Brulais Dubelin, huitier, demeurant à Oran, en son domicile sus désigné, natif de la Violette (Pretre) fils de Jean Dubelin, et de dame Madelaine Gautier, en son premier nom de dame Servier originaire de Béchirou, et en second nom de dame Constance Bouchonne, cette dernière décédée à Oran, le trente octobre mil huit cent trente quatre\nEt ont les déclarant signé avec nous le présent acte de décès, après qu’il leur en a été fait lecture\nparraît\nPaudelle le maire\nP. Leseur\nL’an mil huit cent trente sept, à neuf heures du matin, devant nous Charles Pascal Leseur, maire, officier de l’état civil à Oran, et lequel sont comparus\nLes sieurs Jouda bon lève, âgé de trente quatre ans, marchand, demeurant impasse des quatre bras, n° 4 ; et Isaac bon lève, âgé de trente ans, marchand, père de Naples, n° 2\nLesquels nous ont déclaré que hier, à midi est décédée, au domicile du déclarant, à l’âge de soixante ans, la nommée Merien bon Cheloune",
+  "elapsed_seconds": 37.3979579579991,
+  "load_seconds": 3.357198208000227,
+  "peak_mlx_bytes": 10679000666,
+  "process_peak_rss_bytes": 2259238912,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 324,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b332f706ad9aba431be95153",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0606.jpg",
+    "canvas_id": "ark:/61561/702d88bf432510c2e3961e8876b6e309/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-702d88bf432510c2e3961e8876b6e309/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-702d88bf432510c2e3961e8876b6e309",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "PICONE, ANTONIO"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0606.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "e4802dc5a62211637e763c65109dcd31741fe36b35cbc00f397e91b8c55bf1f6",
+    "bytes": 644803,
+    "cached": true,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-death-pilot/c263752512966688d66138c0.png",
+    "page_id": "c263752512966688d66138c0",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-death-pilot/b332f706ad9aba431be95153.jpg",
+    "crop_sha256": "39b4ab915cd3d42b9d69aff9e0182718cd06275f3dc269a4853128a497067da0"
+  }
+}

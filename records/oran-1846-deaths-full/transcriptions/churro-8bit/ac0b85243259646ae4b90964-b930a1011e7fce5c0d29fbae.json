@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c01758e40f9202ae21621c087cf38a0529b4eb13e2f853a2f21074d6c0400790",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b930a1011e7fce5c0d29fbae",
+  "page_id": "ac0b85243259646ae4b90964",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration or similar legal act from Oran, Algeria, dated June 1846.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>126</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 359</Line>\n        <Line>Louis Joseph</Line>\n        <Line>Lenhard</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>de Buenos Departement d'Ille et Vltiare, âgée de</Line>\n        <Line>Vingt trois ans, Son épouse légitime, est Viadée dans</Line>\n        <Line>l'habitation de sa mère, Rue de Moscou, à l'âge de</Line>\n        <Line>trois ans, trois mois. Et après lecture du present acte de</Line>\n        <Line>divorces, les comparans ont signé avec nous Officiers de</Line>\n        <Line>l'état civil. approuvé quatre mots rayés nuls</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante six, le huit</Line>\n        <Line>Juin, à neuf heures du matin, Devant nous</Line>\n        <Line>Charles Pascal Lempy, Maire de la ville d'Oran</Line>\n        <Line>(Algérie) officier de l'état civil, sont comparus</Line>\n        <Line>les suivrs, Louis Joseph Riondet, âgé de huit</Line>\n        <Line>deux ans, tenur de Livres, domicilié et demeurant</Line>\n        <Line>à Oran, rue Philippe No 69, et Robert Désiré</Line>\n        <Line>Alfred Roberdet, âgé de trente deux ans, élève</Line>\n        <Line>en Pharmacie, domicilié et demeurant à Oran</Line>\n        <Line>rue Philippe, lesquels nous ont déclaré que le</Line>\n        <Line>sept Juin présente année, à onze heures du</Line>\n        <Line>matin, le nommé Louis-Joseph Lenhard,</Line>\n        <Line>né à Oran le Cinq Octobre mil huit cent quarante</Line>\n        <Line>Cinq, fils légitime de Jean Joseph Lenhard,</Line>\n        <Line>natal de Lauschiedt, Canton de Huisenheim</Line>\n        <Line>(Bavière). âgé de trente six ans, Commis, domicilié</Line>\n        <Line>et demeurant à Oran, même maison que le</Line>\n        <Line>premier déclarant et de dame Madalena</Line>\n        <Line>Farrer, native de Mahon île de Minorque</Line>\n        <Line>(Espagne) âgée de trente sept ans, Sans profession.</Line>\n        <Line>Son épouse. Est Viadé dans l'habitation de</Line>\n        <Line>ses auteurs, à l'âge de huit mois. Et lecture faite</Line>\n        <Line>du present acte de Divorces, les comparans ont signé avec</Line>\n        <Line>nous Officiers de l'état civil. le père étant malade venu</Line>\n        <Line>comparaître</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Louis Joseph Riondet</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/ac0b85243259646ae4b90964.png",
+    "sha256": "c01758e40f9202ae21621c087cf38a0529b4eb13e2f853a2f21074d6c0400790",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.154175,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "14db03fb9fcece741d36cf6268221ad714e0d061e2a76c5d53ad0a0149e990ad",
+    "visual_hash": "89a1d7ef1f59bb398d5e65db09a35d79266828860148f2cbd7e7cfe94767ec96",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.017113458015956,
+  "load_seconds": 2.085292000003392,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2098921472,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 933,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "9ab9b5bf2b7274770fe3e0c5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0367.jpg",
+    "canvas_id": "ark:/61561/3f8479b04604de158087b0b50cd73e91/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3f8479b04604de158087b0b50cd73e91/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3f8479b04604de158087b0b50cd73e91",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "LENHARD, LOUIS, JOSEPH"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0367.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/9ab9b5bf2b7274770fe3e0c5.jpg",
+      "sha256": "59fcaf9b0612d4ef504bca286751ceaddc9f075848a3b5167b8136d9a8cc8980",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.159454,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "57ebec87d7d913aa3e145b3f486ffc51a77af85bb91fc542c93e42a7e301a824",
+      "visual_hash": "cbd56d19f4d6bf35d09f6ffd0982d7d4dab6b7284c4a2c076baa8d69661ffbe9",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "59fcaf9b0612d4ef504bca286751ceaddc9f075848a3b5167b8136d9a8cc8980",
+    "bytes": 1077024,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/ac0b85243259646ae4b90964.png",
+    "page_id": "ac0b85243259646ae4b90964",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4313,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/9ab9b5bf2b7274770fe3e0c5.jpg",
+    "crop_sha256": "c01758e40f9202ae21621c087cf38a0529b4eb13e2f853a2f21074d6c0400790"
+  }
+}

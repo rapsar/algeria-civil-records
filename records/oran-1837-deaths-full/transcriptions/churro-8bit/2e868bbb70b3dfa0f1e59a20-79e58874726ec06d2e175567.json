@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0f3f9821a7e6e5c0a709876fc7f59f8a1f13620bc0bd5fc9775672517c01c8e8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "79e58874726ec06d2e175567",
+  "page_id": "2e868bbb70b3dfa0f1e59a20",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a death declaration and related entries from a French notarial or administrative register, dated March 1798.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>1698</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>les Sieurs Lancement (Jean-Baptiste), âgé de trente-sept</Line>\n        <Line>ans, maçon, demeurant rue de Berlin, No 10; et Carru (Auguste-</Line>\n        <Line>maurice), âgé de trente-deux ans, Chasseur au deuxième</Line>\n        <Line>Régiment de chasseurs à cheval, en garnison en cette ville;</Line>\n        <Line>Lesquels nous ont déclaré que, dans la nuit dernière,</Line>\n        <Line>à deux heures, est décédé, au domicile de Son père et de</Line>\n        <Line>Sa mère, à l'âge d'un an, le nommé Tousaint, fils</Line>\n        <Line>du Susnommé Lancement (Jean-Baptiste), et de</Line>\n        <Line>Francisca Vantes, Sa mère.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Ce ont les comparans Signé avec nous le présent</Line>\n        <Line>acte de Décès, après qu'il leur en a été donné lecture.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>D. Lestepan</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 35.</Line>\n        <Line>de Relevée</Line>\n        <Line>Mariem ben Salomon</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1798-03-17\">\n        <DateLine>\n          <Line>L'an mil huit cent trente-sept, le Dix-sept Mars,</Line>\n          <Line>à trois heures, Devant nous, Charles-Pascal Lestepel,</Line>\n          <Line>Maire, Officier de l'Etat-Civil à Oran (Afrique), Son</Line>\n          <Line>Comparu:</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Les Sieurs Joseph Cohen-Scallé, Adjoint Israélite, âgé</Line>\n          <Line>de Quarante ans, demeurant rue de Milan, No 12; et</Line>\n          <Line>Mimoun Darmon, âgé de Vingt-cinq ans, Marchand,</Line>\n          <Line>Demeurant rue d'Austerlitz, No 43;</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Lesquels</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 43.41129524999997,
+  "load_seconds": 2.577934417000506,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2545008640,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 722,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b8c077801611c74d35597820",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0621.jpg",
+    "canvas_id": "ark:/61561/68816bb3097647d4a815b884084480fe/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-68816bb3097647d4a815b884084480fe/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-68816bb3097647d4a815b884084480fe",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "SALOMON, MARIEM"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0621.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "44e5f6e41061a808dab9417e315acfc1dfb3a76860fc6c55fa345fdd5cb2fbb5",
+    "bytes": 745995,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/2e868bbb70b3dfa0f1e59a20.png",
+    "page_id": "2e868bbb70b3dfa0f1e59a20",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4303,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/b8c077801611c74d35597820.jpg",
+    "crop_sha256": "0f3f9821a7e6e5c0a709876fc7f59f8a1f13620bc0bd5fc9775672517c01c8e8"
+  }
+}

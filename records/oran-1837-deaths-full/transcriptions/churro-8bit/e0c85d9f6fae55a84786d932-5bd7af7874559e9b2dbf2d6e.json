@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3c99d27dfd747965638e084c658d224c1617d3db57a1edebcfd994f980377b1f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5bd7af7874559e9b2dbf2d6e",
+  "page_id": "e0c85d9f6fae55a84786d932",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a declaration of death and subsequent appearance of parties in a civil registry, likely related to a marriage or similar legal matter.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>92</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>âgé de trente ans, Jardinier, demeurant rue</Line>\n        <Line>de la paix n° 2; lequel nous a déclaré que</Line>\n        <Line>hier, à sept heures du matin, il est décédé,</Line>\n        <Line>au domicile paternel et maternel, la nommée</Line>\n        <Line>Mira, âgée de deux ans, fille légitime</Line>\n        <Line>dudit déclarant et de Radda Benayoun,</Line>\n        <Line>âgée de vingt-trois ans, sa femme légitime.</Line>\n        <Line>Cette déclaration faite en présence</Line>\n        <Line>de M. Simon Darmont, âgé de vingt-quatre ans,</Line>\n        <Line>marchand, rue d'Asserletz, n° 41; et de Judas</Line>\n        <Line>Benayoun, âgé de vingt-quatre ans, marchand,</Line>\n        <Line>rue de la paix, n° 12.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les comparus, après lecture faite du</Line>\n        <Line>présent acte de décès, déclaré ne savoir</Line>\n        <Line>signer, en présence de Boudef abraham,</Line>\n        <Line>pour inspecteur de police, faisant fonctions</Line>\n        <Line>d'interprète, qui a signé avec nous</Line>\n        <Line>pour <Emphasis type=\"underline\">le maire</Emphasis>.</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 111.</Line>\n        <Line>Michael-</Line>\n        <Line>maria de Loreto</Line>\n        <Line>Bernard.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Le <Emphasis type=\"underline\">Sessep</Emphasis></Line>\n        <Line>L'an mil huit cent trente-sept, le</Line>\n        <Line>vingt-un août, à deux heures de relevée,</Line>\n        <Line>devant nous, Charles-Fascal Lesseps,</Line>\n        <Line>maire, officier de l'Etat civil à Orase</Line>\n        <Line>(afrigue) sont comparus M. M. François</Line>\n        <Line>Berssard, âgé de quarante ans, fabricant</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/e0c85d9f6fae55a84786d932.png",
+    "sha256": "3c99d27dfd747965638e084c658d224c1617d3db57a1edebcfd994f980377b1f",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.144592,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "84d26f830919e1f3ba2708f078dbf09c8c2db381b30b6a932d923c74b594b8fa",
+    "visual_hash": "e7354e9b4ed75fd75e021e2eecc82394959e8f301d57eb8bfc38aff04f61ad8b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.03000220900867,
+  "load_seconds": 2.4831333329930203,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2994110464,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 717,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "afca86187f02749893cfd9f0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0655.jpg",
+    "canvas_id": "ark:/61561/c7d6f61cf1011a4c344b51ad476211c6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-c7d6f61cf1011a4c344b51ad476211c6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-c7d6f61cf1011a4c344b51ad476211c6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BEN AYOUN, MIRA"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0655.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "dac7b1557e3b7dc885aabd338d5396d4ef19dbb274e2972faa01fbf3ca7437ae",
+    "bytes": 933300,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/e0c85d9f6fae55a84786d932.png",
+    "page_id": "e0c85d9f6fae55a84786d932",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/afca86187f02749893cfd9f0.jpg",
+    "crop_sha256": "3c99d27dfd747965638e084c658d224c1617d3db57a1edebcfd994f980377b1f"
+  }
+}

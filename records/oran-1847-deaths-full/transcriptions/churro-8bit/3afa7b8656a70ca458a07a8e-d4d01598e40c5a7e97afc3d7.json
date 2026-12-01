@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c72af439bcdcf48cc07d13f2fd83b500d46d55f1a85804602db742d43d6f3c6c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d4d01598e40c5a7e97afc3d7",
+  "page_id": "3afa7b8656a70ca458a07a8e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries on a single sheet of paper, likely from a register or ledger.</PhysicalDescription>\n    <Description>Two entries from a register, dated 1847, concerning the death of Jean Vigneron and the birth of Zora ben Aouda.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 516</Line>\n        <Line>Jean</Line>\n        <Line>Vigneron</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-08-16\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante sept le seize aout</Line>\n          <Line>deux heures de relevée, Nous Antoine Jounquier pre-</Line>\n          <Line>mier adjoint au Maire de la Ville d'Oran (Algérie) délégué</Line>\n          <Line>pour remplir les fonctions d'officier de l'état civil sur</Line>\n          <Line>l'avis qui nous a été donné par M. Ader officier</Line>\n          <Line>d'administration Comptable de l'hôpital militaire</Line>\n          <Line>de cette Ville que le nommé Jean Vigneron natif</Line>\n          <Line>de Longeville - les Saint - Arols Canton de Poulquemont</Line>\n          <Line>département de la Moselle fils de Mathias et d'Anne</Line>\n          <Line>Bretinière, époux de Marie Ritz Cultivateur, entré au</Line>\n          <Line>dit hôpital le neuf juillet présente année y est décé-</Line>\n          <Line>dé le cinq aout courant à cinq heures et demie du</Line>\n          <Line>matin à l'âge de quarante neuf ans, accompagé des</Line>\n          <Line>sieurs Francisco Garcia, âgé de trente neuf ans, jour-</Line>\n          <Line>nalier domicilié et demeurant à Oran rue Mont Thabor</Line>\n          <Line>et Joseph Salas âgé de Vingt trois ans, domicilié et</Line>\n          <Line>demeurant à Oran rue philippe employé nous nous</Line>\n          <Line>sommes transportés au lieu ci-dessus indiqué, et</Line>\n          <Line>il nous a été déclaré que le dit Jean Vigneron est</Line>\n          <Line>réellement décédé. De quoi nous avons dressé acte</Line>\n          <Line>de décès que le second témoin a signé avec nous</Line>\n          <Line>officier de l'état-civil, après lecture et le sieur hyde</Line>\n          <Line>patite 10 unain, employé en cette mairie lequel ayant</Line>\n          <Line>prêté serment nous a servi d'interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Signé: Le 10 unain, Salas et Nar Jounquier premier adjoint.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Pour Copie Conforme</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 517</Line>\n        <Line>Zora</Line>\n        <Line>ben</Line>\n        <Line>Aouda</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-08-16\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante sept le dix-sept</Line>\n          <Line>aout, à huit heures du matin, devant nous Antoine</Line>\n          <Line>Mermin Jounquier premier adjoint au Maire de la Ville</Line>\n          <Line>d'Oran (Algérie) délégué pour remplir les fonctions d'officier</Line>\n          <Line>de l'état-civil sont comparus les sieurs Miloud</Line>\n          <Line>ben Aouda, maire natif d'Oran, âgé de trente ans jou-</Line>\n          <Line>rant domicilié et demeurant à Oran rue de Lisbonne</Line>\n          <Line>et Seliman Atil, turc âgé de trente six ans portefain</Line>\n          <Line>domicilié et demeurant à Oran même maison que le</Line>\n          <Line>précédent, lesquels nous ont déclaré qu'hier seize aout</Line>\n          <Line>présente année, à une heure du soir la nommée</Line>\n          <Line>Zora, mauresque, native d'Oran, fille légitime</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/3afa7b8656a70ca458a07a8e.png",
+    "sha256": "c72af439bcdcf48cc07d13f2fd83b500d46d55f1a85804602db742d43d6f3c6c",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.072845,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b500582085632d4f074c241ab0c99f5b17b3b08e7664fc3032dd012f26909487",
+    "visual_hash": "843eb813e60626435c5bf1be5211b84985f3a72be24d2bd1351a9c6377fb37a9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.37612054098281,
+  "load_seconds": 1.9288037919905037,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 927350784,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1178,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "67750fb01f35366549d1906a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0360.jpg",
+    "canvas_id": "ark:/61561/25bc69c54055fc513845702cc15d1aa7/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-25bc69c54055fc513845702cc15d1aa7/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-25bc69c54055fc513845702cc15d1aa7",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "ANDREOLI, [SANS]"
+    },
+    "declared_width": 4315,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0360.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4315,
+    "info_height": 3168,
+    "width": 4315,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/67750fb01f35366549d1906a.jpg",
+      "sha256": "e0b5baa7a22ec1bff023c8e0c5d50c39242a5c217c8e01afdd6f93467242e78e",
+      "width": 4315,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.057602,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6473013e425a38308ba12d139311ccc8584714bd0316fb8bd1e282319913050c",
+      "visual_hash": "5779f9eb37af8f2252a4a987f6bc0756e2a272680017d764ff874f99e353d8e3",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e0b5baa7a22ec1bff023c8e0c5d50c39242a5c217c8e01afdd6f93467242e78e",
+    "bytes": 744541,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/3afa7b8656a70ca458a07a8e.png",
+    "page_id": "3afa7b8656a70ca458a07a8e",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/67750fb01f35366549d1906a.jpg",
+    "crop_sha256": "c72af439bcdcf48cc07d13f2fd83b500d46d55f1a85804602db742d43d6f3c6c"
+  }
+}

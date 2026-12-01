@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d1ea4fc7e67a5edd1647f6839713ee3c53325010f7375c0598b88def24274127",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "be205a5bfb5c3766fe3a4fc0",
+  "page_id": "68a140d463084c682bb96c9a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial act concerning the birth of a child, dated August 21, 1837, in Oran.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>fils du sieur timothée Pirancourt, âgé</Line>\n        <Line>de quarante ans, Journalier, &amp; de dame</Line>\n        <Line>Louise-françoise-alexandrine marquis</Line>\n        <Line>âgée de trente-six ans, Son Epouse, ~</Line>\n        <Line>Domicilié rue Philippe, n° 47; ledit</Line>\n        <Line>Enfant âgé dix six mois -</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le présent acte de déies fait en</Line>\n        <Line>présence desieur Bernard Clairdebois,</Line>\n        <Line>âgé et trente sept ans, brigadier de la</Line>\n        <Line>Gendarmerie d'Oran, &amp; <Addition>+</Addition> Jean-Baptiste Dieudonné Chauvot, âgé</Line>\n        <Line>de trente-quatre ans, fabricant, ~</Line>\n        <Line>Demeurant rue Philippe, n° 39; ~</Line>\n        <Line>Lesquels ont signé avec nous, officier</Line>\n        <Line>de l'Etat-civil, après lecture faite. /.</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>+</Line>\n        <Line>approuvé les mots</Line>\n        <Line>Baptiste à la -</Line>\n        <Line>onzième ligne et -</Line>\n        <Line>trente à la neuvième</Line>\n        <Line>ligne : Le maire</Line>\n        <Line>P. Lefébure</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>S. Marquis</Line>\n        <Line>Clairdebois</Line>\n        <Line>Chauvot</Line>\n        <Line>Le maire.</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <RecordEntry date=\"1837-08-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent trente-sept, le</Line>\n          <Line>trente-et-un août, à huit heures du</Line>\n          <Line>matin, devant nous, Charles-Fabcal</Line>\n          <Line>Lesbeys, maire, officier de l'Etat-civil,</Line>\n          <Line>à orans (afrigue), est comparu le sieur</Line>\n          <Line>abdelhader ben Bitscher, Spahis du</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>n° 123.</Line>\n        <Line>Gilluly</Line>\n        <Line>Bitscher</Line>\n        <Line>enm</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/68a140d463084c682bb96c9a.png",
+    "sha256": "d1ea4fc7e67a5edd1647f6839713ee3c53325010f7375c0598b88def24274127",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.139267,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "85de42113550a2278dc6470ffa7ae0e92b444b9138e31d3c6ca5398195a8f6f1",
+    "visual_hash": "c83f3d4fafa473a8f1163367efc5648e187dc66c35043f505b0da42f755cf3c6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.60812399999122,
+  "load_seconds": 2.8421737079916056,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1988116480,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 784,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0b367eb309f5253c870d3478",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0662.jpg",
+    "canvas_id": "ark:/61561/4368a58a28fed5485eb181f29f38f1c6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4368a58a28fed5485eb181f29f38f1c6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4368a58a28fed5485eb181f29f38f1c6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "JUST, CHARLES, VICTOR"
+    },
+    "declared_width": 4300,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0662.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4300,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "956c4f90b6227a489f1c33d6b453401ef2ded837f92b0de79068f5451852cc8f",
+    "bytes": 883891,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/68a140d463084c682bb96c9a.png",
+    "page_id": "68a140d463084c682bb96c9a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/0b367eb309f5253c870d3478.jpg",
+    "crop_sha256": "d1ea4fc7e67a5edd1647f6839713ee3c53325010f7375c0598b88def24274127"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "95dae6aff84f7775276bbd7e184650c831aa5c335cfaeb47c723b63f2869c42c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d56e532015b6ed52938faf40",
+  "page_id": "8bf486520aa50c171bef7ff5",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a register, likely from the 19th century, detailing declarations or records.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 89.</Line>\n        <Line>Bauda</Line>\n        <Line>Garcenti</Line>\n        <Line>trois /.</Line>\n        <Line>se maire</Line>\n        <Line>P. Lebseps</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-07-21\">\n        <Paragraph>\n          <Line>L'an mil huit Cent trente-sept, le Vingt &amp; un</Line>\n          <Line>Juillet, à huit heures du matin, Devant nous, charles-</Line>\n          <Line>Lebseps, maire, officier de l'Etat civil à Oran</Line>\n          <Line>(afrigue), est comparu :</Line>\n          <Line>Le S<Emphasis type=\"underline\">r</Emphasis> Salomon Garcenti, marchand, âgé de</Line>\n          <Line>quarante ans, demeurant rue de Zurich, n° 10 ;</Line>\n          <Line>Lequel nous a déclaré qu'avant hier, à 2 heures</Line>\n          <Line>du matin, il est décédé, au domicile fraternel</Line>\n          <Line>maternel, la nommée Bauda, âgée de trois</Line>\n          <Line>ans, fille du susdit &amp; de Otter Benaim, sa</Line>\n          <Line>femme, âgée de vingt-cinq ans, demeurant à la même</Line>\n          <Line>maison.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Cette déclaration faite en présence de Sim-</Line>\n          <Line>bol Gali ben Ramon, marchand, âgé de trente-trois</Line>\n          <Line>ans, rue de vienne, n° 28 ; de Maglouf Guesson,</Line>\n          <Line>Rabbin, rue d'austerlitz, n° 27 ; âgé de trente-deux</Line>\n          <Line>ans.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le présent acte de décès signé par nous,</Line>\n          <Line>officier de l'Etat-civil, le déclarant, le témoin</Line>\n          <Line>Guesson, ainsi que par le S<Emphasis type=\"underline\">r</Emphasis> Nahon, Judyspride</Line>\n          <Line>de la sous-intendance civile d'Oran, le témoin</Line>\n          <Line>Ramon ayant déclaré ne le savoir.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Nahon</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lebseps</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"right_margin\">\n        <Line>1837</Line>\n        <Line>21</Line>\n        <Line>22</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 90.</Line>\n        <Line>Gomini</Line>\n        <Line>nègre.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-07-21\">\n        <Paragraph>\n          <Line>L'an mil huit Cent trente-sept, le Vingt &amp;</Line>\n          <Line>un Juillet, Devant nous, charles-Lebseps, maire, officier de l'Etat civil à</Line>\n          <Line>Oran, (afrigue) est comparu, à neuf heures</Line>\n          <Line>du matin :</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/8bf486520aa50c171bef7ff5.png",
+    "sha256": "95dae6aff84f7775276bbd7e184650c831aa5c335cfaeb47c723b63f2869c42c",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.144669,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "8502f3bfe7b525c2d1b3f7ed7d2985a15f5f75db1d094d265b7854415ebab460",
+    "visual_hash": "27ed14c759d0692427128e6b1a513ef70958fdddd3b65d8942f18e127317df39",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.65678508300334,
+  "load_seconds": 2.157330832997104,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2808954880,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 985,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7ca7176a2371024c18d02261",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0645.jpg",
+    "canvas_id": "ark:/61561/87e2f7b0938189f642c5c7e546881f34/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-87e2f7b0938189f642c5c7e546881f34/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-87e2f7b0938189f642c5c7e546881f34",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "GOMINI, [SANS]"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0645.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "ce4fffd8ea0ccc23ec69125567b4fa8abf0771e570265c395111b19b2413574c",
+    "bytes": 913497,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/8bf486520aa50c171bef7ff5.png",
+    "page_id": "8bf486520aa50c171bef7ff5",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/7ca7176a2371024c18d02261.jpg",
+    "crop_sha256": "95dae6aff84f7775276bbd7e184650c831aa5c335cfaeb47c723b63f2869c42c"
+  }
+}

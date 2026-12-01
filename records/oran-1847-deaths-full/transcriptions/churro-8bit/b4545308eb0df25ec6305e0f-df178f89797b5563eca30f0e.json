@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "882f71b74b8e023ea2680b7a59c3d1a25b4f95c7041f46798d62582de036b026",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "df178f89797b5563eca30f0e",
+  "page_id": "b4545308eb0df25ec6305e0f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Charles Pascal Lescuyr Maire de la Ville d'Oran 209</Line>\n          <Line>(Algérie) officier de l'état-civil, sont comparus les Sieurs</Line>\n          <Line>Théodore Césbron natif de Montreveau département</Line>\n          <Line>de Maine et Loire, âgé de Vingt huit ans, soldat</Line>\n          <Line>à la quatrième Compagnie du deuxième Béadron</Line>\n          <Line>du train des équipages Militaires en garnison à</Line>\n          <Line>Kergunthak y demeurant domicilié à Angers départem=</Line>\n          <Line>tement Sarthe et Jean Bourdey Jean, âgé de Vingt</Line>\n          <Line>cinq ans, Soldat à la Sardite Compagnie du même</Line>\n          <Line>Corps en garnison à Kergunthak y demeurant, domici=</Line>\n          <Line>lié à Mainzac, département de la Dordogne.</Line>\n          <Line>lesquels nous ont déclaré qu'avant hier neuf Septembre</Line>\n          <Line>présente année à neuf heures du soir, le nommé Théodore</Line>\n          <Line>Joseph né le Sept avril mil huit cent quarante six</Line>\n          <Line>au dit Kergunthak faubourg d'Oran fils légitime</Line>\n          <Line>du premier déclarant et de Catherine Georger, —</Line>\n          <Line>native de Ballenheim arrondissement d'Altkirch,</Line>\n          <Line>département du Haut Rhin, âgé de Vingt deux</Line>\n          <Line>ans Couturière, son épouse est décédé dans l'habi=</Line>\n          <Line>tation de. Ses auteurs à l'âge de un an cinq mois</Line>\n          <Line>un jour. Et lecture faite du présent acte de —</Line>\n          <Line>décès, les Comparans ont Signé avec nous officier</Line>\n          <Line>de l'état Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Signé: Césbron, Bourdey et Lescuyr Maire</Line>\n          <Line>P. Lescuyr</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 580</Line>\n        <Line>Henri</Line>\n        <Line>Benoit</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-09-11\">\n        <DateLine>\n          <Line>Dans mil huit cent quarante Sept le</Line>\n          <Line>onze Septembre à deux heures du soir, devant</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>notre Charles Pascal Lescuyr Maire de la Ville</Line>\n          <Line>d'Oran (Algérie) officier de l'état civil, sont comparus</Line>\n          <Line>les Sieurs Charles henri Benoit, natif de Rouai,</Line>\n          <Line>département du Nord âgé de Vingt neuf ans Sous=</Line>\n          <Line>employé des subsistances Militaires à Mascara</Line>\n          <Line>demeurant à Oran rue de la Mascara n° 11 domici=</Line>\n          <Line>lié à Bonni Sardit et Constantin Marquis âgé</Line>\n          <Line>de Vingt neuf ans, commis domicilié et demeurant</Line>\n          <Line>à Oran maison sus désignée, lesquels nous ont</Line>\n          <Line>déclaré que ce jour d'hui onze Septembre présente</Line>\n          <Line>année à Sept heures du matin le nommé Henri</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/b4545308eb0df25ec6305e0f.png",
+    "sha256": "882f71b74b8e023ea2680b7a59c3d1a25b4f95c7041f46798d62582de036b026",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.067902,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e370e2927f3721d7b1098bace0515d7f6deba2b1ae6d277ceaadf48e94372692",
+    "visual_hash": "1abc8bf20370f51e7df9ed82dd108f6b3f39caa4eac95a2d34650b471ca57d6a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.901294833020074,
+  "load_seconds": 2.2500882919994183,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 2370535424,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1023,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "bd539b1af46282a48fd5a81f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0380.jpg",
+    "canvas_id": "ark:/61561/27c7998a2f9fb924153942973f5ada16/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-27c7998a2f9fb924153942973f5ada16/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-27c7998a2f9fb924153942973f5ada16",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "AZNAR, FLORENCIO, LORENZO"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0380.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/bd539b1af46282a48fd5a81f.jpg",
+      "sha256": "f616fc03f49b039f88a26ed150f8d93671cd197c3be446277682dccad3ffc3fa",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.061707,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fee28b16901ba5ab944bc02854f375871ec891d4bfb6a5aeb04cb78916144e87",
+      "visual_hash": "06b84c02f0bb9838b3bc115fe3326beb7eb317629eb837c96818f2de95eaed19",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f616fc03f49b039f88a26ed150f8d93671cd197c3be446277682dccad3ffc3fa",
+    "bytes": 715754,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/b4545308eb0df25ec6305e0f.png",
+    "page_id": "b4545308eb0df25ec6305e0f",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/bd539b1af46282a48fd5a81f.jpg",
+    "crop_sha256": "882f71b74b8e023ea2680b7a59c3d1a25b4f95c7041f46798d62582de036b026"
+  }
+}

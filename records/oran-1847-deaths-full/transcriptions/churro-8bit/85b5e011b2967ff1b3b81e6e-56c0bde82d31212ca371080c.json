@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4a2209e055a5be0b373bcb95ade72c440fc536640aaddc402181c30df4194946",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "56c0bde82d31212ca371080c",
+  "page_id": "85b5e011b2967ff1b3b81e6e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or proceedings from Oran, Algeria, dated May 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 259</Line>\n        <Line>Abraham</Line>\n        <Line>Hamm</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>ville d'Oran (Algérie) Officier de l'état Civil</Line>\n          <Line>Sont comparus les Jeun Philippe Estève âgé de</Line>\n          <Line>trente deux ans maître Botier, domicilié et demeurant</Line>\n          <Line>à Oran, rue Philippe, et Jean François Clavie, âgé</Line>\n          <Line>de trente cinq ans, maître tailleur au premier Regis-</Line>\n          <Line>ment de la Légion Etrangère, en garnison à Oran, domicilié</Line>\n          <Line>à Bizerte - Vésters arrondissement de Bagneux en Bagneux</Line>\n          <Line>Département des hauts Pyrenées lesquels nous ont déclaré</Line>\n          <Line>qu'hier dix huit Mai courant a quatre et demie</Line>\n          <Line>du soir, la nommée Louise Schwing, native de</Line>\n          <Line>Strasbourg Département du Bas Rhin, épouse légitime</Line>\n          <Line>du Jeun Matthias Auguste Heilmann, natif de Val-</Line>\n          <Line>divielen Canton de Jürg (Suisse) âgé de trente un</Line>\n          <Line>ans, maître Cordonnier au Régiment susdit, domi-</Line>\n          <Line>cilié à Alger en garnison à Oran, au fort de la Bonne</Line>\n          <Line>en dix huit Mai courant l'habitation Conjuguée à l'âge de</Line>\n          <Line>trente deux ans ; Et après lecture du présent acte</Line>\n          <Line>de Décès, les Comparans ont signé avec nous Officier</Line>\n          <Line>de l'état Civil, approuvé le mot arrondissement</Line>\n          <Line>Imchargé sur chargé, et un mot rayé nul, dans</Line>\n          <Line>la présente ligne.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Placier</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lejeune</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1847-05-23\">\n        <DateLine>\n          <Line>L'an mil huit Cent quarante Sept</Line>\n          <Line>le Vingt Trois Mai, à midi trois quarts devant Nous</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Charles Pascal Lescos, Maire de la ville d'Oran</Line>\n          <Line>(Algérie) Officier de l'état Civil, Sont comparus</Line>\n          <Line>les Jeuns Jacob Hamm, natif de Muen-</Line>\n          <Line>agé de quarante huit ans, marchand d'étoffes</Line>\n          <Line>Domicilié et demeurant à Oran, imposé d'Alin</Line>\n          <Line>N° 2. et Abraham Galison, âgé de cinquante</Line>\n          <Line>Six ans, négociant domicilié et demeurant à</Line>\n          <Line>Oran, rue d'Austerlitz, lesquels nous ont déclaré</Line>\n          <Line>qu'hier dix neuf Mai courant, à deux heures</Line>\n          <Line>de relevée, le nommé Abraham Israëlite, natif</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/85b5e011b2967ff1b3b81e6e.png",
+    "sha256": "4a2209e055a5be0b373bcb95ade72c440fc536640aaddc402181c30df4194946",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.211517,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ea952ae5f4dc26f23e0f0dfbb5340db25bb0d73919786636af3be86639260411",
+    "visual_hash": "5b6e4ee221a63a23fe4cb0a046b466159527f5899ae2a7ea54625aaffccafa84",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.91893133299891,
+  "load_seconds": 2.045346166996751,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1151270912,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 978,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "95af560f8299c6c284d83a90",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0630.jpg",
+    "canvas_id": "ark:/61561/c1ea896b162af8e03490eebe43ea34d0/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-c1ea896b162af8e03490eebe43ea34d0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-c1ea896b162af8e03490eebe43ea34d0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "SCHWING, LOUISE"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0630.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4314,
+    "info_height": 3168,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/95af560f8299c6c284d83a90.jpg",
+      "sha256": "af640112b78ddf3469f5b8a0185ee2ca58375a2aed128a322d524d00caa6e73e",
+      "width": 4314,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.222122,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8c6699e07c5cfd25df884741198acbd16840c0514337cbaaa7edecd655dd6d91",
+      "visual_hash": "d441f20479203771a4807493c4daedca4b0463c022d9da0d3b4cda8d0daca2cb",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "af640112b78ddf3469f5b8a0185ee2ca58375a2aed128a322d524d00caa6e73e",
+    "bytes": 1241183,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/85b5e011b2967ff1b3b81e6e.png",
+    "page_id": "85b5e011b2967ff1b3b81e6e",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/95af560f8299c6c284d83a90.jpg",
+    "crop_sha256": "4a2209e055a5be0b373bcb95ade72c440fc536640aaddc402181c30df4194946"
+  }
+}

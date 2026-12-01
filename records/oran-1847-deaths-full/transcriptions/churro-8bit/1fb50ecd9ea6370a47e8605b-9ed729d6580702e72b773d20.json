@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c551c86098e9fbebad50527e0cd2dac45d825ddc3f17ae1003697de900c3ee55",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "9ed729d6580702e72b773d20",
+  "page_id": "1fb50ecd9ea6370a47e8605b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial act from Oron, dated October 28, 1847, concerning the declaration of Jean Baptiste Hippolyte.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>31</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE ROYAL 1F25\"/>\n      <Paragraph>\n        <Line>que cependant l'huissier, enregistré le vingt huit Octobre 1847</Line>\n        <Line>vente annexé, à l'heure Demidi, le nommé</Line>\n        <Line>Jean Baptiste Hippolyte, né à Oran, le majo<Emphasis type=\"underline\">r</Emphasis> Six</Line>\n        <Line>Octobre mil huit Cent quarante Six fils naturel</Line>\n        <Line>reconnu Du premier Déclarant et de Josepha Duran</Line>\n        <Line>nativité d'Alaro province d'Espagne, âgé</Line>\n        <Line>Dermois huit ans. Sans profession célibataire, ainsi que</Line>\n        <Line>le premier comparant, est décidé. Dans l'habitation</Line>\n        <Line>de ses parents a l'âge de onze mois et vingt trois</Line>\n        <Line>Jours. Et, après lecture faite du pré-</Line>\n        <Line>sent acte de décès les comparants</Line>\n        <Line>parlant français, ont Signé avec</Line>\n        <Line>Mons. Maire Delaruelle d'Oran, Officier</Line>\n        <Line>Del'Etat civil.</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- No. 725.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Francisco de Paula</Line>\n        <Line>Garber</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Laymann</Line>\n        <Line>P. Loubois</Line>\n        <Line>P. Lepesq</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit Cent quarante Sept, le</Line>\n        <Line>vingt huit Octobre, à une heure et demie et</Line>\n        <Line>relevé, devant nous Charles Pascal Leroy, Maire</Line>\n        <Line>Delaruelle d'Oran (Algérie) Officier Del'Etat civil;</Line>\n        <Line>Sont comparus les Etren Andres Garber, -</Line>\n        <Line>nativité de Rioja de Almeria, province de</Line>\n        <Line>Grenade (Espagne), âgé de trente trois ans, -</Line>\n        <Line>journalier, domicilié et demeurant à Oran, Jau-</Line>\n        <Line>bourg de Huganthop; et Francisco Martinis,</Line>\n        <Line>âgé de quarante ans, journalier, domicilié et</Line>\n        <Line>Demeurant à Oran, Jaubourg sindic, même maison</Line>\n        <Line>que le précédent; lesquels nous ont Dû laire que ce</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/1fb50ecd9ea6370a47e8605b.png",
+    "sha256": "c551c86098e9fbebad50527e0cd2dac45d825ddc3f17ae1003697de900c3ee55",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.1875,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5fdf489c40d1bb78dca3c96c3979467cb7c63b66ff1bb47a062180fae72d8ff3",
+    "visual_hash": "8a7d7a47ea4956c6a3504c4d95f7618cac58e51aa0c81e5ad30e39079df65dbd",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.65700050001033,
+  "load_seconds": 2.0824525839998387,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 1888354304,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 817,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c8e48a89cd872dab7b710e27",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0100.jpg",
+    "canvas_id": "ark:/61561/4fd34f7e5bc6016d8de7c6e98d90fc53/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4fd34f7e5bc6016d8de7c6e98d90fc53/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4fd34f7e5bc6016d8de7c6e98d90fc53",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "LOPEZ, ANTONIO"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0100.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/c8e48a89cd872dab7b710e27.jpg",
+      "sha256": "5c5afc057dbf75c63cc45d00c53dc5d689ca21f0c71a474bec17c9e77af020f6",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.192123,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9ab033f01eea62b7a8cf8e0ac683c87b9837d6f7778d05e2b320c673be09d27a",
+      "visual_hash": "c793b4cf7ce0576c562327a953a0c71aaffb09d1c3dc0bb8dd0ca2d448506ba0",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5c5afc057dbf75c63cc45d00c53dc5d689ca21f0c71a474bec17c9e77af020f6",
+    "bytes": 1216580,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/1fb50ecd9ea6370a47e8605b.png",
+    "page_id": "1fb50ecd9ea6370a47e8605b",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/c8e48a89cd872dab7b710e27.jpg",
+    "crop_sha256": "c551c86098e9fbebad50527e0cd2dac45d825ddc3f17ae1003697de900c3ee55"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c7c405b36414e5d83aabac15e01f307de13e17644789adea45d7c6686ccf1f67",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f05bd78460f903806b80a6f3",
+  "page_id": "e17f4ed0b090d8b052e5f95b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single page from a handwritten register.</PhysicalDescription>\n    <Description>Record of a declaration made before the Maire of Oran on December 7, 1838.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>96</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16e 197.</Line>\n        <Line>Baïm</Line>\n        <Line>Greg.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1838-12-07\">\n        <DateLine>\n          <Line>Oran, le dix-sept Décembre</Line>\n          <Line>mil huit cent trente-huit.</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’an mil huit cent trente-huit, le</Line>\n          <Line>vingt Décembre, à neuf heures du matin,</Line>\n          <Line>devant Nous, Charles-Pascal Lefébure,</Line>\n          <Line>Maire, Officier de l’Etat-civil à Oran (Algérie),</Line>\n          <Line>sont comparus :</Line>\n          <Line>Les Sieurs Lian Laschkar, âgé</Line>\n          <Line>de vingt un ans, révolté, cordonnier,</Line>\n          <Line>demeurant rue Napoléon, n° 6 ; et Salomon</Line>\n          <Line>Ghemoun, âgé de trente ans, marchand</Line>\n          <Line>colporteur, demeurant même maison ;</Line>\n          <Line>Lesquels ont déclaré qu’ils,</Line>\n          <Line>à dix heures du soir, le Sieur Baïm</Line>\n          <Line>Gregé, âgé de quarante ans, natif de</Line>\n          <Line>Clémence, cordonnier, est décédé en son</Line>\n          <Line>domicile, rue Napoléon, n° 26 ; il était</Line>\n          <Line>encore du premier déclarant, et laissé en</Line>\n          <Line>mourant sa femme qui habite Clémence,</Line>\n          <Line>Et dont les déclaraus ignorant le nom.</Line>\n          <Line>Et les comparant ayant déclaré ne</Line>\n          <Line>savoir signé, après qu’il leur a été donné</Line>\n          <Line>lecture du présent acte de Décret, Nous,</Line>\n          <Line>Officier de l’Etat-civil, l’avons signé</Line>\n          <Line>immédiatement.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 27.579652749998786,
+  "load_seconds": 1.624643584000296,
+  "peak_mlx_bytes": 4558807262,
+  "process_peak_rss_bytes": 2359541760,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 752,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "261a7477e17ec44a87cee1a2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0018.jpg",
+    "canvas_id": "ark:/61561/a36395782fb3e2d026bfbd8030f7e966/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a36395782fb3e2d026bfbd8030f7e966/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a36395782fb3e2d026bfbd8030f7e966",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "LEPRETRE, GUILLAUME, LIBERTE"
+    },
+    "declared_width": 4341,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0018.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4341,
+    "height": 3136,
+    "format": "JPEG",
+    "sha256": "7be45cef6a9716cc09abe2e77a90021900fb741e6218b816f6ce7466119e936b",
+    "bytes": 810166,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/e17f4ed0b090d8b052e5f95b.png",
+    "page_id": "e17f4ed0b090d8b052e5f95b",
+    "side": "right",
+    "crop_box": [
+      2090,
+      0,
+      4341,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/261a7477e17ec44a87cee1a2.jpg",
+    "crop_sha256": "c7c405b36414e5d83aabac15e01f307de13e17644789adea45d7c6686ccf1f67"
+  }
+}

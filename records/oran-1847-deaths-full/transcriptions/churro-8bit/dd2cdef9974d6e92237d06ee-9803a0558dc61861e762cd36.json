@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "be8a278f246943b2ee2ecfc130f532fdcedd29ad3cf700f2fa6ca366939e5cc4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "9803a0558dc61861e762cd36",
+  "page_id": "dd2cdef9974d6e92237d06ee",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a marriage declaration or similar legal act, dated October 21, 1848, in Paris.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N° 715-</Line>\n        <Line>Juan</Line>\n        <Line>Martinez</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>De huit ans. Et, lecture faite du pré-</Line>\n        <Line>sent acte de Décès, les comparant parant</Line>\n        <Line>français ont signé avec Mons Officier</Line>\n        <Line>del'état Civil</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Isaac Lasry</Line>\n        <Line>P. Lefsept</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>MM. Dumesnil</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit Cent quarante Sept, le</Line>\n        <Line>vingt un Octobre, a neuf heures Dematin, Devant</Line>\n        <Line>nous Charles Pascal Lepes, Maire dela</Line>\n        <Line>ville d'Oran, (Algérie) Officier del'état civil</Line>\n        <Line>Sont comparus les Sieurs Eon Maria</Line>\n        <Line>Tales, âgé De trente trois ans, marchand de</Line>\n        <Line>Comestibles, domicilié et Demeurant à Oran,</Line>\n        <Line>rue d'Autebize N° 39. et Eon Etats âgé</Line>\n        <Line>De quarante huit ans, Salonnier De Veninette</Line>\n        <Line>Domicilié et Demeurant à Oran, rue Fonteba</Line>\n        <Line>lesquels nous ont Déclaré qu'hier vingt</Line>\n        <Line>Octobre présente année à neuf heures Du Soir,</Line>\n        <Line>le nommé Juan Martinez, natif de</Line>\n        <Line>Carthagène, province De Murcie (Espagne) mé-</Line>\n        <Line>musier, Domicilié et Demeurant à Oran</Line>\n        <Line>rue d'Autebize, époque legitime De Election</Line>\n        <Line>Martinez, natif De Carthagène ou Sûr, âgé</Line>\n        <Line>De vingt quatre ans, Domicilié et Demeurant</Line>\n        <Line>au Det Carthagène, et D'Oran Dans son habi-</Line>\n        <Line>tation a l'âge De vingt quatre ans. Et, lecture faite</Line>\n        <Line>du présent acte de Décès, les comparant ont</Line>\n        <Line>signé avec Mons, Officier del'état civil</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/dd2cdef9974d6e92237d06ee.png",
+    "sha256": "be8a278f246943b2ee2ecfc130f532fdcedd29ad3cf700f2fa6ca366939e5cc4",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.182373,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0542c16b5597cf5d4f1cbfd3fe0f93f0e03da5419367f7ede1d1e7837375998c",
+    "visual_hash": "4940d10760031372102750d9faa543b9ad7c66e24f97c1e47a2516a7452d9c6e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.02811508299783,
+  "load_seconds": 2.2072751670202706,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 881983488,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 767,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3f81f5207ae880154f106f4a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0096.jpg",
+    "canvas_id": "ark:/61561/a41d359219a553875cb94d6eb1b28597/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a41d359219a553875cb94d6eb1b28597/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a41d359219a553875cb94d6eb1b28597",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "MARTINEZ, JUAN"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0096.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/3f81f5207ae880154f106f4a.jpg",
+      "sha256": "030351ce67bbda08bda2fa575639fb53cc9175409cbb5ccd8cf18a47a3b2a4fe",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.185638,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "717b1db506eba607a81386ecb62fe738c7355d5c1e22667915412c85e4e708cf",
+      "visual_hash": "2d1e5c71d138b4a8ef2078abc42dbe597a23868fcee3d73fd4db8ace1123b327",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "030351ce67bbda08bda2fa575639fb53cc9175409cbb5ccd8cf18a47a3b2a4fe",
+    "bytes": 1202262,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/dd2cdef9974d6e92237d06ee.png",
+    "page_id": "dd2cdef9974d6e92237d06ee",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/3f81f5207ae880154f106f4a.jpg",
+    "crop_sha256": "be8a278f246943b2ee2ecfc130f532fdcedd29ad3cf700f2fa6ca366939e5cc4"
+  }
+}

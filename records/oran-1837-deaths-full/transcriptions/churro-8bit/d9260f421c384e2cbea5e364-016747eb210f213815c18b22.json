@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ecf2ba75315c3dddc3250096a6344ffc66d083601e6eb5f19bf974b0ce54cea1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "016747eb210f213815c18b22",
+  "page_id": "d9260f421c384e2cbea5e364",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a declaration made by Charles Pascal Lesseps regarding the death of Brakim Ali, dated 1838.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>19</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 37.</Line>\n        <Line>Brakim</Line>\n        <Line>ali.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Lequel acte de Décès nous avons Signé, les Comparant</Line>\n        <Line>ayant Déclaré ne pas le Savoir. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire,</Line>\n        <Line>D. Lesseps</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit Cent trente-huit, le Dixhuit Mois,</Line>\n        <Line>à neuf heures du matin, Devant nous, Charles Pascal</Line>\n        <Line>Lesseps, Maire, Officier de l'Etat-civil à Oran (Afrique),</Line>\n        <Line>Sont Comparus les Sieurs Batkir ben-hamez, âgé</Line>\n        <Line>de Cinquante-huit ans, marchand, demeurant en cette</Line>\n        <Line>Ville, rue de Genes, N° 12; et Mohamed Ben-Zaïde,</Line>\n        <Line>âgé de Trente-six ans, Soldat Ture, demeurant Place</Line>\n        <Line>de l'hôpital, N° 4. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Lesquels nous ont Déclaré qu'hier, à Dix heures</Line>\n        <Line>du matin, est Décédé en Son Domicile Rue du Tempers,</Line>\n        <Line>à l'âge de Cinquante ans, le Nommé Brakim Ali,</Line>\n        <Line>Soldat Ture, natif de Constantinople, Célibataire. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les Comparant Déclaré ne Savoir Signer,</Line>\n        <Line>après qu'il leur a été donné lecture du présent acte de</Line>\n        <Line>Décès, que nous avons Signé avec le Sieur Goussef</Line>\n        <Line>Abraham, Sous-Inspecteur de police, faisant Fonctions d'Interprète</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>D. Lesseps</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 43.18750291700417,
+  "load_seconds": 2.4206437910033856,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2870558720,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 689,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d5559190120ecc9f2bd834bd",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0622.jpg",
+    "canvas_id": "ark:/61561/68816bb3097647d4a815b884084480fe/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-68816bb3097647d4a815b884084480fe/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-68816bb3097647d4a815b884084480fe",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "SALOMON, MARIEM"
+    },
+    "declared_width": 4316,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0622.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4316,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "9d9180e84137bc526e0200608082454bbd777068976eee52249e89d51277c771",
+    "bytes": 787377,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/d9260f421c384e2cbea5e364.png",
+    "page_id": "d9260f421c384e2cbea5e364",
+    "side": "right",
+    "crop_box": [
+      2078,
+      0,
+      4316,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/d5559190120ecc9f2bd834bd.jpg",
+    "crop_sha256": "ecf2ba75315c3dddc3250096a6344ffc66d083601e6eb5f19bf974b0ce54cea1"
+  }
+}

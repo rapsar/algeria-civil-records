@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "main",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "01d8dd376c67aae134b51150ec76517992ce6af398bb959fef9a5fe3f4673f36",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "456de30d32feb5dfd5b293df",
+  "page_id": "bd0531e546018f77819e19c3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page from a register of the Prud'hommes Court (Labour Court) for the Textile Industry in Lyon, dated January 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>1</PageNumber>\n    </Header>\n    <Body>\n      <Heading type=\"main\">\n        <Line>DRAN</Line>\n        <Line>ANNEE 1837</Line>\n        <Line>I TOME</Line>\n        <Line>DECES</Line>\n        <Line>(REGISTRE MIXTE)</Line>\n        <Line>ALTES 1 à 209</Line>\n      </Heading>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16°. 1.</Line>\n        <Line>Bartolome</Line>\n        <Line>Galvez.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-01-16\">\n        <DateLine>\n          <Line>L’an mil huit cent trente-sept, dix-neuf Janvier,</Line>\n          <Line>à midi, devant Monsr Charles Pascal Lassale,</Line>\n          <Line>Maire, Officier de l’état-civil à Dran (Afrique),</Line>\n          <Line>sont comparus :</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Les Sieurs Antoine Peron, âgé de dix-neuf</Line>\n          <Line>ans, marchand quincaillier, demeurant rue d’Auster-</Line>\n          <Line>litz, 24 ; et Isidore Balladur, âgé de vingt et un ans,</Line>\n          <Line>perruquier, rue Philippe de Bois.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Lesquels nous ont déclaré qu’ils, à quatre heures et demie</Line>\n          <Line>du soir, est allé d’enceintes à Genolles, maisons sans</Line>\n          <Line>numéro, attenantes à collégio conventus St. Martial, négociant, et</Line>\n          <Line>nommé Bartolome Galvez âgé de vingt huit ans, perruquier</Line>\n          <Line>espagnol, fils de Bartolome Galvez et d’Isabel Garcia.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Il ont les comparus. Signé en ce qui suit les liens :</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16°. 2.</Line>\n        <Line>Mordral</Line>\n        <Line>Et Kanouï.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-01-16\">\n        <DateLine>\n          <Line>D’après le plaignant</Line>\n          <Line>le Maire</Line>\n          <Line>P. Lestepan</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>D’un mil huit cent trente-sept, le</Line>\n          <Line>cinq Janvier, à huit heures du matin,</Line>\n          <Line>devant Monsr Charles Pascal Lassale,</Line>\n          <Line>Maire, Officier de l’état-civil à Dran</Line>\n          <Line>(Afrique), sont comparus :</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 30.687064917001408,
+  "load_seconds": 2.2483747919905,
+  "peak_mlx_bytes": 4513531316,
+  "process_peak_rss_bytes": 1303756800,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 861,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "36667036ad454b53b6abd0e0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0604.jpg",
+    "canvas_id": "ark:/61561/da340aff8d242501f36fb952a5ed2fb7/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-da340aff8d242501f36fb952a5ed2fb7/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-da340aff8d242501f36fb952a5ed2fb7",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "EL KANOUI, MORDKAI"
+    },
+    "declared_width": 4317,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0604.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4317,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "01d8dd376c67aae134b51150ec76517992ce6af398bb959fef9a5fe3f4673f36",
+    "bytes": 545508,
+    "cached": true,
+    "resumed": false,
+    "path": "workspace/temporary/images/oran-1837-death-pilot/36667036ad454b53b6abd0e0.jpg",
+    "page_id": "bd0531e546018f77819e19c3",
+    "side": "full scan",
+    "crop_box": [
+      0,
+      0,
+      4317,
+      3168
+    ],
+    "crop_sha256": "01d8dd376c67aae134b51150ec76517992ce6af398bb959fef9a5fe3f4673f36",
+    "original_path": "workspace/temporary/images/oran-1837-death-pilot/36667036ad454b53b6abd0e0.jpg",
+    "coordinate_system": "original image pixels",
+    "exif_orientation": 1
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "1d71d5ad43ab4f81c853382263ea3188df41982b258ae5aa6ab86c6c8f8b513a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "203d75e522df9458bbd1cc4f",
+  "page_id": "8a450a4492ef2be9bee5182a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a register, likely notarial or administrative records, dated February 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N°. 67.</Line>\n        <Line>-</Line>\n        <Line>Isaac</Line>\n        <Line>Yarza.</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-02-05\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le cinq Février</Line>\n          <Line>à neuf heures et demie du matin, devant nous</Line>\n          <Line>Charles Pascal Leseps, Maire de la ville d'Oran</Line>\n          <Line>(algerie) officier de l'état civil, sont comparus les</Line>\n          <Line>sieurs Isaac Yarza, israëlite, natif de Mascara;</Line>\n          <Line>âgé de quarante cinq ans, fabricant de tabac, do</Line>\n          <Line>micilié et demeurant à oran rue Wagram; et Ahmed</Line>\n          <Line>Draï, israëlite, âgé de trente ans, portefaix, domicilié</Line>\n          <Line>et demeurant à oran, même rue que le pré-</Line>\n          <Line>cédent; lesquels nous ont déclaré qu'hier quatre</Line>\n          <Line>fevrier, présente année, à dix heures du matin, le</Line>\n          <Line>nommé Isaac, israëlite, natif d'Oran, fils légitime</Line>\n          <Line>du premier déclarant, et de Messaoud Azizou</Line>\n          <Line>israëlite, native de Mascara, âgée de vingt cinq</Line>\n          <Line>ans, sans profession, son épouse, est décédé au</Line>\n          <Line>domicile de ses auteurs à l'âge de dix mois</Line>\n          <Line>Et après lecture faite du présent acte de</Line>\n          <Line>décès, les comparans ont déclaré ne savoir écrire</Line>\n          <Line>nous, officier de l'état civil avons signé avec le</Line>\n          <Line>sieur hippolite Dumain, employé en cette mairie</Line>\n          <Line>lequel nous a servi d'interprète, après avoir</Line>\n          <Line>prêté serment entre nos mains. —</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Leseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N°. 68.</Line>\n        <Line>-</Line>\n        <Line>Antonio</Line>\n        <Line>Mira</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-02-05\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le cinq février</Line>\n          <Line>à quatre heures du soir, devant nous Charles Pascal</Line>\n          <Line>Leseps, Maire de la ville d'Oran (algerie) officier</Line>\n          <Line>de l'état civil, sont comparus, les sieurs Vicente Mira</Line>\n          <Line>natif de Novelda, province d'alicante (Espagne) âgé</Line>\n          <Line>de trente cinq ans, journalier, domicilié et demeu-</Line>\n          <Line>rant à oran rue de Lodi, et Jose Mira, frère du</Line>\n          <Line>précédent, âgé de vingt neuf ans, journalier, domici-</Line>\n          <Line>lié et demeurant à oran, plateau de l'arsenal, les</Line>\n          <Line>quels nous ont déclaré que ce jour d'hui, à cinq heures,</Line>\n          <Line>nous disons, cinq fevrier, présente année à sept heures</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/8a450a4492ef2be9bee5182a.png",
+    "sha256": "1d71d5ad43ab4f81c853382263ea3188df41982b258ae5aa6ab86c6c8f8b513a",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.208389,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "275d0ea1aa254f51b401e51a4e1262072f50916c13be28955c04c3ef322720f9",
+    "visual_hash": "4884ca7870ef677c4e25918e47b5deba1e77c342d4d9152a5dd069a20277f391",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.99329358400428,
+  "load_seconds": 2.167716833006125,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2269855744,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1052,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7b4de3c298d67b5c08afee6e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0265.jpg",
+    "canvas_id": "ark:/61561/6b5a809998f21b4e59a2aad57e81df9c/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-6b5a809998f21b4e59a2aad57e81df9c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-6b5a809998f21b4e59a2aad57e81df9c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "BENT FATIMA, [SANS]"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0265.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/7b4de3c298d67b5c08afee6e.jpg",
+      "sha256": "678a7e32f09502c6ae09f5f08fe82436bf8dbecaedc36cb30046651499610914",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.198502,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "33aab9cc0318ea28e555d92231a3ab0b7deff2d82f83cbd9929fe4fbd24886fb",
+      "visual_hash": "5b4fdb2869590978be8a38c0d0766e3d738f78f8b085f0b7166eb4cbb54e3af8",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "678a7e32f09502c6ae09f5f08fe82436bf8dbecaedc36cb30046651499610914",
+    "bytes": 1204127,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/8a450a4492ef2be9bee5182a.png",
+    "page_id": "8a450a4492ef2be9bee5182a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/7b4de3c298d67b5c08afee6e.jpg",
+    "crop_sha256": "1d71d5ad43ab4f81c853382263ea3188df41982b258ae5aa6ab86c6c8f8b513a"
+  }
+}

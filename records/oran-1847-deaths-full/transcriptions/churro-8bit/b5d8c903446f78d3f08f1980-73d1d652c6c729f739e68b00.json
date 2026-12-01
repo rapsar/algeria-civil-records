@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "58d73b0c816854f8da9c63f09782f3b2977ca3b8e44ab3b5dffdd6c4a72e79a0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "73d1d652c6c729f739e68b00",
+  "page_id": "b5d8c903446f78d3f08f1980",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial deed concerning the death of Meriem Darmon and the publication of the death notice.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>23</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE ROYAL 1.25\"/>\n      <Paragraph>\n        <Line>Thuis Menadib Sibban, inaitte, natis de</Line>\n        <Line>Mascara, âgé de vingt huit ans, marchand de</Line>\n        <Line>grains, domicilié et demeurant à Oran, rue des</Line>\n        <Line>Nilan et Sack Sayer, inaitte, âgé de</Line>\n        <Line>Trente Deux ans, marchand d'etoffe, domicilié</Line>\n        <Line>et demeurant à Oran, rue Napoléon No 32.</Line>\n        <Line>Lesquels nous ont déclaré que cependant huit du</Line>\n        <Line>neuf Octobre présente année, à quatre heures</Line>\n        <Line>du matin, la nommée Meriem Darmon,</Line>\n        <Line>inaitte, natale d'Oran, fille légitime de</Line>\n        <Line>Jean Darmon décédé, inaitte, de Mascara</Line>\n        <Line>et de dame Esther Tata natale de Mascara,</Line>\n        <Line>inaitte, âgée de vingt six ans, Sans prochain</Line>\n        <Line>don épouse, est décédée dans l'habitation ma-</Line>\n        <Line>louelle à Oran, rue Wagram, à l'âge de</Line>\n        <Line>un mois et quinze jours. Et, battu juste au</Line>\n        <Line>présent acte réduis, les comparans par laur</Line>\n        <Line>jeu mais ont signé aux Noms Officiels</Line>\n        <Line>de l'etat Civil.</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 708. -</Line>\n        <Line>Enfant mort né de</Line>\n        <Line>Eeresa Maria</Line>\n        <Line>Blasco.</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Le Maire</Line>\n        <Line>P. Lefebvre</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Dix neuf Octobre, à trois heures du Soir</Line>\n        <Line>Devant nous Charles Pascal Lenept, Maire</Line>\n        <Line>Delaville d'Oran, (algérie) officier</Line>\n        <Line>de l'etat civil, Vous compains les Messrs</Line>\n        <Line>Antoine Schacaluga, âgé de Toute thon</Line>\n        <Line>ans, Afficheur public, domicilié et</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/b5d8c903446f78d3f08f1980.png",
+    "sha256": "58d73b0c816854f8da9c63f09782f3b2977ca3b8e44ab3b5dffdd6c4a72e79a0",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.188354,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "7f72d9029f97c8fbd666ec52410698743c66056a6c325bd98124404293c521fc",
+    "visual_hash": "a03cbe0136b8d49fafea44fb843f31fd5b46a3b7170285d6d84d5df71b9429b2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.14154887499171,
+  "load_seconds": 2.154622041998664,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 1574748160,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 779,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8b8e590fdf0ef0cab1965089",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0092.jpg",
+    "canvas_id": "ark:/61561/97c6255dfff2b4d6937d741003867052/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-97c6255dfff2b4d6937d741003867052/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-97c6255dfff2b4d6937d741003867052",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DARMON, MERIEM"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0092.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/8b8e590fdf0ef0cab1965089.jpg",
+      "sha256": "daef9a333c477348be6247d6a9aa04c7f05198d492e302b1da5b2bc50f920e7a",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.188782,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "16782e262ccf31cf110552d9ff7268744ced76b4f4e318fc509b1b8e6f2dfc71",
+      "visual_hash": "7901545e92a35add393d6aa220687a770fb8e74672b739281250b6fe0c433cac",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "daef9a333c477348be6247d6a9aa04c7f05198d492e302b1da5b2bc50f920e7a",
+    "bytes": 1202981,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/b5d8c903446f78d3f08f1980.png",
+    "page_id": "b5d8c903446f78d3f08f1980",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4303,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/8b8e590fdf0ef0cab1965089.jpg",
+    "crop_sha256": "58d73b0c816854f8da9c63f09782f3b2977ca3b8e44ab3b5dffdd6c4a72e79a0"
+  }
+}

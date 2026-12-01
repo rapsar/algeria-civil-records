@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "951e568b4c6f72213d7e3063ad9b8e4ff719e116ec6ca06d1ca958404b3f21ab",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3fddb329ffa54880edad5884",
+  "page_id": "51a748e4c36aa9c3e3be1545",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Declaration regarding the birth of Laurence Bordenave, and a subsequent administrative record entry.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>Enfant du sieur Féminin, nommé</Line>\n        <Line>Laurence Bordenave, fille du</Line>\n        <Line>déclarant, &amp; de Dame Laurence</Line>\n        <Line>Apolosana, Son Epouse légitime,</Line>\n        <Line>le dit Enfant âgé de six jours.</Line>\n        <Line>La présente déclaration faite en</Line>\n        <Line>présence des sieurs Faralieu, Jean,</Line>\n        <Line>âgé de trente-six ans, voiturier demeurant</Line>\n        <Line>rue dela marine n°1, &amp; Joseph-Daniel</Line>\n        <Line>Sellé, âgé de vingt-huit ans, Maître</Line>\n        <Line>maçon, demeurant rue dela marine,</Line>\n        <Line>n°1.</Line>\n        <Line>Et ont le Comparant &amp; le témoin</Line>\n        <Line>Sellé signé avec nous, officier de</Line>\n        <Line>l'Etat-civil, le présent acte de Décès,</Line>\n        <Line>le 1er Faralieu ayant dicté et savoir</Line>\n        <Line>signé, après lecture faite y.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>J. Bordenave</Line>\n        <Line>P. Lessepas</Line>\n        <Line>Le maire</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°.134.</Line>\n        <Line>Moses</Line>\n        <Line>Mathlous</Line>\n        <Line>Reboul.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-09-01\">\n        <DateLine>\n          <Line>L'an mil huit Cent trente-sept, le Diephtuit</Line>\n          <Line>Septembre, à huit heures du matin, devant</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>nous, Charles-Fascal Lesseps, maire, officier</Line>\n          <Line>de l'Etat-civil à Oran (afrique), est comparu</Line>\n          <Line>le sieur Mathlous Reboul, âgé de</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 34.056575750000775,
+  "load_seconds": 1.8563697080026031,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2899623936,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 655,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "cd6ab9878d1695fcc03eb69c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0668.jpg",
+    "canvas_id": "ark:/61561/5a981dadc22b2ba04d8585b7ab2c85f4/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5a981dadc22b2ba04d8585b7ab2c85f4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5a981dadc22b2ba04d8585b7ab2c85f4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BORDENAVE, LAURENCE"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0668.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "ceebb2b6dc069cde81b571feb6bb1e1055c019164c90a34e640e9cc825132321",
+    "bytes": 872258,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/51a748e4c36aa9c3e3be1545.png",
+    "page_id": "51a748e4c36aa9c3e3be1545",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/cd6ab9878d1695fcc03eb69c.jpg",
+    "crop_sha256": "951e568b4c6f72213d7e3063ad9b8e4ff719e116ec6ca06d1ca958404b3f21ab"
+  }
+}

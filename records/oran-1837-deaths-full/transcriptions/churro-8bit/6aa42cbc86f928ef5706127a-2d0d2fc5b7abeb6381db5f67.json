@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ddad7011d3efabc1884e8acacb4422f572c6c5c83a3d94392acb17aeb48e88d0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2d0d2fc5b7abeb6381db5f67",
+  "page_id": "6aa42cbc86f928ef5706127a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Declaration regarding the death of Josephine-Marie-Victoire and the birth of her child, followed by a record entry from Oran.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>du matin, il est décédé, au domicile paternel</Line>\n        <Line>&amp; maternel, un enfant du sexe féminin,</Line>\n        <Line>nommé Josephine-Marie-Victoire,</Line>\n        <Line>âgée de cinq mois, fille dudit déclarant,</Line>\n        <Line>&amp; de Dame Anna Perrin, âgée de</Line>\n        <Line>trente &amp; un ans, native de Cadix (Espagne),</Line>\n        <Line>Son Epouse légitime.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Cette déclaration, faite en présence</Line>\n        <Line>desdits Alexandre Christiani, Docteur</Line>\n        <Line>en médecine, chirurgien aide-major au 1er</Line>\n        <Line>Bataillon d'Afrique, demeurant rue Philippe,</Line>\n        <Line>n° 6, âgé de trente-sept ans; &amp; de Philippe</Line>\n        <Line>Amoretti, âgé de quarante-trois ans,</Line>\n        <Line>Négociant, demeurant place Nemaure, n° 2.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et aux le Comparant &amp; les témoins</Line>\n        <Line>signé aux noms, officier de l'Etat civil, le</Line>\n        <Line>présent acte de décès, après lecture faite.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>G. Enea Amoretti</Line>\n        <Line>Christiani</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>P. Lefebvre</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>+</Line>\n        <Line>Cristiani: un</Line>\n        <Line>mot rayé à la</Line>\n        <Line>neuvienne ligue</Line>\n        <Line>de mesure</Line>\n        <Line>Dr Lefebvre</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1836-09-26\">\n        <Paragraph>\n          <Line>N° 142.</Line>\n          <Line>un</Line>\n          <Line>Isaac</Line>\n          <Line>Sniro.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit Cent trente-sept, le Vingt-</Line>\n          <Line>six Septembre, à huit heures du matin, Devant</Line>\n          <Line>nous, Charles-Fascal Lefebvre, maire, officier</Line>\n          <Line>de l'Etat civil à Oran, (Algérie), est comparu</Line>\n          <Line>un</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/6aa42cbc86f928ef5706127a.png",
+    "sha256": "ddad7011d3efabc1884e8acacb4422f572c6c5c83a3d94392acb17aeb48e88d0",
+    "width": 2239,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.127899,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "cba989ef8e96664749f600a7f880bbbf5dfbb8693c3ba1c98ff080bee4f72916",
+    "visual_hash": "3909ea7347e9ea23c1837f7014a18c17a64f1ae34cf9506bb07206295157775a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.34237604199734,
+  "load_seconds": 2.0460014159907587,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2902376448,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 786,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "13bbbfc771de5629e9698349",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0672.jpg",
+    "canvas_id": "ark:/61561/9a4cc4bd87b4c656da199e70842d2026/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9a4cc4bd87b4c656da199e70842d2026/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9a4cc4bd87b4c656da199e70842d2026",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "ROBERT, ADOLPHE, HYPOLITE"
+    },
+    "declared_width": 4319,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0672.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4319,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "d146064f3c5f849be443b42923642e3b1c0f5e0f3323897c9c6c624907a33fa2",
+    "bytes": 856214,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/6aa42cbc86f928ef5706127a.png",
+    "page_id": "6aa42cbc86f928ef5706127a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2239,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/13bbbfc771de5629e9698349.jpg",
+    "crop_sha256": "ddad7011d3efabc1884e8acacb4422f572c6c5c83a3d94392acb17aeb48e88d0"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "562c352285fccfe97a71ce20f05be1b8c30b673573db5a83bad9de55b0ebfcce",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "42ddedbb255d9d86b7d285f9",
+  "page_id": "e13cb39da37a2910969d515b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a legal proceeding or declaration, dated 1797.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>Damata, devant Monsieur Charles Pascal Temps</Line>\n        <Line>Marie Delaville d'Oran, Algérie</Line>\n        <Line>Officier d'état civil. Sont comparus</Line>\n        <Line>les Sieurs, Jean Florantin Bertin, agé</Line>\n        <Line>de vingt Sept ans, ganon Occafé, domicilié</Line>\n        <Line>et demeurant à Oran, me Napoléon</Line>\n        <Line>N° 83; et Augustin Marché, agé de vingt</Line>\n        <Line>Sept ans, menuisier, domicilié et demeurant</Line>\n        <Line>à Oran, même maison que le précédent</Line>\n        <Line>lesquels nous ont déclaré qu'ils Se</Line>\n        <Line>rencontraient, présentement, à Oran</Line>\n        <Line>du Son, la nommée Marie Virginie</Line>\n        <Line>Mouton, épouse de Armes Nasser, et</Line>\n        <Line>décédée dans Son habitation même maison</Line>\n        <Line>que les déclarant, à l'âge de Soixante Sept</Line>\n        <Line>ans. Dans autres renseignemens. Et, lecture</Line>\n        <Line>faite du présent acte; déclaré, les comparant</Line>\n        <Line>avec le premier comparant à déclarer ne</Line>\n        <Line>savoir rien. Nous Officiers d'état civil</Line>\n        <Line>avons déposé avec le Second comparant</Line>\n        <Line>approuvé trois mots rayés nuls.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lefépoff</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'An mil huit cent quarante</Line>\n        <Line>Sept le Seint novembre advenu heure de</Line>\n        <Line>relucir, devant Monsieur Charles Pascal Temps-</Line>\n        <Line>Marie Delaville d'Oran (Algérie) Officier</Line>\n        <Line>d'état civil, Sont comparus les Sieurs Manuel</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 780.</Line>\n        <Line>Josefa</Line>\n        <Line>Mira</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/e13cb39da37a2910969d515b.png",
+    "sha256": "562c352285fccfe97a71ce20f05be1b8c30b673573db5a83bad9de55b0ebfcce",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.196762,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d33cd48bbeb2c36a2a47c7662bc81b4012dbd0f60d0304d06db8856eae93a7e5",
+    "visual_hash": "ef720bed2a9c4718a3de6b307d0e30edd6271cf09b09767206e6259f1838f5d2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.65850250000949,
+  "load_seconds": 2.5633796250040177,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 890355712,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 687,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2e1d3900af7675ee3928343c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0127.jpg",
+    "canvas_id": "ark:/61561/1c70fd6bacc128eacbd095d6b16c81a9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1c70fd6bacc128eacbd095d6b16c81a9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1c70fd6bacc128eacbd095d6b16c81a9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "TORRES, JUAN, BAUTISTA"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0127.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/2e1d3900af7675ee3928343c.jpg",
+      "sha256": "c47ca3c0008ba73c24181d2b237d26ebf73485e8281303d28bdc102cb256fb68",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.183777,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a971eee094d3690f833a6286582e749db19f36d33eac5e21d00c320acda4a34c",
+      "visual_hash": "9e7910ffdc84367e817cba9a9618775eba4aa2339fd7f62190924ae595a5d6b5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c47ca3c0008ba73c24181d2b237d26ebf73485e8281303d28bdc102cb256fb68",
+    "bytes": 1146401,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/e13cb39da37a2910969d515b.png",
+    "page_id": "e13cb39da37a2910969d515b",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/2e1d3900af7675ee3928343c.jpg",
+    "crop_sha256": "562c352285fccfe97a71ce20f05be1b8c30b673573db5a83bad9de55b0ebfcce"
+  }
+}

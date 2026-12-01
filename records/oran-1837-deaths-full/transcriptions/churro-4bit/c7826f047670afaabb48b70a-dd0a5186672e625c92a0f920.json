@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "cc0d20d757a40ba4c657876095915ec7604f1aa386ef49abeda1760ab619d034",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "dd0a5186672e625c92a0f920",
+  "page_id": "c7826f047670afaabb48b70a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <Language>Arabic</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Transcription of a page from a historical document, likely a court record or legal document.</Description>\n    <Script>Latin</Script>\n    <Script>Arabic</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>signé avec nous le présent acte de Décès, après</Line>\n        <Line>qu'il eut été fait lecture, ainsi qu'aux S<Emphasis type=\"underline\">rs</Emphasis> Mohamed</Line>\n        <Line>Ben Mouïl qui a déclaré ne savoir signer.</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16e 2f.</Line>\n        <Line>Simouël</Line>\n        <Line>ben. Mahlouf. Abraham.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Le maire P. Lésept</Line>\n      </Paragraph>\n      <DateLine>\n        <Line>L'an mil huit cent trente-sept, le vingt Février,</Line>\n        <Line>en neuf heures du matin, devant Monsr. Charles Pascal</Line>\n        <Line>Lassagne Maire, Défesseur de l'état-civil à Oran (Algérie)</Line>\n        <Line>sont comparus :</Line>\n      </DateLine>\n      <Paragraph>\n        <Line>Les S<Emphasis type=\"underline\">rs</Emphasis> Messaoud Sknadji, âgé de cinquante</Line>\n        <Line>ans, Rabbin demeurant rue de Naples, n° 14;</Line>\n        <Line>et Joseph Thébitz, âgé de vingt-trois ans, marchand,</Line>\n        <Line>rue de Naples, n° 16.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Lesquels nous ont Déclaré qu'ils, à huit heures</Line>\n        <Line>du soir, est Veuve, au domicile maternel, à l'âge</Line>\n        <Line>de six ans, le nommé Simouël, fils de Mahlouf</Line>\n        <Line>Abraham, &amp; de Hanna ben Messaoud Sknadji.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les comparus, après lecture du présent</Line>\n        <Line>acte de Décès, signé avec nous et les S<Emphasis type=\"underline\">rs</Emphasis> Joseph</Line>\n        <Line>Abraham, S<Emphasis type=\"underline\">r</Emphasis> Inspecteur de police, faisant fonction</Line>\n        <Line>d'interprète.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire (P. Lésept)</Line>\n      </Paragraph>\n      <MarginalNote placement=\"right_margin\">\n        <Line>ד\"ר ד\"ר</Line>\n        <Line>ל\"ר</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 28.6850758340006,
+  "load_seconds": 1.4857005830017442,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2480685056,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 755,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "cb22105570cce13500c480d8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0616.jpg",
+    "canvas_id": "ark:/61561/e9deac8f48d19c00b28a45a612522c03/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e9deac8f48d19c00b28a45a612522c03/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e9deac8f48d19c00b28a45a612522c03",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "ABRAHAMI, SMOUIL"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0616.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "4d191572d9ebbb16f2acb1f53919fe21fad289f2609335a62ed5116461f07503",
+    "bytes": 668076,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/c7826f047670afaabb48b70a.png",
+    "page_id": "c7826f047670afaabb48b70a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/cb22105570cce13500c480d8.jpg",
+    "crop_sha256": "cc0d20d757a40ba4c657876095915ec7604f1aa386ef49abeda1760ab619d034"
+  }
+}

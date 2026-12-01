@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a3b0826bfff16963e29034480547bec59f8a42a11d5b73238e0f9f4b92dcc272",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a2a1ab2b34977ec9a0fb8002",
+  "page_id": "44c2d4615195795551965d31",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a marriage declaration or similar legal act in Oran, Algeria, dated May 2, 1856.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 338</Line>\n        <Line>Messouda</Line>\n        <Line>Fassi</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Dame Theresa Guasco, native de Gibraltar</Line>\n        <Line>(Possession Anglaise) âgée de trente huit ans, sans</Line>\n        <Line>profession, domiciliée au dit Blidah, demeurant</Line>\n        <Line>à Oran rue Duquesne No 6. Est décédée dans</Line>\n        <Line>l'habitation de sa mère, à l'âge de neuf ans</Line>\n        <Line>Et après lecture du present acte de décès, le second</Line>\n        <Line>Comparant a déclaré ne savoir écrire, Nous Officier</Line>\n        <Line>de l'état civil avons signé avec le sieur Jacques</Line>\n        <Line>Solari. approuvé le mot Dame surchargé.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Jacques Solari</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le <Emphasis type=\"underline\">2</Emphasis> Mai, à Deux heures après midi, Devant nous</Line>\n        <Line>Charles Pascal Lefébure, Maire de la ville d'Oran</Line>\n        <Line>(Algérie) officier de l'état civil, sont comparus le</Line>\n        <Line>Seigneur Hadjem Fassi, Israëlite, noté de Jchali</Line>\n        <Line>(Maroc) âgé de huit Sept ans, marchand de poisson</Line>\n        <Line>Domicilié et demeurant à Oran, et Jousef Bazis,</Line>\n        <Line>âgé de trente Six ans, marchand d'etoffes domicilié</Line>\n        <Line>et demeurant à Oran, le premier rue d'austerlitz No</Line>\n        <Line>81, le second même rue No 80. lesquels nous ont déclaré</Line>\n        <Line>qu'hier Vingt neuf Mai, present année, à dix</Line>\n        <Line>heures du soir, la nommée Messouda, Israëlette</Line>\n        <Line>Native d'Oran, fille légitime du premier déclarant</Line>\n        <Line>et de Dame Meriem David, Israëlite, âgée de</Line>\n        <Line>Vingt Six ans, native de Mascara, province d'Oran,</Line>\n        <Line>sans profession son épouse. Est décédée dans l'habi-</Line>\n        <Line>tation de ses auteurs à l'âge de un an Mois,</Line>\n        <Line>et lecture faite du present acte de Décès, les compa-</Line>\n        <Line>rants ont déclaré ne pouvoir signer, attendu la solennité</Line>\n        <Line>du jour du sabbat, nous officier de l'état civil avons signé</Line>\n        <Line>avec le sieur hyppolite Dumain employé en cette Mairie</Line>\n        <Line>lequel ayant prêté serment nous a servi d'interprète</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/44c2d4615195795551965d31.png",
+    "sha256": "a3b0826bfff16963e29034480547bec59f8a42a11d5b73238e0f9f4b92dcc272",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.1707,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "30ad55e6750242de85f3783f54a886910aee283cb95bf2b0c871a6cf640ce942",
+    "visual_hash": "8265f86f001655de6eee9c94992b8d1107bb054c6a6926f0f115b1eba4987570",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.68307687502238,
+  "load_seconds": 2.30455383300432,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1192837120,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 940,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c83afd8491bb1afede524d29",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0360.jpg",
+    "canvas_id": "ark:/61561/d9d3af6eb9308e72360a585f5b005cfe/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d9d3af6eb9308e72360a585f5b005cfe/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d9d3af6eb9308e72360a585f5b005cfe",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "DAUMAS, FRANCOISE, MARIE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0360.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/c83afd8491bb1afede524d29.jpg",
+      "sha256": "0e942f522aa733c2fde08b6e59b215ef24324684561f26805ab754c8e95d7e8d",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.164917,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c72f46529b2506b41b1aff164bebed96072f6db4e2cce2d344b812585ab47c64",
+      "visual_hash": "8742fbf22b872d6f4c296a2563ae95922379df88d6064cb82b99d7d9edf001fe",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "0e942f522aa733c2fde08b6e59b215ef24324684561f26805ab754c8e95d7e8d",
+    "bytes": 1093223,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/44c2d4615195795551965d31.png",
+    "page_id": "44c2d4615195795551965d31",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/c83afd8491bb1afede524d29.jpg",
+    "crop_sha256": "a3b0826bfff16963e29034480547bec59f8a42a11d5b73238e0f9f4b92dcc272"
+  }
+}

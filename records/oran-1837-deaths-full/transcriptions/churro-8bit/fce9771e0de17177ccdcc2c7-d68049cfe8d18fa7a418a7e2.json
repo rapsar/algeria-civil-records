@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "148601aa7e982fef448c2761e50630991d4b9897111cacbde9a6528369c9e02b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d68049cfe8d18fa7a418a7e2",
+  "page_id": "fce9771e0de17177ccdcc2c7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a declaration and a subsequent entry concerning Aron Esmero, dated September 21, 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>demeurant rue de Basano (sans numéro); lequel</Line>\n        <Line>a déclaré que hier, à huit heures du soir,</Line>\n        <Line>il est décédé à son domicile la nommée</Line>\n        <Line>Futta ben Marouck, âgée de trente</Line>\n        <Line>ans, sa femme légitime ;</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Cette déclaration a fait en présence</Line>\n        <Line>des Sieurs Abdala ben Moubassed, âgé</Line>\n        <Line>de trente ans, Portefaix, demeurant rue</Line>\n        <Line>Monthabor, &amp; Bartha ben Ballache,</Line>\n        <Line>nègres, âgé de vingt &amp; un ans, Spahis</Line>\n        <Line>au même Corps que le Comparant,</Line>\n        <Line>demeurant rue Monthabor.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont le Comparant &amp; les témoins</Line>\n        <Line>déclaré ne savoir signer, en présence de</Line>\n        <Line>Joubef abraham, Sous-Inspecteur de</Line>\n        <Line>Police, faisant fonctions d'Interprète,</Line>\n        <Line>lequel a signé avec nous, officier de</Line>\n        <Line>l'Etat-civil, le présent acte de Décès,</Line>\n        <Line>après lecture faite.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire.</Line>\n        <Line>P. Lestepes</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 136.</Line>\n        <Line>haim</Line>\n        <Line>Esmero.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-09-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent trente-sept, le vingt-</Line>\n          <Line>un septembre, à huit heures du matin, devant</Line>\n          <Line>nous, Charles-Fabral Lestepo, maire, officier de</Line>\n          <Line>l'Etat-civil à Oran (afrigue), est comparu</Line>\n          <Line>le sieur Aron Esmero, âgé de trente-quatre ans,</Line>\n          <Line>demeurant rue d'austerlitz, n° 1; lequel a déclaré</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/fce9771e0de17177ccdcc2c7.png",
+    "sha256": "148601aa7e982fef448c2761e50630991d4b9897111cacbde9a6528369c9e02b",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.120163,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a06729528cf3a053c4ae009b74aa7a1778d536653715a42fe56bba56fb793165",
+    "visual_hash": "77bef64a4bc0a7ae4f1d29e4a7804b19b17564e0326eca54ff3f6b25d430d6ea",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.28935599999386,
+  "load_seconds": 2.3280951250053477,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2912419840,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 729,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "af5a4e515f8ced0f24cdff28",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0669.jpg",
+    "canvas_id": "ark:/61561/788dacd896d1c1cbd47743841c0580d0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-788dacd896d1c1cbd47743841c0580d0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-788dacd896d1c1cbd47743841c0580d0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "ESMERO, HAIM"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0669.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "8d8adf488422e6b20ea19a6fef70d040c789a1754604b786029051626e309f46",
+    "bytes": 858360,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/fce9771e0de17177ccdcc2c7.png",
+    "page_id": "fce9771e0de17177ccdcc2c7",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/af5a4e515f8ced0f24cdff28.jpg",
+    "crop_sha256": "148601aa7e982fef448c2761e50630991d4b9897111cacbde9a6528369c9e02b"
+  }
+}

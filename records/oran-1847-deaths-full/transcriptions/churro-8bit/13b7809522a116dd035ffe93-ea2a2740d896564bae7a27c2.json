@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "84ac67f62b4485947e88424300b85ede0b815ce723b28bc304502c88288f2264",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ea2a2740d896564bae7a27c2",
+  "page_id": "13b7809522a116dd035ffe93",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial record entries from Oran, Algeria, dated 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 473</Line>\n        <Line>Antonia Pia</Line>\n        <Line>Miralles</Line>\n        <Line>epouse de</Line>\n        <Line>Dempere</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-08-02\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante Sept, le Deux Août</Line>\n          <Line>à <Deletion>neuf</Deletion> dix heures du matin, Devant Monsieur Antoine</Line>\n          <Line>Marin Jougner premier adjoint au Maire de la ville</Line>\n          <Line>d'Oran (Algérie) délégué pour remplir les fonctions</Line>\n          <Line>d'Officier d'Etat Civil, Sont comparus les Sieurs Bau-</Line>\n          <Line>testa Botetta, âgé de Trente Deux ans journalier domi-</Line>\n          <Line>cilié et demeurant à Oran, rue de Pologne N° 2. et Lorenzo</Line>\n          <Line>Blanca, âgé de Trente Sept ans, marin domicilié et</Line>\n          <Line>demeurant à Oran, rue de Godi, lesquels nous ont déclaré</Line>\n          <Line>qu'hier premier Août, présente année, à onze heures</Line>\n          <Line>du matin, la nommée Antonia Pia Miralles nègre</Line>\n          <Line>de Simposelos province de Madrid (Espagne) Sans</Line>\n          <Line>profession, épouse légitime d'Anton Rafael Emper, natif</Line>\n          <Line>de Santa Fola, province d'Alicante (Espagne) âgé</Line>\n          <Line>de vingt trois ans, domicilié et demeurant à Oran rue</Line>\n          <Line>de Pologne, est décédé dans l'habitation conjuguale, à</Line>\n          <Line>l'âge de vingt un, et lettre faite du présent acte</Line>\n          <Line>Par décret du premier Comparant à ducal ne Savoir ni</Line>\n          <Line>Monsieur Officier d'Etat Civil avoué signé avec le Suivant et</Line>\n          <Line>le Sieur Hippolyte Demani lequel ayant prêté Au-</Line>\n          <Line>ment nom à Henri D'Intapette a approuvé deux mots</Line>\n          <Line>rayés en bleu.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Lorenzo Blanca</Line>\n          <Line>Anton Pia Miralles</Line>\n          <Line>Le 1er aout 1847</Line>\n          <Line>Alfonsso Delgado</Line>\n          <Line>Marjorquin</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 474.</Line>\n        <Line>Patina</Line>\n        <Line>ben</Line>\n        <Line>Cissa</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-08-02\">\n        <Paragraph>\n          <Line>L'an nuit huit cent quarante Sept, le trois Août à neuf</Line>\n          <Line>heures du matin, Devant nous, Antoine Marin Jougner pre-</Line>\n          <Line>mier adjoint au Maire de la ville d'Oran (Algérie) délégué pour</Line>\n          <Line>remplir les fonctions d'Officier d'Etat civil sont comparus les</Line>\n          <Line>Sieurs Ahmed ben Cissa, arabe, âgé de vingt cinq ans facteur</Line>\n          <Line>cout de barmes domicilié et demeurant à Oran rue Maghzen</Line>\n          <Line>et Mohamed ben Bouchalam arabe, âgé de trente ans</Line>\n          <Line>Maître à la côte, domicilié et demeurant à Oran même ville</Line>\n          <Line>lesquels nous ont déclaré qu'hier, deux Août présente</Line>\n          <Line>année, à onze heures du matin, la nommée Patina, arabe</Line>\n          <Line>naturé d'Aïn-Makdi, désert de Sahara, fille légitime</Line>\n          <Line>de Ben Cissa, arabe, natif du dit lieu, âgé de quarante</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/13b7809522a116dd035ffe93.png",
+    "sha256": "84ac67f62b4485947e88424300b85ede0b815ce723b28bc304502c88288f2264",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.140823,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f776e2f6f109025a107a177d0c7f83854fd664961eb99f6f8eaa3440b9a52825",
+    "visual_hash": "43279a237e5bd77b669cef7350b1c27e5cd0219e8c5528481d6b39135cc6c4a1",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 52.64896479199524,
+  "load_seconds": 2.488417249987833,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 918208512,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1176,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "378e9d50dbab050fa03f9053",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0697.jpg",
+    "canvas_id": "ark:/61561/8832c71743c24a54eacf0e03fa3fc4f7/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8832c71743c24a54eacf0e03fa3fc4f7/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8832c71743c24a54eacf0e03fa3fc4f7",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "BO, JOSEFA"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0697.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/378e9d50dbab050fa03f9053.jpg",
+      "sha256": "b97c52a0ee66a74a3245a764116bd9825f074936189175f23c8c9c21e523a471",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.129257,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "45b075d77a6d2289fb324dead84b1d35155717f56eab8fe7b3708848dbe33014",
+      "visual_hash": "39decd7634f7222c41c46e030a858b1f6e1973e2aa0f3223563e62a748de9ec5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b97c52a0ee66a74a3245a764116bd9825f074936189175f23c8c9c21e523a471",
+    "bytes": 980447,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/13b7809522a116dd035ffe93.png",
+    "page_id": "13b7809522a116dd035ffe93",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/378e9d50dbab050fa03f9053.jpg",
+    "crop_sha256": "84ac67f62b4485947e88424300b85ede0b815ce723b28bc304502c88288f2264"
+  }
+}

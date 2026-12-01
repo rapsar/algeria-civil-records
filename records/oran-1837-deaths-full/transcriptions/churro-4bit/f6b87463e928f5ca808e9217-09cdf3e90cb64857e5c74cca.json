@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2a91d4f22e34be5fe66d7e889a916ca1e24b2b4dc2f2ccce65a81b35d264cc5b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "09cdf3e90cb64857e5c74cca",
+  "page_id": "f6b87463e928f5ca808e9217",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single page from a handwritten register.</PhysicalDescription>\n    <Description>Record of a declaration made on November 4, 1838.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>839</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 171.</Line>\n        <Line>henry. Artaud.</Line>\n        <Line>+ artaud: un mot</Line>\n        <Line>rayé nul à la -</Line>\n        <Line>Cinquieme ligne.</Line>\n        <Line>le maire</Line>\n        <Line>P. leSépar</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1838-11-04\">\n        <DateLine>\n          <Line>Dans suit huit cent trente-huit le quatre novembre,</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>à une heure de relevée, Devant nous, Charles-Pascal Lessep</Line>\n          <Line>Maire, officier de l'Etat-Civil à Oran (afrique), est</Line>\n          <Line>comparu :</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Sieur antoine <Deletion>artaud</Deletion><Addition>Chapelier</Addition>, âgé de vingt-neuf ans,</Line>\n          <Line>Chapelier établi en cette ville, Rue Philippe, N°. 137 ;</Line>\n          <Line>lequel nous a déclaré qu'aujourd'hui, entre dix et onze</Line>\n          <Line>heures du matin, il est Décédé en son domicile un</Line>\n          <Line>enfant du Sexe masculin, nommé henry artaud, son</Line>\n          <Line>fils reconnu, âgé de trois ans environ, ainsi que le</Line>\n          <Line>constate le Certificat du Docteur Bardin ; lequell enfant</Line>\n          <Line>il a eu de Marie Ménard, âgée de vingt-neuf</Line>\n          <Line>ans et avec laquelle il n'est pas marié; le père</Line>\n          <Line>déclarant, ainsi que la dite d<Emphasis type=\"underline\">e</Emphasis> Ménard, français d'origine.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>La presente déclaration faite en presence des Suivrs</Line>\n          <Line>Gallien (Panorace antoine), âgé de vingt-neuf ans,</Line>\n          <Line>marchand Drajier, demeurant rue Philippe, N°. 133;</Line>\n          <Line>et Dumontier (alexandre), âgé de vingt-sept ans,</Line>\n          <Line>Débitant de boissons, demeurant également Rue</Line>\n          <Line>Philippe, N°. 79.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Et ont le Comparant et les témoins signé le</Line>\n          <Line>présent acte de Décès avec nous, Officier de l'Etat-</Line>\n          <Line>Civil après lecture.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Dumoutier</Line>\n          <Line>Gallien</Line>\n          <Line>Le Maire,</Line>\n          <Line>P. Lessep</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 42.78000245799922,
+  "load_seconds": 1.954945666002459,
+  "peak_mlx_bytes": 4558807844,
+  "process_peak_rss_bytes": 2171420672,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 870,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "53e2095cc3a1e28a79a3f89f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0005.jpg",
+    "canvas_id": "ark:/61561/cb29092aa7e89ce01f6f90b3092a9801/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-cb29092aa7e89ce01f6f90b3092a9801/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-cb29092aa7e89ce01f6f90b3092a9801",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "COMINOTTI, MARIE, JOSEPHE, JEANNE, FORTUNEE"
+    },
+    "declared_width": 4337,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0005.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4337,
+    "height": 3136,
+    "format": "JPEG",
+    "sha256": "7d0ea7475fadf2987a077f90b4dc0b23f9637dd50541d5ce5ffccf85a900cab4",
+    "bytes": 921011,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/f6b87463e928f5ca808e9217.png",
+    "page_id": "f6b87463e928f5ca808e9217",
+    "side": "right",
+    "crop_box": [
+      2088,
+      0,
+      4337,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/53e2095cc3a1e28a79a3f89f.jpg",
+    "crop_sha256": "2a91d4f22e34be5fe66d7e889a916ca1e24b2b4dc2f2ccce65a81b35d264cc5b"
+  }
+}

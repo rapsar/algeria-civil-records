@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "adf3b5af503a411e41cf725824a29d0efcc193a2169a49ba1f9b4e97668e85b8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d9b5ca0d06ce368049382a11",
+  "page_id": "c59de452601746498fb73a95",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations and deaths from a 19th-century French municipal register.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>5X 56 M</PageNumber>\n    </Header>\n    <Body>\n      <RecordEntry>\n        <Paragraph>\n          <Line>negociant, demeurant rue Poinville, n° 4. —</Line>\n          <Line>Les quels ont déclaré que —</Line>\n          <Line>hier, à cinq heures du matin, il est</Line>\n          <Line>décédé au domicile sus dit de M.</Line>\n          <Line>Galland, la nommée Josepha martinez,</Line>\n          <Line>femme de compagnie chez le dit</Line>\n          <Line>sieur Galland, âgée de cinquante-</Line>\n          <Line>cinq ans, née à algesiras (Espagne).</Line>\n          <Line>Et ont les comparus signé avec nous,</Line>\n          <Line>officier de l'Etat-civil la présente déclaration</Line>\n          <Line>de décès après lecture faite</Line>\n          <Line>de l'arrêté</Line>\n          <Line>Galland</Line>\n          <Line>juin</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 120.</Line>\n        <Line>Leguerreau,</Line>\n        <Line>(Olivier</Line>\n        <Line>Guillaume)</Line>\n        <Line>menu</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent trente-sept le vingt-</Line>\n          <Line>neuf août, à huit heures &amp; demie du matin,</Line>\n          <Line>devant nous, Charles-Sascal Lesseps, maire,</Line>\n          <Line>officier de l'Etat-civil à Oran (Afrique),</Line>\n          <Line>sont comparus :</Line>\n          <Line>Les sieurs Bailleul (Claude), âgé de</Line>\n          <Line>vingt-six ans, cordonnier, demeurant rue</Line>\n          <Line>de Napoléon, n° 60; Boviot Jean, âgé de</Line>\n          <Line>vingt-cinq ans, marchand de mostagnes,</Line>\n          <Line>présentesment à Oran ; lesquels ont déclaré</Line>\n          <Line>que hier, à cinq heures du soir, il est décédé</Line>\n          <Line>au domicile du sieur Roberger, cantinier,</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/c59de452601746498fb73a95.png",
+    "sha256": "adf3b5af503a411e41cf725824a29d0efcc193a2169a49ba1f9b4e97668e85b8",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.136917,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e4cc15cc417445a828ed9162b7b991c6b090bd7fbcad5be95c3f0321503546a7",
+    "visual_hash": "9a166fb3da644d2aa51060d20cde43f3aeb17b66461272b9c1cb0720f700733f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.85043270899041,
+  "load_seconds": 2.5907650419976562,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 3001892864,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 704,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "875ca37e92ba2b9dee52423f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0660.jpg",
+    "canvas_id": "ark:/61561/e609514c54c3f46c43e7ebb30592e516/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e609514c54c3f46c43e7ebb30592e516/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e609514c54c3f46c43e7ebb30592e516",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "LEGUERREAU, OLIVIER, GUILLAUME"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0660.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "da68c1cf41b32dfdbb921f7cc546e3cf75392b7a27d9ca1e5f51c59f0c4715e2",
+    "bytes": 887776,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/c59de452601746498fb73a95.png",
+    "page_id": "c59de452601746498fb73a95",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/875ca37e92ba2b9dee52423f.jpg",
+    "crop_sha256": "adf3b5af503a411e41cf725824a29d0efcc193a2169a49ba1f9b4e97668e85b8"
+  }
+}

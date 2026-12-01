@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4e6b3e678b645895d0fe282a4441258b8d0833e2aed45af5d61b901d815e55f1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f8ff469f6b3d20a65ae90044",
+  "page_id": "347f554de5d6996a0477a4a7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single page of a handwritten document.</PhysicalDescription>\n    <Description>Declaration by Judas Abquessi regarding his wife and children, and the signing of an act.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>Judas Abquessi, âgé de Vingt-cinq ans,</Line>\n        <Line>Demeurant rue de Ratisbonne, No 5; lequel</Line>\n        <Line>a Déclaré que hier, à cinq heures du soir,</Line>\n        <Line>il est Décédé, au Domicile paternel de</Line>\n        <Line>maternel, la nommée Farbait, âgée</Line>\n        <Line>de seize mois, et fille dudit Défuntant,</Line>\n        <Line>&amp; de Rebecca ben Jaou Karsenty, -</Line>\n        <Line>âgée de vingt ans, sa femme légitime.</Line>\n        <Line>Cette Declaration faite en présence</Line>\n        <Line>des Sieurs Judas messaoud abquessi,</Line>\n        <Line>âgé de Vingt trois ans, tailleur, Demeurant</Line>\n        <Line>rue Ratisbonne, No 5; &amp; Mordokhay</Line>\n        <Line>Darmon, âgé de trente ans, Rabbin, -</Line>\n        <Line>Demeurant rue de Ratisbonne, No 4.</Line>\n        <Line>Cet ont le Comparant &amp; les témoins</Line>\n        <Line>Signé avec nous, officier de l'etat-civil,</Line>\n        <Line>le présent acte de Décès, ainsi que le Sieur</Line>\n        <Line>Commanuel Nahon, Jnterprête de la</Line>\n        <Line>Sous-Jntendance civile d'Oran, après</Line>\n        <Line>lecture faite ./. -</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Nahon</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Essept</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>1875</Line>\n        <Line>201</Line>\n        <Line>10</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"right_margin\">\n        <Line>1875</Line>\n        <Line>201</Line>\n        <Line>10</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 33.67882966600155,
+  "load_seconds": 1.882441417001246,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2632105984,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 651,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "00613d8bc900a1721dc3b97c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0674.jpg",
+    "canvas_id": "ark:/61561/44fbbbdd9da71b9546b142faf96860cd/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-44fbbbdd9da71b9546b142faf96860cd/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-44fbbbdd9da71b9546b142faf96860cd",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "ZAHRA BENT FARATSCHI SAOUS, [SANS]"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0674.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "08b071680280b1401836cfc27aba01967de3701fdcd38eb4de7221b65f60a8ce",
+    "bytes": 843440,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/347f554de5d6996a0477a4a7.png",
+    "page_id": "347f554de5d6996a0477a4a7",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/00613d8bc900a1721dc3b97c.jpg",
+    "crop_sha256": "4e6b3e678b645895d0fe282a4441258b8d0833e2aed45af5d61b901d815e55f1"
+  }
+}

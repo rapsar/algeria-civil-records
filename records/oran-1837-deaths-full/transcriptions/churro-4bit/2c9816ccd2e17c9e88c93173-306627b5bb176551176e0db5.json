@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7c62dec3dd3a73c83702440ca804ea32bfda27749edd2a53ef327f61c7b2cda6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "306627b5bb176551176e0db5",
+  "page_id": "2c9816ccd2e17c9e88c93173",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, likely 19th century.</PhysicalDescription>\n    <Description>Record of a legal or administrative proceeding, possibly related to a marriage or birth, mentioning individuals and locations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>10</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>mois, à cinq heures du matin, la dame Gajetana</Line>\n        <Line>Gregora, âgée de vingt-deux ans, natala de</Line>\n        <Line>Torreirija (Espagne), sans profession, épouse de Pedro</Line>\n        <Line>Sanchez né en la dite ville de Torreirija, âgé de vingt-</Line>\n        <Line>quatre ans, boulanger, actuellement à Malaga,</Line>\n        <Line>est accouchée, rue d'Auterlitz, n°4 d'un enfant</Line>\n        <Line>du sexe féminin, mort dé.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Etant les comparants signé avec nous le présent</Line>\n        <Line>acte, après qu'il leur en a été fait lecture.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>M. Raffael Couilla</Line>\n        <Line>J. Fran Somnez</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lefford</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16e 20.</Line>\n        <Line>Ennec</Line>\n        <Line>Bodesca.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Dans le mil huit cent trente sept, le jeudi seize février</Line>\n        <Line>à huit heures du matin, devant Monsieur Charles</Line>\n        <Line>Pascal Lisspe, Maire, Officier de l'Etat-civil à</Line>\n        <Line>Oran (Afrique), sont comparus :</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Les sieurs Messaplan et Abdelah, âgé de</Line>\n        <Line>trente-neuf ans, Soldat au corps du 1er artillerie</Line>\n        <Line>lieux, et Sidi Hamounda, âgé de trente-cinq ans,</Line>\n        <Line>premier en permission à Oran, le second place de</Line>\n        <Line>l'hôpital militaire sans numéro :</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Lesquels nous ont déclaré qu'ils y cinq</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 27.046965459001512,
+  "load_seconds": 1.564002540999354,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2670690304,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 680,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b2c8b6c3c24b887bc846d264",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0613.jpg",
+    "canvas_id": "ark:/61561/05a654222e19bf7fe4370122e80ea1a0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-05a654222e19bf7fe4370122e80ea1a0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-05a654222e19bf7fe4370122e80ea1a0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BODESTA, OMAR"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0613.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "25d40ad69dad022c008453aacef64bb652ed799c7cedaf30161fbf33b39db28f",
+    "bytes": 651718,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/2c9816ccd2e17c9e88c93173.png",
+    "page_id": "2c9816ccd2e17c9e88c93173",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/b2c8b6c3c24b887bc846d264.jpg",
+    "crop_sha256": "7c62dec3dd3a73c83702440ca804ea32bfda27749edd2a53ef327f61c7b2cda6"
+  }
+}

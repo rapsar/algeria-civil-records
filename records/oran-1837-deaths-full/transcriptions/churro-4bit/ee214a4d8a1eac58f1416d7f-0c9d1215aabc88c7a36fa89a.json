@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ddbd70b5ae25ed68ed0dcc79ed1297e330b2682b2ca874c41b703a10c107796d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0c9d1215aabc88c7a36fa89a",
+  "page_id": "ee214a4d8a1eac58f1416d7f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Transcription of a historical French document, likely a legal or administrative record from the late 18th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>Vingt trois Novembre Mois huit Cent trente Cinq.</Line>\n        <Line>Com les Comparans, après lecture du présent acte</Line>\n        <Line>de dicer, déclaré ne savoir signer, et le sieur Joseph</Line>\n        <Line>Abraham, Sous-Inspecteur de police, faisant fonction</Line>\n        <Line>d'Interprète, signé avec nous, officier de l'Etat-Civil.</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Le Sejour</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 69.</Line>\n        <Line>Daoud ben Soussen.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an Mil huit Cent trente Sept, le Vingt Sept Mai, à</Line>\n        <Line>quatre heures de relevée, Devant nous, Charles-Pascal</Line>\n        <Line>Lessepas, Maire, Officier de l'Etat-Civil à Oran (Afrique), Som Comparans</Line>\n        <Line>Les sieurs Judas Dermon, âgé de Cinquante ans, Bijoutier,</Line>\n        <Line>Demeurans rue de Milan, No 10; et Abraham ben Soussen, âgé</Line>\n        <Line>de trente ans, Bijoutier, demeurant, impasse d'Ulm, No 10;</Line>\n        <Line>Lesquels nous ont déclaré qu'hier, à dix heures du soir en</Line>\n        <Line>décidé en son domicile, Sis rue de Milan, No 10, le nommé</Line>\n        <Line>Daoud ben Soussen, âgé de soixante ans, Israélite,</Line>\n        <Line>mari de la Dame Messaouda Levi, demeurant à la</Line>\n        <Line>susdite rue de Milan, No 10.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les Comparans, après lecture du présent acte de</Line>\n        <Line>décès, déclaré ne savoir signer, et le sieur Joseph Abraham</Line>\n        <Line>Sous-Inspecteur de police, faisant fonction d'Interprète, à Signé</Line>\n        <Line>avec nous.</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lessepas</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 27.538804416002677,
+  "load_seconds": 1.4806504999978642,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2821750784,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 689,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8f618c610585032a3bdb7899",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0636.jpg",
+    "canvas_id": "ark:/61561/66592d00b8614c9e396c5885eaa7732b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-66592d00b8614c9e396c5885eaa7732b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-66592d00b8614c9e396c5885eaa7732b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "AMSALEM, ISAAC"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0636.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "45728283bc98d69c5b991129ad67ec4e9db0b7e68aca2a071b352e5591945f3c",
+    "bytes": 854125,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/ee214a4d8a1eac58f1416d7f.png",
+    "page_id": "ee214a4d8a1eac58f1416d7f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/8f618c610585032a3bdb7899.jpg",
+    "crop_sha256": "ddbd70b5ae25ed68ed0dcc79ed1297e330b2682b2ca874c41b703a10c107796d"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b3fc766f7576753eab90e2dd6a7634f196596f958c3d8247ee3c8a2d367a138d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b5846d966182f8544d1137d4",
+  "page_id": "16d6dc81d6187027cd2b884a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Page from a handwritten register, likely from the late 19th century, detailing declarations and official records.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>59</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Corps régulier de ce nom, demeurant à la</Line>\n        <Line>Caserne dudit Corps, âgé de trente ans ;</Line>\n        <Line>lequel a déclaré que ce jour, à dix heures</Line>\n        <Line>du matin, il est décédé dans la maison</Line>\n        <Line>place neuve, n°1, son père, <Emphasis type=\"underline\">Gillaly</Emphasis></Line>\n        <Line><Emphasis type=\"underline\">Bitscher</Emphasis>, âgé de quatrevingts ans, ouvrier.</Line>\n        <Line>Cette déclaration faite en présence des</Line>\n        <Line>Siens Cadour Bordji, âgé de trente deux</Line>\n        <Line>ans, Spahis, &amp; <Emphasis type=\"underline\">Mohamed ben Hammar</Emphasis>,</Line>\n        <Line>Spahis, âgé de vingt-deux ans, tous deux</Line>\n        <Line>du même corps, demeurant à Oran</Line>\n        <Line>&amp; à leur Caserne, lesquels ont déclaré ne</Line>\n        <Line>savoir signe, ainsi que le fils <Emphasis type=\"underline\">Bitscha</Emphasis>,</Line>\n        <Line>en présence de Boulef <Emphasis type=\"underline\">Abraham</Emphasis>, sous</Line>\n        <Line>Inspecteur de police faisant fonctions</Line>\n        <Line>d'interprète, lequel a signé, avec nous</Line>\n        <Line>officier de l'Etat-civil, le présent acte</Line>\n        <Line>de décès après que lecture en a été faite.</Line>\n        <Line>Le maire.</Line>\n        <Line>G. <Emphasis type=\"underline\">Lesseps</Emphasis></Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 124.</Line>\n        <Line>Charles Victor</Line>\n        <Line>Just.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit Cent trente-sept,</Line>\n        <Line>le trente d'un août, à une heure &amp; demie</Line>\n        <Line>de relevée, devant nous, Charles Pascal</Line>\n        <Line>Lesbeys, maire, officier de l'Etat-civil à</Line>\n        <Line>Oran (afrigie), est comparue la Dame</Line>\n        <Line>Claire Guerin, âgée de trente-sept</Line>\n        <Line>ans, Veuve de Joseph Guerin, en son vivant</Line>\n        <Line>Mâtre maçon, domiciliée à Oran, demeurant</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 35.91130387500016,
+  "load_seconds": 1.8715880419986206,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2302558208,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 786,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0b367eb309f5253c870d3478",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0662.jpg",
+    "canvas_id": "ark:/61561/4368a58a28fed5485eb181f29f38f1c6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4368a58a28fed5485eb181f29f38f1c6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4368a58a28fed5485eb181f29f38f1c6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "JUST, CHARLES, VICTOR"
+    },
+    "declared_width": 4300,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0662.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4300,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "956c4f90b6227a489f1c33d6b453401ef2ded837f92b0de79068f5451852cc8f",
+    "bytes": 883891,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/16d6dc81d6187027cd2b884a.png",
+    "page_id": "16d6dc81d6187027cd2b884a",
+    "side": "right",
+    "crop_box": [
+      2070,
+      0,
+      4300,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/0b367eb309f5253c870d3478.jpg",
+    "crop_sha256": "b3fc766f7576753eab90e2dd6a7634f196596f958c3d8247ee3c8a2d367a138d"
+  }
+}

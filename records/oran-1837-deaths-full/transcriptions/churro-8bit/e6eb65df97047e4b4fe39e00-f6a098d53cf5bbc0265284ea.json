@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "04dc8b32ee7edf80580d1f955519de303381a0d50423b178161abee39915a80e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f6a098d53cf5bbc0265284ea",
+  "page_id": "e6eb65df97047e4b4fe39e00",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Declaration of death by John Bell, consul of England, concerning the death of Edouard Guillaume Bell, dated September 18, 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>619</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 127</Line>\n        <Line>Edouard-</Line>\n        <Line>Guillaume</Line>\n        <Line>Bell.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent trente-sept, le</Line>\n        <Line>neuf Septembre, à une heure de relevée, ~</Line>\n        <Line>devant nous, Charles Pascal Lessep, maire,</Line>\n        <Line>officier de l'Etat civil à Oran (Algérie),</Line>\n        <Line>est comparu Monsieur Jean Bell, âgé de</Line>\n        <Line>quarante ans, Consul d'Angleterre, demeurant</Line>\n        <Line>rue de la Marine, n° 11; lequel a déclaré que ce</Line>\n        <Line>jour, à trois heures du matin, il est décédé, au domicile</Line>\n        <Line>paternel &amp; maternel, le nommé Edouard-</Line>\n        <Line>Guillaume Bell, âgé de quatorze mois, fils</Line>\n        <Line>dudit déclarant, &amp; de Dame Mathilde Seaman,</Line>\n        <Line>âgée de vingt-trois ans, son Epouse légitime. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>La présente déclaration faite en présence</Line>\n        <Line>des Sieurs Miguel Ladanza, âgé de</Line>\n        <Line>cinquante-quatre ans, Capitaine de marine</Line>\n        <Line>marchande, demeurant rue de la Marine,</Line>\n        <Line>n° 2; &amp; Geronimo Novela, âgé de</Line>\n        <Line>cinquante-quatre ans, aubergiste, demeurant</Line>\n        <Line>rue de la Douane, n° 9.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et le Comparant &amp; le témoin Ladanza</Line>\n        <Line>signé avec nous, officier de l'Etat civil, le</Line>\n        <Line>présent acte de décès, le témoin Novela</Line>\n        <Line>ayant déclaré ne le savoir, après lecture</Line>\n        <Line>faite en</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>John Bell</Line>\n        <Line>M. Ladanza Le maire</Line>\n        <Line>P. Lessep</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/e6eb65df97047e4b4fe39e00.png",
+    "sha256": "04dc8b32ee7edf80580d1f955519de303381a0d50423b178161abee39915a80e",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.141068,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9c259c2ae8d4eaa333e5c08ac6e0bed07855927fed79a5be45dbb3e2022959c4",
+    "visual_hash": "8c7b311bc4f0ea8d45c3484f41e47dd2d47f40cb12e4af32f8469ae5540b2a6d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 50.110666458000196,
+  "load_seconds": 2.544119790996774,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2351284224,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 745,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "4f32add5e7b4845f8272499a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0664.jpg",
+    "canvas_id": "ark:/61561/368caf9741e4cc46b766ff623445f9ae/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-368caf9741e4cc46b766ff623445f9ae/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-368caf9741e4cc46b766ff623445f9ae",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BELL, EDOUARD, GUILLAUME"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0664.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "bf810911ff5bbee89dbbf848b9778e5b45144f827544413ef4684f13d05915be",
+    "bytes": 891852,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/e6eb65df97047e4b4fe39e00.png",
+    "page_id": "e6eb65df97047e4b4fe39e00",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/4f32add5e7b4845f8272499a.jpg",
+    "crop_sha256": "04dc8b32ee7edf80580d1f955519de303381a0d50423b178161abee39915a80e"
+  }
+}

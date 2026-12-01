@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "19822621707751138c96b35e03e1441dd1679c7dd18c1a75b59181f79489fcc7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b3a56510117ac4899b482a43",
+  "page_id": "09c67152cbba84ed7b913acc",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a declaration made by Kassna Hadj Ibrahim concerning the death of his father, Mustapha, and the death of his son, Hassass Kassna, in Paris, dated implicitly by context.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>66</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>est Comparu le Sieur Kassna Hadj Ibrahim,</Line>\n        <Line>âgé de soixante ans, ancien Kalifa</Line>\n        <Line>prin du Roy d'orass, demeurant près</Line>\n        <Line>de Mustapha, rue Wagram, lequel a</Line>\n        <Line>décédé que hier, à quatre heures de</Line>\n        <Line>l'après-midi, il est décédé à son</Line>\n        <Line>domicile sus nommé, son fils</Line>\n        <Line>Hassass Kassna, Soldat au Corps</Line>\n        <Line>de Spathie, âgé de dix huit ans.</Line>\n        <Line>Cette déclaration faite en présence</Line>\n        <Line>des Sieurs Ibrahim ben Ibrahim, -</Line>\n        <Line>Spathis Congédié, âgé de quarante</Line>\n        <Line>ans, demeurant au même domicile</Line>\n        <Line>du Comparant, &amp; Marie Sophie</Line>\n        <Line>de Savignac, Brigadin aux Spathies,</Line>\n        <Line>âgé de vingt cinq ans, demeurant</Line>\n        <Line>au quartier du Spatier.</Line>\n        <Line>Sont ont le Comparant &amp; le</Line>\n        <Line>témoin Mr. de Savignac, Signé avec</Line>\n        <Line>nous, officier en l'état-civil, le présent</Line>\n        <Line>acte de Défus, après lecture faite, le</Line>\n        <Line>témoin ben Ibrahim ayant déclaré</Line>\n        <Line>ne savoir signer.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire C.</Line>\n        <Line>de Savignac</Line>\n        <Line>Dr Esseptif</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/09c67152cbba84ed7b913acc.png",
+    "sha256": "19822621707751138c96b35e03e1441dd1679c7dd18c1a75b59181f79489fcc7",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.130447,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b75a87a9b0a617883c14f599a85b0a860bad41e3a7b23ea28bb5204c1a87f2ad",
+    "visual_hash": "969e7dbb4e57c4963c8ee392b0d401697d32a936729458d8813789c324a2e66f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 31.079522624990204,
+  "load_seconds": 2.0481270000018412,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2707161088,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 602,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f6356d1c41bc1b252e425171",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0670.jpg",
+    "canvas_id": "ark:/61561/ae44946f8e771a38e688327d52af00db/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ae44946f8e771a38e688327d52af00db/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ae44946f8e771a38e688327d52af00db",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "KASSNADAR, HASSAN"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0670.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "d325c1d0b1895b0efd20844d463d4b94cbe9d9f4ae7e40b0349611c728516064",
+    "bytes": 815361,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/09c67152cbba84ed7b913acc.png",
+    "page_id": "09c67152cbba84ed7b913acc",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/f6356d1c41bc1b252e425171.jpg",
+    "crop_sha256": "19822621707751138c96b35e03e1441dd1679c7dd18c1a75b59181f79489fcc7"
+  }
+}

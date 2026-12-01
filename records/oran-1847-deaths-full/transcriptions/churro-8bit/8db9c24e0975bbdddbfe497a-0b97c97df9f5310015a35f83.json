@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e53e7fee6f8ca20309874e8bd4930d2ed811baa2e41be81125c5fc0397dc6a18",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0b97c97df9f5310015a35f83",
+  "page_id": "8db9c24e0975bbdddbfe497a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a marriage declaration or similar official act from Oran, Algeria, dated 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>maire de la ville d'Oran (Algérie) officier de</Line>\n        <Line>l'état civil sont comparus les nommés Bruno</Line>\n        <Line>Jose, native de Mahon Jles Baléares (Espagne)</Line>\n        <Line>âgée de vingt quatre ans journalière, domicilié</Line>\n        <Line>et demeurant à Oran rue de Moscou et</Line>\n        <Line>Joseph Prioli, âgé de vingt trois ans journalier</Line>\n        <Line>domicilié et demeurant à Oran rameuse du</Line>\n        <Line>Château neuf; lesquels nous ont déclaré</Line>\n        <Line>que hier quatorze novembre présente année</Line>\n        <Line>à midi la nommée Maria Luisa, native</Line>\n        <Line>de Moiserghin territoire d'Oran, fille naturelle</Line>\n        <Line>reconnue du sieur Jean Josman, natif de</Line>\n        <Line>Sainte Marie-aux-mines arrondissement de</Line>\n        <Line>Colmar département du haut Rhin, âgé</Line>\n        <Line>de trente quatre ans, menuisier domicilié</Line>\n        <Line>et demeurant au dit Moiserghin Célibataire</Line>\n        <Line>et de laquelle est veuve de</Line>\n        <Line>Francisco de Jesus, est déséduée dans l'habitation</Line>\n        <Line>maternelle à l'âge de neuf mois. Et lecture</Line>\n        <Line>faite du présent acte du Défès les com-</Line>\n        <Line>parans ont déclaré ne savoir écrire Nous</Line>\n        <Line>officiers de l'état civil avons signé avec</Line>\n        <Line>le sieur Antoine Schacaluga lequel ayant</Line>\n        <Line>prêté serment nous a servi d'interprète.</Line>\n        <Line>Signé: Schacaluga et Pressyn maire</Line>\n        <Line>Pour Cogne Conforme</Line>\n        <Line>Le maire</Line>\n        <Line>D. Lepesant</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 818</Line>\n        <Line>Jose</Line>\n        <Line>Blasco</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>En mil huit cent quarante sept</Line>\n        <Line>le quinze novembre à huit heures trois</Line>\n        <Line>quarts du matin Nous Charles Pascal Lepesant</Line>\n        <Line>maire de la Ville d'Oran (Algérie) officier de</Line>\n        <Line>l'état civil sur l'avoir qui nous a été donné</Line>\n        <Line>par M. Aver officier d'administration Comptable</Line>\n        <Line>de l'hôpital militaire de cette</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/8db9c24e0975bbdddbfe497a.png",
+    "sha256": "e53e7fee6f8ca20309874e8bd4930d2ed811baa2e41be81125c5fc0397dc6a18",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.111954,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "945d67382d9fae74fe7f0c1af0b050d14311f1ffe56982d3b04a8020355d09d2",
+    "visual_hash": "bbfe369e35c148adc7a53fc75ab5ca4c07678f4a73f8bfc9f2876dc998a85943",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 37.389953459001845,
+  "load_seconds": 2.0510188329790253,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1261928448,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 830,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "079055e266ab93f6a564b79a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0464.jpg",
+    "canvas_id": "ark:/61561/196b93da705a31a05132ec510a91ba8c/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-196b93da705a31a05132ec510a91ba8c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-196b93da705a31a05132ec510a91ba8c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "FOSMAN, MARIA, LUISA"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0464.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/079055e266ab93f6a564b79a.jpg",
+      "sha256": "513882114acf173100717ba32c5943ec45561bd5b71d1d9e7f18a5d0c7e79cd4",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.080933,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fc1e057fd2f77cd183d084a755d17a5c6347a3930bc2b720bb526c7a37ba09d5",
+      "visual_hash": "2079c1863b602d0620e510472eae2510f0ee6d9f31377b0fa83c3c60eb54ec2b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "513882114acf173100717ba32c5943ec45561bd5b71d1d9e7f18a5d0c7e79cd4",
+    "bytes": 754319,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/8db9c24e0975bbdddbfe497a.png",
+    "page_id": "8db9c24e0975bbdddbfe497a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/079055e266ab93f6a564b79a.jpg",
+    "crop_sha256": "e53e7fee6f8ca20309874e8bd4930d2ed811baa2e41be81125c5fc0397dc6a18"
+  }
+}

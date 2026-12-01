@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "38788773202a42b773dbe297ad008c6ed9d12a55c2f98ced8e5a0cb000fd064f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b68c5b3131e9d4bf41d728f0",
+  "page_id": "d5f6a0faf35142ffb05aedda",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from the 19th century.</PhysicalDescription>\n    <Description>Notarial record from Oran, Algeria, dated October 6, 1837, concerning the declaration of death of Charles-Lascot Lessep.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N°. 154.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Léon-<Emphasis type=\"underline\">Théophile</Emphasis></Line>\n        <Line>Joseph Caussade</Line>\n        <Line>âgé d'un an.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-10-06\">\n        <DateLine>\n          <Line>L'an mil huit cent trente-sept le Six Octobre à neuf</Line>\n          <Line>heures du matin,</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Devant nous, Charles-Lascot Lessep, <Emphasis type=\"underline\">Maire</Emphasis>,</Line>\n          <Line>Officier de l'Etat-Civil à Oran- (afrrique), est</Line>\n          <Line>Comparu:</Line>\n          <Line>Le Sieur Caussade (Etienne), âgé de trente-six ans,</Line>\n          <Line>menuisier, demeurant Rue De Gênes, No 7; lequel nous a</Line>\n          <Line>déclaré, ainsi que le constate le Certificat du Docteur Guerre,</Line>\n          <Line>qui hier, à dix heures du matin, il est décédé à son</Line>\n          <Line>domicile un garçon de lui et de dame anne-honorine</Line>\n          <Line>Foureade, âgée de vingt-quatre ans, Sa légittime Epouse,</Line>\n          <Line>leur propre enfant, âgé d'un an, nommé Léon-<Emphasis type=\"underline\">Théophile</Emphasis>Joseph</Line>\n          <Line>Sont présens à cette Déclaration les Sieurs Ricardie</Line>\n          <Line>(Pierre), âgé de trente-Six ans, maître boulanger, demeurant</Line>\n          <Line>Rue Philippe, No 13; et Facio (Joseph), âgé de vingt-trois</Line>\n          <Line>ans, au borgiste, demeurant Place Kléber, No. 13. ; lesquels</Line>\n          <Line>ont Signé le présent acte de Décès, ainsi que le Déclarant,</Line>\n          <Line>avec nous, <Emphasis type=\"underline\">Efficace</Emphasis>. de l'Etat-Civil, après lecture</Line>\n          <Line>faite. <Emphasis type=\"underline\">P.</Emphasis> approuvé sept mots ajoutés à la onzième ligne</Line>\n          <Line>de Maire,</Line>\n          <Line>P. Lessep</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 155.</Line>\n        <Line>Madelaine</Line>\n        <Line>+Voretti.</Line>\n        <Line>du matin.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-10-07\">\n        <DateLine>\n          <Line>L'an mil huit cent trente-sept, le</Line>\n          <Line>sept octobre, à Dix heures moins un</Line>\n          <Line>quart, <Addition>+</Addition></Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Devant nous, Charles-Lascot</Line>\n          <Line>Lessep, <Emphasis type=\"underline\">Maire</Emphasis>, officier de l'Etat-civil de</Line>\n          <Line>la ville d'Oran, est comparu, le Sieur</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 40.37033674999839,
+  "load_seconds": 1.850468374999764,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2443739136,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 986,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "377180f8b1f7efa155d6dc2e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0679.jpg",
+    "canvas_id": "ark:/61561/94488287e6b2806816e8f6e182aec78a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-94488287e6b2806816e8f6e182aec78a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-94488287e6b2806816e8f6e182aec78a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BARATRIART, [SANS]"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0679.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "193d9161801163b0863242e0132ebc9dde404e37ac7664e078bbc72de17c1a01",
+    "bytes": 915052,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/d5f6a0faf35142ffb05aedda.png",
+    "page_id": "d5f6a0faf35142ffb05aedda",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/377180f8b1f7efa155d6dc2e.jpg",
+    "crop_sha256": "38788773202a42b773dbe297ad008c6ed9d12a55c2f98ced8e5a0cb000fd064f"
+  }
+}

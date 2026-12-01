@@ -1,0 +1,125 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a8544ab723b5c2a9ddcbfa5ad63542d10c340672ad56964732ccaa3b5707cad4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e9e96151ed9d1162cd85d4ad",
+  "page_id": "0be926f7f9b77fecdffef1ae",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Declaration of death of François Fau, dated December 9, 1837, in Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>93</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>exo 192.</Line>\n        <Line>annu.</Line>\n        <Line>françois Fau</Line>\n        <Line>annu</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent trente-sept, <Emphasis type=\"underline\">93</Emphasis></Line>\n        <Line>le neuf décembre, à midi, Devant nous, charles</Line>\n        <Line>Pascal Lefébvre, Maire, officier de l'Etat-</Line>\n        <Line>civil à oran (afrigue), Est comparu le sieur</Line>\n        <Line>françois Fau, Sous-Inspecteur de Police, âgé de</Line>\n        <Line>vingt-six ans, demeurant impasse d'ulm, n°7,</Line>\n        <Line>en cette ville ; lequel nous a déclaré, en nous</Line>\n        <Line>rapportant un certificat de M. le docteur cristiani,</Line>\n        <Line>qu'aujourd'hui, à dix heures du matin, est décédé</Line>\n        <Line>en son domicile à oran Impasse d'ulm, n°7, le</Line>\n        <Line>sieur françois Fau, son Père légitime, âgé de</Line>\n        <Line>soixante dix neuf ans, marié à la dame</Line>\n        <Line>anna Ferra, domiciliée à Gibraltar.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Cette déclaration faite en présence</Line>\n        <Line>des sieurs hugues Devillaine, Gendarme</Line>\n        <Line>à la résidence d'oran, âgé de vingt-</Line>\n        <Line>sept ans, et Jean Bispoli, âgé de</Line>\n        <Line>trente-neuf ans, marchand de vins,</Line>\n        <Line>demeurant en cette ville, rue Napoléon,</Line>\n        <Line>n°100.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le dit défunt originaire de Nice</Line>\n        <Line>(Royaume de Sardaigne).</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont le comparant et les dits</Line>\n        <Line>l'emoins signé avec nous, officier de</Line>\n        <Line>l'Etat-civil, le présent acte de</Line>\n        <Line>décès, après lecture faite.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le dit déclarant demeurant également</Line>\n        <Line>à oran, Impasse d'ulm n°7, où son</Line>\n        <Line>dit Père défunt est décédé.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Devillaine François Fau</Line>\n        <Line>G. Lefébvre</Line>\n        <Line>Gianomi Bispoli</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/0be926f7f9b77fecdffef1ae.png",
+    "sha256": "a8544ab723b5c2a9ddcbfa5ad63542d10c340672ad56964732ccaa3b5707cad4",
+    "width": 2252,
+    "height": 3136,
+    "format": "PNG",
+    "ink_fraction": 0.118149,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "db8b470c1e1da9a802b6328d6992cf91559abed7f9a95a7af2ecc58988b4449a",
+    "visual_hash": "0d9ac19f76bff27e114cc7df043ed57eeca071977c6e9156813f4c630647467f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.97502804099349,
+  "load_seconds": 2.1543032500194386,
+  "peak_mlx_bytes": 6101656356,
+  "process_peak_rss_bytes": 2697281536,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 850,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3e982e0fe2bb714b613e104b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0015.jpg",
+    "canvas_id": "ark:/61561/00396325dfcfa195b8510d1bb63153d2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-00396325dfcfa195b8510d1bb63153d2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-00396325dfcfa195b8510d1bb63153d2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "FAN, FRANCOIS"
+    },
+    "declared_width": 4343,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0015.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4343,
+    "height": 3136,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1837-deaths-full/3e982e0fe2bb714b613e104b.jpg",
+      "sha256": "fab8057b17c1f51fb1ad83f50702d2c256ec34459e5637fdc6861844b7ed0a5f",
+      "width": 4343,
+      "height": 3136,
+      "format": "JPEG",
+      "ink_fraction": 0.139877,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3d67b67b864011324f8df182c6edafde18b8bd1b0328e4a44ffff7ae7adbafc2",
+      "visual_hash": "945a48aae6e37238bd5f48d2a64805652f61d03de416f3cdc0a15657ee5050f3",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fab8057b17c1f51fb1ad83f50702d2c256ec34459e5637fdc6861844b7ed0a5f",
+    "bytes": 980695,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/0be926f7f9b77fecdffef1ae.png",
+    "page_id": "0be926f7f9b77fecdffef1ae",
+    "side": "right",
+    "crop_box": [
+      2091,
+      0,
+      4343,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/3e982e0fe2bb714b613e104b.jpg",
+    "crop_sha256": "a8544ab723b5c2a9ddcbfa5ad63542d10c340672ad56964732ccaa3b5707cad4"
+  }
+}

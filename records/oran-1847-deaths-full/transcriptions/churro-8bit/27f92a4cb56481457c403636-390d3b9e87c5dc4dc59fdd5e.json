@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "eb44ba7d28da9f00104ff08dfdc9e43a04ef49c4c2fabb27246e008047410838",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "390d3b9e87c5dc4dc59fdd5e",
+  "page_id": "27f92a4cb56481457c403636",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a declaration made on June 9, 1807, concerning Isidro Navarro and Francisco Navarro, and their son Antonio Salomons.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>109</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 302.</Line>\n        <Line>Isidro.</Line>\n        <Line>Navarro.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>profession Son père est dudé dans l'habi-</Line>\n        <Line>tation de ses antéres à l'âge d'un an et de neuf</Line>\n        <Line>mois. Et lecture faite du present acte de déclar</Line>\n        <Line>les comparans ont déclaré ne savoir écrire, nous</Line>\n        <Line>Officier de l'état civil avons signé avec le sieur</Line>\n        <Line>Hypnotite Denain, employé en cette Mairie</Line>\n        <Line>lequel ayant prêté serment nous a Servi d'interprete</Line>\n        <Line>Signé H. Denain et J. Lepers Maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Pour copie conforme.</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lepers</Line>\n      </Paragraph>\n      <RecordEntry date=\"1807-06-09\">\n        <DateLine>\n          <Line>L'An mil huit Cent quarante Sept, le Sept</Line>\n          <Line>Juin, année huit Cent trente, devant Monsieur Charles</Line>\n          <Line>Gaspar Lepers Maire de la ville, d'Oran, (Algérie)</Line>\n          <Line>Officier de l'état Civil, sont comparus les Sieurs</Line>\n          <Line>Francois Navarro, natif de Novelda, province</Line>\n          <Line>d'alacante (Espagne) âgé de trente trois ans</Line>\n          <Line>journalier domicilié et demeurant à Oran</Line>\n          <Line>plantain de l'arsenal, et Antonio Salomons</Line>\n          <Line>âgé de trente deux ans, journalier domicilié et</Line>\n          <Line>demeurant à Oran rue Montabor, lesquels nous</Line>\n          <Line>ont déclaré qu'hier Six Juin présente année a</Line>\n          <Line>Sorti parmi du jour le nommé Isidro, natif</Line>\n          <Line>de Novelda fils legitime du premier declarant</Line>\n          <Line>et de Francoise Castello, natale de Novelda a l'adres-</Line>\n          <Line>sée de trente trois ans Sans profession Son epouse</Line>\n          <Line>est dudé dans l'habitation de ses antéres à l'age</Line>\n          <Line>d'un an et trois mois, C'est lecture faite du present</Line>\n          <Line>acte de décret, les comparans ont déclaré ne savoir</Line>\n          <Line>écrire, Nous Officier de l'état Civil avons Signé</Line>\n          <Line>avec le sieur Hypnotite Denain, employé en</Line>\n          <Line>cette Mairie, lequel ayant prêté serment nous</Line>\n          <Line>a Servi d'interprete</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Signé H. Denain et J. Lepers Maire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Pour copie conforme</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lepers</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/27f92a4cb56481457c403636.png",
+    "sha256": "eb44ba7d28da9f00104ff08dfdc9e43a04ef49c4c2fabb27246e008047410838",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.154053,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "2fb23a509d8e2b6cbc149cf374e5f0bbd4cef376970a5fe1d1c233061f44e7a0",
+    "visual_hash": "0b1b5e63d3806a81e843cc3bae3f63e1dc3ce01492ea955f00ffa5a58b3f2616",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.675439459009795,
+  "load_seconds": 2.1440031249949243,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 1013317632,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 965,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a77b53f12962735ec63cf740",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0281.jpg",
+    "canvas_id": "ark:/61561/5ea3864e8e10f05c6319f32eb39d38c0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5ea3864e8e10f05c6319f32eb39d38c0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5ea3864e8e10f05c6319f32eb39d38c0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "PALOMARES, RITA"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0281.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/a77b53f12962735ec63cf740.jpg",
+      "sha256": "d434997d2de0303cc0d033b4a963ba12dd679344c9a6480745a5ee3a19aaed56",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.140442,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a63c7eaed9d4458c2cdc4f4939e5d49e79d87fa063fbf40116e5cf752af1a692",
+      "visual_hash": "c5f971930f79c58b4b4a12b240a4d431a2af0860c77df8c02c08932f6e56033e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d434997d2de0303cc0d033b4a963ba12dd679344c9a6480745a5ee3a19aaed56",
+    "bytes": 1000204,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/27f92a4cb56481457c403636.png",
+    "page_id": "27f92a4cb56481457c403636",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/a77b53f12962735ec63cf740.jpg",
+    "crop_sha256": "eb44ba7d28da9f00104ff08dfdc9e43a04ef49c4c2fabb27246e008047410838"
+  }
+}

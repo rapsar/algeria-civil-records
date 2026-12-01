@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8082e7bda357d7605a97ddb69aad28e11223e238827a30a1bcf43b6fc7051247",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "09eae8d8342b9ecb8d4ef254",
+  "page_id": "fc9f3cc6c23d228c95d6e7bc",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or proceedings, likely from Oran, Algeria, dated around 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 846</Line>\n        <Line>Mouchi</Line>\n        <Line>Ghighi</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Domicilié et Demeurant à oran, rue de Suez; et</Line>\n          <Line>Vouda haïem, âgé de cinquante ans, marchand d'ét-</Line>\n          <Line>ofer, demeurant rue Wagrou, aussi domicilié à oran</Line>\n          <Line>les quels nous ont déclaré qu'hier vingt trois octobre</Line>\n          <Line>courant à dix heures du soir, le nommé <Emphasis type=\"underline\">Mikhain</Emphasis></Line>\n          <Line>israëlite, né à oran, le dix huit Juin, mil huit cent</Line>\n          <Line>quarante cinq, fils légitime du premier Déclarant,</Line>\n          <Line>et de dame <Emphasis type=\"underline\">Bachima</Emphasis> Achach, israëlite, natife</Line>\n          <Line>d'oran, âgée de vingt cinq ans, sans profession,</Line>\n          <Line>Son épouse, est décédé dans l'habitation de ses</Line>\n          <Line>auteurs dite rue de Suez, à l'âge d'un an quatorze</Line>\n          <Line>mois et cinq jours. Et lecture faite du présent</Line>\n          <Line>acte de décès, les comparans ont déclaré ne-</Line>\n          <Line>pouvoir signer, attendu la solennité du jour du sabba</Line>\n          <Line>notre officier de l'état civil avons signé, avec</Line>\n          <Line>le sieur <Emphasis type=\"underline\">Antoine Schacalaga</Emphasis> concierge de cette Mairie</Line>\n          <Line>lequel ayant prêté serment nous a servi d'interprète.</Line>\n          <Line>schacalaga</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lessery</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cents quarante six, le vingt quatre</Line>\n          <Line>octobre à deux heures du soir, Devant nous Charles</Line>\n          <Line>Pascal Cesseps, Maire de la ville d'oran (algerie)</Line>\n          <Line>officier de l'état civil, sont comparus; les sieurs <Emphasis type=\"underline\">Chelmo</Emphasis></Line>\n          <Line><Emphasis type=\"underline\">Ghighi</Emphasis>, israëlite, natif d'oran, âgé de vingt cinq</Line>\n          <Line>ans, portefain, domicilié et demeurant à oran;</Line>\n          <Line>rue Wagrou N° 26; et Vouda Levi, israëlite, âgé de</Line>\n          <Line>trente six ans, marchand d'étoffes, domicilié et de-</Line>\n          <Line>meurant à oran rue de Suez; lesquels nous ont</Line>\n          <Line>déclaré qu'hier, vingt trois octobre courant à neuf</Line>\n          <Line>heures du soir, le nommé <Emphasis type=\"underline\">Mouchi</Emphasis>, israëlite, né</Line>\n          <Line>à oran, le vingt trois Juillet mil huit cent quarante</Line>\n          <Line>cinq, fils légitime du premier Déclarant, et de</Line>\n          <Line>dame <Emphasis type=\"underline\">Hara</Emphasis> Ghighi, israëlite, native de cette ville</Line>\n          <Line>âgée de dix huit ans sans profession sont</Line>\n          <Line>épouse légitime, et décédé dans l'habitation</Line>\n          <Line>de ses auteurs, à l'âge d'un an trois mois,</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/fc9f3cc6c23d228c95d6e7bc.png",
+    "sha256": "8082e7bda357d7605a97ddb69aad28e11223e238827a30a1bcf43b6fc7051247",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.217911,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d76b610460178ce5cf9a593c1af5e934b70d3f2910e2c6c91f53ba2fd148fcbd",
+    "visual_hash": "14ed1b175bf43a5cbb9444a6f0d72b65005108a1a41177e920ae46ff923ede6b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.42050479198224,
+  "load_seconds": 2.085123458004091,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 2392702976,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1085,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3d667e6f56d509d9fb5d1935",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0531.jpg",
+    "canvas_id": "ark:/61561/c5680e964599713b683f980f13b5bbee/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-c5680e964599713b683f980f13b5bbee/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-c5680e964599713b683f980f13b5bbee",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "GHIGHI, MOUCHI"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0531.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/3d667e6f56d509d9fb5d1935.jpg",
+      "sha256": "4afc710654fd69e58e38337f65848ab20037915fcdf405022d958e85bc631598",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.227386,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "bf82cd800ff8a127fdf6233b55eecbf651f12a5372c2a22c0400e6ce8b9e037c",
+      "visual_hash": "2227345da538cb46a3fe954f52152854530d29056813438a2482ce81fafe943d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4afc710654fd69e58e38337f65848ab20037915fcdf405022d958e85bc631598",
+    "bytes": 1350857,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/fc9f3cc6c23d228c95d6e7bc.png",
+    "page_id": "fc9f3cc6c23d228c95d6e7bc",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/3d667e6f56d509d9fb5d1935.jpg",
+    "crop_sha256": "8082e7bda357d7605a97ddb69aad28e11223e238827a30a1bcf43b6fc7051247"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a4791a236daa871097fd1ce7200e0fa7ad43834ee3fb380c6313d870799112ea",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1d48b4fa23e8cb7b29f9a4a5",
+  "page_id": "5cfe17c244764a3ba060d51c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a death declaration and subsequent official actions in Oran, Algeria, dated 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>899B</PageNumber>\n    </Header>\n    <Body>\n      <RecordEntry>\n        <Paragraph>\n          <Line>demeurant à oran, chemin de la mosquee</Line>\n          <Line>de Karghenta, Et Joseph. Augustin, âgé —</Line>\n          <Line>de trente ans, vitrier, demeurant en —</Line>\n          <Line>cette ville rue de l'atlas, N°3; Lesquels</Line>\n          <Line>nous ont déclaré que hier, à cinq heures</Line>\n          <Line>du soir, est Décédé, au domicile Paternel et</Line>\n          <Line>maternel, un enfant du sexe féminin, âgé</Line>\n          <Line>de sept Jours, nommée Catherine-Victoire</Line>\n          <Line>Thomas, fille légitime et mineure —</Line>\n          <Line>du sieur Louis Thomas, premier —</Line>\n          <Line>déclarant, et de Marie Basia, son</Line>\n          <Line>épouse, âgée De trente-trois ans, —</Line>\n          <Line>originaire comme lui de Perpignan</Line>\n          <Line>département des Pyrennees-Orientales.</Line>\n          <Line>ce Décès est constaté par certificat —</Line>\n          <Line>ci-rapporté de n<Emphasis type=\"underline\">o</Emphasis>. le Docteur Blanc.</Line>\n          <Line>Et ont les Dits comparans</Line>\n          <Line>signé avec nous, officier de</Line>\n          <Line>l'Etat civil, le présent acte de Décès,</Line>\n          <Line>après lecture faite./.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>le maire</Line>\n          <Line>P. Lefsepar</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis>. 185.</Line>\n        <Line>Isabelle Carbonel</Line>\n        <Line>maire.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-12-02\">\n        <Paragraph>\n          <Line>L'an mil huit cent trente-sept, le —</Line>\n          <Line>deux Décembre, à une heure de relevée, —</Line>\n          <Line>Devant nous, Charles Pascal Lefsepar, —</Line>\n          <Line>maire, officier de l'Etat civil à oran —</Line>\n          <Line>(Afrique), sont comparus les Dicurs françois</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/5cfe17c244764a3ba060d51c.png",
+    "sha256": "a4791a236daa871097fd1ce7200e0fa7ad43834ee3fb380c6313d870799112ea",
+    "width": 2248,
+    "height": 3136,
+    "format": "PNG",
+    "ink_fraction": 0.12001,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "91862820e453aa4bc3df9cdcfe4cc43d6daf00c4446e5fbf8a24f16b89ba60eb",
+    "visual_hash": "2c3d682302c722df2efb31f0f07a60efa1e9bf94661680ee663cf62ae40cf40c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.63776991600753,
+  "load_seconds": 2.1995415829878766,
+  "peak_mlx_bytes": 6101655774,
+  "process_peak_rss_bytes": 2397454336,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 754,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "daf160bd3710eeec97ade896",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0011.jpg",
+    "canvas_id": "ark:/61561/e0406de3f1d9f5512761d5603a4bb5f5/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e0406de3f1d9f5512761d5603a4bb5f5/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e0406de3f1d9f5512761d5603a4bb5f5",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "CARBONEL, ISABELLE"
+    },
+    "declared_width": 4335,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0011.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4335,
+    "height": 3136,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1837-deaths-full/daf160bd3710eeec97ade896.jpg",
+      "sha256": "4ddbff57cf4373b9bfe87f3c49ba138f0de4c62343b4a9535038eccb22e7b72d",
+      "width": 4335,
+      "height": 3136,
+      "format": "JPEG",
+      "ink_fraction": 0.132629,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7326337d091ae635fc615d2023eb1d2c031c55acf811dae71e8b7bd303bc8b22",
+      "visual_hash": "103b6f38e541b86143ae88456eff3b85a5d5ff216ac28f0fd469fd882957598c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4ddbff57cf4373b9bfe87f3c49ba138f0de4c62343b4a9535038eccb22e7b72d",
+    "bytes": 960582,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/5cfe17c244764a3ba060d51c.png",
+    "page_id": "5cfe17c244764a3ba060d51c",
+    "side": "right",
+    "crop_box": [
+      2087,
+      0,
+      4335,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/daf160bd3710eeec97ade896.jpg",
+    "crop_sha256": "a4791a236daa871097fd1ce7200e0fa7ad43834ee3fb380c6313d870799112ea"
+  }
+}

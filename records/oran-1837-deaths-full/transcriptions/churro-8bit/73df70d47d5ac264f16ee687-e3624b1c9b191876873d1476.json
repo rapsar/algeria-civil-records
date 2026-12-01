@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4207b648a1b48e27976ce868e4cbf55f080a74e9e5aabe9e9dcbc3bbcdd6521f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e3624b1c9b191876873d1476",
+  "page_id": "73df70d47d5ac264f16ee687",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <Language>Arabic</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a death declaration and a related statement, likely from a French administrative or notarial context.</Description>\n    <Script>Latin</Script>\n    <Script>Arabic</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>que hier, à huit heures du soir, il est décédé</Line>\n        <Line>au Domicile de Mossi ben Bouset, âgé de</Line>\n        <Line>soixante ans, rue Napoléon, n° 86; la</Line>\n        <Line>nommée Samena Ben liaou fevi, ~</Line>\n        <Line>âgée de vingt-six ans, femme légitime</Line>\n        <Line>du susdit Mossi.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Cette déclaration, faite en présence du</Line>\n        <Line>Sieur Rabbin Maklouf Guenon, âgé de</Line>\n        <Line>trente-deux ans, demeurant rue d'austerlitz, n° 27;</Line>\n        <Line>&amp; le susdit Sadia Médioni le déclarant</Line>\n        <Line>au nom de Mossi, le mari, malade.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le présent acte de décès signé par</Line>\n        <Line>nous, officier de l'état civil, avec le</Line>\n        <Line>déclarant et en son nom.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>ד\"ל ז\"ל</Line>\n        <Line>ל\"ה</Line>\n        <Line>ל\"ה</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire.</Line>\n        <Line>D. Lefebvre</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 94.</Line>\n        <Line>un</Line>\n        <Line>forjeï-</Line>\n        <Line>Davod</Line>\n        <Line>un</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <DateLine>\n          <Line>Du mil huit cent trente-sept, le vingt-sept</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Buillet, devant nous, Charles-Fascal Lesseps, ~</Line>\n          <Line>maire, officier de l'état-civil à oran (afrigue),</Line>\n          <Line>est comparu, à midi:</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le sieur Davoud ben Kalifa, forteur</Line>\n          <Line>d'eau, âgé de vingt-cinq ans, demeurant rue de</Line>\n          <Line>Zurich, n° 8; - Lequel nous a déclaré, que la nuit</Line>\n          <Line>dernière, à deux heures du matin, il est décédé</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/73df70d47d5ac264f16ee687.png",
+    "sha256": "4207b648a1b48e27976ce868e4cbf55f080a74e9e5aabe9e9dcbc3bbcdd6521f",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.120682,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "62abf15938d9b7a73d4e0a4dbb2d53a414051755ba944567496ba0aeccc3cb5b",
+    "visual_hash": "13ee74f9f10643906d388f5b17d29b9bb5fae77ccfdae071122ae13d6f9a315f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.4546747909917,
+  "load_seconds": 2.7576926249894314,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2096594944,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 769,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6cd35f02c113b955523fa94d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0647.jpg",
+    "canvas_id": "ark:/61561/1b46823095b57bf6cb43127a38872789/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1b46823095b57bf6cb43127a38872789/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1b46823095b57bf6cb43127a38872789",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "FORJEI BENT DAOUD BEN KALIFA, [SANS]"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0647.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "1f481d56171adc5cef2095630df233af73122883096110db34a6d133328c9434",
+    "bytes": 856115,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/73df70d47d5ac264f16ee687.png",
+    "page_id": "73df70d47d5ac264f16ee687",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/6cd35f02c113b955523fa94d.jpg",
+    "crop_sha256": "4207b648a1b48e27976ce868e4cbf55f080a74e9e5aabe9e9dcbc3bbcdd6521f"
+  }
+}

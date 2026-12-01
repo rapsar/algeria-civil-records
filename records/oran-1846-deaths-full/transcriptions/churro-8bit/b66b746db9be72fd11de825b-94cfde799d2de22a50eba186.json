@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "afa4b001b91efd5521f2132744da853254be626c17d67cfd744847feadb57424",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "94cfde799d2de22a50eba186",
+  "page_id": "b66b746db9be72fd11de825b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a death or incident, likely from a register of the French colonial administration in Oran.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 625.</Line>\n        <Line>-</Line>\n        <Line>Joseph</Line>\n        <Line>Baussan</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Domicilié et demeurant au Village de Laferia, territoire</Line>\n        <Line>d'Oran, Cultivateur, entré au dit hôpital, le vingt six Août mil huit</Line>\n        <Line>cent quarante six, y est décédé avant huit vingt sept Août</Line>\n        <Line>courant à une heure du soir, à l'âge de trente cinq ans, accom-</Line>\n        <Line>pagné des suins Joseph Charles Kozin, âgé de Trente</Line>\n        <Line>sept ans, employé, domicilié et demeurant à Ker-</Line>\n        <Line>ganthas banlieue d'Oran, et Antoine Schaala-</Line>\n        <Line>luga, âgé de trente trois ans, concierge de cette Maison et</Line>\n        <Line>demeurant, Domicilié à Oran, Nous nous sommes</Line>\n        <Line>transporté au lieu ci-dessus indiqué, et il nous a été</Line>\n        <Line>déclaré que le dit Domicilio Pedemonte, est</Line>\n        <Line>vivement décédé ; De quoi Nous avons</Line>\n        <Line>dressé acte en présence des dits témoins qui ont</Line>\n        <Line>signé avec Nous <Emphasis type=\"underline\">Guichet de l'état civil</Emphasis></Line>\n        <Line>après lecture faite.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Joseph Kozin</Line>\n        <Line>Schaaluga</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lefrêpel</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante six, le vingt neuf Août</Line>\n        <Line>à dix heures du matin. Nous Charles Pascal Lefrêpel</Line>\n        <Line>maire de la ville d'Oran (Algérie) officier de l'état</Line>\n        <Line>civil, sur l'avis qui nous a été donné par M</Line>\n        <Line>Abder, officier d'administration Comptable de l'hôpi-</Line>\n        <Line>tal militaire de cette Ville, que le suivan Joseph</Line>\n        <Line>Baussan, Nativ de Peipignan, département des</Line>\n        <Line>Pyrénées Orientales, journalier, fils de (prénom</Line>\n        <Line>de Son père inconnus) et de Marie Marcelle,</Line>\n        <Line>Journalier, entré au dit hôpital le dix Avril</Line>\n        <Line>premier année, y est décédé le vingt huit Août courant à</Line>\n        <Line>cinq heures du matin, à l'âge de soixante ans, accompagné des</Line>\n        <Line>suins Joseph Charles Kozin, âgé de trente sept ans, employé</Line>\n        <Line>domicilié et demeurant à Kerganthas, banlieue d'Oran,</Line>\n        <Line>et Antoine Schaaluga, âgé de trente trois ans, employé</Line>\n        <Line>domicilié et demeurant à Oran rue Philippe, nous</Line>\n        <Line>nous sommes transportés au lieu ci-dessus indiqué, et il</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/b66b746db9be72fd11de825b.png",
+    "sha256": "afa4b001b91efd5521f2132744da853254be626c17d67cfd744847feadb57424",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.175934,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e7fb87a5217f43deeebe56e1f06ac06c97b211417cfd6e30071470fb755a6c6d",
+    "visual_hash": "72c201607471750a2de557330def821c5f13cfc6885e31d7c41e73f584a69a3e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.838577958988026,
+  "load_seconds": 2.176979665993713,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 899809280,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 966,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ce6e144910a313473570cfb2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0454.jpg",
+    "canvas_id": "ark:/61561/5ef5d9c1f8c8f028ff2209a222d79073/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5ef5d9c1f8c8f028ff2209a222d79073/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5ef5d9c1f8c8f028ff2209a222d79073",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "BAUSSAN, JOSEPH"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0454.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4314,
+    "info_height": 3168,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/ce6e144910a313473570cfb2.jpg",
+      "sha256": "2ade9ec51136bf1bd510a38d8e4378344fe73707177daa7bfb5193c10b7c7031",
+      "width": 4314,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.167953,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "aba0433e42e1b65b25503723d64c5fcb7c2209dc8d66f95a13e5fd03dc1c7474",
+      "visual_hash": "73ed9ae145d89f1688d94f4eab4c4993d46df1970de5837c87dbbeb289295c47",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2ade9ec51136bf1bd510a38d8e4378344fe73707177daa7bfb5193c10b7c7031",
+    "bytes": 1088881,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/b66b746db9be72fd11de825b.png",
+    "page_id": "b66b746db9be72fd11de825b",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/ce6e144910a313473570cfb2.jpg",
+    "crop_sha256": "afa4b001b91efd5521f2132744da853254be626c17d67cfd744847feadb57424"
+  }
+}

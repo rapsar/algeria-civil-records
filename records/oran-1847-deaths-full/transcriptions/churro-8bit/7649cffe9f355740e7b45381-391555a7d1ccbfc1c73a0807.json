@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6ffd43f62e0905d68067efc596aa37d0723649f4add2261aa51334f2745b83b2",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "391555a7d1ccbfc1c73a0807",
+  "page_id": "7649cffe9f355740e7b45381",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial deed concerning the declaration of Josefa Mira and her husband Manuel Mira, dated November 7, 1878, in Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>77</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>même maison que les Déclarans à l'âge de</Line>\n        <Line>soixante sept ans sans autres renseignemens. Et,</Line>\n        <Line>lecture faite du présent acte de décès, le premier</Line>\n        <Line>Comparant à déclaré ne savoir écrire. Nous</Line>\n        <Line>officiers de l'état civil avons signé avec le</Line>\n        <Line>second Comparant.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Signé: Marché et Pleneps maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>pour copie conforme</Line>\n        <Line>Remaire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>D. Lefsepas</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 780</Line>\n        <Line>Josefa</Line>\n        <Line>Mira</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Oran mil huit cent soixante sept le</Line>\n        <Line>huit novembre à deux heures de relevée</Line>\n        <Line>devant nous Charles Pascal Lessyrs maire</Line>\n        <Line>de la Ville d'Oran (Algérie) officier de l'état</Line>\n        <Line>comparant les sieurs Manuel Mira,</Line>\n        <Line>natif d'ElDia province d'Alicante (Espagne)</Line>\n        <Line>âgé de trente quatre ans domicilié</Line>\n        <Line>et demeurant à Oran rue de Berlin et</Line>\n        <Line>Joaquin Vera, âgé de vingt deux ans</Line>\n        <Line>domicilié et demeurant à Oran</Line>\n        <Line>même maison que le précédent, lesquels nous</Line>\n        <Line>ont déclaré qu'hier sept novembre présente</Line>\n        <Line>année à cinq heures du soir la nommée</Line>\n        <Line>Josefa native d'ElDia province susdite,</Line>\n        <Line>fille légitime du premier déclarant, et</Line>\n        <Line>de Dohores Juan native d'ElDia susdit</Line>\n        <Line>âgée de trente quatre ans, sans profession</Line>\n        <Line>son épouse, est décédée dans l'habitation</Line>\n        <Line>de ses auteurs à l'âge de deux ans. Et, lecture</Line>\n        <Line>faite du présent acte de décès, le second Com-</Line>\n        <Line>parant a déclaré ne savoir. Nous officiers de</Line>\n        <Line>l'état civil avons signé avec le sieur hyppolite</Line>\n        <Line>Lumain employé en cette maison ayant prêté serment</Line>\n        <Line>nous a servi d'interprète le prix de ladéfente à égalem<Emphasis type=\"underline\">ent</Emphasis> signé</Line>\n        <Line>Signé: Manuel Mira, A. Wamain Pleneps maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>pour copie conforme Le maire</Line>\n        <Line>D. Lefsepas</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/7649cffe9f355740e7b45381.png",
+    "sha256": "6ffd43f62e0905d68067efc596aa37d0723649f4add2261aa51334f2745b83b2",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.085312,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5f91961441f9959f2a4841cb2c7b4bb58e88f17d4b40a17ad8da728e3a6db940",
+    "visual_hash": "20704f28f3aaebcf5208405a031583ff5486eb6d09df4ebadfd51df312d4612c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.505183291010326,
+  "load_seconds": 2.2525165829865728,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2306850816,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 920,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "27e12db3e1709e9539848cd1",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0449.jpg",
+    "canvas_id": "ark:/61561/f3a60fe0bf61565d8a4d2d15337ada9c/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f3a60fe0bf61565d8a4d2d15337ada9c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f3a60fe0bf61565d8a4d2d15337ada9c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "ICART, LOUIS, DONATIEN"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0449.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/27e12db3e1709e9539848cd1.jpg",
+      "sha256": "66c31ca00618e52edb7f0b6f649cba4e4c8a547dc97c4d546156bc607f393225",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.078247,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2098136e7198d730bf8e108c9b95227788846f93121bdeb5b01216cdb1a2dc05",
+      "visual_hash": "3f10f9a8e3e6e7d5411beee2b3cff6851e613e3d7ab55bb3a413654f88f7b3fe",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "66c31ca00618e52edb7f0b6f649cba4e4c8a547dc97c4d546156bc607f393225",
+    "bytes": 774921,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/7649cffe9f355740e7b45381.png",
+    "page_id": "7649cffe9f355740e7b45381",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/27e12db3e1709e9539848cd1.jpg",
+    "crop_sha256": "6ffd43f62e0905d68067efc596aa37d0723649f4add2261aa51334f2745b83b2"
+  }
+}

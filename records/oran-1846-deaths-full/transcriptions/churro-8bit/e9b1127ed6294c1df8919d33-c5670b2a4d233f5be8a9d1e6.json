@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "816729d6ed4b8f71522e84128c6ca93cdd8bfef1c45269f5eee9a7a595963a6b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c5670b2a4d233f5be8a9d1e6",
+  "page_id": "e9b1127ed6294c1df8919d33",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1846, concerning Maria Josefa Gomez and Guiseppe Delorma.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 953</Line>\n        <Line>Maria Josefa</Line>\n        <Line>Gomez.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>lecture du présent acte de décès, les Comparans ont</Line>\n          <Line>déclaré ne savoir écrire, Nous Officier de l'état</Line>\n          <Line>civil avons signé avec le sieur Antoine Schavaluga</Line>\n          <Line>Concierge de cette Maison, lequel ayant prêté serment</Line>\n          <Line>nous a servi d'interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le Cinq-</Line>\n          <Line>Décembre, à deux heures du releve, devant nous</Line>\n          <Line>Charles Pascal Lefébure, Maire de la ville d'Oran,</Line>\n          <Line>(Algérie) officier de l'état civil, sous Comparans,</Line>\n          <Line>les sieurs Francisco Corner, âgé de vingt Six</Line>\n          <Line>ans, Journalier, domicilié et demeurant à Oran</Line>\n          <Line>rue Napoléon; et Mariano Bernaver, âgé de huit</Line>\n          <Line>ans, Journalier, domicilié et demeurant à Oran</Line>\n          <Line>rue Napoléon. lesquels nous ont déclaré qu'hier</Line>\n          <Line>quatre Décembre présente année, à cinq heures</Line>\n          <Line>du soir, la nommée Maria Josefa Gomez,</Line>\n          <Line>nativé d'Oran, fille légitime du sieur Jose Gomez,</Line>\n          <Line>natif de Maurice, (Espagne) âgé de trente ans,</Line>\n          <Line>Journalier, domicilié et demeurant à Oran, en</Line>\n          <Line>quatre bras, en ce moment en voyage à Clermont;</Line>\n          <Line>et de Maria Ramos, natale du dit Maurice, âgée</Line>\n          <Line>de trente trois ans, sans profession, son épouse,</Line>\n          <Line>et décidée dans l'habitation de ses auteurs après avoir</Line>\n          <Line>vu huit jours. Et après lecture du présent acte</Line>\n          <Line>de décès, les comparans ont déclaré ne savoir écrire</Line>\n          <Line>Nous officier de l'état civil avons signé, avec</Line>\n          <Line>le sieur Antoine Schavaluga Concierge de cette</Line>\n          <Line>Maison, lequel ayant prêté serment nous a</Line>\n          <Line>servi d'interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 954</Line>\n        <Line>Guiseppe</Line>\n        <Line>Delorma</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le Sept Décembre,</Line>\n          <Line>à huit heures du matin, devant nous, Charles</Line>\n          <Line>Pascal Lefébure, Maire de la ville d'Oran (Algérie),</Line>\n          <Line>Officier de l'état civil, sous comparans les sieurs</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/e9b1127ed6294c1df8919d33.png",
+    "sha256": "816729d6ed4b8f71522e84128c6ca93cdd8bfef1c45269f5eee9a7a595963a6b",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.194275,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ca96372d21b1334ead183cc18561f07fcfe06887301d7261821afbc5520836ac",
+    "visual_hash": "1e4e85a89011c85df21a4dc3c6111d010446a959b910bf1f1a6566fd07b080cb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.57839741700445,
+  "load_seconds": 3.885167458007345,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1055162368,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1000,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2da01f228f9edbd0d8bc3927",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0579.jpg",
+    "canvas_id": "ark:/61561/c6053de5235668f782dc1e27c9ceea75/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-c6053de5235668f782dc1e27c9ceea75/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-c6053de5235668f782dc1e27c9ceea75",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "DELORMA, GUISEPPE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0579.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/2da01f228f9edbd0d8bc3927.jpg",
+      "sha256": "d8670f15d229b0faf380824ad435e228faa362fbc98c0a4e3eba4cb752c4f05d",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.170883,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8d697349f45d294ad7eb3e5ef491466773775ab28197da5e74c6aa550183bb71",
+      "visual_hash": "e3a063fbb7b802e1e3f0b7831f12c99c66214aaeb9f12a775a3a1df4eb4bbef8",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d8670f15d229b0faf380824ad435e228faa362fbc98c0a4e3eba4cb752c4f05d",
+    "bytes": 1164402,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/e9b1127ed6294c1df8919d33.png",
+    "page_id": "e9b1127ed6294c1df8919d33",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/2da01f228f9edbd0d8bc3927.jpg",
+    "crop_sha256": "816729d6ed4b8f71522e84128c6ca93cdd8bfef1c45269f5eee9a7a595963a6b"
+  }
+}

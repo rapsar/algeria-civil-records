@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "bac541cc6d4c1d220a4c6300f39d610a348567bc7a24a8bab84d322d917a8de8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "cbf69125185b094c097ef25c",
+  "page_id": "b630a1e5afc260554191184e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of paper, handwritten in ink.</PhysicalDescription>\n    <Description>Extract from a French administrative record from Oran, Algeria, dated 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>heures du matin, Devant nous, Charles Pascal Lesseps, Maire</Line>\n        <Line>officier de l'état-civil à Oran (Afrique), est comparu :</Line>\n        <Line>Le Sieur Achmer ben-Guineim, (Arabe) âgé de Soixante</Line>\n        <Line>ans, manœuvre, demeurant rue Monthubor, sans numéro, lequel</Line>\n        <Line>nous a déclaré qu'hier, à Cinq heures du Soir, il est décédé</Line>\n        <Line>en son domicile, la nommée Barca, Son épouse légitime,</Line>\n        <Line>âgée de Quarante ans, Négresse.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Cette déclaration faite en présence du Sieur Lachmea,</Line>\n        <Line>âgé de Cinquante ans, Maire, Boucher, demeurant</Line>\n        <Line>place de l'hôpital, sans numéro.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les comparans, après lecture du présent texte</Line>\n        <Line>de décret, déclaré ne savoir signer, et le sieur Joseph Abraham</Line>\n        <Line>Sous-Inspecteur de police, faisant fonction d'Interprète,</Line>\n        <Line>a Signé avec nous, Officier de l'état-civil.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire ;</Line>\n        <Line>P. Lesseps</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 65.</Line>\n        <Line>Anne henriette</Line>\n        <Line>Treuver.</Line>\n      </MarginalNote>\n      <DateLine>\n        <Line>Du 20</Line>\n        <Line>1837</Line>\n      </DateLine>\n      <Paragraph>\n        <Line>Dans l'an mil huit cent trente-sept, le dix-sept Mai,</Line>\n        <Line>à une heure de relevée, Devant nous, Charles Pascal</Line>\n        <Line>Lesseps, Maire, officier de l'Etat-Civil à Oran, afrique,</Line>\n        <Line>est comparu :</Line>\n        <Line>Le Sieur Treuver (antoine). Mâtre Carrié</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 27.601829458002612,
+  "load_seconds": 1.5190900000015972,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2317352960,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 682,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "875f244b287146e491095ac0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0634.jpg",
+    "canvas_id": "ark:/61561/78cf9e68e77b54b3c676193419033efa/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-78cf9e68e77b54b3c676193419033efa/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-78cf9e68e77b54b3c676193419033efa",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "FATMA BENT SALEM GOURMA, [SANS]"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0634.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "c84dea00928aaa2002c4852f66ffd3c06798a4b96068f29d62a5ab8e67b4e9e8",
+    "bytes": 801107,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/b630a1e5afc260554191184e.png",
+    "page_id": "b630a1e5afc260554191184e",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/875f244b287146e491095ac0.jpg",
+    "crop_sha256": "bac541cc6d4c1d220a4c6300f39d610a348567bc7a24a8bab84d322d917a8de8"
+  }
+}

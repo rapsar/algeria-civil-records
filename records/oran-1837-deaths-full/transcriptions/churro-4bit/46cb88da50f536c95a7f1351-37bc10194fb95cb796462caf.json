@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "14e4ee3a0010e19bfbabf88bb88b00326bb8d87c29efd58db5b5dcd1c1d1f84b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "37bc10194fb95cb796462caf",
+  "page_id": "46cb88da50f536c95a7f1351",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial deed concerning the declaration of death of Faratschi Saous and Zabra.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>7497</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No. 146.</Line>\n        <Line>Zabra</Line>\n        <Line>Faratschi</Line>\n        <Line>Saous.</Line>\n        <Line>nègre</Line>\n        <Line>nègresse.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L’an mil huit Cent trente Sept, le Vingt-</Line>\n        <Line>Sept septembre, à trois heures de relevée, ~</Line>\n        <Line>devant nous, Charles-Sascal Lesseps, Maire,</Line>\n        <Line>officier de l’Etat civil à Oran (Afrique), est</Line>\n        <Line>Comparu le sieur Faratschi Saous, âgé</Line>\n        <Line>de Vingt cinq ans, Nègre demeurant rue</Line>\n        <Line>Montabor; lequel a déclaré que hier, à</Line>\n        <Line>quatre heures du soir, il est décédé, au</Line>\n        <Line>Domicile paternel &amp; maternel, la nommée</Line>\n        <Line>Zabra, âgée de trois ans, fille dudit</Line>\n        <Line>Comparant, &amp; de Messra, Nègresse, âgée</Line>\n        <Line>de vingt &amp; un ans, sa femme légitime.</Line>\n        <Line>Cette déclaration faite en présence des</Line>\n        <Line>Nommés. ali ben ali, âgé de Vingt &amp; cinq</Line>\n        <Line>ans, Maire, Instituteur, demeurant rue</Line>\n        <Line>Montabor; &amp; Mouhamed ben barchi,</Line>\n        <Line>âgé de trente ans, Nègre, Postelais à la</Line>\n        <Line>marine, demeurant au domicile du</Line>\n        <Line>Comparant.</Line>\n        <Line>Et ont le Comparant &amp; le témoin</Line>\n        <Line>Mouhamed ben barchi déclaré ne savoir</Line>\n        <Line>Signer; Le sieur ali ben ali a signé</Line>\n        <Line>avec nous, officier de l’Etat civil, le</Line>\n        <Line>présent acte de Décès, après lecture</Line>\n        <Line>faite y.</Line>\n        <Line>Le Maire.</Line>\n        <Line>C. Lesseps</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 34.36013720799383,
+  "load_seconds": 1.882441417001246,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2632105984,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 712,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "00613d8bc900a1721dc3b97c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0674.jpg",
+    "canvas_id": "ark:/61561/44fbbbdd9da71b9546b142faf96860cd/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-44fbbbdd9da71b9546b142faf96860cd/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-44fbbbdd9da71b9546b142faf96860cd",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "ZAHRA BENT FARATSCHI SAOUS, [SANS]"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0674.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "08b071680280b1401836cfc27aba01967de3701fdcd38eb4de7221b65f60a8ce",
+    "bytes": 843440,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/46cb88da50f536c95a7f1351.png",
+    "page_id": "46cb88da50f536c95a7f1351",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/00613d8bc900a1721dc3b97c.jpg",
+    "crop_sha256": "14e4ee3a0010e19bfbabf88bb88b00326bb8d87c29efd58db5b5dcd1c1d1f84b"
+  }
+}

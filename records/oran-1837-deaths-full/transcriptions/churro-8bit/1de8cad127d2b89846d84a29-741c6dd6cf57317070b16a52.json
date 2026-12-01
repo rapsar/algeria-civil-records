@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a9f25ed7830527595e9416d14e2bfe3903115facfaaee28311a948afa6688ea8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "741c6dd6cf57317070b16a52",
+  "page_id": "1de8cad127d2b89846d84a29",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page from a French administrative register, likely from Oran, Algeria, dated 1836. Contains entries related to deaths and military personnel.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>il est décédé au susdit domicile le nommé</Line>\n        <Line>Eysa ben Haby, âgé de vingt-cinq ans,</Line>\n        <Line>parent du déclarant, fils légitime de feu</Line>\n        <Line>Kassem, Mozzabite, &amp; de Lala ben aysa,</Line>\n        <Line>sa femme, âgée de cinquante ans, absente</Line>\n        <Line>d'Oran.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le présent acte de décès fait en</Line>\n        <Line>présence de Ahmed Kaouacha, âgé de trente</Line>\n        <Line>ans, marchand, rue de gânes, n° 9, qui a</Line>\n        <Line>concouru à ladite déclaration, &amp; également</Line>\n        <Line>en présence de Yousef Abraham, Sous-</Line>\n        <Line>inspecteur de police, faisant fonction</Line>\n        <Line>d'interprète lequel a signé avec nous,</Line>\n        <Line>officier de l'Etat-civil, les comparans</Line>\n        <Line>ayant déclaré ne savoir signer, après lecture</Line>\n        <Line>faite.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <RecordEntry date=\"1836-08-29\">\n        <DateLine>\n          <Line>L'an mil huit Cent trente-sept, le vingt-six</Line>\n          <Line>aout, à neuf heures du matin, devant nous,</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Charles Pascal Lefébure, maire, officier de</Line>\n          <Line>l'Etat-civil à Oran (afrigue), sont comparus:</Line>\n          <Line>M. M. Falyart (marie-Louis-hypolite),</Line>\n          <Line>sous-lieutenant au 2e régiment des chasseurs</Line>\n          <Line>d'afrigue, âgé de vingt-huit ans, en garnison</Line>\n          <Line>Oran, &amp; Apibet (paul-Bernardin, Joseph),</Line>\n          <Line>sous-lieutenant audit régiment, âgé de</Line>\n          <Line>trente-trois ans; Lesquels ont déclaré que</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 117.</Line>\n        <Line>un</Line>\n        <Line>Clémence</Line>\n        <Line>Josephine</Line>\n        <Line>marie</Line>\n        <Line>-Lécuyer.</Line>\n        <Line>un</Line>\n        <Line>+</Line>\n        <Line>approuvé les preuves,</Line>\n        <Line>marie louis hypolite</Line>\n        <Line>Falyart, Paul Apibet</Line>\n        <Line>et Joseph Bernardin</Line>\n        <Line>aux quatrième &amp;</Line>\n        <Line>septieme lignes /.</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lefébure</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/1de8cad127d2b89846d84a29.png",
+    "sha256": "a9f25ed7830527595e9416d14e2bfe3903115facfaaee28311a948afa6688ea8",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.142609,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "47e9a839d6210763e80033a6112090b6352204ce368b38a610a38ed804c47ba1",
+    "visual_hash": "0e238c60afd040cbf0ef2beeea647bfd4695c17cce8a409ba4937d92832bd7a5",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.61069387500174,
+  "load_seconds": 2.792308583011618,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2029191168,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 911,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2be61c3bc5aa9f09562878b8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0659.jpg",
+    "canvas_id": "ark:/61561/8541a719f2ac70678ba461637c52c61e/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8541a719f2ac70678ba461637c52c61e/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8541a719f2ac70678ba461637c52c61e",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "LECUYER, CLEMENCE, JOSEPHINE, MARIE"
+    },
+    "declared_width": 4300,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0659.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4300,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "4dbaf0d061578cdc3851870a3257be0298c4d7520016dfc5033cb93ad885f94f",
+    "bytes": 927705,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/1de8cad127d2b89846d84a29.png",
+    "page_id": "1de8cad127d2b89846d84a29",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/2be61c3bc5aa9f09562878b8.jpg",
+    "crop_sha256": "a9f25ed7830527595e9416d14e2bfe3903115facfaaee28311a948afa6688ea8"
+  }
+}

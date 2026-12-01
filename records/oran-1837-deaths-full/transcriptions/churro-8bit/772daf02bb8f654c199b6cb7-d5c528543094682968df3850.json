@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f01a98a50113f008a26c4b4153578541609e8fe8a0892f1ba49afca432d48351",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d5c528543094682968df3850",
+  "page_id": "772daf02bb8f654c199b6cb7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Extract from a civil register concerning a declaration made in Oran, Algeria, dated May 4, 1837, and a related entry from Clemence, Algeria, dated May 31, 1836.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>actes de l'état-civil, faits hors du territoire français pour le</Line>\n        <Line>détachement de Clemence, que la nommée Reine Riaux, du</Line>\n        <Line>Sexe féminin, fille de Philippe Riaux et de Jeanette Renard.</Line>\n        <Line>native d'Oran (Afrique), est décédée à Clemence par suite de</Line>\n        <Line>Colite, le Vingt-trois Juillet mil huit cent trente six, à onze</Line>\n        <Line>heures du matin. D'après la déclaration à nous faite le</Line>\n        <Line>Vingt-trois Juillet par les trois témoins mâles et majeurs</Line>\n        <Line>voulus par la loi, lesquels ont signé au Registre</Line>\n        <Line>avec nous D. ».</Line>\n      </Paragraph>\n      <DateLine>\n        <Line>A Clemence, le Vingt-trois Juillet 1836.</Line>\n      </DateLine>\n      <Paragraph>\n        <Line>Pour Extraire Conforme:</Line>\n        <Line>Signé: Meyer.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Pour Copie Conforme:</Line>\n        <Line>Le Maire,</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 57.</Line>\n        <Line>Maklouf Ago.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-05-04\">\n        <DateLine>\n          <Line>L'an Mil huit cent trente-sept, le quatre Mai, à huit</Line>\n          <Line>heures du matin, Devant nous, Charles-Pascal Lefébure, Maire,</Line>\n          <Line>Officier de l'état-civil à Oran (Afrique), est comparu: —</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Le Sieur Ago Amsalem, âgé de Vingt-huit ans, Boucher,</Line>\n          <Line>demeurant rue d'Austerlitz, N° 53; Lequel nous a déclaré</Line>\n          <Line>qu'hier, à dix heures du Soir, il est décédé en son domicile un</Line>\n          <Line>Enfant du Sexe Masculin nommé Maklouf, âgé de trois mois.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Cette déclaration faite en présence du Sieur Salomon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 36.991908833995694,
+  "load_seconds": 2.1139249999978347,
+  "peak_mlx_bytes": 6066882509,
+  "process_peak_rss_bytes": 3163373568,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 765,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e8d2fddbe6bcd7e21756314c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0631.jpg",
+    "canvas_id": "ark:/61561/9052fe2b1171834b9a0930bdac084815/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9052fe2b1171834b9a0930bdac084815/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9052fe2b1171834b9a0930bdac084815",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "MICOUD, ANTOINE"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0631.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "bb262e50ed3fa0827f52c762a2a63be282398cd215211c9135849d0aed419afa",
+    "bytes": 858417,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/772daf02bb8f654c199b6cb7.png",
+    "page_id": "772daf02bb8f654c199b6cb7",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/e8d2fddbe6bcd7e21756314c.jpg",
+    "crop_sha256": "f01a98a50113f008a26c4b4153578541609e8fe8a0892f1ba49afca432d48351"
+  }
+}

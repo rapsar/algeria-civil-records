@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e98b9c6c60e24b3d23a511cc4bcda32c22c7b0fb9590a0fed7beacc5308ec378",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "30415bba09aefe83ada90d7c",
+  "page_id": "ef5433eb7fbebe3b16489733",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries on a single page of a register.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, likely from Oran, Algeria, dated 1847. The first entry concerns Abdellah. The second entry, numbered 861, concerns Catherine Bastouille Veuve Delapierre.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 860</Line>\n        <Line>Abdellah</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>de décès les comparans ont Signé avec Nous</Line>\n          <Line>officier de l'état civil.</Line>\n          <Line>Signé: Delbret, Guyet et Plessps Maire</Line>\n          <Line>Pour copie Conforme</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>En mil huit Cent quarante Sept le</Line>\n          <Line>Vingt-cinq novembre à neuf heures et demie du</Line>\n          <Line>matin Devant Nous Charles Pascal Plessps Maire</Line>\n          <Line>(algérie) officier de l'état civil, sont Comparus</Line>\n          <Line>les Sieurs Hamouda Hamed, Coutouglis âgé de</Line>\n          <Line>cinquante ans, Chaouz du Cadi, domicilié et demeurant</Line>\n          <Line>à Oran rue Montebello N°11 et Mohammed oul</Line>\n          <Line>Raïz ali Coutouglis, âgé de Vingt cinq ans pro-</Line>\n          <Line>priétaire Domicilié et demeurant à Oran rue</Line>\n          <Line>Mont Thabor, lesquels nous ont Déclaré qu'hier</Line>\n          <Line>Vingt quatre Novembre à Deux heures du soir le</Line>\n          <Line>nommé Abdellah, natif de l'Empire du Maroc</Line>\n          <Line>sans profession, demeurant à Oran à la grande</Line>\n          <Line>Mosquée, rue philippe, est Décédé au dit lieu à</Line>\n          <Line>l'âge de quarante ans sans autres renseignements.</Line>\n          <Line>Et, lecture faite du présent Acte de décès, le</Line>\n          <Line>premier déclarant a dit ne savoir écrire. Nous</Line>\n          <Line>officier de l'état civil avons Signé avec le second.</Line>\n          <Line>Tous partent français.</Line>\n          <Line>Signé: Mohammed, et Plessps Maire</Line>\n          <Line>Pour copie Conforme</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 861</Line>\n        <Line>Catherine</Line>\n        <Line>Bastouille</Line>\n        <Line>Veuve</Line>\n        <Line>Delapierre</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>En mil huit Cent quarante Sept le</Line>\n          <Line>Vingt cinq novembre à une heure et relevée</Line>\n          <Line>devant nous Charles Pascal Plessps, Maire de la</Line>\n          <Line>Ville d'Oran (algérie) officier de l'état civil, sont</Line>\n          <Line>Comparus les Sieurs Etienne Boucherelle âgé de</Line>\n          <Line>cinquante un ans maçon domicilié et demeurant</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/ef5433eb7fbebe3b16489733.png",
+    "sha256": "e98b9c6c60e24b3d23a511cc4bcda32c22c7b0fb9590a0fed7beacc5308ec378",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.079391,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e0b746727cbc640aac1930947a185820f73683fb4eddf79fa5932e417b215de6",
+    "visual_hash": "c35e9b843be466cd9c04f9d915910a494dbb52107c4b5144d1c8b6d1c4d3da43",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.29035308299353,
+  "load_seconds": 2.221195209014695,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2000814080,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 955,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2df484973b08b4e540194027",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0480.jpg",
+    "canvas_id": "ark:/61561/8c8d3c86e9edad52d201f7a5c5c7f91a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8c8d3c86e9edad52d201f7a5c5c7f91a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8c8d3c86e9edad52d201f7a5c5c7f91a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "BASTOULLE, CATHERINE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0480.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/2df484973b08b4e540194027.jpg",
+      "sha256": "a67009a76c59be9b71884120ca4873e9bcf04bdb194872ffef3f86f2914d9b90",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.067642,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fdeb94cc78e636a8bd79704275211d38e865b53a8ab07ab8a4dea58fbaf7784a",
+      "visual_hash": "c3aa838b6608f6a561563378920028af546c20c97842cde0c625193e10a81c32",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "a67009a76c59be9b71884120ca4873e9bcf04bdb194872ffef3f86f2914d9b90",
+    "bytes": 703787,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/ef5433eb7fbebe3b16489733.png",
+    "page_id": "ef5433eb7fbebe3b16489733",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/2df484973b08b4e540194027.jpg",
+    "crop_sha256": "e98b9c6c60e24b3d23a511cc4bcda32c22c7b0fb9590a0fed7beacc5308ec378"
+  }
+}

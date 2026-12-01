@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "080c912d7326aa964bb0d92da745be805380818563e8662b8238456fd47ba17d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "25ba8c58ed05cdec1f6cd31c",
+  "page_id": "2edd8791ac9656d109cadd77",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of laid paper, handwritten in ink. A circular 'TIMBRE ROYAL' stamp is present in the upper left quadrant. A marginal note is present on the left side.</PhysicalDescription>\n    <Description>Record of a death declaration for Abdallah ben Mohamed, dated October 23, 1847, from Oran, Algeria. Includes a marginal note regarding a child named Antoine Dumas.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>32</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE ROYAL 1F25\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 727</Line>\n        <Line>Enfant mort. né</Line>\n        <Line>de Antoine</Line>\n        <Line>Dumas</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-10-23\">\n        <Paragraph>\n          <Line>Quin Octobre, présente année, à huit heures du matin,</Line>\n          <Line>le nommé Abdallah ben Mohamed, natalis,</Line>\n          <Line>De Fyz, empris du Maroc, journalier, demeurant</Line>\n          <Line>a Kéguanthaz, faubourg d'Oran, est décédé dans</Line>\n          <Line>son habitation, al'âge de Soixante ans. Et,</Line>\n          <Line>après lecture faite Du présent acte de</Line>\n          <Line>décès, les comparans ont déclaré, ne sa=</Line>\n          <Line>voir écrire, Mons Gueir Del'état civil</Line>\n          <Line>avons Signé avec le Sieur Hippoly=</Line>\n          <Line>te Demani, employé en cette Mai=</Line>\n          <Line>rie, lequel, ayant prêté Serment nous</Line>\n          <Line>a Signé D'interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lepepier</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Dans mil huit Cent quarante Sept,</Line>\n          <Line>le vingt trois Octobre, à quatre heures Du soir,</Line>\n          <Line>devant nous Charles Pascal Temps, Maire de la</Line>\n          <Line>ville d'Oran (Algérie), officier Del'état civil,</Line>\n          <Line>sont comparus les Sieurs Antoine Dumas,</Line>\n          <Line>natifs de Saint-Germain-Laval, Département de</Line>\n          <Line>la Loire, âgé de trente Six ans, Cultivateur,</Line>\n          <Line>domicilié et demeurant à Oran, extra muros,</Line>\n          <Line>au Polygone, route de Misinghni; et Jean</Line>\n          <Line>Miron, âgé de trente Sept ans, Cultivateur, do=</Line>\n          <Line>micilié et demeurant à Oran, seruiteur du village</Line>\n          <Line>de Misinghni; lesquels nous ont déclaré</Line>\n          <Line>que ce jour d'aini vingt trois Octobre</Line>\n          <Line>présente année à neuf heures du matin</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/2edd8791ac9656d109cadd77.png",
+    "sha256": "080c912d7326aa964bb0d92da745be805380818563e8662b8238456fd47ba17d",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.177429,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0c02d8ba2693c08ac4d7120190a13753ec58099d388ff7ef62e30ccd0f5e4782",
+    "visual_hash": "f9c40778c5a43788b4baee994f815ca265fbf74dad1229bf9d438868e6f6ece4",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 37.23826525002369,
+  "load_seconds": 2.1619861660001334,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 1903099904,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 838,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a658a4e173ea7540d6515f6a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0101.jpg",
+    "canvas_id": "ark:/61561/6fcf579825b6ce518617627fa02b3620/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-6fcf579825b6ce518617627fa02b3620/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-6fcf579825b6ce518617627fa02b3620",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DUMAS, [SANS]"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0101.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/a658a4e173ea7540d6515f6a.jpg",
+      "sha256": "c8f205ae52249e3147e1741935d942f12e96bc00c9e7eb6bd278fb0c432bbf80",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.180115,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7e6d679963102e2066a3caee2a21929dcfbebd174c97d62178ed9c91978c563f",
+      "visual_hash": "0a792085f93d03504fa8cfd8d6f85e8da1843b955e57fae4b6d6a2f9fdee4815",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c8f205ae52249e3147e1741935d942f12e96bc00c9e7eb6bd278fb0c432bbf80",
+    "bytes": 1155932,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/2edd8791ac9656d109cadd77.png",
+    "page_id": "2edd8791ac9656d109cadd77",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/a658a4e173ea7540d6515f6a.jpg",
+    "crop_sha256": "080c912d7326aa964bb0d92da745be805380818563e8662b8238456fd47ba17d"
+  }
+}

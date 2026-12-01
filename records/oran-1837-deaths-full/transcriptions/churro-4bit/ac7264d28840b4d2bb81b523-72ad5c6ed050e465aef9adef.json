@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "936f28a6fd7245f3777371d09b669c58fd671c8f4fcc31d1c0c3a4b2c155d0f5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "72ad5c6ed050e465aef9adef",
+  "page_id": "ac7264d28840b4d2bb81b523",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of paper, handwritten in ink.</PhysicalDescription>\n    <Description>Notarial deed concerning the declaration of death and the appearance of witnesses.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>Les Sieurs Juan-José Soler, natif de Palma, âgé de trente</Line>\n        <Line>Deux ans, cordonnier, demeurant à Oran, rue Napoléon, n°58;</Line>\n        <Line>et Ambrosio Gravietto, âgé de vingt-huit ans jardinier,</Line>\n        <Line>demeurant rue des Pyramides, n°8;</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Les quels nous ont déclaré qu'hier, à huit heures du soir,</Line>\n        <Line>est décédé au domicile de son père et de sa mère, à</Line>\n        <Line>l'âge de huit jours, la nommée Francisca, fille du</Line>\n        <Line>susdit S. Juan-José Soler, et de Dame Maria Camosco,-</Line>\n        <Line>âgée de vingt-six ans.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le S. Ambrosio Gravietto à déclaré ne savoir signer, après</Line>\n        <Line>qu'il lui a été fait lecture, ainsi qu'au père de l'enfant</Line>\n        <Line>fait lecture du présent acte de décès, que nous avons,</Line>\n        <Line>le S. Juan-José Soler</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lépine</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Deux mots rayés</Line>\n        <Line>à la onzième - fait</Line>\n        <Line>ligne.</Line>\n        <Line>P. Lépine</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>P. Lépine</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>En mil huit cent trente-sept, le neuf Mars, à une</Line>\n        <Line>heure de relevée, devant Charles-Bascal, Juge, Maire,</Line>\n        <Line>Officier de l'Etat-civil à Oran (Afrique), sont</Line>\n        <Line>comparus:</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Mahomet Ben Gilali, âgé de vingt-cinq ans, soldat aux</Line>\n        <Line>Spahis, demeurant place Neuve, n°4; et Benyebecq Oledada,</Line>\n        <Line>âgé de trente ans, soldat aux Spahis, demeurant au même</Line>\n        <Line>domicile; les quels nous ont déclaré qu'hier, à quatre heures</Line>\n        <Line>du soir, le S. Gilali, fils de Mahomed ben Gilali, est</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>9e 30.</Line>\n        <Line>Gilali.</Line>\n        <Line>+</Line>\n        <Line>approuvé le mot</Line>\n        <Line>nous, à la</Line>\n        <Line>Deuxième ligne.</Line>\n        <Line>P. Lépine</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 30.07773504200304,
+  "load_seconds": 1.3168607910010905,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 3197435904,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 867,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "fcb77b4b34423b1822d716f5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0618.jpg",
+    "canvas_id": "ark:/61561/d46689d6a6d38e0ede568898f16c3fca/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d46689d6a6d38e0ede568898f16c3fca/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d46689d6a6d38e0ede568898f16c3fca",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "SOLER, FRANCISCA"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0618.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "3c5701f309dc582d3dc0279cdd8f1576a159c0e8be4db3582f2a76696b04ccd2",
+    "bytes": 721421,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/ac7264d28840b4d2bb81b523.png",
+    "page_id": "ac7264d28840b4d2bb81b523",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/fcb77b4b34423b1822d716f5.jpg",
+    "crop_sha256": "936f28a6fd7245f3777371d09b669c58fd671c8f4fcc31d1c0c3a4b2c155d0f5"
+  }
+}

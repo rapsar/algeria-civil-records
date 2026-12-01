@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8b742e7bfd08ca4c5f48c9eab82dd449101c3939efb5f749d3ddabae11cf6234",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c6756cf56dabdb7d584f4c22",
+  "page_id": "37b1154ca165e4dccf3f676d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a bound register, ink on paper.</PhysicalDescription>\n    <Description>Record of a legal or administrative proceeding from the Prud'hommes Court (Labour Court) of Paris, dated February 1877.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>8</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Les Sieurs Georges Meleda, natif de Roques</Line>\n        <Line>Dalmatie, âgé de cinquante ans, commerçant, demeu-</Line>\n        <Line>rent à Drou, rue d'Orléans n°35 ; et Rabade Palubasa,</Line>\n        <Line>âgé de trente-huit ans, marin, ayant même domicilié ;</Line>\n        <Line>Lesquels nous ont déclaré qu'ils, à huit heures</Line>\n        <Line>du soir, est décidés, au domicile de son père à Drou,</Line>\n        <Line>samien, à l'âge de treize ans, la nommée Antonia,</Line>\n        <Line>fille du. susdit Georges Meleda, et</Line>\n        <Line>de Douniselle Antonia Romalana, âgée de</Line>\n        <Line>trente-cinq ans.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les comparus, après lecture d-eux</Line>\n        <Line>faité du présent acte- de Droit, Déclaré ne</Line>\n        <Line>savoir Signer.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>P. Lefessept</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16. 17</Line>\n        <Line>Messagé</Line>\n        <Line>bon Jacob Pèrez.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'auront huit cent trente sept le Six Fé-</Line>\n        <Line>vrier, à dix heures du matin, devant Monsr</Line>\n        <Line>Charles-Pascal Lisspept, Maire, Officier de</Line>\n        <Line>l'état-civil à Drou (Afrique), sont</Line>\n        <Line>comparus :</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Les Sieurs Paul Pèrez, âgé de cinquante deux</Line>\n        <Line>ans, horloger, demeurant en cette ville, impasse</Line>\n        <Line>Wagraus n°6, natif d'Oran ; et Messim</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 27.948673333001352,
+  "load_seconds": 1.5105838330018742,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2829942784,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 688,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e29f25940931f2938357f7f0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0611.jpg",
+    "canvas_id": "ark:/61561/a03dec94e52c72893c79d357adf64391/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a03dec94e52c72893c79d357adf64391/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a03dec94e52c72893c79d357adf64391",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "PEREZ, MESSAOUD"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0611.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "55c7f365a322dd18fb618454c2d4f774cd5ba5379deb1439b8e5f4083e2b9329",
+    "bytes": 622530,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/37b1154ca165e4dccf3f676d.png",
+    "page_id": "37b1154ca165e4dccf3f676d",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4313,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/e29f25940931f2938357f7f0.jpg",
+    "crop_sha256": "8b742e7bfd08ca4c5f48c9eab82dd449101c3939efb5f749d3ddabae11cf6234"
+  }
+}

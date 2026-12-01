@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "24226a376847aa624f566f4fb619f4c155be797a0310ca84167d871b9e6820e1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "821ccfaf8f8172b7b98ed468",
+  "page_id": "87be07b14d431814604cffc9",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register, likely from a notary's or civil records book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1846 and 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°988</Line>\n        <Line>Elisabeth</Line>\n        <Line>Poselt</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE ROYAL\"/>\n      <RecordEntry date=\"1846-12-22\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le Vingt trois <Above>12</Above></Line>\n          <Line>Décembre, à deux heures de relevée; Devant Nous</Line>\n          <Line>Charles Pascal Lesseps, Maire de la Ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état civil, sont comparus les</Line>\n          <Line>suivrs, Jean Rodery Roselt, natif de Chassenbourg</Line>\n          <Line>en Bavière, âgé de trente cinq ans, laboureur, domicilié</Line>\n          <Line>en son lieu natal, demeurant à Oran, au dépôt des</Line>\n          <Line>colons, et Theodore Heinmetz, âgé de quarante</Line>\n          <Line>six ans, laboureur, Domicilié à Lobolomb (Suisse)</Line>\n          <Line>demeurant à Oran sus dit dépôt, lesquels nous</Line>\n          <Line>ont déclaré, qu'hier Vingt deux Décembre</Line>\n          <Line>année, à deux heures du matin, la Nommée</Line>\n          <Line>Elisabeth, native du dit Chassenbourg, fille</Line>\n          <Line>légitime du premier déclarant, et de Dame Madeleine</Line>\n          <Line>Hessener, native de Chassenbourg, âgée de Vingt</Line>\n          <Line>cinq ans, sans profession son épouse; est Décédée</Line>\n          <Line>au dit lieu dépôt des colons, à Oran, à l'âge de</Line>\n          <Line>Cinq mois. Et après lecture des présents actes de</Line>\n          <Line>Décès les comparans parlant Français ont signé</Line>\n          <Line>avec Nous Officier de l'état civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Poselt. Etat ors nins cunf</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lesseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°989.</Line>\n        <Line>Vicente</Line>\n        <Line>Marguez</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-12-23\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le Vingt quatre</Line>\n          <Line>Décembre, à neuf heures du matin, Devant Nous,</Line>\n          <Line>Charles Pascal Lesseps, Maire de la Ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état civil; sont comparus les</Line>\n          <Line>suivrs, Alfonso Marguez, natif de Mançanarez</Line>\n          <Line>province de Castille neuve en Espagne, âgé de</Line>\n          <Line>Cinquante quatre ans, marchand de légumes, domicilié</Line>\n          <Line>et demeurant à Oran, place Blanche, et Ramon</Line>\n          <Line>Serrano, âgé de trente quatorze ans, marchand de</Line>\n          <Line>légumes, domicilié et demeurant à Oran, rue d'aristote</Line>\n          <Line>lesquels nous ont déclaré qu'hier, Vingt trois Décembre</Line>\n          <Line>présente année, à quatre heures du soir, le nommé</Line>\n          <Line>Vicente, natif d'Oran, fils légitime du premier</Line>\n          <Line>déclarant, et de dame Felicia Belda, native</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/87be07b14d431814604cffc9.png",
+    "sha256": "24226a376847aa624f566f4fb619f4c155be797a0310ca84167d871b9e6820e1",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.18454,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "dd0f4ca89967e0f149f943407c83f6bdc3436d7c96b78d840c6443d5337c7957",
+    "visual_hash": "c6a574d22e888dca024b7b1e6c8fcfd55d31ef601ea6ddc14a3fa4112077089c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.84701529098675,
+  "load_seconds": 2.3518522499944083,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2966536192,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1085,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "08901741cfbeaba255aab493",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0591.jpg",
+    "canvas_id": "ark:/61561/7baf08361b9b98a79ac46a2173e0f99b/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7baf08361b9b98a79ac46a2173e0f99b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7baf08361b9b98a79ac46a2173e0f99b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "ROSSI, LUIGIA"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0591.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/08901741cfbeaba255aab493.jpg",
+      "sha256": "ecdd94ddd32c92b8bc6e471d66fc8e112b119afbd4f2debffe33f79ecf4f3bea",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.197098,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c92a0b534cf16c9d8208bd76401686fe2848396c77ae856b9170b368fe484fa6",
+      "visual_hash": "d9e4b7d33cfbb39a447b6397eb91552036c9c1b9b11ce8da0efe490bf36a0a47",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ecdd94ddd32c92b8bc6e471d66fc8e112b119afbd4f2debffe33f79ecf4f3bea",
+    "bytes": 1297269,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/87be07b14d431814604cffc9.png",
+    "page_id": "87be07b14d431814604cffc9",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4312,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/08901741cfbeaba255aab493.jpg",
+    "crop_sha256": "24226a376847aa624f566f4fb619f4c155be797a0310ca84167d871b9e6820e1"
+  }
+}

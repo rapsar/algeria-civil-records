@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "308bafeeb8259a80b29934d9536615b48f04b1839466dcc410c3a8a6c9327000",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1dce0b4f42a0ef0a39f5f976",
+  "page_id": "d748f40f39a9bb58219f8489",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of laid paper, handwritten in ink. Good condition.</PhysicalDescription>\n    <Description>Record of a death declaration and subsequent marriage registration from Oran, Algeria, dated March 24, 1834.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 41.</Line>\n        <Line>Levée</Line>\n        <Line>Colas</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>du 2me Régiment du Génie, âgé de Vingt-sept ans.</Line>\n        <Line>Lesquels nous ont déclaré qu’aujourd’hui, à huit</Line>\n        <Line>heures du matin, est décédé en son domicile Rue</Line>\n        <Line>Napoléon N° 68, à l’âge de trente-huit ans, le sieur Pey.</Line>\n        <Line>(Auguste), concierge des Bâtiments militaires, Nativé de</Line>\n        <Line>Saint-Pierre-Hiller, département de l’Ardèche. —</Line>\n        <Line>Et ont les Comparus Signé avec nous le</Line>\n        <Line>présent acte de décès, après qu’il leur en a été donné</Line>\n        <Line>lecture.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire.</Line>\n        <Line>Pascal Lesseps</Line>\n        <Line>D. Lesseps</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L’an mil huit cent trente-sept, le Vingt-quatre</Line>\n        <Line>Mars, à trois heures de relevée, Devant nous, Charles-</Line>\n        <Line>Pascal Lesseps, Maire, Officier de l’Etat-Civil à</Line>\n        <Line>Oran, (Afrique),</Line>\n        <Line>Sont comparus les Sieurs Tremerino (Joseph),</Line>\n        <Line>boucher, demeurant rue Philippe, N°23. Bobonnieth.</Line>\n        <Line>(Jean), Charcutier, âgé de Vingt-six ans, demeurant</Line>\n        <Line>rue Philippe N°23, et Dame Estilde Colas,</Line>\n        <Line>âgée de Vingt-six ans, demeurant Rue Philippe,</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 44.09417479200056,
+  "load_seconds": 2.8324571249977453,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 3079225344,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 615,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "711030844d0c89f3654ba48f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0624.jpg",
+    "canvas_id": "ark:/61561/0a7898c4e9049b0cf743c4996b485ca0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0a7898c4e9049b0cf743c4996b485ca0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0a7898c4e9049b0cf743c4996b485ca0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BOURLAIRE, JOSEPH"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0624.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "41cf18c019e8674f9cd938925889adf796fb634b47b8ad133a0a8e65be8bc94a",
+    "bytes": 844502,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/d748f40f39a9bb58219f8489.png",
+    "page_id": "d748f40f39a9bb58219f8489",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/711030844d0c89f3654ba48f.jpg",
+    "crop_sha256": "308bafeeb8259a80b29934d9536615b48f04b1839466dcc410c3a8a6c9327000"
+  }
+}

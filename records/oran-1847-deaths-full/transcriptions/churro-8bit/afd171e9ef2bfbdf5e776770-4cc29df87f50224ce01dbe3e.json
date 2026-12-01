@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d0546e6ea6098392e3b754581e82808cf7f8e558588369280f5eea8dcac154f8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "4cc29df87f50224ce01dbe3e",
+  "page_id": "afd171e9ef2bfbdf5e776770",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of testimony or official proceedings from Oran, Algeria, dated 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>278</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Les seys Maire de la Ville d'Oran (algérie) <Emphasis type=\"underline\">officiers</Emphasis> de l'état civil, sont comparus les sieurs</Line>\n        <Line>Jouda Guennoun, israélite, âgé de soixante ans</Line>\n        <Line>Chauzy du Consistoire provincial d'Oran, domicilié</Line>\n        <Line>et demeurant à Oran rue d'Austerlitz et Saoud</Line>\n        <Line>Chich, israélite âgé de trente ans portefaix, do=</Line>\n        <Line>micilié et demeurant à Oran rue Wagram lesquels</Line>\n        <Line>nous ont déclaré qu'hier huit novembre présente</Line>\n        <Line>année, à midi le nommé Joussef, israélite natif</Line>\n        <Line>d'Oran, fils légitime du sieur Maklouf Baboun,</Line>\n        <Line>israélite natif de Fez empire du Maroc, âgé</Line>\n        <Line>de quarante ans, marchand ambulant, domicilié</Line>\n        <Line>et demeurant à Oran rue de Milan et de</Line>\n        <Line>Messaouda Guennoun, israélite, native d'Oran</Line>\n        <Line>âgée de vingt ans, sans profession, son épouse</Line>\n        <Line>est décédé dans l'habitation de ses auteurs à</Line>\n        <Line>l'age de trois mois. Et, lecture faite du présent</Line>\n        <Line>acte de décès, le second Comparant à déclaré</Line>\n        <Line>ne savoir écrire. Nous officiers de l'état civil</Line>\n        <Line>avons signé avec le premier Comparant et le</Line>\n        <Line>sieur Joseph Salas, lequel ayant prêté serment</Line>\n        <Line>nous a servi d'interprete.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Signé: Jouda Guennoun, Salas et Lesseys maire</Line>\n        <Line>Pour Copie Conforme</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lessey</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°783</Line>\n        <Line>en</Line>\n        <Line>Patma</Line>\n        <Line>vent</Line>\n        <Line>et Aoczi</Line>\n        <Line>en</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>En mil huit cent quarante sept</Line>\n        <Line>le neuf novembre à neuf heures et quart du</Line>\n        <Line>matin devant nous Charles Pascal Lessey maire</Line>\n        <Line>de la Ville d'Oran (Algérie) officier de l'état</Line>\n        <Line>Civil sont comparus les sieurs Antoine</Line>\n        <Line>Scharanya, âgé de trente quatre ans afficheur</Line>\n        <Line>publie domicilié et demeurant à Oran rue</Line>\n        <Line>Philippe et Joseph Salas âgé de vingt quatre</Line>\n        <Line>ans, employé domicilié et demeurant à Oran</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/afd171e9ef2bfbdf5e776770.png",
+    "sha256": "d0546e6ea6098392e3b754581e82808cf7f8e558588369280f5eea8dcac154f8",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.103058,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "430f3def79a8f03efc0b34458219da6ce73245aa62c73ce833f7500997e3da1a",
+    "visual_hash": "6840289aa1af0b2b5d72a0073acf94fb80f52d448ff8b5e72e1689839b4eb4ef",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.16292279100162,
+  "load_seconds": 2.4294605829927605,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1358938112,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 929,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c8fe716fe1848cac7f69d40d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0450.jpg",
+    "canvas_id": "ark:/61561/892986f456fb03b1fff726f3a01292d8/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-892986f456fb03b1fff726f3a01292d8/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-892986f456fb03b1fff726f3a01292d8",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DAHAN, YOUSEF"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0450.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/c8fe716fe1848cac7f69d40d.jpg",
+      "sha256": "2d30677ad85461305dac1ef005c577da94ff22faab5650538698aba19d288ad6",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.090332,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "cbf29a3290fc2eebb83e89c21356e3e13af4fe4fe074750491bef024e2d64d8a",
+      "visual_hash": "4cc5c8c176f7f6cd728a76f708ae030d34684cd9d0bfcf118a46e570a207f2dd",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2d30677ad85461305dac1ef005c577da94ff22faab5650538698aba19d288ad6",
+    "bytes": 814074,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/afd171e9ef2bfbdf5e776770.png",
+    "page_id": "afd171e9ef2bfbdf5e776770",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/c8fe716fe1848cac7f69d40d.jpg",
+    "crop_sha256": "d0546e6ea6098392e3b754581e82808cf7f8e558588369280f5eea8dcac154f8"
+  }
+}

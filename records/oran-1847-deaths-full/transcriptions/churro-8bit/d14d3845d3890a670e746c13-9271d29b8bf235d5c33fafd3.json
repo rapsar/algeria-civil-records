@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "dbdbdc4d04fae293d296fe71a7fea127eb84232693017470afe9b8c4647efc61",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "9271d29b8bf235d5c33fafd3",
+  "page_id": "d14d3845d3890a670e746c13",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, 1 page.</PhysicalDescription>\n    <Description>Marriage record entry for Andrée Meyer and Antoinette Schacaluga, dated October 31, 1847, in Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>35</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"Circular stamp: TIMBRE ROYAL with a figure of a king, and below it '1.25'\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°793</Line>\n        <Line>André</Line>\n        <Line>Meyer</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>En mil huit Cent quarante huit</Line>\n        <Line>le vingt cinq Octobre à neuf heures Du matin</Line>\n        <Line>Mon Charles Pascal Ruy, Maire de la ville</Line>\n        <Line>d'Oran, (Algérie) Officier de l'état civil</Line>\n        <Line>Sur l'avis qui nous a été donné par Monsieur</Line>\n        <Line>Officier d'administration, Comptable de l'hôpital</Line>\n        <Line>militaire d'Oran, qu'il nommé André</Line>\n        <Line>Meyer, né le dix neuf Décembre mil huit</Line>\n        <Line>Cent Dix neuf à Buhl, canton de Guebwiller,</Line>\n        <Line>Département du Haut Rhin</Line>\n        <Line>fils de Elisabeth Meyer, entré au hôte-</Line>\n        <Line>tal, le vingt deux Octobre présent année,</Line>\n        <Line>y est décédé le vingt deux courant à neuf</Line>\n        <Line>heures du Soir, à l'âge de soixante neuf ans;</Line>\n        <Line>accompagné des Sieurs Antoine Schacaluga</Line>\n        <Line>âgé de trente quatre ans, officier public</Line>\n        <Line>domicilié et demeurant à Oran, rue Philippe,</Line>\n        <Line>et Joseph Salas, âgé de vingt quatre ans</Line>\n        <Line>employé, domicilié et demeurant à Oran, rue</Line>\n        <Line>de Tunis ; nous nous transportons au</Line>\n        <Line>lieu ci-dessus indiqué, et il nous a été déclaré</Line>\n        <Line>que les dits témoins ont signé avec</Line>\n        <Line>Mon Officier de l'état civil, après lecture faite</Line>\n        <Line>approuvé d'un mois rayé nul.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Antoine Schacaluga</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d14d3845d3890a670e746c13.png",
+    "sha256": "dbdbdc4d04fae293d296fe71a7fea127eb84232693017470afe9b8c4647efc61",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.182602,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "85aeec6ac22714398d0893a1783fa87b8a81671f55bf100caf62a2145dc01d5c",
+    "visual_hash": "fd7007fa608d355ac4225f7303797d96c360e6658d405432161b3f5465f7d561",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.224825332988985,
+  "load_seconds": 2.5623679580166936,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1275281408,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 752,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e622c669c3bed55859c39cca",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0104.jpg",
+    "canvas_id": "ark:/61561/2dde7520fe94b136ea3ca9986ba897ff/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2dde7520fe94b136ea3ca9986ba897ff/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2dde7520fe94b136ea3ca9986ba897ff",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "MEYER, ANDRE"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0104.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/e622c669c3bed55859c39cca.jpg",
+      "sha256": "ef23eaaf9638ff56b4f50a092b7cdcc723c6dad94416bd095c00574b604a36cf",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.175308,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a04317db58b81a2a251062f56e67c398b655ee337d8fcabcdf3889bd1bf87753",
+      "visual_hash": "62e8e40cb342854cb1f4e1080948496783f38900c30eefd8b70aa62da31b191d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ef23eaaf9638ff56b4f50a092b7cdcc723c6dad94416bd095c00574b604a36cf",
+    "bytes": 1129220,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d14d3845d3890a670e746c13.png",
+    "page_id": "d14d3845d3890a670e746c13",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4312,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/e622c669c3bed55859c39cca.jpg",
+    "crop_sha256": "dbdbdc4d04fae293d296fe71a7fea127eb84232693017470afe9b8c4647efc61"
+  }
+}

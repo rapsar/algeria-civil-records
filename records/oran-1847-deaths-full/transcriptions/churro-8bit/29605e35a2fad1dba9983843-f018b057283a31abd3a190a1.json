@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e0546bb0ea7650bf71491e6b7f63afd9a6e7a52a37e1439d3eda8265e69b0032",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f018b057283a31abd3a190a1",
+  "page_id": "29605e35a2fad1dba9983843",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a death declaration for Dolores Fernandez, dated December 31, 1847, in Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>371</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 993</Line>\n        <Line>Dolores</Line>\n        <Line>Fernandez</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante sept le trente-un</Line>\n        <Line>Decembre à huit heures du matin, Nous Antoine Marius</Line>\n        <Line>Jongquier, premier adjoint au Maire de la Ville d'Oran</Line>\n        <Line>(Algérie) remplissant les fonctions de Maire et d'officier</Line>\n        <Line>de l'état Civil, sur l'avis qui nous a été donné par</Line>\n        <Line>Me Estienne Economé du dispensaire de cette Ville</Line>\n        <Line>que la nommée Dolores Fernandez natale de</Line>\n        <Line>Algesiras, province de l'Andalousie (Espagne),</Line>\n        <Line>Couturière, veuve de Antonio Neta, Domicilié et</Line>\n        <Line>demeurant à Oran rue de la Pierre No 1 est</Line>\n        <Line>décédée dans le dit Etablissement dans la nuit</Line>\n        <Line>du Vingt-six au Vingt sept décembre présente</Line>\n        <Line>année à l'age de trente quatre ans. Accompagné</Line>\n        <Line>des Sieurs Francisco Garcia, âgé de quarante, ans</Line>\n        <Line>journalier, Domicilié et demeurant à Oran, rue</Line>\n        <Line>de trente et Jose Gonzalez, âgé de trente cinq</Line>\n        <Line>ans, portefois Domicilié et demeurant à Oran,</Line>\n        <Line>plateau De l'arsenal, Nous nous sommes trans-</Line>\n        <Line>portés au lieu ci-dessus indiqué et il nous a</Line>\n        <Line>été déclaré que la dite Dolores Fernandez est</Line>\n        <Line>rectellement décédée. Depuis nous avons dressé</Line>\n        <Line>le présent acte de décès que les dits témoins</Line>\n        <Line>n'ont pu signer ayant déclaré ne savoir écrire.</Line>\n        <Line>Nous officiers de l'état Civil avons signé. En com-</Line>\n        <Line>parant parait français.</Line>\n        <Line>Signé Me Jongquier adjoint Délégué</Line>\n        <Line>Pour copie Conforme</Line>\n        <Line>Le Maire</Line>\n        <Line>A. Lepesant</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/29605e35a2fad1dba9983843.png",
+    "sha256": "e0546bb0ea7650bf71491e6b7f63afd9a6e7a52a37e1439d3eda8265e69b0032",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.066711,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "088e38ff23dedccb021092fb9ede01bd3c53bb9b65e2dcee50595923fd7472de",
+    "visual_hash": "6089459bcb95d6ed488c0642a374ca02f2e017f315e1300eeae2020f86da57dd",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.57610599999316,
+  "load_seconds": 2.2311894159938674,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1870741504,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 755,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f7287eb9ec7c016f0bbdb058",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0543.jpg",
+    "canvas_id": "ark:/61561/68198ecc656ec4081178f5dda8970163/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-68198ecc656ec4081178f5dda8970163/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-68198ecc656ec4081178f5dda8970163",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "FERNANDEZ, DOLORES"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0543.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/f7287eb9ec7c016f0bbdb058.jpg",
+      "sha256": "5ca203fb7f617e541dbf249f34689ead3038f603a1b587c3c4bf021963d18555",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.057144,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "b9b07c13784fc97e71828220bdaf156dcf04609262e1650406b4e023138e31a3",
+      "visual_hash": "04d371716c9b96fd2ecfd5bc0d5dc7ae9445d62c1e5aa69fc9b138edc081683b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5ca203fb7f617e541dbf249f34689ead3038f603a1b587c3c4bf021963d18555",
+    "bytes": 597827,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/29605e35a2fad1dba9983843.png",
+    "page_id": "29605e35a2fad1dba9983843",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/f7287eb9ec7c016f0bbdb058.jpg",
+    "crop_sha256": "e0546bb0ea7650bf71491e6b7f63afd9a6e7a52a37e1439d3eda8265e69b0032"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "dfb9edd790b5abf5ba37749f0bcb28bce22438e997029742a463b7e01fca09c3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "22c3c1d76fbca9d547c0d928",
+  "page_id": "efecb4e26184883fc3045679",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a hearing or declaration related to an act of notarization or civil registration, dated 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°840</Line>\n        <Line>Juan</Line>\n        <Line>Bernandez</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Schacalaga âgé De trente quatre ans, affichant public</Line>\n        <Line>domicilié et demeurant rue philippe à Oran Nous nous</Line>\n        <Line>Sommes transportés au lieu ci-dessus indiqué et il</Line>\n        <Line>nous a été déclaré que le dit Jean Farthet est</Line>\n        <Line>réellement Décédé. Dequoi nous avons dressé le</Line>\n        <Line>présent acte de décès que les Dits témoins ont signé</Line>\n        <Line>avec nous officier de l'état Civil après lecture faite.</Line>\n        <Line>Signé: Schacalaga, Sales et Perreps Maire</Line>\n        <Line>Tour Capie Conforme</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lefebvre</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Dans mil huit Cent quarante sept le</Line>\n        <Line>dix huit novembre, à une heure et demie de relevée</Line>\n        <Line>devant nous Charles Pascal Lescuyer maire de la Ville</Line>\n        <Line>d'Oran (Algérie) officier de l'état Civil sont comparus</Line>\n        <Line>les Sieurs Jose Navarro, âgé de Vingt cinq</Line>\n        <Line>ans portefaix, domicilié et Demeurant à Oran rue</Line>\n        <Line>de Lisbonne et Francisca Brotons âgé de trente</Line>\n        <Line>trois ans portefaix, domicilié et Demeurant à</Line>\n        <Line>Oran rue de Lisbonne lesquels nous ont</Line>\n        <Line>déclaré que ce jour huit Novembre</Line>\n        <Line>présente année à Dix heures du matin le nommé</Line>\n        <Line>Juan natif de la Palma province de Murcie</Line>\n        <Line>(Espagne) fils légitime du Juan Hernandez</Line>\n        <Line>natif de Murcie (Espagne), âgé de trente ans jour-</Line>\n        <Line>nalier, domicilié et demeurant à l'hôpital</Line>\n        <Line>militaire de cette Ville, et Maria Gallego</Line>\n        <Line>native d'Espinabaté province de La Manche</Line>\n        <Line>(Espagne) âgé de trente ans sans profession son</Line>\n        <Line>épouse est inédé dans l'habitation de ses auteurs</Line>\n        <Line>à l'age d'un an et Dix mois. Et, lecture faite</Line>\n        <Line>du présent acte de décès, les comparans parlant</Line>\n        <Line>français ont déclaré ne savoir écrire nous affirme de</Line>\n        <Line>l'état civil avons signé</Line>\n        <Line>Signé: Herasyn maire Pascau Lescuyer</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/efecb4e26184883fc3045679.png",
+    "sha256": "dfb9edd790b5abf5ba37749f0bcb28bce22438e997029742a463b7e01fca09c3",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.072021,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c885f1b06144aa7fe545a046a1fd1b1e6d466d6347cd6e8a5ee6aaafda80f90e",
+    "visual_hash": "d43584b4dfc3e9db5188cd350cf2b4fb7516af022855217b2745b0e22909b5b2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.22123666599509,
+  "load_seconds": 3.140846499998588,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1155088384,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 871,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6917309b646157605a492ab0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0472.jpg",
+    "canvas_id": "ark:/61561/183afb8318031d83341b46601998fa8a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-183afb8318031d83341b46601998fa8a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-183afb8318031d83341b46601998fa8a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "LARTHET, JEAN"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0472.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/6917309b646157605a492ab0.jpg",
+      "sha256": "1aec2d00188b3baabe9103028ee069a8c8d66a56b1a84b070f9f35f0eaefa6c0",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.074203,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "56400c5ac2757a40d73199324ca951bbad93f9f53a2e1f206f76c8609d360c54",
+      "visual_hash": "905a93744aa28d8f3591937032ed81d26a681ff025e6db3f3026ae128aa0ad6a",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1aec2d00188b3baabe9103028ee069a8c8d66a56b1a84b070f9f35f0eaefa6c0",
+    "bytes": 757952,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/efecb4e26184883fc3045679.png",
+    "page_id": "efecb4e26184883fc3045679",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/6917309b646157605a492ab0.jpg",
+    "crop_sha256": "dfb9edd790b5abf5ba37749f0bcb28bce22438e997029742a463b7e01fca09c3"
+  }
+}

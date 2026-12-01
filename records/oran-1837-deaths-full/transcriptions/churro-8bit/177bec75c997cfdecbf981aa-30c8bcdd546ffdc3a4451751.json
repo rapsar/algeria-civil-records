@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "bc0d0cf675d432e9ef4417340f40b4d8a6fbd2b9ce0cfe9a705543099795f5e3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "30c8bcdd546ffdc3a4451751",
+  "page_id": "177bec75c997cfdecbf981aa",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, ink on paper.</PhysicalDescription>\n    <Description>Record of a declaration made by Jacob, son of Abraham, concerning his son Joseph, and a subsequent declaration by Scribe Ben Soub Seraïs.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>985</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Lesquels nous ont déclaré qu'il, à sept</Line>\n        <Line>heures du soir, est décédé, au domicile de son père et de</Line>\n        <Line>sa mère, à l'âge de treize ans, le nommé Jacob, -</Line>\n        <Line>fils du premier déclarant, et de Dame Renne Bert-</Line>\n        <Line>Jacob Addelzard, âgé de quarante ans, épouse -</Line>\n        <Line>du Sr Messim Moti. -</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et a le père de l'enfant déclaré ne savoir signé,</Line>\n        <Line>après lecture du présent acte de décès que nous</Line>\n        <Line>avons signé, avec Israël Moti, et le sieur Joseph</Line>\n        <Line>Abraham, S. Inspecteur de Police faisant fonctions</Line>\n        <Line>d'interprète. -</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 18.</Line>\n        <Line>Isaac</Line>\n        <Line>ben Soub Seraïs.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>P. Lefebvre</Line>\n      </Paragraph>\n      <DateLine>\n        <Line>L'an mil huit cent treize Sept Février,</Line>\n        <Line>neuf heures du matin, devant Nous, Charles-</Line>\n        <Line>Pascal Lassepe, Maire de l'Etat civil à</Line>\n        <Line>Oran (Afrique), seul comparant. -</Line>\n      </DateLine>\n      <Paragraph>\n        <Line>Les Srs Scribe Seraïs, âgé de cinquante ans,</Line>\n        <Line>marchand, demeurant en cette ville, rue d'Antibes,</Line>\n        <Line>n° 5; et Israël ben Dokha, âgé de cinquante un ans,</Line>\n        <Line>tailleur, impasse Fleurs, n° 3; -</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Lesquels nous ont déclaré qu'il, à midi,</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 41.92867566700443,
+  "load_seconds": 2.669473249989096,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 3237511168,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 687,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2b9cd5a1adab91322f947db2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0612.jpg",
+    "canvas_id": "ark:/61561/1f027ba02e14f2393b5ecee6c2bbdb78/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1f027ba02e14f2393b5ecee6c2bbdb78/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1f027ba02e14f2393b5ecee6c2bbdb78",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "MOTI, JACOB"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0612.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "110559c89e079f61ae12a1b76649044bd9ef3aecdd6f0c0945825bf7b7a536e3",
+    "bytes": 639741,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/177bec75c997cfdecbf981aa.png",
+    "page_id": "177bec75c997cfdecbf981aa",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/2b9cd5a1adab91322f947db2.jpg",
+    "crop_sha256": "bc0d0cf675d432e9ef4417340f40b4d8a6fbd2b9ce0cfe9a705543099795f5e3"
+  }
+}

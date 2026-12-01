@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "62d5a604db96f33aba9bbccec1a2395b2b355445160ac72653d175ba81f0383f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "960c9868f83ba88c4b4d626d",
+  "page_id": "a05aedb922cd51e97e75a370",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Marriage records from Oran, Algeria, dated 1846.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 295</Line>\n        <Line>Maria</Line>\n        <Line>Concession</Line>\n        <Line>Havarro.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>moulins de M<Above>r</Above> Ricca, est décédé au Douar est le</Line>\n          <Line>4 dans l'habitation conjugal à l'âge de dix-neuf</Line>\n          <Line>ans. Et, lecture faite du présent acte de décès,</Line>\n          <Line>les comparans ont déclaré ne savoir écrire. Nous,</Line>\n          <Line>Officiers de l'état-civil, avons signé avec le sieur An-</Line>\n          <Line>toine Schraibga, Louderge de cette Maison, lequel</Line>\n          <Line>ayant prêté serment nous a servi d'interprète.</Line>\n          <Line>Schraibga</Line>\n          <Line>Le Maire.</Line>\n          <Line>P. Lesseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1846-05-06\">\n        <DateLine>\n          <Line>Dans mil huit cent quarante six, le Seize Mai</Line>\n          <Line>à une heure après midi, Devant nous Charles Pascal Lesseps</Line>\n          <Line>Maire de la Ville d'Oran (Algérie) Officiers de l'état civil, sont comparus</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>les sieurs Estevan Havarro, natif de Murcie, Espagne, âgé</Line>\n          <Line>de trente huit ans, Journalis, domicilié et demeurant à</Line>\n          <Line>Oran, impari Sediman Aliante Perez, âgé de quarante</Line>\n          <Line>six ans, mutilés, domicilié et demeurant à Oran, rue de Dresde</Line>\n          <Line>n°4. lesquels nous ont déclaré qu'hier quinze Mai présente</Line>\n          <Line>année à sept heures et demie du matin, la nommée Maria</Line>\n          <Line>Concession, née à Oran, le vingt six Mars présente année,</Line>\n          <Line>fille légitime du premier déclaré, et de Maria Garazata</Line>\n          <Line>Native d'Orchula, province d'Albiante Espagne, âgée de</Line>\n          <Line>huit douze ans, sans profession son épouse, est décédée au</Line>\n          <Line>domicile de ses auteurs à l'âge d'un mois dix neuf Jours.</Line>\n          <Line>Et selon faire du présent acte de décès, les comparans ont</Line>\n          <Line>déclaré ne savoir écrire, Nous officiers de l'état civil avons</Line>\n          <Line>signé avec le sieur Hippolite Dornain employé</Line>\n          <Line>en cette Maison, lequel ayant prêté serment nous</Line>\n          <Line>a servi d'interprète.</Line>\n          <Line>Le Maire.</Line>\n          <Line>P. Lesseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 296</Line>\n        <Line>Jean Victor</Line>\n        <Line>Cogné</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-05-06\">\n        <DateLine>\n          <Line>Dans mil huit cent quarante six,</Line>\n          <Line>le Seize du mois de Mai, à deux heures</Line>\n          <Line>de relevée, Nous Charles Pascal Lesseps</Line>\n        </DateLine>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/a05aedb922cd51e97e75a370.png",
+    "sha256": "62d5a604db96f33aba9bbccec1a2395b2b355445160ac72653d175ba81f0383f",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.187927,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ba35e9b55bec2a5bee1ecfd8dadb3a62572545d5ca901ce264484260b95f1fe2",
+    "visual_hash": "52f6334830cbc97b1a492707075124ac183015badb93b9bc94055e774f38b97a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.534176582994405,
+  "load_seconds": 2.238293457980035,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 2131968000,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1014,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ba5f6235399d6443b76e5b5f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0344.jpg",
+    "canvas_id": "ark:/61561/1ca704a8f3fab016e3f6f54fae939fab/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1ca704a8f3fab016e3f6f54fae939fab/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1ca704a8f3fab016e3f6f54fae939fab",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "NAVARRO, MARIA, CONCESSION"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0344.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/ba5f6235399d6443b76e5b5f.jpg",
+      "sha256": "78304b5c8daa2a7cb08cbb543d379adb5f5a8306a7e0a16dbe7926a4abc4c410",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.180847,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "dc2c1dea1189964062f4bfa6a42a5e27532dbfa89aec0442c89cb99a5b1513f8",
+      "visual_hash": "56f7db621f83358dd7d10f3992eb87aca25d9136975108d5b6ce3041a2d6682b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "78304b5c8daa2a7cb08cbb543d379adb5f5a8306a7e0a16dbe7926a4abc4c410",
+    "bytes": 1109439,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/a05aedb922cd51e97e75a370.png",
+    "page_id": "a05aedb922cd51e97e75a370",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/ba5f6235399d6443b76e5b5f.jpg",
+    "crop_sha256": "62d5a604db96f33aba9bbccec1a2395b2b355445160ac72653d175ba81f0383f"
+  }
+}

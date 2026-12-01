@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5e052c4d0e9f61b470bb7340ff0e4bff8fc727b32d1589e5434e2bda282e3c20",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ea9087028061fae71fc7cd99",
+  "page_id": "8503543de318e9982fc12298",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a legal proceeding or declaration, likely from the Prud'hommes Court, Paris, 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>DeComminy, Département de la Seine, âgé</Line>\n        <Line>de quarante-trois ans, agent principal, Comptable</Line>\n        <Line>de l'état major d'Artillerie, en garnison à Dian,</Line>\n        <Line>et Dumont, au château neuf, domicilié à Van-</Line>\n        <Line>coulens; et Jacques Janstein, âgé de quarante</Line>\n        <Line>neuf ans, Chevalier de la Légion d'honneur</Line>\n        <Line>Garde d'Artillerie de première classe, en</Line>\n        <Line>garnison à Dian, domicilié à Dantzig, -</Line>\n        <Line>arrondissement de Strasbourg, département de</Line>\n        <Line>Bas-Rhin, lesquels nom ont déclaré que</Line>\n        <Line>le trois novembre courant, à sept heures-</Line>\n        <Line>et demie du soir, le nommé Emile, fils</Line>\n        <Line>légitime du premier déclarant, et de dame</Line>\n        <Line>Melanie Choiselle, native de Thalsbourg</Line>\n        <Line>arrondissement de Strasbourg, département</Line>\n        <Line>de la Moselle, âgé de quarante un ans</Line>\n        <Line>et décédé dans l'habitation de ses auteurs à</Line>\n        <Line>l'âge de treize mois. Et, lettres faites du</Line>\n        <Line>présent acte ci-dessus, les comparant avec</Line>\n        <Line>ceux Nous Officiers de l'état civil</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lepey</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Enregistré</Line>\n        <Line>Signé</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 774.</Line>\n        <Line>Felicité</Line>\n        <Line>Bullot</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Le 1er Août mil huit cent quarante Sept,</Line>\n        <Line>le cinq novembre, âme saine Décédée</Line>\n        <Line>devant Nous Charles Pascal Pons, Maire</Line>\n        <Line>de la ville d'Oyon, (Alger) Officiers de</Line>\n        <Line>l'état civil, Sont comparus les Suivis -</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/8503543de318e9982fc12298.png",
+    "sha256": "5e052c4d0e9f61b470bb7340ff0e4bff8fc727b32d1589e5434e2bda282e3c20",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.180206,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "7a90d1a5715a01fd154b51d24460e65e18ea56487b01f080ccd8673a1595728e",
+    "visual_hash": "c9b5f71f2b3b63381a11569fc59974a3a2eb99202328caf3656e13fa3c506335",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 35.20478387500043,
+  "load_seconds": 2.1320644170045853,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 922189824,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 735,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3e9992b464a4440d8581e042",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0124.jpg",
+    "canvas_id": "ark:/61561/53d9ce1208a18999722d38aed3f26a3b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-53d9ce1208a18999722d38aed3f26a3b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-53d9ce1208a18999722d38aed3f26a3b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "BULLOT, FELICITE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0124.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/3e9992b464a4440d8581e042.jpg",
+      "sha256": "51f5073ce2ba7c970866691129e2225c232378895ec858031fc1bd99ea66da82",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.169647,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "97a04b07bd4239742099822c8de0342b56b68c2e26b131a5427e13a883592763",
+      "visual_hash": "fc9a3107460d85f8f87bc9e63ac0d675d1f8bc80470af2154b8f6892de52cbb5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "51f5073ce2ba7c970866691129e2225c232378895ec858031fc1bd99ea66da82",
+    "bytes": 1108741,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/8503543de318e9982fc12298.png",
+    "page_id": "8503543de318e9982fc12298",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/3e9992b464a4440d8581e042.jpg",
+    "crop_sha256": "5e052c4d0e9f61b470bb7340ff0e4bff8fc727b32d1589e5434e2bda282e3c20"
+  }
+}

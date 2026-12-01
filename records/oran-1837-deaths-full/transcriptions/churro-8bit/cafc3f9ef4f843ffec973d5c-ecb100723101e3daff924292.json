@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "1fb021b0e070ff2fe51c72182f12acac6d6a6ce6f9fa91a9c3450e6cb2d2e89a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ecb100723101e3daff924292",
+  "page_id": "cafc3f9ef4f843ffec973d5c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a legal proceeding or testimony, likely from the 19th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>8826</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>caserné au Hâteau Neuf; le dit témoin sourd et têtu</Line>\n        <Line>de vingt-quatre ans, vivant avec la défunte dénommée ci-</Line>\n        <Line>après ; lesquels nous ont déclaré que hier, au soir, à onze</Line>\n        <Line>heures, est décédée en son domicile rue d'Anvers, N° 29,</Line>\n        <Line>la demoiselle Thérèse Rosalie Courchet, âgée de</Line>\n        <Line>trente-six ans, native de Lugarde freué, département</Line>\n        <Line>du Gard, fille de Mathieu Courchet, et de</Line>\n        <Line>Thérèse Rosalie Courchet, son épouse légitime.</Line>\n        <Line>Et, ont les comparants signé avec nous</Line>\n        <Line>le présent acte de deces, après lecture</Line>\n        <Line>faite p<Emphasis type=\"underline\">r</Emphasis>:</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Bel Soudilly</Line>\n        <Line>Le maire</Line>\n        <Line>P. Leseppe</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>et<Emphasis type=\"underline\">to</Emphasis> 167.</Line>\n        <Line>anne-marie</Line>\n        <Line>henry.</Line>\n        <Line>armée.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent trente-sept, le trente</Line>\n        <Line>octobre, à neuf heures du matin; Devant</Line>\n        <Line>Nous, Charles-Pascal leseppe, maire,</Line>\n        <Line>officier de l'Etat civil à oran (afrigue),</Line>\n        <Line>sont comparus, les lieux, Moutanier,</Line>\n        <Line>(Jean), âgé de quarante-trois ans, tailleur</Line>\n        <Line>de pierres, demeurant rue de madrid, N°16;</Line>\n        <Line>Et André Granier, âgé de vingt-huit</Line>\n        <Line>ans, menuisier, soldat au 24<Emphasis type=\"underline\">e</Emphasis> Régiment</Line>\n        <Line>de ligne, 2<Emphasis type=\"underline\">e</Emphasis> Bataillon, 2<Emphasis type=\"underline\">e</Emphasis> Compagnie;</Line>\n        <Line>lesquels nous ont déclaré, conformément</Line>\n        <Line>au certificat ci annexé, de M<Emphasis type=\"underline\">e</Emphasis> le Docteur</Line>\n        <Line>Guerra, que hier, au soir, à neuf heures,</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/cafc3f9ef4f843ffec973d5c.png",
+    "sha256": "1fb021b0e070ff2fe51c72182f12acac6d6a6ce6f9fa91a9c3450e6cb2d2e89a",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.118805,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "abf3ead1da8c36cad99e9e6f82dbf7f39f3d62e4593c93abab8dab35ba3d603a",
+    "visual_hash": "0b10702e3481de0985432ab67e6e9fb574416273c851ddb51b7fab2ef3d39c28",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.14254520800023,
+  "load_seconds": 2.1679559589974815,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 3096199168,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 813,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ff6b6bf3896d4c5a1c8f8ca2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0684.jpg",
+    "canvas_id": "ark:/61561/68e89d63711f44adbfaf7dff633bd2ac/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-68e89d63711f44adbfaf7dff633bd2ac/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-68e89d63711f44adbfaf7dff633bd2ac",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "HENRY, ANNE, MARIE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0684.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "6eab128c55723131387b990fd237f0fea114b0d840bdbd7ff437fd59acbea5a9",
+    "bytes": 854109,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/cafc3f9ef4f843ffec973d5c.png",
+    "page_id": "cafc3f9ef4f843ffec973d5c",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/ff6b6bf3896d4c5a1c8f8ca2.jpg",
+    "crop_sha256": "1fb021b0e070ff2fe51c72182f12acac6d6a6ce6f9fa91a9c3450e6cb2d2e89a"
+  }
+}

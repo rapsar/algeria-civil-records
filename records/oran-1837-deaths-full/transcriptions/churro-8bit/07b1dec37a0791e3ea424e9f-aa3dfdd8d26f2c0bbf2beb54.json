@@ -1,0 +1,125 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e5a87c526a893438ee3b8639ab53ed6775c563dd74d46e43d4e452a6244ad7c3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "aa3dfdd8d26f2c0bbf2beb54",
+  "page_id": "07b1dec37a0791e3ea424e9f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Declaration regarding the birth of a child, dated 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>9493</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Philippe, n°13;</Line>\n        <Line>Lequel nous a déclaré qu'il est né</Line>\n        <Line>dans le deuil, est Décédé au domicile maternel, à l'âge</Line>\n        <Line>de cinq ans et demi, le nommé Vicente Molina,</Line>\n        <Line>fils de S<Emphasis type=\"underline\">r</Emphasis> Joseph Molina, natif de Santa-Pola,</Line>\n        <Line>province de Valence, Espagne, mort à Malaga</Line>\n        <Line>en mil huit cent trente-quatre, et de dame</Line>\n        <Line>Mariana Marcovitch, veuve de Derieux, née</Line>\n        <Line>de S<Emphasis type=\"underline\">ta</Emphasis>-Sola, Couturière, âgé de vingt trois ans</Line>\n        <Line>demeurant rue de la Porte Rouge, n° 11.</Line>\n        <Line>Cette déclaration faite en présence de M<Emphasis type=\"underline\">e</Emphasis> H.</Line>\n        <Line>Etienne Teste, restaurateur, âgé de vingt-neuf</Line>\n        <Line>ans, demeurant rue Constantin, et Etienne</Line>\n        <Line>Causade, M<Emphasis type=\"underline\">e</Emphasis> Menuisier, âgé de trente-six</Line>\n        <Line>ans, demeurant rue de Genest, n° 7.</Line>\n        <Line>L'enfant décédé est né en de déclarant.</Line>\n        <Line>Et que le comparant, lequel avec Nous</Line>\n        <Line>le présent acte de décès, après qu'il leur</Line>\n        <Line>en a été fait lecture.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Micardie</Line>\n        <Line>Teste</Line>\n        <Line>Causade</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16° 195</Line>\n        <Line>Mouchi ben Amusick.</Line>\n        <Line>~</Line>\n        <Line>Lisez Maklouf ben</Line>\n        <Line>Amusick.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>P. Vichepuy</Line>\n      </Paragraph>\n      <DateLine>\n        <Line>L'an mil huit cent trente-sept, le quinze</Line>\n        <Line>Décembre, à huit heures du matin, devant</Line>\n      </DateLine>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/07b1dec37a0791e3ea424e9f.png",
+    "sha256": "e5a87c526a893438ee3b8639ab53ed6775c563dd74d46e43d4e452a6244ad7c3",
+    "width": 2253,
+    "height": 3136,
+    "format": "PNG",
+    "ink_fraction": 0.089874,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c8dab7de50734fc4df967d36ea766e4451775d63c897c20687135989779274b6",
+    "visual_hash": "559370b70610bbe02fa0f13b7553d251b1e4dcf5d45e0264797089a86034fa35",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 35.66697283301619,
+  "load_seconds": 2.2995151249924675,
+  "peak_mlx_bytes": 6101656356,
+  "process_peak_rss_bytes": 2311716864,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 747,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a497845cd91c130ea67e44b2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0016.jpg",
+    "canvas_id": "ark:/61561/8b8040d767991e8a81901fcc2ca533bd/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8b8040d767991e8a81901fcc2ca533bd/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8b8040d767991e8a81901fcc2ca533bd",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "MENES, TRINIDAD"
+    },
+    "declared_width": 4345,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0016.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4345,
+    "height": 3136,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1837-deaths-full/a497845cd91c130ea67e44b2.jpg",
+      "sha256": "4e0d3c95bfb62574de9cafd293846e77ba9d2015f7589d2c3049943ad06fef8f",
+      "width": 4345,
+      "height": 3136,
+      "format": "JPEG",
+      "ink_fraction": 0.108047,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a0e1d32e97e53a347ffdab071dd2b07a8c3b5279624277b7b78aab1cdfa6611c",
+      "visual_hash": "d3cb3834f59720c75967b823f70760529b2ffc5b2764215e7554ac1cf141cbd4",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4e0d3c95bfb62574de9cafd293846e77ba9d2015f7589d2c3049943ad06fef8f",
+    "bytes": 847775,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/07b1dec37a0791e3ea424e9f.png",
+    "page_id": "07b1dec37a0791e3ea424e9f",
+    "side": "right",
+    "crop_box": [
+      2092,
+      0,
+      4345,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/a497845cd91c130ea67e44b2.jpg",
+    "crop_sha256": "e5a87c526a893438ee3b8639ab53ed6775c563dd74d46e43d4e452a6244ad7c3"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8b44834f1c5f1618df2a14f7b8a92a088a60022b14c4c210e4fe15393e381861",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0ca2a610cb5d72992de795d9",
+  "page_id": "b71dea7d277fc30d243232c4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration or similar legal act, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 589</Line>\n        <Line>Anne Marie</Line>\n        <Line>Brunet</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>natif d'Elda, province d'Albant (Espagne) âgé de</Line>\n        <Line>Vingt Sept ans, Journalier, domicilié à Oran, y demeurant</Line>\n        <Line>hors Ville, <Deletion>seul</Deletion> les jours à chauss du Sénie; et Jose Gallardo,</Line>\n        <Line>âgé de Vingt huit ans, Journalier, domicilié et demeurant</Line>\n        <Line>à Oran, plafau de l'arsenal; lesquels nous ont déclaré qu'au</Line>\n        <Line>dix huit Août, à huit heures du matin, la nommée Beligida</Line>\n        <Line>nativé du dit Elda, fille légitime du premier déclarant et</Line>\n        <Line>de Madalena Gonzalez, native de Petrel, province</Line>\n        <Line>des dits, âgée de Vingt ans, sans profession, son épouse. Et</Line>\n        <Line>décidé dans l'habitation de ses auteurs, à l'âge d'un</Line>\n        <Line>an et dix mois. Et lecture faite du présent acte de Diver</Line>\n        <Line>les comparans ont déclaré ne savoir écrire, Nous Officier de</Line>\n        <Line>l'état civil, avons signé avec le sieur Hypolite Dumain</Line>\n        <Line>employé en cette Mairie, lequel ayant prête serment nous</Line>\n        <Line>a servi d'interprète. -</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>P. Leffebre</Line>\n        <Line>Le Maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante six, le dix neuf août à une</Line>\n        <Line>heure et demie d'relevée, Devant Nous Charles Baral, L'expert</Line>\n        <Line>Maire de la Ville d'Oran (Algérie) officier de l'état civil, sont compa</Line>\n        <Line>ras les suivrs Jean Antoine Brunet, natif de Almouard,</Line>\n        <Line>S'Herault, département de l'Hérault, âgé de quarante quatre</Line>\n        <Line>ans, Chevalier de l'ordre Royal de la Légion d'honneur, sergent</Line>\n        <Line>à la troisième Compagnie, du premier Bataillon du premier</Line>\n        <Line>Regiment du Sénie, en garnison à Tlemcen, demeurant ci Oran,</Line>\n        <Line>compte d'Algerie nuf; et Jean Marie Arroisau, âgé de</Line>\n        <Line>Vingt Sept ans, sergent à la même Compagnie, en garnison</Line>\n        <Line>à Tlemcen demeurant à Oran au fort St Philippe, lesquels</Line>\n        <Line>nous ont déclaré qu'hier dix huit présente année,</Line>\n        <Line>à cinq heures du soir, la nommée Anne Marie</Line>\n        <Line>Nativé de Tlemcen, province d'Oran, fille légitime</Line>\n        <Line>du premier déclarant, et de Anne Marie Matthieu nativé</Line>\n        <Line>de Pompiève, département de la Moselle, âgée de trente sept</Line>\n        <Line>ans, sans profession, son épouse, est décidée dans</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/b71dea7d277fc30d243232c4.png",
+    "sha256": "8b44834f1c5f1618df2a14f7b8a92a088a60022b14c4c210e4fe15393e381861",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.176605,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9792f77a0c25ebb442e17723cf592b2b082f84b0b5fc032f1d19778981e4bdcf",
+    "visual_hash": "7051e37db185fcd9d614bad18e237289ad21268c3a3e28965a86c2d8b17fd1ea",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.40353495799354,
+  "load_seconds": 2.269855082995491,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2642706432,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 996,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "84358f2765ab8305a54fa13e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0442.jpg",
+    "canvas_id": "ark:/61561/a1d64b58a69bc1be07e49a09bfed6d2f/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a1d64b58a69bc1be07e49a09bfed6d2f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a1d64b58a69bc1be07e49a09bfed6d2f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "BRUNET, ANNE, MARIE"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0442.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/84358f2765ab8305a54fa13e.jpg",
+      "sha256": "40dc7a211ddcfdb850efbc26a74176711efeb587e61e05e9804bd59454e4921b",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.154922,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ab6f8885e2e2139b0be60735ed8e0cda7fe2bdebe8ebc779da54790ba4e533d2",
+      "visual_hash": "93851946b17449bedc6e7839f55c129c32ae43aa25a9958bec61e56bd9d89048",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "40dc7a211ddcfdb850efbc26a74176711efeb587e61e05e9804bd59454e4921b",
+    "bytes": 1088479,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/b71dea7d277fc30d243232c4.png",
+    "page_id": "b71dea7d277fc30d243232c4",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/84358f2765ab8305a54fa13e.jpg",
+    "crop_sha256": "8b44834f1c5f1618df2a14f7b8a92a088a60022b14c4c210e4fe15393e381861"
+  }
+}

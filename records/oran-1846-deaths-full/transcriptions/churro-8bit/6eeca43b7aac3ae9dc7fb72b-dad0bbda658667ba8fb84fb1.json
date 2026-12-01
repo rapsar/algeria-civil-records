@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "1b9dad9572b4ba83518b2359fe99cdebbe86223c4ea12e1af5fd50c086a9b945",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "dad0bbda658667ba8fb84fb1",
+  "page_id": "6eeca43b7aac3ae9dc7fb72b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial deed concerning the death of Vicente Cadenas and the subsequent publication of the death notice.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>natif de Duhat, arrondissement d'Aubusson, départe-</Line>\n        <Line>ment de la Creuse, âgé de trente six ans, propriétaire domi-</Line>\n        <Line>cilié et demeurant à Kerganthat, banlieue d'Oran,</Line>\n        <Line>et Jean Miguel, âgé de Soixante ans, menuisier, domici-</Line>\n        <Line>lié et demeurant à Oran, Passage Maufrais ; lesquels</Line>\n        <Line>nous ont déclaré, qu'hier vingt trois Septembre</Line>\n        <Line>présente année, à neuf heures du matin, le nommé</Line>\n        <Line>Jean, natif de Verneuil, département de l'Allier fils légitime</Line>\n        <Line>du sieur Antoine Duprat, natif du dit Village Duhat</Line>\n        <Line>âgé de trente neuf ans, maçon, domicilié et demeurant à</Line>\n        <Line>Kerganthat, Scudic, même maison que son frère pre-</Line>\n        <Line>mier déclarant, et de Jeanne Possignac, native</Line>\n        <Line>de Verneuil, âgée de trente deux ans, sans profes-</Line>\n        <Line>sion son épouse, est décédé dans l'habitation</Line>\n        <Line>de ses auteurs à l'âge de trois ans. Et</Line>\n        <Line>lecture faite du présent acte de décès, les com-</Line>\n        <Line>parans ont signé avec nous officier de l'état</Line>\n        <Line>civil.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Notaire</Line>\n        <Line>Miguel Duprat</Line>\n        <Line>P. Lefebvre</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 698.</Line>\n        <Line>Vicente</Line>\n        <Line>Cadenas.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Du mil huit cent quarante six, le Vingt quatre sep-</Line>\n        <Line>tembre, à deux heures et treize, devant nous Charles Pascal</Line>\n        <Line>Lesseps, Maire de la Ville d'Oran (algérie) officier de l'état</Line>\n        <Line>civil, sont comparus les sieurs Jose Estan, âgé de</Line>\n        <Line>tant cinq ans, marchand de comestibles, domicilié, et demeu-</Line>\n        <Line>rant à Oran, rue Diego, et Jose del Castillo, âgé de</Line>\n        <Line>Cinquante neuf ans, employé, domicilié et demeurant à</Line>\n        <Line>Oran, rue de Mer et Rebir, lesquels nous ont déclaré qu'hier</Line>\n        <Line>Vingt trois Septembre présente année, à huit heures</Line>\n        <Line>du matin, le nommé Vicente Cadenas natif de</Line>\n        <Line>Carthagine, province de Murcie (Espagne) cantonier, domicilié</Line>\n        <Line>et demeurant à Oran rue Diego n°7, libétaire, est décédé</Line>\n        <Line>dans son habitation, à l'âge de trente cinq ans. Et lecture faite</Line>\n        <Line>du présent acte de décès, les comparans ont signé avec nous</Line>\n        <Line>officier de l'état civil, et le sieur Hyppolite Dumain, employé</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/6eeca43b7aac3ae9dc7fb72b.png",
+    "sha256": "1b9dad9572b4ba83518b2359fe99cdebbe86223c4ea12e1af5fd50c086a9b945",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.166031,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a09368d61dab43e7ca5a922d5798a161bc4ef15a688d43bc660b2ec1cd74ea59",
+    "visual_hash": "0c2d72adf14a0788627902b3b492d40fe4b82c05d6aa380174fd37a7a09f7ae5",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.73052154199104,
+  "load_seconds": 3.3949863750021905,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2367029248,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 981,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c47de10bb496bcb1715dd4a0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0478.jpg",
+    "canvas_id": "ark:/61561/7d18bdb81ee4085fe8022c0d60e91a5a/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7d18bdb81ee4085fe8022c0d60e91a5a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7d18bdb81ee4085fe8022c0d60e91a5a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "DUPRAT, JEAN"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0478.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/c47de10bb496bcb1715dd4a0.jpg",
+      "sha256": "fb33b62c6859c4801e3b604dd5993f0d451178ade8bae7025f5cf1861a937771",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.15477,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "cc5f5c3399f6c3fff4a46f4fa9f0dca7d47cae77456ff31a2b22f4989f2b52c6",
+      "visual_hash": "9f452eaa23c88e6af2188cb800735f4adbeaa01732683118793f32e95df79b92",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fb33b62c6859c4801e3b604dd5993f0d451178ade8bae7025f5cf1861a937771",
+    "bytes": 1104829,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/6eeca43b7aac3ae9dc7fb72b.png",
+    "page_id": "6eeca43b7aac3ae9dc7fb72b",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/c47de10bb496bcb1715dd4a0.jpg",
+    "crop_sha256": "1b9dad9572b4ba83518b2359fe99cdebbe86223c4ea12e1af5fd50c086a9b945"
+  }
+}

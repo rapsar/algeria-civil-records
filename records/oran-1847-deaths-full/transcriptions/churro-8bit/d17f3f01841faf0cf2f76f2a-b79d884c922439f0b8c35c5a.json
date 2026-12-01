@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7b7af6350161e545e71b47e2b13756345817ed321fae255c114a4ba8dbb69910",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b79d884c922439f0b8c35c5a",
+  "page_id": "d17f3f01841faf0cf2f76f2a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial deed from 1847 concerning a marriage or similar legal act, with marginal notes.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 655</Line>\n        <Line>+ Madalena Baera</Line>\n        <Line>Epouse de Pedro</Line>\n        <Line>Esclopez</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 654.</Line>\n        <Line>Yamena</Line>\n        <Line>hammo.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line><Initial type=\"simple\">L</Initial>'An<Emphasis type=\"underline\">e</Emphasis> mil huit Cent quarante Sept, le dix</Line>\n        <Line>Octobre à midi et demie, devant nous Charles Pascal</Line>\n        <Line>Lemps, Maire Delaville d'Oran (Algérie) Officier</Line>\n        <Line>Del'Etat Civil, Tous comparaissant, Eusès Pedro</Line>\n        <Line>Esclopez, natif d'Elche, province d'Alicante (Espagne)</Line>\n        <Line>âgé de vingt huit ans, journalier Domicilié et</Line>\n        <Line>Demeurant à Oran, placeau Del'avenue, et Miguel</Line>\n        <Line>Baera, âgé de Soixante dix ans, portefaix, domici-</Line>\n        <Line>lié et Demeurant à Oran, au dit lieu ; Enquels, nous</Line>\n        <Line>ont Déclaré qu'hier Cinq Octobre présente année,</Line>\n        <Line>à cinq heures du Soir, la nommée Madalena</Line>\n        <Line>Baera, native d'Elche Surdi, âgée de cinquante</Line>\n        <Line>ans, Sans profession, épouse légitime du Sieur Pedro</Line>\n        <Line>Esclopez, natif d'Elche, âgé de cinquante ans, journalier</Line>\n        <Line>Domicilié et Demeurant à Oran, même maison que</Line>\n        <Line>Son fils, premier Déclarant, est Décédé dans l'habita-</Line>\n        <Line>tion, conjugal, a l'âge désigné ci-dessus. Et, lettre faite</Line>\n        <Line>du present acte Redéc, les comparant ont Déclaré ne</Line>\n        <Line>pas avoir écrir, Nous Officier Del'Etat Civil, avons signé</Line>\n        <Line>avec le Sieur Hippolyte Dromain, employé en cette</Line>\n        <Line>Mairie, lique ayant prit Serment nous Signé D'interprète</Line>\n        <Line>X <Emphasis type=\"other\">P. Lefebvre</Emphasis></Line>\n        <Line>Le Maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line><Initial type=\"simple\">L</Initial>'An<Emphasis type=\"underline\">e</Emphasis> mil huit Cent quarante Sept, le dix Octobre</Line>\n        <Line>à une heure Soixante Demie, nous Charles Pascal Lemps</Line>\n        <Line>Maire Delaville d'Oran (Algérie) Officier Del'Etat Civil</Line>\n        <Line>Tous comparaissant, Eusès Jamet ben Hammo, israélite</Line>\n        <Line>natif de Beni Sounss, en province du Maroc, âgé de</Line>\n        <Line>vingt Sept ans, marchand, Domicilié et Demeurant</Line>\n        <Line>allian, rue Magram, et Mouche Tréboul, israëlite</Line>\n        <Line>âgé de vingt quatre ans, marchand Belégiment, Domici-</Line>\n        <Line>lié et Demeurant à Oran, même rue, quelle précèdent</Line>\n        <Line>Enquels nous ont Déclaré qu'hier Cinq Octobre</Line>\n        <Line>présente année, à cinq heures du Soir, la nommée</Line>\n        <Line>Yamena, israëlite native d'Oran, fille légitime</Line>\n        <Line>du premier Déclarant, et de Nedjma Lévy, laïcité, native</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d17f3f01841faf0cf2f76f2a.png",
+    "sha256": "7b7af6350161e545e71b47e2b13756345817ed321fae255c114a4ba8dbb69910",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.259827,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5b405a913e84f0895d61586f20655114b7b67e24f41745c42569076b00debdaf",
+    "visual_hash": "7ba791bd3528e06cb23e4ef676618b00fc58ebfc159f323ee9bbd9710868c1f5",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.243126083980314,
+  "load_seconds": 2.1118235840112902,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1907474432,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1122,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "24b347977a48d63529754b5f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0058.jpg",
+    "canvas_id": "ark:/61561/6e532177bf28af3912c92db6e6cf996a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-6e532177bf28af3912c92db6e6cf996a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-6e532177bf28af3912c92db6e6cf996a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "ANTON, ELIO"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0058.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4314,
+    "info_height": 3168,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/24b347977a48d63529754b5f.jpg",
+      "sha256": "06f8f9927df5a60ea88e413596ba64d00ddda8c1460af9a9e923f4662eded248",
+      "width": 4314,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.243851,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "43fed6f595f4735a91ff1a244e7b0542cb33cf10640001043fac66780bc56cc4",
+      "visual_hash": "74f2e7e4a3c4dcd1d6cb8466776c4bb4e4d2750aa4675af1d2d3d37985db4c77",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "06f8f9927df5a60ea88e413596ba64d00ddda8c1460af9a9e923f4662eded248",
+    "bytes": 1462080,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d17f3f01841faf0cf2f76f2a.png",
+    "page_id": "d17f3f01841faf0cf2f76f2a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/24b347977a48d63529754b5f.jpg",
+    "crop_sha256": "7b7af6350161e545e71b47e2b13756345817ed321fae255c114a4ba8dbb69910"
+  }
+}

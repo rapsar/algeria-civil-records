@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "497622d30c8b941a369fac5b5a929f0f588ef8a6eca5252901305b602917563c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c0b7d4aa98554141866c23c7",
+  "page_id": "dc7f0ed1d5321e965b93bc39",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Declaration recorded by Charles Pascal Lebey, notary, in Paris, dated July 24, 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>439</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>170. 93.</Line>\n        <Line>nom</Line>\n        <Line>James</Line>\n        <Line>Liaou Lévi.</Line>\n        <Line>nom</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>De cette Déclaration faite en présence de M<Emphasis type=\"underline\">r</Emphasis></Line>\n        <Line>Frundjean (aristide-Lucien), Propriétaire,</Line>\n        <Line>demeurant rue de hongroch, n° 4, &amp;</Line>\n        <Line>Jean-Baptiste <Emphasis type=\"underline\">Liaou</Emphasis>, facteur de la poste</Line>\n        <Line>aux lettres, demeurant place Théber,</Line>\n        <Line>âgé de trente-quatre ans.</Line>\n        <Line>Le présent acte de déies signé par</Line>\n        <Line>nous, officier de l'Etat-civil, &amp; la comparante</Line>\n        <Line>ainsi que par les susdits témoins.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>Louis n<Emphasis type=\"underline\">e</Emphasis> de la P<Emphasis type=\"underline\">e</Emphasis> Lebey</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>frandjean</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Biron</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit Cent trente-sept,</Line>\n        <Line>le vingt quatre Juillet, à neuf heures du</Line>\n        <Line>matin, devant nous, Charles Pascal</Line>\n        <Line>Lebey, maire, officier de l'état-civil</Line>\n        <Line>à Paris (Seine), est comparu :</Line>\n        <Line>Le sieur Savia Médioni, marchand,</Line>\n        <Line>âgé de soixante ans, demeurant rue impasse</Line>\n        <Line>Wagram n° 74. Lequel nous a déclaré</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/dc7f0ed1d5321e965b93bc39.png",
+    "sha256": "497622d30c8b941a369fac5b5a929f0f588ef8a6eca5252901305b602917563c",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.099213,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5a086f86614fa659dcd90556c99142ee51e2779ebb8080482becc234aeda498e",
+    "visual_hash": "d57ac10f809fd0b4c5ff8753eaa48c6f3407495c396510a97e70947c38a4c935",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.1287540839985,
+  "load_seconds": 1.9513287920126459,
+  "peak_mlx_bytes": 6067194177,
+  "process_peak_rss_bytes": 3814801408,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 660,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "875cc84fc7749244d02b1256",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0646.jpg",
+    "canvas_id": "ark:/61561/8eb5d8b9990575430266d0415bcdfd8f/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8eb5d8b9990575430266d0415bcdfd8f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8eb5d8b9990575430266d0415bcdfd8f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "LEVI, IAMENA"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0646.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "e1c56743c053e7cf6f33324d87076fd3051d0a7640959929f8ceecc9ed3e1658",
+    "bytes": 843732,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/dc7f0ed1d5321e965b93bc39.png",
+    "page_id": "dc7f0ed1d5321e965b93bc39",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/875cc84fc7749244d02b1256.jpg",
+    "crop_sha256": "497622d30c8b941a369fac5b5a929f0f588ef8a6eca5252901305b602917563c"
+  }
+}

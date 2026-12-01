@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e8ea013c883f72d5b143b9aadb833d60d9e451456cf0d04e679bd7c3ce11d41e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "def25c158af0b2a274ad4ac5",
+  "page_id": "a84130c0c38d3fd01ecf9aa6",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial act from Oran, Algeria, dated January 3, 1848, concerning the death of Francisca David and the subsequent declaration of Antonio Corbi.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>5</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>de son défunt mari inconnus) blanchisseuse, domicilié</Line>\n        <Line>et demeurant à Misserghin ; entré audit hopital le</Line>\n        <Line>Vingt trois décembre mil huit cent quarante quatre</Line>\n        <Line>y est décédé ce jour d<Emphasis type=\"underline\">h</Emphasis> trois janvier présente année</Line>\n        <Line>à quatre heures du matin. Accompagné de Sieur Edouard</Line>\n        <Line>Bernos, âgé de quarante ans, employé, domicilié et</Line>\n        <Line>demeurant à Oran, impasse Philippe, et Antoine Scha-</Line>\n        <Line>caluga, concierge de cette maison, y demeurant, âgé de</Line>\n        <Line>trente deux ans, aussi domicilié à Oran, nous nous</Line>\n        <Line>sommes transportés au lieu ci dessus indiqué et avons</Line>\n        <Line>reconnu que ladite Francisca David est réellement décédé</Line>\n        <Line>en conséquence nous avons dressé le présent acte d'écrit</Line>\n        <Line>que les dits témoins ont signé avec nous, Officiers de</Line>\n        <Line>l'état civil après que lecture leur en a été</Line>\n        <Line>faite.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Schacaluga</Line>\n        <Line>Antonio</Line>\n        <Line>Corbi</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>P. Bernos</Line>\n        <Line>JCM</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lhopit</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 11.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'An mil huit cent quarante trois Janvier a quat-</Line>\n        <Line>tre heures du Soir, nous Charles Pascal Fesseps, Maire de la</Line>\n        <Line>ville d'Oran (Algérie) Officier de l'Etat civil ; sur l'avis qu</Line>\n        <Line>nous a été donné par M Ader, Officier d'Admministration comp-</Line>\n        <Line>te de l'hopital militaire de cette ville, que le sieur Antonio Corbi</Line>\n        <Line>natif de Monovar, province d'Alicante (Espagne) fils d'Antonio et de</Line>\n        <Line>Madalena, journalier, entré audit hopital, le Vingt deux décembre mil</Line>\n        <Line>huit cent quarante cinq, y est décédé hier deux Janvier présente aum</Line>\n        <Line>à neuf heures du Soir, à l'âge de soixante dix ans ; accompagné</Line>\n        <Line>des sieurs Edouard. Bernos, âgé de quarante ans, employé</Line>\n        <Line>domicilié et demeurant à Oran, impasse Philippe, et</Line>\n        <Line>Antoine Schacaluga, âgé de trente deux ans, concierge</Line>\n        <Line>de cette Mairie y demeurant aussi domicilié à Oran, nous sommes</Line>\n        <Line>transporté au lieu ci-dessus indiqué, nous avons reconnu que ledit Antonio</Line>\n        <Line>Corbi, est réellement décédé : en conséquence nous avons dressé le présent</Line>\n        <Line>acte d'écrit, et lecture faite dudit, les comparant</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/a84130c0c38d3fd01ecf9aa6.png",
+    "sha256": "e8ea013c883f72d5b143b9aadb833d60d9e451456cf0d04e679bd7c3ce11d41e",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.201447,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "617638a0ff726cfb386d0db6e4316461f4950c66550158221dfe73199318b6b8",
+    "visual_hash": "9f39b4214b21a36365736522910cb6a934380d36bcdbbab9d8280793047b3f75",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.47265833299025,
+  "load_seconds": 2.7513783750182483,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1291042816,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1023,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ad4aea1dd208e093f10d6eec",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0246.jpg",
+    "canvas_id": "ark:/61561/d62efbb50ec975dcf8d11511b3a30bae/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d62efbb50ec975dcf8d11511b3a30bae/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d62efbb50ec975dcf8d11511b3a30bae",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "DAVID, FRANCISCA"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0246.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/ad4aea1dd208e093f10d6eec.jpg",
+      "sha256": "831a619f22cda9f8802882b55cdd45c2f62c3ec9ec680fb675537c26c1550548",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.209122,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9c49b241a9a193e297210cc882ed86ef282e58feb4404f286fac0cbfbc04b178",
+      "visual_hash": "fb9f9211a7a39485969e7f184ad5b5a5c093e148a8c015de75e01ef99b93b1a2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "831a619f22cda9f8802882b55cdd45c2f62c3ec9ec680fb675537c26c1550548",
+    "bytes": 1239948,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/a84130c0c38d3fd01ecf9aa6.png",
+    "page_id": "a84130c0c38d3fd01ecf9aa6",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4303,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/ad4aea1dd208e093f10d6eec.jpg",
+    "crop_sha256": "e8ea013c883f72d5b143b9aadb833d60d9e451456cf0d04e679bd7c3ce11d41e"
+  }
+}

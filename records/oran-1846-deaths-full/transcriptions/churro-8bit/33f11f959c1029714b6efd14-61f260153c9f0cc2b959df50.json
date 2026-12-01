@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ba662f1774764be847e9ac10df1acd4430be01859de71e9302265b022e32bf3f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "61f260153c9f0cc2b959df50",
+  "page_id": "33f11f959c1029714b6efd14",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a declaration made before the notary in Oran, Algeria, dated December 7, 1841, concerning Giuseppe Navizano and Etienne Schmidt.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 955</Line>\n        <Line>Etienne</Line>\n        <Line>Schmidt</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Gracomo Navizano, âgé de trente cinq ans, Cour. 60,</Line>\n        <Line>liege du Tribunal de première instance d'Oran y demeu-</Line>\n        <Line>rant rue de la Moscova, domicilié à Oran et Lorenzo</Line>\n        <Line>Cheruti, âgé de trente quatre ans, pêcheur, domici-</Line>\n        <Line>lié et demeurant à Oran, plateau de l'asnal, les-</Line>\n        <Line>quels nous ont déclaré qu'hier, six Décembre</Line>\n        <Line>précente année, à sept heures du matin, le nom-</Line>\n        <Line>mé Giuseppe, natif de Loano, vivant de Gênes,</Line>\n        <Line>joyanne de Sardaigne, fille légitime de feu</Line>\n        <Line>Santiago Delorma, et de Juliana, natale</Line>\n        <Line>de Bocchetto Santo Spirito, royanne subdit, âgé</Line>\n        <Line>de trente ans, sans profession, son épouse, do-</Line>\n        <Line>micilié et demeurant à Oran, plateau de</Line>\n        <Line>l'arsenal, est décédé dans l'habitation de ses</Line>\n        <Line>autres à l'âge de six ans. Et, lecture faite du</Line>\n        <Line>déclaré ne savoir devra. Nous, Officiers de l'état-</Line>\n        <Line>civil, avons signé avec le premier, tous partent</Line>\n        <Line>français. (le nom de famille de la mère inconnu)</Line>\n        <Line>G. Navizano</Line>\n        <Line>P. Lefsepas</Line>\n        <Line>Le Maire</Line>\n      </Paragraph>\n      <RecordEntry date=\"1841-12-07\">\n        <DateLine>\n          <Line>Le mil huit cent quarante Six, le Sept</Line>\n          <Line>Décembre à huit heures et demie du matin,</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Devant nous Charles Pascal Lepers, Maire de</Line>\n          <Line>la Ville d'Oran (Algérie) Officier de l'état civil,</Line>\n          <Line>sont comparus les suivrs Jacques Garigue,</Line>\n          <Line>âgé de quarante trois ans, Carrier, domicilié et</Line>\n          <Line>demeurant hors ville au ravoir de Bas-le-ain,</Line>\n          <Line>et Antoine Brunl, âgé de quarante ans,</Line>\n          <Line>peintre demeurant et Domicilié à Oran, paysage</Line>\n          <Line>Mafrain, lesquels nous ont déclaré, que le</Line>\n          <Line>cinq Décembre courant, à cinq heures du soir,</Line>\n          <Line>le nomni Etienne Schmidt, natif de</Line>\n          <Line>Sahmbach, département du Bas-Rhin,</Line>\n          <Line>ouvrier Carrier, domicilié et demeurant, hors</Line>\n          <Line>ville sus dit ravoir de Bas-le-aïn, célibataire</Line>\n          <Line>est décédé, au dit Ravoir, maison Vernet à</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/33f11f959c1029714b6efd14.png",
+    "sha256": "ba662f1774764be847e9ac10df1acd4430be01859de71e9302265b022e32bf3f",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.16037,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "2bee9b0902776e36f545e931f3102f7b2193afa1d92e5f7a65bea59b14493df1",
+    "visual_hash": "709d63818606d2558f0be40ea44285431c018f18b6b7bdb7a9a77479e44cf709",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.19141925001168,
+  "load_seconds": 3.885167458007345,
+  "peak_mlx_bytes": 6067194549,
+  "process_peak_rss_bytes": 1055162368,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 985,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2da01f228f9edbd0d8bc3927",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0579.jpg",
+    "canvas_id": "ark:/61561/c6053de5235668f782dc1e27c9ceea75/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-c6053de5235668f782dc1e27c9ceea75/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-c6053de5235668f782dc1e27c9ceea75",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "DELORMA, GUISEPPE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0579.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/2da01f228f9edbd0d8bc3927.jpg",
+      "sha256": "d8670f15d229b0faf380824ad435e228faa362fbc98c0a4e3eba4cb752c4f05d",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.170883,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8d697349f45d294ad7eb3e5ef491466773775ab28197da5e74c6aa550183bb71",
+      "visual_hash": "e3a063fbb7b802e1e3f0b7831f12c99c66214aaeb9f12a775a3a1df4eb4bbef8",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d8670f15d229b0faf380824ad435e228faa362fbc98c0a4e3eba4cb752c4f05d",
+    "bytes": 1164402,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/33f11f959c1029714b6efd14.png",
+    "page_id": "33f11f959c1029714b6efd14",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/2da01f228f9edbd0d8bc3927.jpg",
+    "crop_sha256": "ba662f1774764be847e9ac10df1acd4430be01859de71e9302265b022e32bf3f"
+  }
+}

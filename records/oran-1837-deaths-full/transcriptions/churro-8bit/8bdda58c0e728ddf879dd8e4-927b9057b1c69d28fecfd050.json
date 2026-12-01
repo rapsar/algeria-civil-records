@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "be7adf38573629227f31e1c8a3ecb4b985e931b59145b1553ef767311dededcd",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "927b9057b1c69d28fecfd050",
+  "page_id": "8bdda58c0e728ddf879dd8e4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of two notarial acts from Paris, dated October 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>79</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 157.</Line>\n        <Line>Louise-Justine</Line>\n        <Line>Chouret</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-10-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent trente sept, le Douzié</Line>\n          <Line>octobre, à une heure de relevée ; Devant nous,</Line>\n          <Line>Charles-Pascal Leféb<Emphasis type=\"underline\">ur</Emphasis>, officier de l'état-</Line>\n          <Line>civil à orsay (Afrique), est comparu :</Line>\n          <Line>Le sieur Valette (Just), âgé de trente un ans,</Line>\n          <Line>Marechal ferrant, domicilié rue Philippe, n° 16 ;</Line>\n          <Line>lequel a déclaré que hier, à dix heures du matin,</Line>\n          <Line>il est venu au domicile maternel, sis rue d'houdancourt n° 4 ;</Line>\n          <Line>un enfant du sexe féminin, nommé Justine Chouret</Line>\n          <Line>nous dit son Louise-Justine Chouret, âgée de vingt-neuf jours,</Line>\n          <Line>aussi que le constate le certificat du docteur Blanc, cet enfant</Line>\n          <Line>est légitime de nation Phouret, et de françoise Vargaud,</Line>\n          <Line>ses père et mère. Cette déclaration faite en présence des sieurs</Line>\n          <Line>Wuillermot, Dominique antoine alexandre, âgé de trente-neuf ans,</Line>\n          <Line>Marechal des logis aux services réguliers d'Oran, et Voyez, Jean françois,</Line>\n          <Line>âgé de vingt-huit ans, demeurant Place Kléber ; lesquels ont signé</Line>\n          <Line>avec nous, ainsi que le déclarant, le présent acte de décès,</Line>\n          <Line>après lecture.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Leféb<Emphasis type=\"underline\">ur</Emphasis></Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 158.</Line>\n        <Line>Julina amedi</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-10-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent trente-sept, le dix</Line>\n          <Line>sept octobre, à deux heures de relevée, Devant</Line>\n          <Line>Nous, Charles-Pascal Leféb<Emphasis type=\"underline\">ur</Emphasis>, Maire, officier</Line>\n          <Line>de l'état civil, sont comparus les sieurs</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/8bdda58c0e728ddf879dd8e4.png",
+    "sha256": "be7adf38573629227f31e1c8a3ecb4b985e931b59145b1553ef767311dededcd",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.125595,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d2bc92e489bd87704104100f762e0948f1f2958bdd0718c68519c237705debed",
+    "visual_hash": "c6f0d58c3e3f52cd4fe405dfa4da380c15a6ef5aabdc4adda1c522677aa2c3f6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.66022362498916,
+  "load_seconds": 2.232644290997996,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2995191808,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 847,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8ce7886f67decb15e5ddd76a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0680.jpg",
+    "canvas_id": "ark:/61561/94488287e6b2806816e8f6e182aec78a/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-94488287e6b2806816e8f6e182aec78a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-94488287e6b2806816e8f6e182aec78a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BARATRIART, [SANS]"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0680.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "b1b8cbfd97e4b2a1fe684d3d7cc09cd9bfcf06f62f5d7bcfd6e5065888da4c67",
+    "bytes": 876055,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/8bdda58c0e728ddf879dd8e4.png",
+    "page_id": "8bdda58c0e728ddf879dd8e4",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/8ce7886f67decb15e5ddd76a.jpg",
+    "crop_sha256": "be7adf38573629227f31e1c8a3ecb4b985e931b59145b1553ef767311dededcd"
+  }
+}

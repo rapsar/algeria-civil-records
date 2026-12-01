@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "89ac752d099c9d69cdbdd4dbc1b933208f0e923912ed549e55d007af210cdfbb",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5bfd55f03ffb30949f45941b",
+  "page_id": "23714fa29c1938a5f8b85d84",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court concerning Clara Sarbe and Maria Anna Becker, dated 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 432.</Line>\n        <Line>Clara</Line>\n        <Line>Sarbe.</Line>\n        <Line>–</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 433.</Line>\n        <Line>Maria Anna.</Line>\n        <Line>Becker.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Les comparans ont déclaré ne savoir ni être Mons. Officier de l'Etat</Line>\n          <Line>Civil, avoir Jugé avec le Dicte Hippolyte Dommain, em-</Line>\n          <Line>ployé en cette même liquidant partie d'une note à faire d'intérêts</Line>\n          <Line>et de dommages.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lepesq</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Sept, ledit M. Charles</Line>\n          <Line>Guiller, à trois heures et demie du soir, Devant Mons. Char-</Line>\n          <Line>les Pascal Dupas, Maire de la Ville d'Oran (Algérie) Officier</Line>\n          <Line>de l'Etat Civil, Sous compars les Suivs Joseph Salas âgé</Line>\n          <Line>de vingt trois ans, employé, domicilié et demeurant à Oran,</Line>\n          <Line>rue Philippe, et Antoine Schaculaga, afficheur public, âgé</Line>\n          <Line>de trente trois ans, Domicilié et demeurant à Oran,</Line>\n          <Line>place Kebiber, lesquels nous ont déclaré que le dit M. Guiller</Line>\n          <Line>présente année, a vingt heures du matin, la nommée Clara</Line>\n          <Line>Sarbe, native de Haup, Appartenant du Bas-Rhin</Line>\n          <Line>fille de Jacob, et de Anne Marie Paoul, Veuve de Jacob</Line>\n          <Line>Muller, demeurant à Memmingen, territoire d'Oran, entré</Line>\n          <Line>le vingt Cinq Juin dite année, à l'hôpital civil d'Oran, y</Line>\n          <Line>est décédé à l'âge de Soixante huit ans, accompagné des</Line>\n          <Line>dits témoins nous nous sommes transportés au dit hôpital</Line>\n          <Line>où il nous a été déclaré que la dite Clara Sarbe est réel-</Line>\n          <Line>lement décédé, De quoi nous avons dressé le présent</Line>\n          <Line>acte de décès que les dits témoins ont Signé que</Line>\n          <Line>nous Officier de l'Etat Civil après lecture.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lepesq</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>17</Line>\n        <Line>TIMBRE</Line>\n        <Line>16</Line>\n        <Line>M</Line>\n        <Line>La</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Sept, le Vingt Juillet</Line>\n          <Line>à neuf heures et Demie du matin, Mons. Charles Pascal Dupas</Line>\n          <Line>Maire de la Ville d'Oran (Algérie) Officier de l'Etat Civil Sur</Line>\n          <Line>l'avis qui nous a été donné par Madame La Supérieure</Line>\n          <Line>Présidente de l'hôpital Civil d'Oran, que la nommée Maria</Line>\n          <Line>Anna Becker née à Ferle grand Duché de Luxembourg</Line>\n          <Line>royaume de Hollande, fille de Clement Petit Becker et</Line>\n          <Line>de Barbara Boursar, demeurant à Oran, au Dépôt de</Line>\n          <Line>Colon, rue de la Moscovie, est entré au dit hôpital le dit jour</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/23714fa29c1938a5f8b85d84.png",
+    "sha256": "89ac752d099c9d69cdbdd4dbc1b933208f0e923912ed549e55d007af210cdfbb",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.27272,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "084924af1d24176b66b706c784307459c6d09a071adbbbd68724a11497cbe5c2",
+    "visual_hash": "b154c91fecaa707f05804e8f3300cf042b35300541e72fe12923dd27d92dd6e2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.615669249993516,
+  "load_seconds": 2.638359083997784,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 1306279936,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1152,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e24de2c4c09342e872c5d9af",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0684.jpg",
+    "canvas_id": "ark:/61561/7b68f1b17e4a280aa8acc288d9eac9a9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7b68f1b17e4a280aa8acc288d9eac9a9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7b68f1b17e4a280aa8acc288d9eac9a9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "SARBE, CLARA"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0684.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/e24de2c4c09342e872c5d9af.jpg",
+      "sha256": "1d5ca4ae0a834df622b32c89f4438cf6a880d83de2e778e61bc716e40471f774",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.245285,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "af674992ac259c2c3446516392faf7248f24c1ce026deecf7d4d7b1f3c8379ab",
+      "visual_hash": "45c449e9c855fbb69bdf3bb38c7d9c56dbcb9308665b34e54d763e24b57dc92d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1d5ca4ae0a834df622b32c89f4438cf6a880d83de2e778e61bc716e40471f774",
+    "bytes": 1338846,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/23714fa29c1938a5f8b85d84.png",
+    "page_id": "23714fa29c1938a5f8b85d84",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/e24de2c4c09342e872c5d9af.jpg",
+    "crop_sha256": "89ac752d099c9d69cdbdd4dbc1b933208f0e923912ed549e55d007af210cdfbb"
+  }
+}

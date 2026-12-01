@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b77ea6a54735ccaca6d5d7d4aa807cf7673c985690ea32fec347f3d109cea113",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c6560e8fab0a670bfddb9a81",
+  "page_id": "b71ad4f5b02a244fd1376802",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage ceremony from Oran, Algeria, dated June 1846.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>121</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE ROYAL 1f25\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 345</Line>\n        <Line>Sadia</Line>\n        <Line>Haïoun</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>premier Juin présente année à huit heures du</Line>\n        <Line>matin, le nommé Salem, nègre, natif du</Line>\n        <Line>Soudan. Sans aucun autre renseignement, demeurant</Line>\n        <Line>et domicilié à Oran, Plateau de l'arsenal; est déclaré</Line>\n        <Line>au dit lieu, à l'âge de trente cinq ans. Et lecture</Line>\n        <Line>faite du présent acte de dix, les comparans ont</Line>\n        <Line>declaré ne savoir écrire, Nous officiers de l'état</Line>\n        <Line>Civil avons signé avec le sieur Antoine,</Line>\n        <Line>Schaaluga, concierge de cette Maison, lequel</Line>\n        <Line>ayant juré serment nous a servi d'interprete.</Line>\n        <Line>Schaaluga</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante six, le Trois</Line>\n        <Line>Juin, à une heure après midi, Devant nous</Line>\n        <Line>Charles Pascal Lefébure, Maire de la ville d'oran</Line>\n        <Line>(Algérie) officier de l'état civil, sont comparus les</Line>\n        <Line>sieur Messaoud Haïoun, israélite, natif de</Line>\n        <Line>Mascara, âgé de vante-cinq ans, porte-faix, domicilié</Line>\n        <Line>et demeurant à Oran Rue Napoléon N°42. et</Line>\n        <Line>David Haïoun, nonpareil du président, israélite</Line>\n        <Line>âgé de trente cinq ans, marchand de comestibles, Domicilié</Line>\n        <Line>et demeurant à Oran, Rue Napoléon N°6. lesquels</Line>\n        <Line>nous ont déclaré, qu'hier deux Juin, présente</Line>\n        <Line>année à dix heures du matin, le nommé</Line>\n        <Line>Sadia, Israélite, né à Oran le huit Août,</Line>\n        <Line>demeur, fils légitime du premier déclarant, et de</Line>\n        <Line>Dame, Rahmona Sadia Boasis, Israélite,</Line>\n        <Line>Native de Mascara, âgé de vingt cinq ans sans</Line>\n        <Line>profession son épouse. est déclaré dans l'habitation</Line>\n        <Line>de ses auteurs à l'âge de neuf mois vingt deux</Line>\n        <Line>Jours. Et lecture faite du présent acte de dix, les</Line>\n        <Line>Comparans ont déclaré ne savoir écrire</Line>\n        <Line>Nous officiers de l'état civil avons signé</Line>\n        <Line>avec le sieur Hyppolite Dumesnil</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/b71ad4f5b02a244fd1376802.png",
+    "sha256": "b77ea6a54735ccaca6d5d7d4aa807cf7673c985690ea32fec347f3d109cea113",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.164734,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "2e872e2fad940bd376dc5c294a9d4d3cff192a0a6c0a485633d3c7ef60e6cb95",
+    "visual_hash": "1c07a1084eb5dd649e2113453e1c12f349332bcfe4ab67f7515984721a6b340d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.14593095902819,
+  "load_seconds": 2.1842671670019627,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2258862080,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 934,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "17d7288d4b55faa74164841b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0362.jpg",
+    "canvas_id": "ark:/61561/b3ba43c51753dad5a619517b92b1cc95/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b3ba43c51753dad5a619517b92b1cc95/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b3ba43c51753dad5a619517b92b1cc95",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "ANTON, MARIA, ANTONIA"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0362.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4301,
+    "info_height": 3168,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/17d7288d4b55faa74164841b.jpg",
+      "sha256": "a886d9093e06f933d0f6b5d4532927d4aed00110f85498e9e63d9b76171c2e22",
+      "width": 4301,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.170731,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ab8102a87e2a3f2162efc2d1d9e253135fd288156b7d0df9b402dfadcca9b808",
+      "visual_hash": "41de5ae74ef09f4e7923f35f8aa8d690317a1819b9aa027eb5b03efd6b592b65",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "a886d9093e06f933d0f6b5d4532927d4aed00110f85498e9e63d9b76171c2e22",
+    "bytes": 1103268,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/b71ad4f5b02a244fd1376802.png",
+    "page_id": "b71ad4f5b02a244fd1376802",
+    "side": "right",
+    "crop_box": [
+      2070,
+      0,
+      4301,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/17d7288d4b55faa74164841b.jpg",
+    "crop_sha256": "b77ea6a54735ccaca6d5d7d4aa807cf7673c985690ea32fec347f3d109cea113"
+  }
+}

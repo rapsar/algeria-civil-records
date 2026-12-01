@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d28a5c448f3b13717a8e24068c98530dcf01fa36f22ab03ef1e57302cafafde5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "54bd2cdec08ec55cfa29fc81",
+  "page_id": "5e8cecebec1927d42ca9511a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a declaration made before Charles Pascal Lesseps, notary in Oran, Algeria, on November 8, 1848, concerning the birth of Juan Bautista Torres.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 781</Line>\n        <Line>Juan Bautista</Line>\n        <Line>Torres</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-11-08\">\n        <Paragraph>\n          <Line>En mil huit cent quarante huit le</Line>\n          <Line>huit novembre à trois heures de relevée de-</Line>\n          <Line>vant Charles Pascal Lesseps maire de</Line>\n          <Line>la Ville d'Oran (algérie) officier de l'état</Line>\n          <Line>Civil sont comparus les sieurs Antoine</Line>\n          <Line>Schacaluga âgé de trente quatre ans afficheur</Line>\n          <Line>public domicilié et demeurant à Oran</Line>\n          <Line>rue philippe et Franisca Garcia, âgé</Line>\n          <Line>de trente neuf ans, journalier, domicilié et</Line>\n          <Line>demeurant à Oran rue Mont Labor lesquels</Line>\n          <Line>nous ont déclaré que ce jour dix huit</Line>\n          <Line>novembre présente année à huit heures du</Line>\n          <Line>matin le nommé Juan Bautista, né</Line>\n          <Line>à Oran le dix huit septembre mil huit</Line>\n          <Line>cent quarante cinq fils légitime du sieur</Line>\n          <Line>Franisco Torres natif de Elche province</Line>\n          <Line>d'Alicante (Espagne) âgé de trente six ans,</Line>\n          <Line>journalier domicilié et demeurant à Nax-</Line>\n          <Line>- et - Ain, banlieue d'Oran; et de Theresa</Line>\n          <Line>Torremocha, native d'Elche Sus dit âgée</Line>\n          <Line>de trente six ans sans profession son épouse</Line>\n          <Line>est décédé dans l'habitation de ses auteurs à</Line>\n          <Line>l'age de deux ans un mois Vingt jours</Line>\n          <Line>Et, lecture faite du présent acte de décès</Line>\n          <Line>le second comparant à déclaré ne savoir</Line>\n          <Line>écrire. Nous officier de l'état Civil,</Line>\n          <Line>avons signé avec le premier Comparant</Line>\n          <Line>tous parlant français.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Signé: Schacaluga et Lesseps maire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Pour Copie conforme</Line>\n          <Line>Le maire</Line>\n          <Line>S. Lesseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 782</Line>\n        <Line>Jouset</Line>\n        <Line>Dahan</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-11-09\">\n        <Paragraph>\n          <Line>En mil huit cent quarante</Line>\n          <Line>sept le neuf novembre à neuf heures</Line>\n          <Line>du matin devant Nous Charles Pascal</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/5e8cecebec1927d42ca9511a.png",
+    "sha256": "d28a5c448f3b13717a8e24068c98530dcf01fa36f22ab03ef1e57302cafafde5",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.092789,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "de1194b408771795c8cb8eb531b204f2c4c8f93f945ff68310d7a74bca66a17a",
+    "visual_hash": "6baddd9601407849b106c8f16d513c2b4d3b9ad5ed9cbda9159aef46ae167844",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.00722400000086,
+  "load_seconds": 2.4294605829927605,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1358938112,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 915,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c8fe716fe1848cac7f69d40d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0450.jpg",
+    "canvas_id": "ark:/61561/892986f456fb03b1fff726f3a01292d8/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-892986f456fb03b1fff726f3a01292d8/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-892986f456fb03b1fff726f3a01292d8",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DAHAN, YOUSEF"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0450.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/c8fe716fe1848cac7f69d40d.jpg",
+      "sha256": "2d30677ad85461305dac1ef005c577da94ff22faab5650538698aba19d288ad6",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.090332,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "cbf29a3290fc2eebb83e89c21356e3e13af4fe4fe074750491bef024e2d64d8a",
+      "visual_hash": "4cc5c8c176f7f6cd728a76f708ae030d34684cd9d0bfcf118a46e570a207f2dd",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2d30677ad85461305dac1ef005c577da94ff22faab5650538698aba19d288ad6",
+    "bytes": 814074,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/5e8cecebec1927d42ca9511a.png",
+    "page_id": "5e8cecebec1927d42ca9511a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/c8fe716fe1848cac7f69d40d.jpg",
+    "crop_sha256": "d28a5c448f3b13717a8e24068c98530dcf01fa36f22ab03ef1e57302cafafde5"
+  }
+}

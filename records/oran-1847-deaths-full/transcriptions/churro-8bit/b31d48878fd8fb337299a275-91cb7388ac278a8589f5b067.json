@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4022c4947f24f3f39dc722bbf95b41df1d312cdf63b486169d198a8ee0f08b64",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "91cb7388ac278a8589f5b067",
+  "page_id": "b31d48878fd8fb337299a275",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a death declaration or similar administrative entry from a French historical document, likely 19th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Stamp description=\"TIMBRE ROYAL 1F25\"/>\n      <Paragraph>\n        <Line>vingt huit ans, infirmier de premier classe</Line>\n        <Line>à l'hôpital militaire d'Oran, y demeurant</Line>\n        <Line> domicilié à Tézine (département de haute Garonne</Line>\n        <Line>et Gironde) Tanné, âgé de vingt Six ans,</Line>\n        <Line>infirmier de deuxième classe au dit hôpital</Line>\n        <Line>y demeurant, domicilié à Montsauras, Dépar=</Line>\n        <Line>tement de haute Garonne, lesquels nom ont</Line>\n        <Line>déclaré qu'ils vingt Sept novembre à</Line>\n        <Line>midi, le nommé Paul, né à Ouan, le</Line>\n        <Line>vingt Six octobre présent année, fils légi=</Line>\n        <Line>time du Seur Dominique Trebin, natif</Line>\n        <Line>de Autun (département de Saône et Loire)</Line>\n        <Line>âgé de vingt quatre ans, infirmier de</Line>\n        <Line>deuxième classe au dit hôpital y demeurant</Line>\n        <Line>domicilié à Besançon, département du Doubs</Line>\n        <Line>et de Françoise Verla, née de Champa=</Line>\n        <Line>qui, anciendissement de Poligny, département</Line>\n        <Line>du Jura, âgé de vingt cinq ans. Sage</Line>\n        <Line>femme, et <Deletion>de</Deletion> domicilié et demeurant</Line>\n        <Line>à Oran, rue du hôpital, est décédé dans</Line>\n        <Line>l'habitation maternelle, à l'âge de un mois</Line>\n        <Line>et cinq jours. Et, lecteur fait d'après acte.</Line>\n        <Line>et devoir, les comparans ont signé avec nous</Line>\n        <Line>officiers de l'état civil, approuvé d'un mot -</Line>\n        <Line>rayon mals.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>Guillaume</Line>\n        <Line>P. Lepepin</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 878</Line>\n        <Line>Ramon</Line>\n        <Line>Berenguer</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>cent quarante Sept, le vingt huit novembre, à</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/b31d48878fd8fb337299a275.png",
+    "sha256": "4022c4947f24f3f39dc722bbf95b41df1d312cdf63b486169d198a8ee0f08b64",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.193741,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "fc8c85ef1f5305a352a29c65372f1cde7f30c5752c19601aa735c590b9377927",
+    "visual_hash": "581740f6740cdf42bb50263bf9094f53d690eedc9b7344697d04ea39e47da291",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 35.07199770901934,
+  "load_seconds": 2.166507832997013,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2036219904,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 760,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "edd2d6e5870e6450f442771f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0173.jpg",
+    "canvas_id": "ark:/61561/60a95fcbba4af500eef138b9a1772224/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-60a95fcbba4af500eef138b9a1772224/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-60a95fcbba4af500eef138b9a1772224",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DURA, CAYETANA"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0173.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/edd2d6e5870e6450f442771f.jpg",
+      "sha256": "fed1d406bc023a44ae6482b33d6f76db0fd179eb2dbac9c5dd834aab40b01709",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.167969,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0f025581ce35ca790da60b9f977dc665efd8bdfd9a347d90956d5263a73aed1f",
+      "visual_hash": "d13fe13aead10515e9ec848995765caa89ab9f12736454b1b70aeb09a7eb24f6",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fed1d406bc023a44ae6482b33d6f76db0fd179eb2dbac9c5dd834aab40b01709",
+    "bytes": 1093460,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/b31d48878fd8fb337299a275.png",
+    "page_id": "b31d48878fd8fb337299a275",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/edd2d6e5870e6450f442771f.jpg",
+    "crop_sha256": "4022c4947f24f3f39dc722bbf95b41df1d312cdf63b486169d198a8ee0f08b64"
+  }
+}

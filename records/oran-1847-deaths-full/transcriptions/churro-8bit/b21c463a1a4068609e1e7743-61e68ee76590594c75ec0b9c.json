@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0e0f8531f65322aa1725b815c07cf2efd236a9383aaff715b84f8ffdb2ea65a0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "61e68ee76590594c75ec0b9c",
+  "page_id": "b21c463a1a4068609e1e7743",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a death notification from the military hospital of Oran, dated June 11, 1847, concerning Etienne Goyo.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>74</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"Circular stamp with a central figure (possibly a statue or allegorical figure) holding a scroll, surrounded by the text 'TIMBRE ROYAL' at the top, '1F25' in the center, and 'FAIT' at the bottom.\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>10o 310.</Line>\n        <Line>Joseph.</Line>\n        <Line>Dumas.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-06-11\">\n        <Paragraph>\n          <Line>Officier de l'état civil, Sur l'avis qu'on a ité</Line>\n          <Line>donné par Mr. Ader Officier d'administration Comptable</Line>\n          <Line>del'hôpital militaire de cette Ville qu'il</Line>\n          <Line>nomme Etienne Goyo natif de Estenne, province</Line>\n          <Line>de Piémont royaume d'Albaigne, fils de Francoise</Line>\n          <Line>et de dame Marie célibataire, manœuvre domicilié</Line>\n          <Line>et demeurant à Missaghin Commune d'Oran, esté</Line>\n          <Line>avant hier neuf Juin courant à neuf heures du matin</Line>\n          <Line>à l'âge de Vingt Un ans, accompagné des Sires Gustave</Line>\n          <Line>Pomtatis, âgé de trente trois ans, employé, domicilié</Line>\n          <Line>et demeurant à Oran, rue de Durde, et Joseph Salas</Line>\n          <Line>âgé de Vingt trois ans, employé, domicilié et demeurant</Line>\n          <Line>à Oran, rue Thilype, Nous avons transporté</Line>\n          <Line>au lieu ci-dessus indiqué, et il nous a été déclaré que</Line>\n          <Line>le dit Etienne Goyo, est realmente décédé. Dequoi nous</Line>\n          <Line>avons dressé le présent acte de décès que le dit Etienne</Line>\n          <Line>ont signé avec Nous Officier de l'état civil approuvé et signé</Line>\n          <Line>Le Maire</Line>\n          <Line>B. Lefébure</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1847-06-11\">\n        <DateLine>\n          <Line>Dans mil huit Cent quarante Sept, le onze</Line>\n          <Line>Juin à neuf heures du matin, Nous Charles Pascal</Line>\n          <Line>Lemps, Maire de la Ville d'Oran (Algérie) Officier de</Line>\n          <Line>l'état civil. Sur l'avis qui nous a été donné par Mr.</Line>\n          <Line>Ader, Officier d'administration Comptable del'hôpital</Line>\n          <Line>militaire de cette ville qu'il le nommé Joseph Dumas</Line>\n          <Line>natif de Tarchies département d'Alger, Algérie, Officier de</Line>\n          <Line>l'état civil, demeurant à Saint Denis de</Line>\n          <Line>Sigle province d'Oran, époux légitime de Jeanne</Line>\n          <Line>Valentin, natif de Trivas département Sardinie, Sans</Line>\n          <Line>profession momentanément à Oran, esté décédé le neuf</Line>\n          <Line>Juin courant, à Six heures du soir à l'âge de quarante</Line>\n          <Line>Dix ans, accompagné des Sires Gustave Pomtatis,</Line>\n          <Line>âgé de trente trois ans, employé, domicilié et demeurant</Line>\n          <Line>à Oran, rue de Durde et Joseph Salas, âgé de vingt</Line>\n        </DateLine>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/b21c463a1a4068609e1e7743.png",
+    "sha256": "0e0f8531f65322aa1725b815c07cf2efd236a9383aaff715b84f8ffdb2ea65a0",
+    "width": 2229,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.19545,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "12a4eb7128179f7afe7122b851b199a278badfada2f878095139e600d202450a",
+    "visual_hash": "4d9cede18d954628a3cabadbd1cdfe6b8c6f4e09e037fe155a93772dcfa55e96",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.34158333300729,
+  "load_seconds": 2.19836799998302,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 2222850048,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1064,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ff37dac7d802535aae5ec05e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0645.jpg",
+    "canvas_id": "ark:/61561/73caa5072eaf9f039050afdee914f299/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-73caa5072eaf9f039050afdee914f299/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-73caa5072eaf9f039050afdee914f299",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DUMAS, JOSEPH"
+    },
+    "declared_width": 4298,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0645.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4298,
+    "info_height": 3168,
+    "width": 4298,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/ff37dac7d802535aae5ec05e.jpg",
+      "sha256": "13a8345a152b421d2c2bf4f0a293cb2261a0537321e13256806cdd0edf4d9625",
+      "width": 4298,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.194183,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "06dfc1b952c107ce175c00f951a7ba4c927e3fdfdf812d99afc9846763cc1240",
+      "visual_hash": "3d0dc320b4ccab76983685c7759a2ae1a5d4530eb266c97570c5a66089672515",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "13a8345a152b421d2c2bf4f0a293cb2261a0537321e13256806cdd0edf4d9625",
+    "bytes": 1180079,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/b21c463a1a4068609e1e7743.png",
+    "page_id": "b21c463a1a4068609e1e7743",
+    "side": "right",
+    "crop_box": [
+      2069,
+      0,
+      4298,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/ff37dac7d802535aae5ec05e.jpg",
+    "crop_sha256": "0e0f8531f65322aa1725b815c07cf2efd236a9383aaff715b84f8ffdb2ea65a0"
+  }
+}

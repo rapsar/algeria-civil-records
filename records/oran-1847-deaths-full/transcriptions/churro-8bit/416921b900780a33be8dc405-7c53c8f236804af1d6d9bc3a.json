@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "af15f7a20ac0971251db991f71d6300a9c40178cbdb83af70e3db5921ebd891d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "7c53c8f236804af1d6d9bc3a",
+  "page_id": "416921b900780a33be8dc405",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a marriage declaration or similar legal act in Oran, Algeria, dated October 21, 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 725</Line>\n        <Line>Francisco de Paula</Line>\n        <Line>Garbez</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>huit ans sans profession célibataire ainsi que le</Line>\n        <Line>premier Comparant, est décidé dans l’habitation</Line>\n        <Line>de ses auteurs à l’âge de onze mois vingt trois jours</Line>\n        <Line>Et, lecture du présent acte de décès, les Comparans</Line>\n        <Line>parlant français, ont signé avec nous officiers</Line>\n        <Line>de l’état civil.</Line>\n        <Line>Signé: Lippmann, Bombardo et Plessys maire</Line>\n        <Line>Pour Copie Conforme</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire</Line>\n      </Paragraph>\n      <RecordEntry date=\"1848-10-21\">\n        <DateLine>\n          <Line>Oran mil huit cent soixante le</Line>\n          <Line>vingt trois Octobre, à une heures et demie</Line>\n          <Line>de relevée, devant nous Charles Pascal</Line>\n          <Line>Lesseps Maire de la Ville d’Oran (Algérie)</Line>\n          <Line>officiers de l’état civil, sont comparus</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>les sieurs Andres Garbez, natal de Rioja</Line>\n          <Line>de Almeria, province de Grenade (Espagne), âgé</Line>\n          <Line>de trente trois ans journalier, Domicilié et</Line>\n          <Line>demeurant à Oran faubourg de Kerquenthah</Line>\n          <Line>et Francisco Martinez âgé de quarante ans</Line>\n          <Line>journalier Domicilié et demeurant à Oran, —</Line>\n          <Line>même maison que le précédent, lesquels</Line>\n          <Line>nous ont déclaré que cependant huit vingt trois</Line>\n          <Line>Octobre présente année à huit heures du</Line>\n          <Line>matin le nommé Francisco de Paula —</Line>\n          <Line>natal de Rioja de Almeria surdit, fils légi=</Line>\n          <Line>time du premier déclarant, et de Sabina</Line>\n          <Line>Sanchez native de Rioja de Almeria, âgée</Line>\n          <Line>de Vingt cinq ans, sans profession son épouse</Line>\n          <Line>est décédé dans l’habitation de ses auteurs</Line>\n          <Line>à l’âge de neuf mois quatre jours. Et lecture</Line>\n          <Line>faite du présent acte de décès les comparans</Line>\n          <Line>ont déclaré ne savoir écrire Nous officiers de</Line>\n          <Line>l’état-civil avons signé avec le sieur hyppolite</Line>\n          <Line>Houmain employé en cette maison lequel ayant prêté</Line>\n          <Line>serment nous a servi d’interprete.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Signé: H. Houmain et Plessys maire</Line>\n          <Line>Pour Copie Conforme</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/416921b900780a33be8dc405.png",
+    "sha256": "af15f7a20ac0971251db991f71d6300a9c40178cbdb83af70e3db5921ebd891d",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.098831,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f608a27ac66a2a3547e1bf47e5b07660e3c82a256c467c4d26f7534c164d8d81",
+    "visual_hash": "3b9d189d559f13307add441b4116a18e9af0d86d8e42a98f60f5559d726c7533",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.98258700000588,
+  "load_seconds": 2.1738791670068167,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1568768000,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 943,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b8e27d9e9378d98aaf554f4b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0428.jpg",
+    "canvas_id": "ark:/61561/4141362f0a09be04eda0b1e2ac47b096/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4141362f0a09be04eda0b1e2ac47b096/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4141362f0a09be04eda0b1e2ac47b096",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "ABDELLAH BEN MOHAMMED, [SANS]"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0428.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/b8e27d9e9378d98aaf554f4b.jpg",
+      "sha256": "658e26ac2eff1244c4e503ec08a1080dca9d500f3926acd361e98c7bd6966467",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.078842,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a3fed5f44f5652b65b5efd8d6d985d073fd603421929023f4a4188639aa24fb6",
+      "visual_hash": "4541168915bc66f0d1f714a874ef20237cb58e35fb491af34e13ada6d78c8826",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "658e26ac2eff1244c4e503ec08a1080dca9d500f3926acd361e98c7bd6966467",
+    "bytes": 779794,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/416921b900780a33be8dc405.png",
+    "page_id": "416921b900780a33be8dc405",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/b8e27d9e9378d98aaf554f4b.jpg",
+    "crop_sha256": "af15f7a20ac0971251db991f71d6300a9c40178cbdb83af70e3db5921ebd891d"
+  }
+}

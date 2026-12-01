@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5c4b916b383cb3c3a6ed7bf7da83ea8ec1b9d0cd958e0f81a36d3b8c8783b12e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1bf3488feba86349ed67dd31",
+  "page_id": "0ec696bb584c7344073b916f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated January 1848. Entries N°18 and N°19.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°18.</Line>\n        <Line>Maria</Line>\n        <Line>Mas.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-01-18\">\n        <Paragraph>\n          <Line>L'An mil huit cent quarante huit</Line>\n          <Line>du matin le huit janvier à deux heures de l'aprèsmidi</Line>\n          <Line>devant nous Charles Pascal Lesseps, Maire de la ville</Line>\n          <Line>d'Oran, Officier de l'état-civil, sont comparus les Sieurs</Line>\n          <Line>Antonio Alarco, âgé de quarante sept ans, tondeur,</Line>\n          <Line>domicilié et demeurant à Oran, rue de Berlin N°3 et</Line>\n          <Line>Antonio Candela, âgé de trente ans, journalier domi</Line>\n          <Line>cilié et demeurant à Oran, rue du Moscov. lesquels nous</Line>\n          <Line>ont déclaré que cipour d'hui huit janvier présente aussi</Line>\n          <Line>à onze heures du matin, la nommée Maria Mas</Line>\n          <Line>native de Cerillente province d'Alhancet (Espagne)</Line>\n          <Line>sans profession, domiciliée et demeurant à Oran, même</Line>\n          <Line>rue que le second déclarant, veuve du sieur Francisco-</Line>\n          <Line>Mas, est décédé dans son domicile à l'âge de soixante</Line>\n          <Line>ans; et lecture faite du présent acte de décès les com-</Line>\n          <Line>parans ont déclaré ne savoir écrire, nous Officier de</Line>\n          <Line>l'état civil avons signé avec le sieur hyppolite Dumain</Line>\n          <Line>employé en cette Mairie lequel nous a servi d'interprète</Line>\n          <Line>après avoir prêté serment entre nos mains approuvé</Line>\n          <Line>cinq mots rayés nuls</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Lesseps</Line>\n          <Line>Le Maire</Line>\n          <Line>W Demain</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°19.</Line>\n        <Line>Yamena bent</Line>\n        <Line>Tartar</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-01-18\">\n        <Paragraph>\n          <Line>L'An mil huit cent quarante huit en Janvier</Line>\n          <Line>à neuf heures et demie du matin devant nous Charles Pascal</Line>\n          <Line>Lesseps, Maire de la ville d'Oran, (Algérie) Officier de l'état</Line>\n          <Line>civil, sont comparus les Sieurs Abdel Kader ben Abdelhach</Line>\n          <Line>Maure, âgé de trente quatre ans, tonneur, domicilié et</Line>\n          <Line>demeurant à Oran, impasse Sidiouan ; et Moustapha</Line>\n          <Line>ould-Bey-Moustapha, couloughia, âgé de trente cinq</Line>\n          <Line>ans, rentier, domicilié et demeurant à Oran rue de</Line>\n          <Line>la Moscowa. lesquels nous ont déclaré qu'hier huit</Line>\n          <Line>Janvier présente aminé à l'heure du Midi la nommée</Line>\n          <Line>Yamena bent Tartar, couloughie, native d'Oran, sans</Line>\n          <Line>profession domiciliée et demeurant à Oran, même maison</Line>\n          <Line>que le second déclarant, Veuve (nom et prénoms de son</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/0ec696bb584c7344073b916f.png",
+    "sha256": "5c4b916b383cb3c3a6ed7bf7da83ea8ec1b9d0cd958e0f81a36d3b8c8783b12e",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.218826,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "706f8b5c58ac48c98eea7efc9945e9c68cbb849ffe275a81e3454552349170fd",
+    "visual_hash": "003088973fff7012c8e031350bebd3295f934e0fb7913ccd636f5744b46287ef",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.92660470798728,
+  "load_seconds": 2.169195458001923,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1782743040,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1073,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3480048b33cef99452742a5b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0249.jpg",
+    "canvas_id": "ark:/61561/de3bc5e6162d0ab80ca701463ad22388/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-de3bc5e6162d0ab80ca701463ad22388/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-de3bc5e6162d0ab80ca701463ad22388",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "MAS, MARIA"
+    },
+    "declared_width": 4300,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0249.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4300,
+    "info_height": 3168,
+    "width": 4300,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/3480048b33cef99452742a5b.jpg",
+      "sha256": "7f7c8d2612c82d2672cc45392a540f06edecd0bc126a4b77657a26d5ed78ccbd",
+      "width": 4300,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.202789,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ea09e4c76b9d85d0f9f79905d602ee0809f6cb060e30c229b932800ed48449d1",
+      "visual_hash": "b084ee354ebc0dfdb304096a4c27b9bd2d1a2473f651ed689893bf32316a8d37",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7f7c8d2612c82d2672cc45392a540f06edecd0bc126a4b77657a26d5ed78ccbd",
+    "bytes": 1228734,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/0ec696bb584c7344073b916f.png",
+    "page_id": "0ec696bb584c7344073b916f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/3480048b33cef99452742a5b.jpg",
+    "crop_sha256": "5c4b916b383cb3c3a6ed7bf7da83ea8ec1b9d0cd958e0f81a36d3b8c8783b12e"
+  }
+}

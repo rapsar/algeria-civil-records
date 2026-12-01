@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2c7f6e4a9b00d494a31b5f033534588effc5dfb0db4fda5c45535e458a02401e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "4beaab954fae5c19a3ed4ae5",
+  "page_id": "4e834ef6c5c9c90806d5c7a2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made in Oran, Algeria, dated August 1838, concerning Diego Martinez and Khera Bou Abdellah.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry date=\"1838-08-18\">\n        <Paragraph>\n          <Line>Domicilié et demeurant à Oran rue Napoléon</Line>\n          <Line>n° 7. lesquels nous ont Déclaré qu'hier Vingt</Line>\n          <Line>huit Août présente année, à onze heures du soir</Line>\n          <Line>la nommée Diego Martinez Nativ de Malaga</Line>\n          <Line>loyaume d'Espagne, légioné égérie de</Line>\n          <Line>Josefa Martinez, native de Malaga nous dénon</Line>\n          <Line>d'Alhant (Espagne) âgée de vingt quatre ans, cuisinière</Line>\n          <Line>cigarrière domiciliée et demeurant à Oran, rue d'aus=</Line>\n          <Line>terlitz, est décédé dans l'habitation conjugele, à l'âge de</Line>\n          <Line>trente deux ans ; Et lecture faite du présent acte de</Line>\n          <Line>décès, le premier Comparant a déclaré ne savoir</Line>\n          <Line>écrire, Nous officier de l'état civil avons</Line>\n          <Line>signé avec le sieur Antoine Schacalug a</Line>\n          <Line>Conseige deuille Maires, lequel ayant prêté</Line>\n          <Line>serment nous a servi d'interprète a approuvé deux</Line>\n          <Line>mots rayés nuls, le sieur Rafaël Covillas, a également signé</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Béfael Covillas de Malaga Le Maire</Line>\n          <Line>P. Lefsepr</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 628.</Line>\n        <Line>Khera</Line>\n        <Line>Bou</Line>\n        <Line>Abdellah</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1838-08-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le trente août à</Line>\n          <Line>huit heures du matin, devant nous Charles Pascal Lepesps</Line>\n          <Line>Maire de la Ville d'Oran (algérie) officier de l'état civil</Line>\n          <Line>sont comparues les Jeunes Mohammed Ould Hadda, arabe</Line>\n          <Line>natif d'Oran, âgé de vingt-sept ans, Interprète des Indi=</Line>\n          <Line>gènes, domicilié et demeurant à Oran, rue de Medine</Line>\n          <Line>d'Abou Tapha Meheddin, Maure âgé de vingt un ans</Line>\n          <Line>propriétaire, domicilié et demeurant à Oran, rue du</Line>\n          <Line>Caire, lesquels nous ont Déclaré qu'hier vingt neuf août</Line>\n          <Line>présente année à midi, la nommée Khera Bou abdel</Line>\n          <Line>Lah, arabe native d'Oran, Veuve de Mohammed Ould</Line>\n          <Line>Hannesi, sans profession, domicilié et demeurant à Oran</Line>\n          <Line>même maison que le premier déclarant, est décédée dans</Line>\n          <Line>son habitation à l'âge de soixante dix ans. Et, lecture</Line>\n          <Line>faite du présent acte de décès, le premier Comparant</Line>\n          <Line>a déclaré ne savoir écrire, Nous officier de l'état civil</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/4e834ef6c5c9c90806d5c7a2.png",
+    "sha256": "2c7f6e4a9b00d494a31b5f033534588effc5dfb0db4fda5c45535e458a02401e",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.185013,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9bbc8a6d9e4ae48d42f0735e4b440e19707373dd706c486d31a87d16fc9cc6d1",
+    "visual_hash": "03d2dac1b554f0f8627eb9349311723884a8ca51838625f7b5f26f3e1ae36fc8",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.44604995800182,
+  "load_seconds": 2.188437624979997,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2217934848,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1013,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3a6ed29d46bbe255a547a229",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0455.jpg",
+    "canvas_id": "ark:/61561/b4d2d340412e1a46ce72a8646722a0b1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b4d2d340412e1a46ce72a8646722a0b1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b4d2d340412e1a46ce72a8646722a0b1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "GREBLI, IGNACE"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0455.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/3a6ed29d46bbe255a547a229.jpg",
+      "sha256": "e2cf31d21c9359b949642088e2abf20348e8e59f692533a10df90af08213ea7f",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.164551,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "51420b57a9081625ff9896a75d10f2090175ab05382cd6b41a13e2986f9a69d1",
+      "visual_hash": "c3cf5f4b82fbbf92969c8110c9e028ec9badffd59fee94b8daa7341e38d6c06c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e2cf31d21c9359b949642088e2abf20348e8e59f692533a10df90af08213ea7f",
+    "bytes": 1099083,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/4e834ef6c5c9c90806d5c7a2.png",
+    "page_id": "4e834ef6c5c9c90806d5c7a2",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/3a6ed29d46bbe255a547a229.jpg",
+    "crop_sha256": "2c7f6e4a9b00d494a31b5f033534588effc5dfb0db4fda5c45535e458a02401e"
+  }
+}

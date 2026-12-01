@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b896b586c9cff8857f3a82c4bc3103c2dcce51873cfb62a3c4bebb9b4aa84ee1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5e3c27e8d7b17d0545d57db4",
+  "page_id": "a1228c0ea989c0c69c6c9ad0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register or logbook.</PhysicalDescription>\n    <Description>Two entries from a notarial or administrative record book, dated November 1847, concerning declarations made before Charles Pascal, Maire d'Oran.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 871</Line>\n        <Line>Francisco</Line>\n        <Line>Perez</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-11-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante sept le Vingt</Line>\n          <Line>Sept novembre à trois heures du soir devant nous</Line>\n          <Line>Charles Pascal Lepers Maire de la Ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état Civil sont comparus les sieurs Francisco</Line>\n          <Line>Perez natif d'Orihuela province d'Alicante</Line>\n          <Line>(Espagne) âgé de cinquante Cinq ans journalier</Line>\n          <Line>domicilié et demeurant à Oran rue de Moscou et</Line>\n          <Line>Bautista Gomez âgé de trente un ans journalier</Line>\n          <Line>domicilié et demeurant à Oran même maison que</Line>\n          <Line>le précédent, lesquels nous ont déclaré que ce jour</Line>\n          <Line>d'hui Vingt Sept novembre présente année à</Line>\n          <Line>une heure du matin le nommé Francisco.</Line>\n          <Line>natif d'Orihuela sur dit fils légitime du premier</Line>\n          <Line>déclarant et de Rosa Lopez native d'Orihuela</Line>\n          <Line>âgée de trente deux ans sans profession son</Line>\n          <Line>épouse est décédé dans l'habitation de ses</Line>\n          <Line>auteurs à l'age de six ans Et, lecture faite</Line>\n          <Line>du présent Acte de décès, les Comparans parlant</Line>\n          <Line>français ont déclaré ne savoir écrire, Nous officier</Line>\n          <Line>de l'état Civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Signé: P Lepers Maire</Line>\n          <Line>Pour Copye Conforme</Line>\n          <Line>Le maire</Line>\n          <Line>P. Lepers</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 872</Line>\n        <Line>Diego</Line>\n        <Line>Navarro</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-11-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante sept le Vingt</Line>\n          <Line>Sept novembre à trois heures et demie du</Line>\n          <Line>Soir devant nous Charles Pascal Lepers Maire</Line>\n          <Line>de la Ville d'Oran (Algérie) officier de l'état</Line>\n          <Line>Civil sont comparus les sieurs Mateo Navarro,</Line>\n          <Line>natif de Molina province de Murcie (Espagne)</Line>\n          <Line>âgé de trente deux ans journalier domicilié et</Line>\n          <Line>demeurant à Oran rue Bassano, et Salvador</Line>\n          <Line>Gonzalez âgé de Vingt cinq ans journalier domi=</Line>\n          <Line>cilié et demeurant à Oran même maison que</Line>\n          <Line>le précédent, lesquels nous ont déclaré qu'hier</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/a1228c0ea989c0c69c6c9ad0.png",
+    "sha256": "b896b586c9cff8857f3a82c4bc3103c2dcce51873cfb62a3c4bebb9b4aa84ee1",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.085175,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1b3cb41eb2ffe1ac1054a9bb7d704ad7b91887fda344d31d892334b7d2923fa7",
+    "visual_hash": "20fb40c02d0e90455837a09ac6525d8a23897be5b514cc0c4d40f3e623b30c7a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.05680795799708,
+  "load_seconds": 2.1647905000136234,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2284601344,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 944,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "63efb7096f0cef2e5f0d8b35",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0484.jpg",
+    "canvas_id": "ark:/61561/b265f7756c43b06e9ba8ed283a8ad43a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b265f7756c43b06e9ba8ed283a8ad43a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b265f7756c43b06e9ba8ed283a8ad43a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "ANTON, ANTONIO"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0484.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4314,
+    "info_height": 3168,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/63efb7096f0cef2e5f0d8b35.jpg",
+      "sha256": "1094ec7e8a0f7773edd284143c40c003587f4fbbc5111e7332982ce9934c3d10",
+      "width": 4314,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.062714,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d45103edf37754dd45383fc02d833d5bda3b5216bb33a6dad8d5df3b1a1f38bc",
+      "visual_hash": "8d16c08d646f5e988a5c2d2b7025ed60a0fe5c81a3fae747912c6a9089a4ce0e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1094ec7e8a0f7773edd284143c40c003587f4fbbc5111e7332982ce9934c3d10",
+    "bytes": 676883,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/a1228c0ea989c0c69c6c9ad0.png",
+    "page_id": "a1228c0ea989c0c69c6c9ad0",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/63efb7096f0cef2e5f0d8b35.jpg",
+    "crop_sha256": "b896b586c9cff8857f3a82c4bc3103c2dcce51873cfb62a3c4bebb9b4aa84ee1"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3c759eb77907762195c06c554aa9a97b631b8d7f09f24db3ea5bf6063cbeeb65",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "83074ddc601123e1e25e8ded",
+  "page_id": "ad768a1c70671583d6efad53",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, likely 19th century.</PhysicalDescription>\n    <Description>Record of a legal or administrative proceeding concerning the death of Frédéric Heller and the declaration of his son Jean-Georges Heller.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>798</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>âgée de dix-huit mois, fille légitime du dit sieur</Line>\n        <Line>Jacob Rouas, et d'achiba Bent Narrat, son épouse.</Line>\n        <Line>Cette enfant, dont le décès est attesté par le</Line>\n        <Line>certificat de Mr. Le Docteur Blanc, se nommait</Line>\n        <Line>Alzira.</Line>\n        <Line>Etant les dits comparans, requis de signer</Line>\n        <Line>le présent acte de décès, déclaré ne savoir; et</Line>\n        <Line>nous, officiers de l'Etat-civil, l'avons signé avec le</Line>\n        <Line>sieur Josef abraham, sous-Inspecteur de police,</Line>\n        <Line>faisant fonctions d'Interprète./.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>Dr Véresse</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Exo. 164</Line>\n        <Line>Jeau-Georges</Line>\n        <Line>Heller</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent trente-sept, le Vingt</Line>\n        <Line>Sept octobre, à cinq heures de relevée, devant</Line>\n        <Line>Monsieur Charles Pascal Lefessez, maire, officier</Line>\n        <Line>de l'Etat civil à Oran (afrigue), est comparu</Line>\n        <Line>le sieur Frédéric Heller, âgé de trente-</Line>\n        <Line>neuf ans, cultivateur, natif de Strasbourg,</Line>\n        <Line>demeurant près la mosquée de Marghenta;</Line>\n        <Line>lequel nous a déclaré que hier, à minuit,</Line>\n        <Line>est décédé, au domicile Paternel et maternel,</Line>\n        <Line>un enfant du sexe masculin, âgé de trente-</Line>\n        <Line>trois jours, nommé Jean-Georges, de lui</Line>\n        <Line>déclarant, et de Anne-Marie Sieffert, âgée</Line>\n        <Line>de quarante ans, son épouse légitime.</Line>\n        <Line>Le dit décès constaté par le certificat</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 36.57104741699732,
+  "load_seconds": 1.913903915999981,
+  "peak_mlx_bytes": 4524351290,
+  "process_peak_rss_bytes": 2597076992,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 724,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "68501ea147f81f9810754c0f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0683.jpg",
+    "canvas_id": "ark:/61561/31825c8369bef9af90790c4a790e87e7/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-31825c8369bef9af90790c4a790e87e7/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-31825c8369bef9af90790c4a790e87e7",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "ROUAS, AZIZA"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0683.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "9b4904a659e9a4945da2e4ed70d39b3333ad468db752b6127742749dc0ecf9fd",
+    "bytes": 894212,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/ad768a1c70671583d6efad53.png",
+    "page_id": "ad768a1c70671583d6efad53",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/68501ea147f81f9810754c0f.jpg",
+    "crop_sha256": "3c759eb77907762195c06c554aa9a97b631b8d7f09f24db3ea5bf6063cbeeb65"
+  }
+}

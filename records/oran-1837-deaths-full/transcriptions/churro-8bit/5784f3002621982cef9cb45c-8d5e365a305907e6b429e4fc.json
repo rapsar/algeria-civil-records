@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c6234cb9186b7f180c71cb72d70f1a4cc7e444a1e2fb2f159150f359b7dac24d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8d5e365a305907e6b429e4fc",
+  "page_id": "5784f3002621982cef9cb45c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, dated March 1837, concerning individuals and their declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 38.</Line>\n        <Line>Christophe</Line>\n        <Line>Lubicha</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-03-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent trente-sept, le Vingt-et-un Mars,</Line>\n          <Line>à huit heures du matin, Devant nous, Charles-Pascal Lesseps,</Line>\n          <Line>Maire, Officier de l'Etat-Civil à Oran, (Afrique);</Line>\n          <Line>Sont comparus les Sieurs Georges Meloda, âgé de cinquante</Line>\n          <Line>ans, négociant, demeurant en cette ville rue d'Orléans, N° 1, et</Line>\n          <Line>Stephano Bernardo, âgé de Soixante ans, Charpentier, demeurant</Line>\n          <Line>également en cette ville, rue de Lodi, N° 3;</Line>\n          <Line>Lesquels nous ont déclaré qu'ils, à trois heures du Soir,</Line>\n          <Line>est Décédé en son Domicile, rue d'Orléans, N° 1, à l'âge de</Line>\n          <Line>quatre-vingts ans, le Sieur Christophe Lubicha, natif de</Line>\n          <Line>Baguse, Célibataire.</Line>\n          <Line>Et ont les comparans déclaré ne savoir Signer, après</Line>\n          <Line>qu'il leur a été donné lecture du présent acte de Décès</Line>\n          <Line>que nous avons Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lesseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 39.</Line>\n        <Line>Rama</Line>\n        <Line>Nègresse</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-03-24\">\n        <Paragraph>\n          <Line>L'an mil huit Cent trente-sept, le Vingt-quatre Mars,</Line>\n          <Line>à Deux heures de relevée, Devant nous, Charles-Pascal</Line>\n          <Line>Lesseps, Maire, Officier de l'Etat-Civil à Oran (Afrique),</Line>\n          <Line>Sont comparus les Sieurs Mohamed ben Zaid, âgé</Line>\n          <Line>de trente-six ans, Soldat turc, demeurant place de l'hôpital,</Line>\n          <Line>N° 4, et Hamer ben Aoumar, âgé de trente-deux ans,</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 46.05624379101209,
+  "load_seconds": 2.6597076670004753,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 2755788800,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 786,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2b8ff28af698d33074c26b79",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0623.jpg",
+    "canvas_id": "ark:/61561/6f59715a467a92ca8edeb9a084485b05/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-6f59715a467a92ca8edeb9a084485b05/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-6f59715a467a92ca8edeb9a084485b05",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "RAMA, [SANS]"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0623.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "807ddff51fe7e59a5ec4af07b3a4bfaf79d276e9c5b00594758a3fbabe3e5fa5",
+    "bytes": 773051,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/5784f3002621982cef9cb45c.png",
+    "page_id": "5784f3002621982cef9cb45c",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/2b8ff28af698d33074c26b79.jpg",
+    "crop_sha256": "c6234cb9186b7f180c71cb72d70f1a4cc7e444a1e2fb2f159150f359b7dac24d"
+  }
+}

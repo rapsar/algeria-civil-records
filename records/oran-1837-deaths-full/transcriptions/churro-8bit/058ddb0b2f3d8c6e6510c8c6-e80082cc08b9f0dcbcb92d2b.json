@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b03a6a0bdc1b95e7194830c85443bf645e36874687c09810bda84c223709f1f5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e80082cc08b9f0dcbcb92d2b",
+  "page_id": "058ddb0b2f3d8c6e6510c8c6",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a hearing or testimony, likely from a municipal or legal register from Oran.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>55</PageNumber>\n      <FolioNumber>59 20</FolioNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>rue de Zurich, n°. 4; &amp; de David.</Line>\n        <Line>Charvil, âgé de vingt &amp; un ans, portefais</Line>\n        <Line>demeurant rue de Suez, n° 5.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les Comparant &amp; le témoin</Line>\n        <Line>Darmon signé avec nous, officier de</Line>\n        <Line>l'Etat civil, le présent acte de divorce,</Line>\n        <Line>le témoin Charvil ayant déclaré</Line>\n        <Line>ne savoir signer, en présence de m.</Line>\n        <Line>Emmanuel Nahon, Interprète de la</Line>\n        <Line>pour-Judendace vivile à oran, <Gap reason=\"illegible\" extent=\"ca. 1 word\"/></Line>\n        <Line>après lecture faite et.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>P. Lesseps</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 116</Line>\n        <Line>un</Line>\n        <Line>Eysa ben</Line>\n        <Line>Hassy.</Line>\n        <Line>un</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent trente-sept, le vingt-</Line>\n        <Line>six août, à huit heures du matin, devant</Line>\n        <Line>nous, Charles-Fascal Lesseps, maire, officier</Line>\n        <Line>de l'Etat-civil à oran (afrigue), est</Line>\n        <Line>Comparu :</Line>\n        <Line>Le Sieur Faghiel ben Saby, âgé de</Line>\n        <Line>soixante ans, maure de cette ville, marchand,</Line>\n        <Line>demeurant rue de Fener, n° 11; lequel a</Line>\n        <Line>déclaré que hier, à deux heures de relevée,</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/058ddb0b2f3d8c6e6510c8c6.png",
+    "sha256": "b03a6a0bdc1b95e7194830c85443bf645e36874687c09810bda84c223709f1f5",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.135117,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "34951077838cd6083246a10b166b0a4014cab9dd3346ade662ad7b13e5166600",
+    "visual_hash": "3986fb448b0a45e089fc2434604e1ff6f8d1d07bdd63cae5f406384fd3a888d2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.112079667000216,
+  "load_seconds": 2.411304082997958,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 3160866816,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 652,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0394e31135e1b7c9fb8554db",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0658.jpg",
+    "canvas_id": "ark:/61561/dbfa829d67e43b52c00761cd9778e0e0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-dbfa829d67e43b52c00761cd9778e0e0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-dbfa829d67e43b52c00761cd9778e0e0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "CYSA BEN KASSY, [SANS]"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0658.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "182e94fc10166278146a099aa87f3a77a4fb209c2dc6003709c7a5c693f09dfc",
+    "bytes": 860966,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/058ddb0b2f3d8c6e6510c8c6.png",
+    "page_id": "058ddb0b2f3d8c6e6510c8c6",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/0394e31135e1b7c9fb8554db.jpg",
+    "crop_sha256": "b03a6a0bdc1b95e7194830c85443bf645e36874687c09810bda84c223709f1f5"
+  }
+}

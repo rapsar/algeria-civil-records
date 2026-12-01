@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "bf0e900db86fb073b5dc20e036df691933ca8f10e5bdda43fd65ec1c6fa5eae0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "56f9b364ce530f04d7815142",
+  "page_id": "d1daa767d00439403afb0084",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a declaration made before the notary P. Lefebvre in Oran, Algeria, on February 3, 1818, concerning the birth of Vincent Victor Bouisson.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>7</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16e 14</Line>\n        <Line>Vincent-Victor</Line>\n        <Line>Bouisson.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>après qu'il leur avait fait lecture.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le notaire P. Lefebvre</Line>\n      </Paragraph>\n      <MarginalNote placement=\"right_margin\">\n        <Line>1818</Line>\n        <Line>20 fevrier</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent huit-sept, le trois février,</Line>\n        <Line>à trois heures du soir, devant Monsr Charles-</Line>\n        <Line>Paschal Lefebvre, Maire, Officier de l'état-</Line>\n        <Line>major à Oran (Algerie), sont comparus :</Line>\n        <Line>Les Sieurs François Victor Bouisson, âgé de</Line>\n        <Line>quarante ans, cuisinier, demeurant rue Philippe,</Line>\n        <Line>n° 39, et Jean-Baptiste Dieudonné Chaurot,</Line>\n        <Line>âgé de trente-trois ans, ferblantier, rue Philippe,</Line>\n        <Line>n° 45 ; — Lesquels nous ont déclaré qu'aujourd'hui</Line>\n        <Line>à huit heures du matin, est né d'un premier ame-</Line>\n        <Line>lée sous signé, le nommé Vincent-Victor, fils</Line>\n        <Line>du premier déclarant, et de dame Victoire Pauline</Line>\n        <Line>Raspion, son épouse, âgée de trente-</Line>\n        <Line>six ans. L'enfant avait pris de</Line>\n        <Line>dix moin.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les comparus signé avec Monsr</Line>\n        <Line>le président acte de Dîme, après qu'il leur en</Line>\n        <Line>avait fait lecture.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Chaurot Bouisson</Line>\n        <Line>Le notaire P. Lefebvre</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 42.78960979200201,
+  "load_seconds": 2.5366643330053193,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 3166322688,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 688,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7e78797cb7901792ae9f2acc",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0610.jpg",
+    "canvas_id": "ark:/61561/afd77a1d2f02c858321c87839090e55a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-afd77a1d2f02c858321c87839090e55a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-afd77a1d2f02c858321c87839090e55a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BOUISSON, VINCENT, VICTOR"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0610.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "3c96481b621247570cb40fe1c3be0a0d19c0abd1ce87d22902bf6345dc9a98bd",
+    "bytes": 633501,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/d1daa767d00439403afb0084.png",
+    "page_id": "d1daa767d00439403afb0084",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/7e78797cb7901792ae9f2acc.jpg",
+    "crop_sha256": "bf0e900db86fb073b5dc20e036df691933ca8f10e5bdda43fd65ec1c6fa5eae0"
+  }
+}

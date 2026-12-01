@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7ad4eb2ad7e839ec7c257a170768bae760e7ddbf1bac02bf6959373cbeb2d549",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3f7c1a5e0ec1336bfdc93aeb",
+  "page_id": "8a5ddad82ddce3dd02021f05",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from Oran, Algeria, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 985</Line>\n        <Line>Rhebra</Line>\n        <Line>vent absoluto.</Line>\n        <Line>-</Line>\n        <Line>à neuf heures du</Line>\n        <Line>matin</Line>\n        <Line>Abd</Line>\n        <Line>Le 1er janvier</Line>\n        <Line>Me Jourdain</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent quatre<Emphasis type=\"underline\">s</Emphasis> Sept le Ving<Emphasis type=\"underline\">t</Emphasis></Line>\n          <Line>huit Décembre devant Mons Antoine Marins</Line>\n          <Line>Jouquier premier adjoint au Maire de la ville</Line>\n          <Line>d'Oran (Algérie) remplissant en son absence</Line>\n          <Line>les fonctions de Maire et d'officier de l'Etat civil</Line>\n          <Line>fut comparu le sieur Abd Kader ben Abd<Emphasis type=\"underline\">-</Emphasis></Line>\n          <Line>allah, manre, âgé de trente cinq ans et tamer</Line>\n          <Line>domicilié et demeurant à Oran Impasse Sediman</Line>\n          <Line>S Hammonda - ouk-hamed, âgé de</Line>\n          <Line>Cinquante ans ; Chaouch du tribunal musulman</Line>\n          <Line>domicilié et demeurant à Oran rue Montebello</Line>\n          <Line>n°11 lesquels nous ont déclaré qu'hier vingt</Line>\n          <Line>Sept Décembre à huit heures du matin la nomme</Line>\n          <Line>Rhebra ben Abdellah, mauresque Native de Maroc</Line>\n          <Line>sans profession, demeurant à Oran rue Philippe dans</Line>\n          <Line>la grande mosquée est décédée dans son habitation</Line>\n          <Line>à l'âge de environ quatre vingt quinze ans, sans autre</Line>\n          <Line>renseignement. Et lecture faite du présent acte de</Line>\n          <Line>décès les comparans ont désiré ne savoir écrire</Line>\n          <Line>Nous officier de l'Etat civil avons signé avec le sieur</Line>\n          <Line>Joseph Salas lequel ayant prêté serment nous a servi</Line>\n          <Line>d'interprète</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>de l'Etéoir délégué</Line>\n          <Line>Me Jourdain</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 986</Line>\n        <Line>Pedro</Line>\n        <Line>Amat</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante Sept le Vingt</Line>\n          <Line>huit Décembre à une heure de relevée devant</Line>\n          <Line>Mons Antoine Marins Jouquier premier adjoint au</Line>\n          <Line>maire de la Ville d'Oran remplissant en son absence</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/8a5ddad82ddce3dd02021f05.png",
+    "sha256": "7ad4eb2ad7e839ec7c257a170768bae760e7ddbf1bac02bf6959373cbeb2d549",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.106613,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "17a56375b78eb640f9a792f2fbc9b58a8f3be58e84d92768e1659a43b2ed734b",
+    "visual_hash": "8b494f4136732c7da152e5f26beac20a654d3c05c0ce298367d80eebd1014534",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.64687454199884,
+  "load_seconds": 2.2210638749820646,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1674854400,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 911,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "1cdd52f967f64d647766ecda",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0224.jpg",
+    "canvas_id": "ark:/61561/598408618892f1368b6b5aead1031183/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-598408618892f1368b6b5aead1031183/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-598408618892f1368b6b5aead1031183",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "AMAT, PEDRO"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0224.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/1cdd52f967f64d647766ecda.jpg",
+      "sha256": "e70dcaef21963c7c0fd5911d6323d98bbad841f6918c155a95ae279a47319fbd",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.108231,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a2ecf42a385357551b3cffae496069f959d41ed32b9b6d399cbb22a40c96300e",
+      "visual_hash": "455eed428f16197ba9805762648e3c5c466139d1a3111ec2a61ee6f0c4b032d2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e70dcaef21963c7c0fd5911d6323d98bbad841f6918c155a95ae279a47319fbd",
+    "bytes": 924678,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/8a5ddad82ddce3dd02021f05.png",
+    "page_id": "8a5ddad82ddce3dd02021f05",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/1cdd52f967f64d647766ecda.jpg",
+    "crop_sha256": "7ad4eb2ad7e839ec7c257a170768bae760e7ddbf1bac02bf6959373cbeb2d549"
+  }
+}

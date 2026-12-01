@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "42df65f898e4603071e47db9cb0631768d24baac81040feca519b7ec5a130993",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6c63db401e2036b93adb0a6a",
+  "page_id": "74a4ebd98e3a43a7ca805765",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a bound volume, ink on paper.</PhysicalDescription>\n    <Description>Transcription of a page from a historical document, likely a police report or legal record.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>Amadi, nègre arabe, âgé de Vingt-quatre</Line>\n        <Line>ans, esclave de Mustapha Pacha, Demeurant</Line>\n        <Line>chez ce dernier, en cette ville, rue de Wagram</Line>\n        <Line>N° 11.</Line>\n        <Line>Et Hamet. Ben Dida, maure,</Line>\n        <Line>journalier, demeurant à oran, place</Line>\n        <Line>de l'hôpital, sans domicile</Line>\n        <Line>De l'âge d'un an,</Line>\n        <Line>ainsi que le certificat du cadi</Line>\n        <Line>qui nous a été représenté.</Line>\n        <Line>Et ont les comparans déclaré ne faire</Line>\n        <Line>signer le présent acte de décret, dont il</Line>\n        <Line>leur a été donné lecture, et qu'a signé avec</Line>\n        <Line>nous le sieur Jusef abraham, sous</Line>\n        <Line>Inspecteur de police, faisant fonction</Line>\n        <Line>d'interprète. le nom de la défunte est hulima</Line>\n        <Line>Le maire</Line>\n        <Line>P. Velsepax</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°149.</Line>\n        <Line>Le maire</Line>\n        <Line>Le maire</Line>\n        <Line>P.Velsepax</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent trente-sept, le Dix-neuf octobre,</Line>\n        <Line>à neuf heures du matin, devant nous, Charles Pascal</Line>\n        <Line>Lesseps, maire, officier de l'Etat-civil à oran (afrigme)</Line>\n        <Line>sont comparus, les sieurs Jacob strick, âgé de</Line>\n        <Line>quarante ans, Israëlite, marchand, demeurant à</Line>\n        <Line>oran, rue impasse D'ulme N°-14. Et + trott strick</Line>\n        <Line>âgé de quarante deux ans, Israëlite, maçon,</Line>\n        <Line>demeurant ainsi en cette ville, rue des Pyramides</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>lieu: un met</Line>\n        <Line>rayé eul à la</Line>\n        <Line>sixième ligne.</Line>\n        <Line>Le maire</Line>\n        <Line>P.Velsepax</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 35.67416533300275,
+  "load_seconds": 1.8751103749964386,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2392195072,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 750,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8c5c49744cee8c5b509c2291",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0681.jpg",
+    "canvas_id": "ark:/61561/dcf0b56822f0bc5a81dfd398489ca34a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-dcf0b56822f0bc5a81dfd398489ca34a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-dcf0b56822f0bc5a81dfd398489ca34a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BUENDIA, MARIANNE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0681.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "7329184f456879be4466924ddf1f1d19a188148d029dc533cae394c7d41f2e84",
+    "bytes": 937922,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/74a4ebd98e3a43a7ca805765.png",
+    "page_id": "74a4ebd98e3a43a7ca805765",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/8c5c49744cee8c5b509c2291.jpg",
+    "crop_sha256": "42df65f898e4603071e47db9cb0631768d24baac81040feca519b7ec5a130993"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e185cd5bb44b637cab968dad1b6fed7c5b00b6f5de8218f1c73167611e13182a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "4c162c4ee65351cef0455a28",
+  "page_id": "e791872ed0dbd39467016636",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of paper, likely a cover or index page, with pre-printed text and handwritten annotations.</PhysicalDescription>\n    <Description>Cover page or index for a register, likely related to legal or administrative records from the 19th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Heading type=\"main\">\n        <Line>SUI</Line>\n      </Heading>\n      <Paragraph>\n        <Line>DRAN</Line>\n        <Line>ANNEE 1</Line>\n        <Line>I TOM</Line>\n        <Line>DECES</Line>\n        <Line>REGISTRE</Line>\n        <Line>ALTES 1</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/e791872ed0dbd39467016636.png",
+    "sha256": "e185cd5bb44b637cab968dad1b6fed7c5b00b6f5de8218f1c73167611e13182a",
+    "width": 2247,
+    "height": 3136,
+    "format": "PNG",
+    "ink_fraction": 0.045303,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d19dc3dc04aa6dba3ea6d6f3486d6876e15fe612f29255af85a0bf7d68bc9078",
+    "visual_hash": "ef82f56e72c10ce722f15fbba560b97629a9b7433ce5c7b8124462e22eebdeae",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 25.06117641698802,
+  "load_seconds": 2.2198989580210764,
+  "peak_mlx_bytes": 6127127791,
+  "process_peak_rss_bytes": 3117137920,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 214,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7c25d0b6c65e4ada825188f5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0003.jpg",
+    "canvas_id": "ark:/61561/a4c85d0c562b63209c8890cd000e4c8f/canvas/2/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a4c85d0c562b63209c8890cd000e4c8f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a4c85d0c562b63209c8890cd000e4c8f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837"
+    },
+    "declared_width": 4335,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0003.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4335,
+    "height": 3136,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1837-deaths-full/7c25d0b6c65e4ada825188f5.jpg",
+      "sha256": "703b60cf43c0ffd0250161ecfe9e0056abe63d2308809fc0d4dcdbb46ef5985a",
+      "width": 4335,
+      "height": 3136,
+      "format": "JPEG",
+      "ink_fraction": 0.041641,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4bc9dea01d3732b993d8478af30dc9725dc48372927dd501ae5e1a0699adcb66",
+      "visual_hash": "4c9f68ab8aafe3e8660ba471430e3d76c8852e1b746d4f22323b85d155ff5280",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "703b60cf43c0ffd0250161ecfe9e0056abe63d2308809fc0d4dcdbb46ef5985a",
+    "bytes": 329055,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/e791872ed0dbd39467016636.png",
+    "page_id": "e791872ed0dbd39467016636",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2247,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/7c25d0b6c65e4ada825188f5.jpg",
+    "crop_sha256": "e185cd5bb44b637cab968dad1b6fed7c5b00b6f5de8218f1c73167611e13182a"
+  }
+}

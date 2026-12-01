@@ -1,0 +1,125 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "54ac16ac1051d26e0997b52153b869e642e61c7355a614ca2502ebe44ef087d2",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d4b4d6ca8079878ce23aeab0",
+  "page_id": "1f360c96850aabd723792b27",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a death declaration in Oran, Algeria, dated November 4, 1837, concerning Marie-Joséphine-Fortunée Cominotti.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 170.</Line>\n        <Line>Marie-Joséphine-</Line>\n        <Line>fortunée Cominotti.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>et vous, officier de l'Etat-civil, l'avoir signé</Line>\n        <Line>avec le sieur Josef abraham, sous-Inspecteur</Line>\n        <Line>de police, faisant fonctions d'Interprète. /.</Line>\n        <Line>o<Emphasis type=\"other\">r</Emphasis> <Emphasis type=\"other\">m</Emphasis> Le maire</Line>\n        <Line>P. Lesseps</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line><Initial type=\"simple\">D</Initial>'An mil huit cent trente-Sept, le quatre</Line>\n        <Line>Novembre, à huit heures du matin ; Devant nous</Line>\n        <Line>Charles-Pascal Lesseps, Maire, Officier de l'Etat-</Line>\n        <Line>Civil à Oran, (afrique), Sont Comparus :</Line>\n        <Line>Les Sieurs François Papell, âgé de quarante-</Line>\n        <Line>deux ans, Concierge du Dispensaire de cette Ville, y</Line>\n        <Line>demeurant ; Et Joseph-Marie Tanguilino, âgé de</Line>\n        <Line>vingt-six ans, Cuisinier, demeurant rue Napoléon,</Line>\n        <Line>N° 45 ; Lesquels nous ont déclaré que hier, à neuf</Line>\n        <Line>heures du matin, est décédée, dans le dit Etablissement</Line>\n        <Line>du Dispensaire, la d<Emphasis type=\"other\">e</Emphasis> Jeûne Louis-Antoine, née Marie-</Line>\n        <Line>Josephine-Fortunée Cominotti, née de mouton</Line>\n        <Line>(italien) Ce décès est constaté par Certificat ci-annexé</Line>\n        <Line>de M<Emphasis type=\"other\">r</Emphasis> le Docteur Blanc; la dite femme âgée de Trente-cinq ans.</Line>\n        <Line>Et ont les Comparus, Signé avec nous,</Line>\n        <Line>Officier de l'Etat-Civil, le présent acte de</Line>\n        <Line>décès, après lecture faite.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Jose Maria Tanguilino</Line>\n        <Line>F. Papell</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lesseps</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/1f360c96850aabd723792b27.png",
+    "sha256": "54ac16ac1051d26e0997b52153b869e642e61c7355a614ca2502ebe44ef087d2",
+    "width": 2248,
+    "height": 3136,
+    "format": "PNG",
+    "ink_fraction": 0.100616,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "bee230473571a19652513420f779af755c552b8d0c5a52a94c3c56ea3511bd4b",
+    "visual_hash": "6f0873bbc2d672281faae9aa846ad247d010271fe1c2314d1d980c2f7f7d70d5",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.93320579198189,
+  "load_seconds": 2.1591157910006586,
+  "peak_mlx_bytes": 6101339375,
+  "process_peak_rss_bytes": 2657812480,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 777,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "53e2095cc3a1e28a79a3f89f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0005.jpg",
+    "canvas_id": "ark:/61561/cb29092aa7e89ce01f6f90b3092a9801/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-cb29092aa7e89ce01f6f90b3092a9801/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-cb29092aa7e89ce01f6f90b3092a9801",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "COMINOTTI, MARIE, JOSEPHE, JEANNE, FORTUNEE"
+    },
+    "declared_width": 4337,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0005.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4337,
+    "height": 3136,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1837-deaths-full/53e2095cc3a1e28a79a3f89f.jpg",
+      "sha256": "7d0ea7475fadf2987a077f90b4dc0b23f9637dd50541d5ce5ffccf85a900cab4",
+      "width": 4337,
+      "height": 3136,
+      "format": "JPEG",
+      "ink_fraction": 0.103378,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "686fe2b93b3b5c08c69a8381bd7461f4024de4393db9ce97c63bdff689862515",
+      "visual_hash": "772367d22a32697f9dcff66f793944b6f737ee933e7d07eef9f9150052c44a7d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7d0ea7475fadf2987a077f90b4dc0b23f9637dd50541d5ce5ffccf85a900cab4",
+    "bytes": 921011,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/1f360c96850aabd723792b27.png",
+    "page_id": "1f360c96850aabd723792b27",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2248,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/53e2095cc3a1e28a79a3f89f.jpg",
+    "crop_sha256": "54ac16ac1051d26e0997b52153b869e642e61c7355a614ca2502ebe44ef087d2"
+  }
+}

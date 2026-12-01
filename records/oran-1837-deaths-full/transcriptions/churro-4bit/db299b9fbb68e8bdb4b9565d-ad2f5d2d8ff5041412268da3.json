@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0962b56fb5ec682475ece66796a9734c227173983fd0f5abefea9c7fd728519e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ad2f5d2d8ff5041412268da3",
+  "page_id": "db299b9fbb68e8bdb4b9565d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single page from a handwritten register.</PhysicalDescription>\n    <Description>Record of a death declaration for Joseph-Raymond Bongiraud.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>752</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Text>Du: un mot</Text>\n        <Text>rayé nul à la</Text>\n        <Text>troisieme ligne.</Text>\n        <Text>Le Maire</Text>\n        <Text>P. Lefebvre</Text>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>pour à deux heures du matin, il est décédé,</Line>\n          <Line>au domicile maternel rue de Buisse, ~</Line>\n          <Line>maison <Deletion>chez</Deletion> Siens Boucher, maître macay,</Line>\n          <Line>un enfant du sexe masculin, nommé</Line>\n          <Line>Joseph-Raymond amédée Bongiraud,</Line>\n          <Line>âgé de trois ans, fils légitime de feu</Line>\n          <Line>Jean-antoine célestin Bongiraud, en</Line>\n          <Line>son vivant actif et étruisaire au</Line>\n          <Line>train des Equipages militaires, ~</Line>\n          <Line>décédé à Oran le vingt-cinq août</Line>\n          <Line>dernier, &amp; de Dame Jeanne-antoine-</Line>\n          <Line>marguerite - Josephine Couzy, son</Line>\n          <Line>Epouse légitime.</Line>\n          <Line>Et ont lu comparant signé la</Line>\n          <Line>précédente déclaration avec nous, officier</Line>\n          <Line>de l'etat civil, après lecture faite &amp;.</Line>\n          <Line>Lambert</Line>\n          <Line>Ladronne</Line>\n          <Line>Le maire.</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 35.395224416999554,
+  "load_seconds": 1.7860202500014566,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2627747840,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 548,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b16c106ac63b0cb02d80b909",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0678.jpg",
+    "canvas_id": "ark:/61561/477655a5262dd92d3ea08620f1b3c04e/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-477655a5262dd92d3ea08620f1b3c04e/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-477655a5262dd92d3ea08620f1b3c04e",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "MOLINA, JOSEPH"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0678.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "88cfa6c5533ed350e911e13a8f14b0d33913e9f74e1c9174e3d6e0d66740af72",
+    "bytes": 861654,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/db299b9fbb68e8bdb4b9565d.png",
+    "page_id": "db299b9fbb68e8bdb4b9565d",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/b16c106ac63b0cb02d80b909.jpg",
+    "crop_sha256": "0962b56fb5ec682475ece66796a9734c227173983fd0f5abefea9c7fd728519e"
+  }
+}

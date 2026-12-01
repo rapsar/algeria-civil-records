@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "algeria-civil-records"
+version = "0.1.0"
+description = "Incremental transcription and review of Algerian civil registers"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=11,<14", "requests>=2.32,<3", "PyYAML>=6,<7", "Markdown>=3.7,<4"]
+
+[project.optional-dependencies]
+mlx = ["mlx-vlm>=0.3.9,<0.9"]
+layout = ["torch>=2.4,<3", "torchvision>=0.19,<1", "transformers>=4.49,<5", "kraken>=6,<7"]
+
+[project.scripts]
+algeria-civil-records = "algeria_civil_records.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

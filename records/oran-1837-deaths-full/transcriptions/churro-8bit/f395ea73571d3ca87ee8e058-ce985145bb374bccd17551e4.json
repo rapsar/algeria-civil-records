@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "82011382382348974b6cc334d1e24059c3ff908afe6277839391bb678803de4a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ce985145bb374bccd17551e4",
+  "page_id": "f395ea73571d3ca87ee8e058",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a death declaration and related entries from a French notarial or administrative register, dated 1839.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>françois, dont le père est inconnu, et qui était âgé</Line>\n        <Line>de Six mois et trois Jours.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les comparans Signé avec nous le présent</Line>\n        <Line>acte de Décès, après qu'il leur en a été donné lecture,</Line>\n        <Line>ainsi que du Certificat du Docteur Fémin, Constatant</Line>\n        <Line>la mort du dit Auguste-François Mestal.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Diegoanat <Emphasis type=\"other\">Limas</Emphasis></Line>\n        <Line>\n          <Emphasis type=\"other\">Anton</Emphasis>\n          <Emphasis type=\"other\">G</Emphasis>\n        </Line>\n        <Line>Le Maire,</Line>\n        <Line>P. Lissap</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 45.</Line>\n        <Line>Ballero. francesco</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1839-04-02\">\n        <Paragraph>\n          <Line>L'an mil huit Cent trente-sept, le deux Avril, a</Line>\n          <Line>à une heure de relevée Devant nous, Charles-Pascal</Line>\n          <Line>Lelaps, Maire, officier de l'Etat Civil à Oran (Afrique)</Line>\n          <Line>Sont comparus:</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Les Sieurs Spinel (Joseph), âgé de Cinquante-huit ans,</Line>\n          <Line>marin, demeurant rue d'Orléans, N° 4; et Angelo</Line>\n          <Line>Sigismond, âgé de vingt-deux ans, marin, demeurant</Line>\n          <Line>rue d'Orléans, N° 5;</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Lesquels nous ont déclaré qu'hier Soir, à neuf heures,</Line>\n          <Line>est décédé dans son domicile, Six rue d'Orléans, N° 4, le</Line>\n          <Line>Nommé Ballero (francesco), marin, âgé de soixante ans,</Line>\n          <Line>Natif de Porto-ferrajo (Ile d'Elbe), ainsi que le Constate</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 43.35015020800347,
+  "load_seconds": 2.3790497909940314,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 3261169664,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 708,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ac0108e96965d8ad4ece39bd",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0626.jpg",
+    "canvas_id": "ark:/61561/2734a59d482b8ab388212864339099cb/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2734a59d482b8ab388212864339099cb/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2734a59d482b8ab388212864339099cb",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "NARIZANO, DOMENICO"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0626.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "cc96c022c6a622bfa987155a3969a84917e21dc7d7412e469bd4704240867755",
+    "bytes": 799646,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/f395ea73571d3ca87ee8e058.png",
+    "page_id": "f395ea73571d3ca87ee8e058",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/ac0108e96965d8ad4ece39bd.jpg",
+    "crop_sha256": "82011382382348974b6cc334d1e24059c3ff908afe6277839391bb678803de4a"
+  }
+}

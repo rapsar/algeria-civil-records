@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0cca9930b2c213337e66e3ae0485c1c1ba9f31f860db745f584bce09ae40a402",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b2ef5a575c0a3fdaa2f4c4da",
+  "page_id": "daa30c3e1818ff13e23f6ba1",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Marriage records from Oran, Algeria, dated March 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>18e 114</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 115</Line>\n        <Line>Aïssa</Line>\n        <Line>Cayet</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-03-04\">\n        <Paragraph>\n          <Line>L'un mil huit cent quarante-Sept, le quatre</Line>\n          <Line>Mars, à une heure un quart de relevée, Devant Nous</Line>\n          <Line>Charles Pascal Lesseps, Maire de la Ville d'Oran (Alg-</Line>\n          <Line>érie) officier de l'état-civil, sont comparus, les sieurs</Line>\n          <Line>Etienne Servajean, natif d'Amberle, arrondissement</Line>\n          <Line>de Roanne, Departement de la Loire, âgé de cinquante</Line>\n          <Line>ans, propriétaire, domicilié et demeurant hors ville</Line>\n          <Line>au blockhaus d'idi Chaaban, et Sébastien Lava-</Line>\n          <Line>relle, âgé de trente Sept ans, marin, Domicilié et</Line>\n          <Line>demeurant à Oran, plateau de l'arsenal, lesquels</Line>\n          <Line>nous ont déclaré que aujourd'hui, à dix heures du</Line>\n          <Line>matin, la nommée <Emphasis type=\"underline\">Marie</Emphasis> <Emphasis type=\"underline\">Sotilde</Emphasis>, née à Oran</Line>\n          <Line>le trois Mars courant, fille légitime du sieur</Line>\n          <Line>Etienne Servajean, natif de Marigny, arrondisse-</Line>\n          <Line>ment de Charolles Departement de la Loire, âgé</Line>\n          <Line>de vingt-six ans, peintre en décors domicilié et demeu-</Line>\n          <Line>rant, à Oran, rue Philippe, en ce moment absent pour</Line>\n          <Line>cause d'indisposition; et de défunte, maria Antonia</Line>\n          <Line>Rolando, son épouse, est décédée dans l'habitation</Line>\n          <Line>paternelle après avoir vécu vingt-quatre heures. Et,</Line>\n          <Line>après lecture du présent acte de décès, le Second compa-</Line>\n          <Line>rant, oncle par alliance de la défunte, a déclaré ne</Line>\n          <Line>savoir écrire, le sieur Jean Servajean, nèvel patron</Line>\n          <Line>de la dite défunte, à Signi avec nous officier de l'état-civil, tous deux portant</Line>\n          <Line>français.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>F. Lysipas</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1847-03-05\">\n        <Paragraph>\n          <Line>L'un mil huit cent quarante-Sept, le Six Mars</Line>\n          <Line>à neuf heures un quart du matin, Devant Nous</Line>\n          <Line>Charles Pascal Lesseps, Maire de la Ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état-civil, sont comparus les sieurs Anasto-</Line>\n          <Line>phra Bousnach, âgé de vingt-un ans, marchand de</Line>\n          <Line>lentilles, domicilié et demeurant à Oran, hors ville au village</Line>\n          <Line>des nègres, et hadj Hamet, âgé de cinquante-quatre ans,</Line>\n          <Line>marin, domicilié et demeurant à Oran, à la mosquée</Line>\n          <Line>Dit Djama, lesquels nous ont déclaré qu'hier</Line>\n          <Line>Cinq Mars courant à deux heures de relevée</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/daa30c3e1818ff13e23f6ba1.png",
+    "sha256": "0cca9930b2c213337e66e3ae0485c1c1ba9f31f860db745f584bce09ae40a402",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.165833,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "337778274f0fa34e0e2576b923a29d0afdd2a33af77e18b9cb399726116f7adb",
+    "visual_hash": "1ad141096f9ecdc206b0e53ad7489c7d501fb580e7ee888d3036588a01794164",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.423777666001115,
+  "load_seconds": 2.1984274169954006,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1584218112,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1087,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8c0b0a180b0106833692b17a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0584.jpg",
+    "canvas_id": "ark:/61561/4562c173934bb9a1afe406c1f468fc8d/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4562c173934bb9a1afe406c1f468fc8d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4562c173934bb9a1afe406c1f468fc8d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "SERVAJEAN, MARIE, CLOTILDE"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0584.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/8c0b0a180b0106833692b17a.jpg",
+      "sha256": "74b408da5ef4e3fa32eebb6ac3078023ffd4d51bcf9980dd8e477a20f5e4bebd",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.168243,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7517cf4de9ed5ab9717a49c22d75cfc99b2b3bb1db5a3d8a8c169938a117afa3",
+      "visual_hash": "fb316dd7d5307fefc0ad9586104084e6d4b31da36dbe1a226b817afa327f265f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "74b408da5ef4e3fa32eebb6ac3078023ffd4d51bcf9980dd8e477a20f5e4bebd",
+    "bytes": 1120926,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/daa30c3e1818ff13e23f6ba1.png",
+    "page_id": "daa30c3e1818ff13e23f6ba1",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/8c0b0a180b0106833692b17a.jpg",
+    "crop_sha256": "0cca9930b2c213337e66e3ae0485c1c1ba9f31f860db745f584bce09ae40a402"
+  }
+}

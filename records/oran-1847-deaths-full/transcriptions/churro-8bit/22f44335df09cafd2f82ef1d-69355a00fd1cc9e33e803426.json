@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9b17e05b08c6ba6e27695ea3f0cc52f95b6509866360806d6fba3edb99216e1f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "69355a00fd1cc9e33e803426",
+  "page_id": "22f44335df09cafd2f82ef1d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or oaths from Oran, Algeria, dated June 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 349</Line>\n        <Line>Louis Benitz.</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Soit la nommée Maria Cruz Martinez, née à Lampelune (Espagne) 787</Line>\n          <Line>Soit la nommée Maria Cruz Sans profession Epouse du sieur Jules</Line>\n          <Line>Auguste Donnies née à Paris âgé de Cinquante sept ans, officier comp-</Line>\n          <Line>table du hospice militaire domicilié à Paris demeurant à Oran place de</Line>\n          <Line>l'hôpital est Décédé au domicile conjugal à l'âge de quarante ans et</Line>\n          <Line>après lecture du présent acte de Deces les comparans devant les huissiers</Line>\n          <Line>de la Légion d'honneur ont Signé avec nous Officier de l'Etat civil</Line>\n          <Line>Signé d'aporte, Paire et P. Lesteppe Maire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Pour copie conforme</Line>\n          <Line>Approuvé en mes moyens</Line>\n          <Line>L. Maire</Line>\n          <Line>P. Lesteppe</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1857-06-22\">\n        <DateLine>\n          <Line>L'an mil huit cent quarante sept le Vingt deux Juin à trois heures</Line>\n          <Line>aprèsmidi</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Devant nous Charles Pascal Lesteppe, Maire de la ville d'Oran</Line>\n          <Line>(Algérie) officier de l'Etat civil sont comparus Alphonse Lapigny</Line>\n          <Line>âgé de Quarante quatre ans Marchand tailleur demeurant rue de Vienne</Line>\n          <Line>et Firmin Lepesner âgé de trente trois ans Courtier de commerce) demeu-</Line>\n          <Line>rant rue de Madrid, l'un et l'autre domiciliés à Oran, lesquels nous</Line>\n          <Line>ont déclaré que le Vingt un juin courant à Deux heures aprèsmidi</Line>\n          <Line>le nommé Louis Benitz Nativé de Montpellier département de l'Hérault</Line>\n          <Line>fils du sieur Jacques Benitz, Caporal à la première compagnie du premier</Line>\n          <Line>bataillon du deuxième régiment de houe en garnison à Oran, en ce</Line>\n          <Line>moment en pleine campagne à Baguenau, Département du Rhin</Line>\n          <Line>et de Dame Catherine Dumas née à Algrange la ville (Belgique)</Line>\n          <Line>âgée de trente cinq ans, blanchisseuse est Décédé dans l'habitation de</Line>\n          <Line>ses antécédents, au Nouveau Kerguentet, banlieue d'Oran, à l'âge de</Line>\n          <Line>Vingt deux mois et après lecture du present acte de Deces les compa-</Line>\n          <Line>rants ont Signé avec nous Officier de l'Etat civil</Line>\n          <Line>Signé Lapigny Lepesner et P. Lesteppe Maire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Pour copie conforme</Line>\n          <Line>L. Maire</Line>\n          <Line>P. Lesteppe</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 350.</Line>\n        <Line>José Ben.</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-06-25\">\n        <DateLine>\n          <Line>L'an mil huit cent quarante sept le Vingt cinq Juin à neuf heures</Line>\n          <Line>du matin</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Devant nous Charles Pascal Lesteppe, Maire de la Ville</Line>\n          <Line>d'Oran (Algérie) officier de l'Etat civil sont comparus les Sieurs</Line>\n          <Line>José Mas âgé de quarante six ans, baigneur demeurant au</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/22f44335df09cafd2f82ef1d.png",
+    "sha256": "9b17e05b08c6ba6e27695ea3f0cc52f95b6509866360806d6fba3edb99216e1f",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.080292,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "faf9305de693aa321ddf5f94850682f73d04f52b782991638c91238631053d50",
+    "visual_hash": "311986cc217c234f1c5fe2da88331908ba86364f5cc4c9565c2953a67002b694",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.17722912502359,
+  "load_seconds": 2.3023372089955956,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2481913856,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1186,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ac8d0b9e53843043031045f9",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0298.jpg",
+    "canvas_id": "ark:/61561/0f23d75ff53950f683c042cc13d5dbba/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0f23d75ff53950f683c042cc13d5dbba/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0f23d75ff53950f683c042cc13d5dbba",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "MARTINEZ, MARIA, CRUZ"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0298.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/ac8d0b9e53843043031045f9.jpg",
+      "sha256": "bbec2d52e10214fb6a51f2715cdc9e288c24245b7046cb8dd2117cf727096641",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.120621,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c31b6dc6892513650b4f1e272226438b2f029cdc155dcb0c4ac308dfa4ac24eb",
+      "visual_hash": "4c78d9da4d3b03351c3e5f0bb813842089364733fb92fd6b07d7e1c1588697e3",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "bbec2d52e10214fb6a51f2715cdc9e288c24245b7046cb8dd2117cf727096641",
+    "bytes": 881864,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/22f44335df09cafd2f82ef1d.png",
+    "page_id": "22f44335df09cafd2f82ef1d",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/ac8d0b9e53843043031045f9.jpg",
+    "crop_sha256": "9b17e05b08c6ba6e27695ea3f0cc52f95b6509866360806d6fba3edb99216e1f"
+  }
+}

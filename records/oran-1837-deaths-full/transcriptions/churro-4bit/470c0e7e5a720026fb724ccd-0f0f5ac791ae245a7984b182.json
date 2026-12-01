@@ -1,0 +1,78 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "58ce6cc7b282dd9d1ac61b81f15335e4bb4368002d791508779f4c05c457710e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0f0f5ac791ae245a7984b182",
+  "page_id": "470c0e7e5a720026fb724ccd",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of paper with printed text and handwritten annotations.</PhysicalDescription>\n    <Description>Handwritten notes and a library stamp on a paper slip.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>R. LACER</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>e à mulard - 588.19.19</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>(XIII)</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>2</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>N° 230</Line>\n      </Paragraph>\n      <Stamp description=\"Library stamp: I N\"/>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 25.26856766599667,
+  "load_seconds": 1.8705417919991305,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2938798080,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 219,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "42a9ffef980f788bbd2310a9",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0686.jpg",
+    "canvas_id": "ark:/61561/9f4a3cc2a58b508e42020e0ba73e76f9/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9f4a3cc2a58b508e42020e0ba73e76f9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9f4a3cc2a58b508e42020e0ba73e76f9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0686.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "896ea27a659cdd9ddba62f43552f6edea92818e0b57c9551aa4bdc54a92a679f",
+    "bytes": 426405,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/470c0e7e5a720026fb724ccd.png",
+    "page_id": "470c0e7e5a720026fb724ccd",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4302,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/42a9ffef980f788bbd2310a9.jpg",
+    "crop_sha256": "58ce6cc7b282dd9d1ac61b81f15335e4bb4368002d791508779f4c05c457710e"
+  }
+}

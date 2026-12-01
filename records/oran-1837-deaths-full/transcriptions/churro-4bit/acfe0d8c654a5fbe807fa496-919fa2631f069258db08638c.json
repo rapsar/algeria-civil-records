@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "00d9f28c41b028da93c4afd8b34d26cb4d4004f81afb0d171a92a454f8af4d8c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "919fa2631f069258db08638c",
+  "page_id": "acfe0d8c654a5fbe807fa496",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper.</PhysicalDescription>\n    <Description>Excerpt from a report or letter detailing maritime events and personnel.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>99</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>par M. Lugol, Lieutenant de vaisseau,</Line>\n        <Line>et armé à Lorient, a été extrait ce</Line>\n        <Line>qui suit :</Line>\n        <Line>Ce jour d'hué quatorze Décembre mil</Line>\n        <Line>huit cent trente-sept, à cinq heures du</Line>\n        <Line>matin, étant au mouillage sur la rade</Line>\n        <Line>de Moré-et-Méhir (Bran), Nous</Line>\n        <Line>Pugol (Alexis), Lieutenant de</Line>\n        <Line>vaisseau, commandant le bateau à vapeur</Line>\n        <Line>de S. M. le Papin, âgé de trente-</Line>\n        <Line>sept ans, domicilié avant son embar-</Line>\n        <Line>quement à Toulon (Var), remplissant</Line>\n        <Line>à bord les fonctions d'officier de l'état-</Line>\n        <Line>civil, au vertu de l'article 86, livre premier,</Line>\n        <Line>Titre 2, chapitre 4 du Code Civil ;</Line>\n        <Line>En présence de M. Le Mélard (Louis Charles),</Line>\n        <Line>ensigne de vaisseau, chargé du détail à</Line>\n        <Line>bord du bateau à vapeur le Papin, âgé de</Line>\n        <Line>vingt-neuf ans, domicilié avant son embarquement</Line>\n        <Line>à Lorinet (Morbihan), et de M. Dumalle</Line>\n        <Line>(Amédée-Louis), ensigne de vaisseau à</Line>\n        <Line>bord du bateau à vapeur le Papin, âgé de</Line>\n        <Line>vingt-sept ans, domicilié avant son embarque-</Line>\n        <Line>ment à Andance (Andelle) ;</Line>\n        <Line>Déclarant et attestant, après avoir</Line>\n        <Line>constaté l'identité du cadavre, que le</Line>\n        <Line>nommé Leprièche (Guillaume-Liberte),</Line>\n        <Line>maître canonier, embarqué à bord du</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 26.64233054199576,
+  "load_seconds": 1.4894602919957833,
+  "peak_mlx_bytes": 4558807844,
+  "process_peak_rss_bytes": 2444181504,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 655,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "349ec356d0c8fdc9048a9888",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0017.jpg",
+    "canvas_id": "ark:/61561/a36395782fb3e2d026bfbd8030f7e966/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a36395782fb3e2d026bfbd8030f7e966/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a36395782fb3e2d026bfbd8030f7e966",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "LEPRETRE, GUILLAUME, LIBERTE"
+    },
+    "declared_width": 4343,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0017.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4343,
+    "height": 3136,
+    "format": "JPEG",
+    "sha256": "16722155a08ac7d6be123f80a03753e9b95c9d63aef052ad9233cf50fafc56d2",
+    "bytes": 795444,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/acfe0d8c654a5fbe807fa496.png",
+    "page_id": "acfe0d8c654a5fbe807fa496",
+    "side": "right",
+    "crop_box": [
+      2091,
+      0,
+      4343,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/349ec356d0c8fdc9048a9888.jpg",
+    "crop_sha256": "00d9f28c41b028da93c4afd8b34d26cb4d4004f81afb0d171a92a454f8af4d8c"
+  }
+}

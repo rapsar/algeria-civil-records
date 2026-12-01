@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6b990651fe1d7bc6d36bb0bda1dfa34d1d6f1fe38afd84e148061f687ddf45bf",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5e7b2b00f442ea5800aa5509",
+  "page_id": "f240a3d091fcd8a7a65ca8d4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Report concerning the death of Francisco Garcia and the notification of death to the French authorities in Oran.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Stamp description=\"TIMBRE ROUGE\"/>\n      <Paragraph>\n        <Line>fils de Jean, et de Jeanne Lacroix, célibataire</Line>\n        <Line>demeurant à Kergantlah, banlieue d'Oran,</Line>\n        <Line>entré au dit hospital le dix huit octobre pre-</Line>\n        <Line>sent an, y est décédé le dix sept</Line>\n        <Line>novembre courant, âgé de trente et un</Line>\n        <Line>ans, accompagné des diuers</Line>\n        <Line>François Garcia, âgé de quarante ans</Line>\n        <Line>domicilié et demeurant à Oran, un de</Line>\n        <Line>trente, et Jose Ramirez, âgé de vingt</Line>\n        <Line>et un ans, domicilié et demeurant</Line>\n        <Line>à Oran, un de Bulus, nom non donné,</Line>\n        <Line>transportés aului ci-dessus indiqué, où</Line>\n        <Line>il nous a dit pitié que le dit Edouard</Line>\n        <Line>Fumelau estreellement décédé. Dequon</Line>\n        <Line>non avons prené le present acte cedécès</Line>\n        <Line>que les diis témoins parlant français</Line>\n        <Line>ont déclaré ne pouvoir signer ne le</Line>\n        <Line>sachant, Nous officiers de l'état civil</Line>\n        <Line>avons Signé.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'Etat.</Line>\n        <Line>P. de sephel</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 871.</Line>\n        <Line>François</Line>\n        <Line>Serez.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>P. An, nito Anit cent quarante Sept,</Line>\n        <Line>le vingt Sept novembre, à trois heures ce</Line>\n        <Line>relevée, devant Nous Charles Pascal Lempis,</Line>\n        <Line>Maire de la ville d'Oran (Algérie), Officier</Line>\n        <Line>de l'état civil, Sous compains Les Sieurs Fran-</Line>\n        <Line>cisco Serez, natiif d'Oranuela province d'Alger</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/f240a3d091fcd8a7a65ca8d4.png",
+    "sha256": "6b990651fe1d7bc6d36bb0bda1dfa34d1d6f1fe38afd84e148061f687ddf45bf",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.179657,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "99814be4ef0774a23fcdb6421aab388814a1994746ebc854ff1c9b3d63481b97",
+    "visual_hash": "bd498d094a1156b0fb6ce9571c996f7f511289f1ee19e3ecd996a934d7c738ae",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 34.20472629199503,
+  "load_seconds": 2.1057614579913206,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1810907136,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 684,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d16145a0b5f55a27486e5405",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0170.jpg",
+    "canvas_id": "ark:/61561/76d2b77c2898ef49215de985dda3c083/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-76d2b77c2898ef49215de985dda3c083/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-76d2b77c2898ef49215de985dda3c083",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "NAVARRO, DIEGO"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0170.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/d16145a0b5f55a27486e5405.jpg",
+      "sha256": "374d55d4948b5a31db71aa10bebfbe743ceadc048f3366f43407ea64ffe19e23",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.172516,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "44d041c28b6f02c1e8ddac990a8359c3d27a4e342aa4682f6687120101d259b2",
+      "visual_hash": "d375f5d59a1a510e03eee8491a42857dfacd9ef7d18bcbe48fbab6a3d4f91cf7",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "374d55d4948b5a31db71aa10bebfbe743ceadc048f3366f43407ea64ffe19e23",
+    "bytes": 1091147,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/f240a3d091fcd8a7a65ca8d4.png",
+    "page_id": "f240a3d091fcd8a7a65ca8d4",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/d16145a0b5f55a27486e5405.jpg",
+    "crop_sha256": "6b990651fe1d7bc6d36bb0bda1dfa34d1d6f1fe38afd84e148061f687ddf45bf"
+  }
+}

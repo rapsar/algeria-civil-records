@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4d2c994a66a86a387d4cdbbd0956c1622976e080158fadfe42d0390fa33a6bac",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d0e8ac3ba4f5f7d98232c053",
+  "page_id": "38e68a5ee551613dad11775b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of laid paper, handwritten in ink. Good condition.</PhysicalDescription>\n    <Description>Notarial act from Oran, Algeria, dated June 16, 1839, concerning the declaration of Badra Guenaïm and Cherif ben Zuraque.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 74.</Line>\n        <Line>Badra Guenaïm</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>acte de Décès, déclaré ne savoir signer, et le Sieur Joseph Abraham</Line>\n        <Line>Sous-Inspecteur de police, faisant fonction d'Interprète, a Signé</Line>\n        <Line>avec nous, officier de l'Etat-Civil</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an Mil huit Cent trente-sept, le Six Juin, à huit</Line>\n        <Line>heures du matin, Devant nous, Charles Pascal Leféburs, Maire,</Line>\n        <Line>officier de l'état-civil à Oran (Afrique), Sont comparus :</Line>\n        <Line>Les Sieurs Achmez ben Guenaïm, Arabe, âgé de quarante</Line>\n        <Line>ans, Journalier, demeurant en Cette Ville, rue Monthabor,</Line>\n        <Line>Sans numéro; et Cherif ben Zuraque, âgé de trente ans,</Line>\n        <Line>Arabe, Journalier, demeurant en la Susdite rue Monthabor,</Line>\n        <Line>même maison; Lesquels nous ont déclaré qu'hier, à deux heures</Line>\n        <Line>de relevée, est décédée, au Domicile paternel et Maternel, la</Line>\n        <Line>Nommée Badra, âgée d'un an et deux mois, fille du dit</Line>\n        <Line>Sieur Achmez ben-Guenaim, et de Barca, Nègresse,</Line>\n        <Line>âgée de trente ans.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont, après Lecture du présent acte de Décès, les</Line>\n        <Line>Comparans déclaré ne savoir signer, et le Sieur Joseph</Line>\n        <Line>Abraham, Sous-Inspecteur de police, faisant fonction</Line>\n        <Line>d'Interprète, a Signé avec nous, officier de l'état-civil.</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/38e68a5ee551613dad11775b.png",
+    "sha256": "4d2c994a66a86a387d4cdbbd0956c1622976e080158fadfe42d0390fa33a6bac",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.13446,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9876dffba88f0a47ef1bfb2d2a540338a013ab2dbfb9c42b9473c2028c0c30ff",
+    "visual_hash": "267b9c4a1417c11f42cde794a53d2b92a36e3ed1a42ef0c863212e86e2d396cb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 34.94932741699449,
+  "load_seconds": 2.972352166994824,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 3073589248,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 695,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "17896178ddecb3b0c9ef6d15",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0638.jpg",
+    "canvas_id": "ark:/61561/02056acd9422a2f4991668c91a9e8518/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-02056acd9422a2f4991668c91a9e8518/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-02056acd9422a2f4991668c91a9e8518",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BAKIR, KADJA"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0638.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "b6c116cb05086afefd100953e35dff3165239a29a736033c4afed9528b1a1497",
+    "bytes": 900137,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/38e68a5ee551613dad11775b.png",
+    "page_id": "38e68a5ee551613dad11775b",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/17896178ddecb3b0c9ef6d15.jpg",
+    "crop_sha256": "4d2c994a66a86a387d4cdbbd0956c1622976e080158fadfe42d0390fa33a6bac"
+  }
+}

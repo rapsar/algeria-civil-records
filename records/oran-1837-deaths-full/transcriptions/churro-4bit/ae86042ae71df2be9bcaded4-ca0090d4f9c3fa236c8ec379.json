@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c62c8d1db299e55a7258b3a45b3537dab741aeae85b37f258b6eb98a15de6199",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ca0090d4f9c3fa236c8ec379",
+  "page_id": "ae86042ae71df2be9bcaded4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Declaration regarding the death of Habas Chaouch and the subsequent notification.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>722</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 148.</Line>\n        <Line>Mouhamad</Line>\n        <Line>Ouled hassen</Line>\n        <Line>Spahis.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Laisnil huit Cent trente-sept, le</Line>\n        <Line>Vingt huit Septembre, à une heure du releve,</Line>\n        <Line>devant nous, Charles Pascal Lesseps, maire,</Line>\n        <Line>officier de l'etat-civil à Oran (afrigue), est</Line>\n        <Line>Comparu le sieur hassas Chaouch, âgé de</Line>\n        <Line>quarante ans, Brigadier au 2e Escadron du</Line>\n        <Line>Corps de Spahis, demeurant au quartier,</Line>\n        <Line>lequel a déclaré qui hier, à quatre heures</Line>\n        <Line>du soir, il est décédé, à son domicile rue</Line>\n        <Line>Montsabor, le nommé Mohamed Ouled</Line>\n        <Line>hassas, Spahis audit corps, âgé de Vingt</Line>\n        <Line>&amp; un ans, fils de ouled hassas, demeurant</Line>\n        <Line>à alger, &amp; sa mère y décédée depuis plus</Line>\n        <Line>de Dix ans.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Cette déclaration faite en présence</Line>\n        <Line>des sieurs ali ben Ibrahim, âgé de trente</Line>\n        <Line>&amp; un ans, Spahis, &amp; mouhamad Benjamin</Line>\n        <Line>âgé de Vingt &amp; un ans, marin, demeurant</Line>\n        <Line>à la marine.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont le Comparant &amp; le témoins</Line>\n        <Line>Benjamin déclaré ne savoir signer, en</Line>\n        <Line>présence d'Emmanuel Nahon, Interprète</Line>\n        <Line>de la sour-Intendance civile, lequel a signé avec</Line>\n        <Line>nous, officier de l'etat-civil, le présent acte de</Line>\n        <Line>Décès, ainsi que le témoin ali ben Ibrahim,</Line>\n        <Line>après le dixme faites.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lesseps</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Nahon</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 34.7531593340027,
+  "load_seconds": 1.803133584005991,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2705932288,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 754,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3a79e218c79a4e9e7a990e80",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0675.jpg",
+    "canvas_id": "ark:/61561/ebe56f527671c7f1678b899940c089f8/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ebe56f527671c7f1678b899940c089f8/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ebe56f527671c7f1678b899940c089f8",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "MOUHAMED OULD HASSEN, [SANS]"
+    },
+    "declared_width": 4316,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0675.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4316,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "40b99b63a273a570f28a4c12388247b608a960ecd99275ca7d75536fe36375df",
+    "bytes": 877029,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/ae86042ae71df2be9bcaded4.png",
+    "page_id": "ae86042ae71df2be9bcaded4",
+    "side": "right",
+    "crop_box": [
+      2078,
+      0,
+      4316,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/3a79e218c79a4e9e7a990e80.jpg",
+    "crop_sha256": "c62c8d1db299e55a7258b3a45b3537dab741aeae85b37f258b6eb98a15de6199"
+  }
+}

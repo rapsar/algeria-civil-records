@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "12344081a2f466825c190469e0dcaac63e83e63ddb5f199e07255071d712bf21",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8565fe9a52d1ef41056238d5",
+  "page_id": "546bcc25a4359f49fb319d90",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a marriage declaration in Oran, Algeria, dated December 25, 1856, involving Louise-Joséphine Conte and Juan Antonio Martinez.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 993</Line>\n        <Line>Louise-Joséphine</Line>\n        <Line>Conte</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Oran, même maison que le premier déclarant</Line>\n        <Line>et dame, Marie Colard, native de Saint-</Line>\n        <Line>Etienne, âgée de trente huit ans sans profession</Line>\n        <Line>son épouse, est divorcée de Dieu, à l'âge</Line>\n        <Line>de quatorze ans et cinq mois. Et après lecture</Line>\n        <Line>du présent acte de divorce, le second comparant à</Line>\n        <Line>déclarer ne savoir écrire, Nous Officiers de l'état</Line>\n        <Line>civils avons signé avec le juré Jacques Bodi-</Line>\n        <Line>chon.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Baudichon</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <RecordEntry date=\"1856-12-25\">\n        <DateLine>\n          <Line>L'an mil huit cent quarante six, le Vingt</Line>\n          <Line>cinq Décembre à neuf heures et demie du matin</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>devant nous Charles Pascal Lefébure, Maire de</Line>\n          <Line>la Ville d'Oran (Algérie) officier de l'état civil</Line>\n          <Line>son comparut, les sieurs, Sébastien Thomas, âgé</Line>\n          <Line>de trente neuf ans, restaurateur domicilié et de-</Line>\n          <Line>meurant à Oran, rue Napoléon No 168. et Juan</Line>\n          <Line>Antonio Martinez, âgé de trente quatre ans, menuisier</Line>\n          <Line>domicilié et demeurant à Oran hors ville au Village</Line>\n          <Line>neuf de Merganthur; lesquels nous ont déclaré qu'hier</Line>\n          <Line>Vingt quatre Décembre présente année à quatre</Line>\n          <Line>heures du soir la nommée Louise Joséphine Conte</Line>\n          <Line>Née à Oran, le dix Septembre présente année, fille</Line>\n          <Line>légitime du sieur Etienne Conte, natif de Montpellier</Line>\n          <Line>département de l'Hérault, âgé de trente ans Commissaire</Line>\n          <Line>domicilié et demeurant à Oran rue Napoléon, en le</Line>\n          <Line>montrant en voyage, et de Fanny Françoise</Line>\n          <Line>Salis, native de Pinet, arrondissement de Beziers</Line>\n          <Line>département du Gard, sans profession son épouse</Line>\n          <Line>est divorcée, dans l'habitation du second déclarant</Line>\n          <Line>son père nourrice, à l'âge de trois mois, quinze</Line>\n          <Line>Jours, et après lecture du présent acte de divorce, les comparant</Line>\n          <Line>tous parlant Français ont signé avec nous officiers</Line>\n          <Line>de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Thomas</Line>\n          <Line>Juan Antonio Martinez</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/546bcc25a4359f49fb319d90.png",
+    "sha256": "12344081a2f466825c190469e0dcaac63e83e63ddb5f199e07255071d712bf21",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.180725,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5fe8383ff35e75694e8630b65e1aa7c8caf20b355a311ba0063078f4d8d3d192",
+    "visual_hash": "9066b4935b19a05742e7a2ceb8b8386721a798dd61e2e2dff550ca110402c9d3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.45855566699174,
+  "load_seconds": 2.257454374979716,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1624948736,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 999,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8c0d61d228a4a39a8d42f7bd",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0593.jpg",
+    "canvas_id": "ark:/61561/2beb2e882eaa6af256040cff1e0c07ce/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2beb2e882eaa6af256040cff1e0c07ce/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2beb2e882eaa6af256040cff1e0c07ce",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "ALI BEN HADJ AMAR, [SANS]"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0593.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/8c0d61d228a4a39a8d42f7bd.jpg",
+      "sha256": "3fe7ecbe177e1281c80fc8f5012e6c914a5f8d7b69d992021021d534b114e646",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.177856,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "65c15e21e20381f56f4cb118437ead29f0fc54258e8bbd39c0d1299c31a04fdf",
+      "visual_hash": "4455e7277b55392d6532a4a7a6d9a088e7b0ddb121020831bfb362e3b7e97304",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "3fe7ecbe177e1281c80fc8f5012e6c914a5f8d7b69d992021021d534b114e646",
+    "bytes": 1237544,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/546bcc25a4359f49fb319d90.png",
+    "page_id": "546bcc25a4359f49fb319d90",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/8c0d61d228a4a39a8d42f7bd.jpg",
+    "crop_sha256": "12344081a2f466825c190469e0dcaac63e83e63ddb5f199e07255071d712bf21"
+  }
+}

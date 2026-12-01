@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "92e2b405a59de7e9044817a8d79e8d559750da26c98f6bdddbe28a9a29fbecff",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "35d1f53b6634cefb9bfea467",
+  "page_id": "c647c14e440bb32588616034",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1918.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 962</Line>\n        <Line>Antoine</Line>\n        <Line>Alfonsi</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>et demeurant à Kerganthal banlieue d'Oran, et</Line>\n          <Line>Joaquin Grech, âgé de Vingt-deux ans, employé, domicilié</Line>\n          <Line>et demeurant à Oran, rue Napoléon, Nous nous sommes</Line>\n          <Line>transportés au lieu ci-dessus indiqué où il nous a été déclaré</Line>\n          <Line>que le dit Louis-François-Jules Lesage, est réellement</Line>\n          <Line>décédé. De quoi Nous avons dressé le présent acte de Décès</Line>\n          <Line>que les dits témoins ont signé avec Nous officier de l'état</Line>\n          <Line>civil, après lecture faite, approuvé le mot Sept surchargé. –</Line>\n          <Line>M. Meyrin</Line>\n          <Line>P. Grech</Line>\n          <Line>P. Leseppe</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 963</Line>\n        <Line>Marie Victorine</Line>\n        <Line>Garrette</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1918-12-12\">\n        <DateLine>\n          <Line>Par mil huit cent quarante six, le Neuf</Line>\n          <Line>Décembre à deux heures et demie de relevée. Nous</Line>\n          <Line>Charles Pascal Leseppe, Maire de la Ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état civil; Sur l'avis qui nous</Line>\n          <Line>a été donné par Mr Oder, officier d'administration</Line>\n          <Line>Comptable de l'hôpital militaire de cette Ville, que</Line>\n          <Line>le nommé Antoine Alfonsi natif d'ajaccio</Line>\n          <Line>Département de la Corse, fils de Vincent, et de</Line>\n          <Line>Ignaca Costa, marin, sans autre renseignement,</Line>\n          <Line>entré au dit hôpital le Vingt un Octobre présente</Line>\n          <Line>année y est décédé le Sept Décembre Courant à</Line>\n          <Line>Six heures du soir, à l'âge de quarante trois ans,</Line>\n          <Line>sept mois. accompagné des Suivrs Joseph Charles</Line>\n          <Line>Stezin âgé de Cent Sept ans, employé, domicilié et</Line>\n          <Line>demeurant à Kerganthal, banlieue d'Oran, et Joaquin</Line>\n          <Line>Grech, âgé de Vingt-deux ans, employé, domicilié et demeu-</Line>\n          <Line>rant à Oran rue Napoléon, Nous nous sommes transpor-</Line>\n          <Line>tés au lieu ci-dessus indiqué où il nous a été déclaré</Line>\n          <Line>que le dit Antoine Alfonsi, est réellement décédé. De</Line>\n          <Line>quoi Nous avons dressé le présent acte de Décès, que</Line>\n          <Line>les dits témoins ont signé avec Nous officier de l'état</Line>\n          <Line>civil après lecture faite</Line>\n          <Line>M. Meyrin</Line>\n          <Line>P. Grech</Line>\n          <Line>P. Leseppe</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Par mil huit cent quarante six, le Douze</Line>\n          <Line>Décembre à huit heures du matin, Devant</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/c647c14e440bb32588616034.png",
+    "sha256": "92e2b405a59de7e9044817a8d79e8d559750da26c98f6bdddbe28a9a29fbecff",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.209091,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f819ee7785a85a2887c9e07cda50109480316f99d387179ff1b7ed1e671e5729",
+    "visual_hash": "f14cb9fef4c364ebf1e67b683efdbae46896a63d2be9d065d029ed097234c647",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.36841341701802,
+  "load_seconds": 2.130918416980421,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2101772288,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1038,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "68675f7b7ee0b448026a317d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0582.jpg",
+    "canvas_id": "ark:/61561/3d0ba25086ffdd358ac18760c5076b73/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3d0ba25086ffdd358ac18760c5076b73/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3d0ba25086ffdd358ac18760c5076b73",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "ALFONSI, ANTOINE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0582.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/68675f7b7ee0b448026a317d.jpg",
+      "sha256": "81cda6e8ce7a32e66e8ec23fe7563a68b29091185639ee802c909c1e8527faa8",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.195679,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "340932e4ec4e6ebe234cb1bc39d42b9bf4f5591b19931bd73d5690b14215adaa",
+      "visual_hash": "11cad786c394ee33d7720f639d3a7f0fcfa490c37d2da37965e3b74feed81ecf",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "81cda6e8ce7a32e66e8ec23fe7563a68b29091185639ee802c909c1e8527faa8",
+    "bytes": 1284612,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/c647c14e440bb32588616034.png",
+    "page_id": "c647c14e440bb32588616034",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/68675f7b7ee0b448026a317d.jpg",
+    "crop_sha256": "92e2b405a59de7e9044817a8d79e8d559750da26c98f6bdddbe28a9a29fbecff"
+  }
+}

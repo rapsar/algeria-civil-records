@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f17a76978dd1483d586ac6cd8593a8da1af4e2dfb23ba48c5661a34df8c025dc",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "30b9feaf17ede7b2315d9bf8",
+  "page_id": "bcf72f0598eb6579a76890f4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial deed concerning the marriage of Claudine Panisse and Denis Joseph, dated 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>bel-abbes, Devant nous Benjamin Vélia</Line>\n        <Line>Oriou, Capitaine au quatrième rige-</Line>\n        <Line>ment d'Infanterie de ligne, commandant</Line>\n        <Line>la place de Sidi bel-abbes, y remplissant les</Line>\n        <Line>fonctions d'Officier d'Etat-civil, sont comparus</Line>\n        <Line>Antoine Montel, âgé de trente-neuf ans,</Line>\n        <Line>marchand, domicilié à Sidi-bel-abbes ; Augustin</Line>\n        <Line>Arthur Deschamps, âgé de vingt-sept ans,</Line>\n        <Line>marchand, domicilié à Sidi-bel-abbes ; Jacques</Line>\n        <Line>Peyrouzet, âgé de vingt-deux ans, marchand</Line>\n        <Line>à Sidi-bel-abbes, y domicilié, lesquels ont</Line>\n        <Line>déclaré que Marie Anne Claudine Panisse</Line>\n        <Line>épouse de Denis Joseph, boulanger, domicilié</Line>\n        <Line>à Sidi-bel-abbes, proche d'Oran, est décédée</Line>\n        <Line>cejourd'hui, à neuf heures du soir, en son domi-</Line>\n        <Line>cile à Sidi-bel-Abbes, la dite Marie Anne</Line>\n        <Line>Claudine Panisse, avant son mariage avec</Line>\n        <Line>le dit Denis Joseph, Marius Maurin, en son</Line>\n        <Line>vivant, marchand de vin, domicilié et demeurant</Line>\n        <Line>à Marseille rue de Havre n°8, où il est</Line>\n        <Line>décédé le vingt huit août mil quatre-</Line>\n        <Line>cent quarante, est dame fille légitime de Joseph</Line>\n        <Line>Louis Esprit Panisse, Balancier, domicilié</Line>\n        <Line>à Marseille et de Marie Joséphine Mouan,</Line>\n        <Line>son épouse, était née à Marseille, départe-</Line>\n        <Line>ment des Bouches du Rhône, le huit Octobre</Line>\n        <Line>mil huit cent onze. De tout quoi, nous avons</Line>\n        <Line>dressé le présent acte, qui a été signé par</Line>\n        <Line>les dits joufflants, à Sidi-bel-abbes le</Line>\n        <Line>premier Mars mil huit cent quarante-Sept.</Line>\n        <Line>Pour extrait conforme. Signé : B. Oriou,</Line>\n        <Line>Pour Copie Conforme. Signé P. Lepage, Maire.</Line>\n        <Line>Pour Copie Conforme.</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lepage</Line>\n      </Paragraph>\n      <DateLine>\n        <Line>L'an mil huit cent quarante-Sept, le treize</Line>\n      </DateLine>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 131</Line>\n        <Line>Falgénies Fadba</Line>\n        <Line>neuf de Touquiner</Line>\n        <Line>Rodrigo</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/bcf72f0598eb6579a76890f4.png",
+    "sha256": "f17a76978dd1483d586ac6cd8593a8da1af4e2dfb23ba48c5661a34df8c025dc",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.188736,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f9341ea7e23dbbbfb4f52f17ca149c862a11c6e6b537767c0e680c82ab60511c",
+    "visual_hash": "c65a9ab33793fd53052c2a2c76d3d0fb11d18d4c08087cd2f6ca57ba5b5e662e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.888154540996766,
+  "load_seconds": 2.0627073750074487,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1647329280,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 905,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "cf28b7a91fa1e55770010a6a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0222.jpg",
+    "canvas_id": "ark:/61561/df158a0ab028246673c9e5304f3f33fe/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-df158a0ab028246673c9e5304f3f33fe/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-df158a0ab028246673c9e5304f3f33fe",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "FULLEA, FULGENCIO"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0222.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/cf28b7a91fa1e55770010a6a.jpg",
+      "sha256": "fc0b09920950e2b4b7ac271b9fe5202ca84540de09b2b2752d2a931dbd883c96",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.158096,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "181c23fdd56a25b2276cee0855dab907eadb8d0f8f71204600792907b11b2450",
+      "visual_hash": "00ad233b7716fe9df26e9d3f8479d0f9fe14cdd1824188c7881e799a748cea16",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fc0b09920950e2b4b7ac271b9fe5202ca84540de09b2b2752d2a931dbd883c96",
+    "bytes": 1113341,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/bcf72f0598eb6579a76890f4.png",
+    "page_id": "bcf72f0598eb6579a76890f4",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/cf28b7a91fa1e55770010a6a.jpg",
+    "crop_sha256": "f17a76978dd1483d586ac6cd8593a8da1af4e2dfb23ba48c5661a34df8c025dc"
+  }
+}

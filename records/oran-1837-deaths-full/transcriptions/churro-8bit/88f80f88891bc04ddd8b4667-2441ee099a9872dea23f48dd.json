@@ -1,0 +1,125 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2b764f85e795a3d87057fd4a65abb4b5a5651b0ee353be3cb646a937cd8f4c57",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2441ee099a9872dea23f48dd",
+  "page_id": "88f80f88891bc04ddd8b4667",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a birth declaration and subsequent civil registration of a child, followed by a record of a marriage ceremony (Rite of Africa).</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>nous ont déclaré, conformément au certificat</Line>\n        <Line>ci-annexé de Mr. le Docteur Cristiani, qu'aujourd'hui</Line>\n        <Line>à sept heures du matin, est décédé, au domicile</Line>\n        <Line>Paternel et maternel, un enfant du sexe</Line>\n        <Line>masculin, âgé de vingt trois mois, né à oran</Line>\n        <Line>le douze décembre dernier, nommé Juan-</Line>\n        <Line>Philippe, fils du dit Cuello et de</Line>\n        <Line>marie Bonifaz, son épouse légitime,</Line>\n        <Line>âgée de vingt-quatre ans, originaire</Line>\n        <Line>de Gibraltar.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les dits comparans, signé</Line>\n        <Line>avec nous, officier de l'Etat civil, le</Line>\n        <Line>présent acte de décès, après lecture</Line>\n        <Line>faite./.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Felipe juan Cuello</Line>\n        <Line>Angel musta</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>de maire</Line>\n        <Line>P. Lefseps</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>no 177</Line>\n        <Line>Salem</Line>\n        <Line>Ben Sidi</Line>\n        <Line>moussa</Line>\n        <Line>oum</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent trente-sept, le treize</Line>\n          <Line>novembre, à huit heures du matin; Devant</Line>\n          <Line>nous, charlet-Pascal Lefseps, maire, officier</Line>\n          <Line>de l'Etat-civil à oran (afrigue), sont</Line>\n          <Line>comparus les sieurs abdalla ben oumar, âgé de</Line>\n          <Line>trente-huit ans, nègre du Désert de Sahara,</Line>\n          <Line>Journalier, demeurant à oran rue mouthaber,</Line>\n          <Line>maison n°2, et Salem ben abdulla Cogia,</Line>\n          <Line>âgé de trente-deux ans, nègre, originaire</Line>\n          <Line>du dit Désert, Journalier, demeurant au</Line>\n          <Line>sus dit domicile rue mouthaber ; lesquels</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/88f80f88891bc04ddd8b4667.png",
+    "sha256": "2b764f85e795a3d87057fd4a65abb4b5a5651b0ee353be3cb646a937cd8f4c57",
+    "width": 2248,
+    "height": 3136,
+    "format": "PNG",
+    "ink_fraction": 0.135757,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "53dd9c3fa0ff17e5306fe573c565ba5eba37acb4ebbd640dd097a9ef93dd7464",
+    "visual_hash": "cfa54ad043bae23bb08af6c15a3506d8099a13ea2522a7470b636517a53222a6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.17590258299606,
+  "load_seconds": 2.1125732499931473,
+  "peak_mlx_bytes": 6101338793,
+  "process_peak_rss_bytes": 2833399808,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 759,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a0f1335dee71d96f035ab0a3",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0008.jpg",
+    "canvas_id": "ark:/61561/749a1d9ec361f02f82e98647da732d6f/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-749a1d9ec361f02f82e98647da732d6f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-749a1d9ec361f02f82e98647da732d6f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "MICHEL, CLAIRE"
+    },
+    "declared_width": 4336,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0008.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4336,
+    "height": 3136,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1837-deaths-full/a0f1335dee71d96f035ab0a3.jpg",
+      "sha256": "1097ede0908d1b1a749984a7124d9ffce060568834e0946fc7acdb1f3b1e5e39",
+      "width": 4336,
+      "height": 3136,
+      "format": "JPEG",
+      "ink_fraction": 0.140732,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a111f7e3efa71f4fd0b535faa18ec51fbccdc5b63be25579838452581d360503",
+      "visual_hash": "bb91b223d9a52cda8425e2c4a10fd0b28258d5062c31555422bc39ec275ac2ee",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1097ede0908d1b1a749984a7124d9ffce060568834e0946fc7acdb1f3b1e5e39",
+    "bytes": 997979,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/88f80f88891bc04ddd8b4667.png",
+    "page_id": "88f80f88891bc04ddd8b4667",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2248,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/a0f1335dee71d96f035ab0a3.jpg",
+    "crop_sha256": "2b764f85e795a3d87057fd4a65abb4b5a5651b0ee353be3cb646a937cd8f4c57"
+  }
+}

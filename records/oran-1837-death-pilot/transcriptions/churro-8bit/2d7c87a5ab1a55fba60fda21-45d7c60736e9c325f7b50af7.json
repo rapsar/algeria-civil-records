@@ -1,0 +1,92 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "fda54cdeb4a13eb8df1054ff5f5b2257d1bf23ec13ba3fc9cd63eb0e627eced8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "45d7c60736e9c325f7b50af7",
+  "page_id": "2d7c87a5ab1a55fba60fda21",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a hearing or declaration involving Maïmor Sabbahet and P. Lefsepg, dated January 16th.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>496</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16.8.</Line>\n        <Line>Ahmed</Line>\n        <Line>Ben Mohammed ben Djilali.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>le présent acte de Décès, après qu'il leur a</Line>\n        <Line>été donné lecture. -</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Maïmor Sabbahet</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>P. Lefsepg</Line>\n      </Paragraph>\n      <MarginalNote placement=\"right_margin\">\n        <Line>3,07 1/2</Line>\n        <Line>01=10 1/2</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Le maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le 16 Janvier, à midi,</Line>\n        <Line>devant Nous, Charles Pascal Lefsepg, Maire, Officier de l'état-</Line>\n        <Line>civil à Oran (Afrique), sont comparus les S<Emphasis type=\"underline\">rs</Emphasis> Mohammed ben</Line>\n        <Line>Djilali, maire natif d'Oran, âgé de vingt-cinq ans, soldat</Line>\n        <Line>aux spahis réguliers; et Mohammed ben Djilali, âgé de</Line>\n        <Line>seize ans, soldat au même corps, en garnison à Oran.</Line>\n        <Line>Lefsepg nous a déclaré qu'il était à huit heures</Line>\n        <Line>du soir, est descendu, au domicile de son père et de</Line>\n        <Line>sa mère, Boulevard Quedinet, sous numéro, -</Line>\n        <Line>à l'âge d'un an, le nommé Ahmed, fils du</Line>\n        <Line>premier déclarant, et de Ghennine, sa femme,</Line>\n        <Line>âgée de trente ans, ouvrière de brique. -</Line>\n        <Line>Et ont les comparants, après lecture du texte du</Line>\n        <Line>présent acte de Décès, déclaré ne savoir signer; ce que</Line>\n        <Line>nous avons fait avec le S<Emphasis type=\"underline\">or</Emphasis> Interprète.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lefsepg</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 41.15652458299883,
+  "load_seconds": 2.94530791699799,
+  "peak_mlx_bytes": 6056697106,
+  "process_peak_rss_bytes": 877068288,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 735,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "acceceb782ec95c3b4aa60a4",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0607.jpg",
+    "canvas_id": "ark:/61561/a4142028702377a3e4a1bda055f47598/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a4142028702377a3e4a1bda055f47598/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a4142028702377a3e4a1bda055f47598",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "TEBOUL, MESSAOUDA"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0607.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "e2d77bcc20b5495c48b183a0554778e877dd36e8dd637e874fc409bcdec6f90b",
+    "bytes": 639583,
+    "cached": true,
+    "resumed": false,
+    "path": "records/oran-1837-death-pilot/layout/kraken-framed/2d7c87a5ab1a55fba60fda21.png",
+    "page_id": "2d7c87a5ab1a55fba60fda21",
+    "side": "right",
+    "crop_box": [
+      2074,
+      295,
+      3857,
+      2708
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-death-pilot/acceceb782ec95c3b4aa60a4.jpg",
+    "crop_sha256": "fda54cdeb4a13eb8df1054ff5f5b2257d1bf23ec13ba3fc9cd63eb0e627eced8",
+    "framing": {
+      "method": "kraken-union-all-detections-v1",
+      "padding_pixels": 120,
+      "parent_page_id": "e1fe558161e4819ad647c788",
+      "parent_sha256": "9630007b78035584d45102b486e8bbaed19310989be714bc53cda0d1d0eebe89",
+      "box_in_parent": [
+        0,
+        295,
+        1783,
+        2708
+      ],
+      "detection_sha256": "f9e842d2ea72e13785024c688a358dff29365d5e211e78c7d7042a5767655ce6"
+    }
+  }
+}

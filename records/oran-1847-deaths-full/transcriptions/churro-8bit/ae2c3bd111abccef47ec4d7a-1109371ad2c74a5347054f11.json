@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7d783d62e7405bb148e440e6c3375d018199ec276be5eb7b79b80c7c87194c7b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1109371ad2c74a5347054f11",
+  "page_id": "ae2c3bd111abccef47ec4d7a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a testimony or declaration made before a notary in Oran, Algeria, dated 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16<Above>o</Above> 400.</Line>\n        <Line>Matlouf</Line>\n        <Line>Cohen</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>les comparans ont Signé avec Mons. Officier</Line>\n        <Line>de l'état Civil, et le Suis Hippolyte Dommain</Line>\n        <Line>employé, en cette Maison, lequel ayant</Line>\n        <Line>prêté Sûrement nom à Servi d'interprète</Line>\n        <Line>Signé : J. Bastas, M. Blanq, et D. Leup. Maire</Line>\n        <Line>Pour copie Conforme.</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lessep</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit Cent quarante Sept le</Line>\n        <Line>dix Juillet, deux heures du soir Devant Mons.</Line>\n        <Line>Charles Pascal Leup, Maire de la Ville d'Oran</Line>\n        <Line>(Algérie) Officier de l'état Civil, Sous Comparans</Line>\n        <Line>les Suis Aaron Cohen, natalité natif d'Alger</Line>\n        <Line>âgé de vingt deux ans, Cordonnier, domicilié et</Line>\n        <Line>Demeurant à Oran, rue Mont Labor 16<Above>o</Above> 3. et</Line>\n        <Line>Ali Khodja Tine, âgé de trente trois ans, Cuisinier</Line>\n        <Line>du marché, domicilié et Demeurant à Oran</Line>\n        <Line>même rue, Lesquels nous ont déclaré que ce</Line>\n        <Line>jour d'hui dix Juillet présente année à six</Line>\n        <Line>heures du matin le nommé Matlouf, natalité</Line>\n        <Line>natif d'Alger, bijoutier époux de Naziza</Line>\n        <Line>Dugues, natalité natif d'Alger, âgé de</Line>\n        <Line>Quinze ans, Sans profession Son épouse</Line>\n        <Line>est decede dans l'habitation conjuguale même</Line>\n        <Line>maison que son fils, premier Déclarant à</Line>\n        <Line>l'âge de Quinze ans. Et comme faite</Line>\n        <Line>du présent acte Défens, le premier Comparans</Line>\n        <Line>a Déclaré ne Savoir niére Mons. Officier de</Line>\n        <Line>l'état Civil, avons Signé le Suis Hottan</Line>\n        <Line>Monte, Interprète de la place d'Oran, qui</Line>\n        <Line>nous a Servi C'est interprète à dit ne Savoir niére</Line>\n        <Line>Signé A. Khodja, et D. Leup. Maire</Line>\n        <Line>Pour Copie Conforme</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lessep</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit Cent quarante Sept.</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/ae2c3bd111abccef47ec4d7a.png",
+    "sha256": "7d783d62e7405bb148e440e6c3375d018199ec276be5eb7b79b80c7c87194c7b",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.17305,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3f34c375ecba50a6405dae5c9d6d816d04f3c1d3ca99b0e6579e9faf952413c0",
+    "visual_hash": "f723d14a93a771bd9d64f8b397b4281baeea06b5677951791831a1091ae589da",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.23050720899482,
+  "load_seconds": 2.1144207089964766,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 906543104,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 896,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5c64866a47740014f858fe4c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0317.jpg",
+    "canvas_id": "ark:/61561/209176f5d2e81fcb87235a62add3ea14/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-209176f5d2e81fcb87235a62add3ea14/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-209176f5d2e81fcb87235a62add3ea14",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "COHEN, MAKLOUF"
+    },
+    "declared_width": 4315,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0317.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4315,
+    "info_height": 3168,
+    "width": 4315,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/5c64866a47740014f858fe4c.jpg",
+      "sha256": "88a8f52dca5e67c1bb17fc32f3a1f11227f452476de44fa340504545d276693c",
+      "width": 4315,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.18956,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "90e75318b639fa806f519de1c3bb27bd7187158ac9ee889dd3124ec02b8948f1",
+      "visual_hash": "92fa41d05af1ff27e7b3909bb9b3b22a2bf1bfeef933769e8f7833417ab75a02",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "88a8f52dca5e67c1bb17fc32f3a1f11227f452476de44fa340504545d276693c",
+    "bytes": 1175951,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/ae2c3bd111abccef47ec4d7a.png",
+    "page_id": "ae2c3bd111abccef47ec4d7a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/5c64866a47740014f858fe4c.jpg",
+    "crop_sha256": "7d783d62e7405bb148e440e6c3375d018199ec276be5eb7b79b80c7c87194c7b"
+  }
+}

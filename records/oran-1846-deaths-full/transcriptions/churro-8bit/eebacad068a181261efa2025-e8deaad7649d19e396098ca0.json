@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "985b4b64bc2a6e0bef1fbe966d053b7d462a6a999ae78ae49303052234af2ac3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e8deaad7649d19e396098ca0",
+  "page_id": "eebacad068a181261efa2025",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated January 27, 1846, detailing the parties and witnesses.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>20</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>-N°56.</Line>\n        <Line>Ghennouma.</Line>\n        <Line>Teboul</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE ROYAL 1.25\"/>\n      <RecordEntry date=\"1846-01-27\">\n        <Paragraph>\n          <Line>Les comparans ont signé avec nous officier de l'état civil</Line>\n          <Line>X Joaume Le Maire</Line>\n          <Line>P. Lespes</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le vingt sept Janvier</Line>\n          <Line>à neuf heures et demie du matin, devant nous Charles</Line>\n          <Line>Pascal Lespes, Maire de la ville d'Oran (algerie)</Line>\n          <Line>officier de l'état civil, sont comparus, les sieurs Jacob</Line>\n          <Line>Serey, âgé de cinquante neuf ans, horloger, domicilié</Line>\n          <Line>et demeurant à oran, impasse Wagram n°8; et Mathus</Line>\n          <Line>Teboul, israëlite, natiif d'Oran, âgé de trente deux ans,</Line>\n          <Line>marchand d'étoffes, domicilié et demeurant à oran, rue</Line>\n          <Line>de Wagram n°8; lesquels nous ont déclaré qu'hier</Line>\n          <Line>vingt six Janvier présente année à une heure du</Line>\n          <Line>soir, la nommée Ghennouma, israëlite</Line>\n          <Line>native d'Oran, fille légitime du second</Line>\n          <Line>déclarant, et de Dame Kamra Cohen</Line>\n          <Line>israëlite, native d'Oran, âgée de vingt</Line>\n          <Line>quatre ans, sans profession, son epouse</Line>\n          <Line>est décédée au domicile de ses auteurs</Line>\n          <Line>à l'âge d'un an et deux mois. Et lecture</Line>\n          <Line>faite du présent acte de décès, les comparans</Line>\n          <Line>ont signé avec nous, officier de l'état civil, et le sieur hy-</Line>\n          <Line>ppolite Dummair, employé en cette Mairie, lequel ayant</Line>\n          <Line>prêté serment nous a servi d'interprète.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>-N° 57.</Line>\n        <Line>Leon</Line>\n        <Line>Meillan</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-01-27\">\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lespes</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le vingt sept</Line>\n          <Line>Janvier, à dix heures du matin, nous Charles Pascal</Line>\n          <Line>Lespes, Maire de la ville d'Oran (algerie), officier de l'état civil,</Line>\n          <Line>sur l'avis qui nous a été donné par M. Cider, officier d'admi-</Line>\n          <Line>nistration comptable, de l'hôpital militaire de cette ville</Line>\n          <Line>que le sieur Leon Meillan, journalier, entré au dit</Line>\n          <Line>hôpital, le vingt neuf novembre, mil huit cent quarante</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/eebacad068a181261efa2025.png",
+    "sha256": "985b4b64bc2a6e0bef1fbe966d053b7d462a6a999ae78ae49303052234af2ac3",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.201675,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d0785c551593553c147a267700abd3262bd835c69c9595aecc4a8f117ec6603a",
+    "visual_hash": "402c8004152d5fdd9f1585def5dcc66d39c199fca63eea84220f17f83f3425c3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.27853441701154,
+  "load_seconds": 2.4365446659794543,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2937585664,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1034,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e12630f6db18c33448af47ae",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0261.jpg",
+    "canvas_id": "ark:/61561/884972aad11c54ade35f2a93863e6475/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-884972aad11c54ade35f2a93863e6475/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-884972aad11c54ade35f2a93863e6475",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "GARCIA, ANGELA"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0261.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/e12630f6db18c33448af47ae.jpg",
+      "sha256": "b4384811875879b3f8d0e598a1a51c4351c18284720623b8fea8fcd6e2ff2583",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.198639,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "65f5a4630de41605820a5cb541836e79e2fcd4b20237685f06c52e0de51a533a",
+      "visual_hash": "1313c70c4b5e83b3999cfaae9590842603e9586becf38084aeb1e815d38edac0",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b4384811875879b3f8d0e598a1a51c4351c18284720623b8fea8fcd6e2ff2583",
+    "bytes": 1217188,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/eebacad068a181261efa2025.png",
+    "page_id": "eebacad068a181261efa2025",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/e12630f6db18c33448af47ae.jpg",
+    "crop_sha256": "985b4b64bc2a6e0bef1fbe966d053b7d462a6a999ae78ae49303052234af2ac3"
+  }
+}

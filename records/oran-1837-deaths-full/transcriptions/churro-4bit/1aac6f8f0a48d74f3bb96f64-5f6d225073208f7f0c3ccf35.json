@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f911cc3e9647c61d02160002355a56f2675ece7a49766d9cbedb3934ef7d99e1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5f6d225073208f7f0c3ccf35",
+  "page_id": "1aac6f8f0a48d74f3bb96f64",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <Language>Arabic</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a bound register.</PhysicalDescription>\n    <Description>Transcription of page 198 and the beginning of page 199 of a police or court record from Oran, Algeria.</Description>\n    <Script>Latin</Script>\n    <Script>Arabic</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>16.198</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Text>Guiltsoum</Text>\n        <Text>bent</Text>\n        <Text>Mohammed.</Text>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Pour mil huit cent trente-sept</Line>\n          <Line>le vingt Décembre, à une heure de</Line>\n          <Line>relevée, devant M. Boué, Charles-Pasat</Line>\n          <Line>Lesseps, Maire, Officier de l'Etat civil</Line>\n          <Line>à Oran (Afrique), sont comparus :</Line>\n          <Line>Les sieurs Mohammed ben Kandou</Line>\n          <Line>Tadi de la ville d'Oran, âgé de quarante</Line>\n          <Line>ans, demeurant Passage de la Mosquée,</Line>\n          <Line>n° 1; et David ben Hamid, âgé de</Line>\n          <Line>trente-un ans, marchand, rue de Gers</Line>\n          <Line>n° 9 ;</Line>\n          <Line>Lesquels nous ont déclaré qu'hier,</Line>\n          <Line>à quatre heures du soir, la nommée</Line>\n          <Line>Guiltsoum ben Mohammed, dont le</Line>\n          <Line>père et la mère sont inconnus et</Line>\n          <Line>comparauss, sans profession et sans</Line>\n          <Line>domicile, est décidée à la Mosquée,</Line>\n          <Line>un Philippe, à l'âge de soixante ans.</Line>\n          <Line>Et ont les déclarant, après</Line>\n          <Line>lecture faite du présent acte de Dieu</Line>\n          <Line>signé avec nous, Officier de l'état</Line>\n          <Line>civil, et le sieur Touset Abraham</Line>\n          <Line>sous-Inspecteur de police, faisant</Line>\n          <Line>fonction d'interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lesseps</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n  <Page>\n    <Header>\n      <PageNumber>16.199.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Text>Louis-Bubert</Text>\n        <Text>Rodriguez.</Text>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent trente-sept,</Line>\n          <Line>le vingt Décembre, à une heure de</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 29.078589833996375,
+  "load_seconds": 1.5683314999987488,
+  "peak_mlx_bytes": 4558490863,
+  "process_peak_rss_bytes": 2673967104,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 798,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a2703cdc4321cc679190396d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0019.jpg",
+    "canvas_id": "ark:/61561/d385e95b923817028d07e7cb9bbaaef2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d385e95b923817028d07e7cb9bbaaef2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d385e95b923817028d07e7cb9bbaaef2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "RODRIGUEZ, LOUIS, HUBERT"
+    },
+    "declared_width": 4344,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0019.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4344,
+    "height": 3136,
+    "format": "JPEG",
+    "sha256": "8d0e96fa2cdd0455e24aa53fd081617b89a2af29b31a4f1e19f78ce387b75ad6",
+    "bytes": 808464,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/1aac6f8f0a48d74f3bb96f64.png",
+    "page_id": "1aac6f8f0a48d74f3bb96f64",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2252,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/a2703cdc4321cc679190396d.jpg",
+    "crop_sha256": "f911cc3e9647c61d02160002355a56f2675ece7a49766d9cbedb3934ef7d99e1"
+  }
+}

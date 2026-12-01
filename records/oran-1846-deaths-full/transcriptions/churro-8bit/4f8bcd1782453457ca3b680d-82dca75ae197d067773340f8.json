@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a4e4c6954535d5640def35adbff675f169ccf4f364f8f652a4ad132735635df2",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "82dca75ae197d067773340f8",
+  "page_id": "4f8bcd1782453457ca3b680d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated August 1861.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>215</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 629.</Line>\n        <Line>Ignace</Line>\n        <Line>Rebli</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1861-08-21\">\n        <Paragraph>\n          <Line>avons signé avec le second, les comparans par leur français</Line>\n          <Line>Mustapha, - Le Maire</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante, seize, le trente un Août à</Line>\n          <Line>huit heures du matin, Nous Charles Pascal Lepespe, Maire de la ville</Line>\n          <Line>d'Oran (Algérie) officier de l'état civil, sur l'avis qui nous a été</Line>\n          <Line>donné par Mr Ader, officier d'administration comptable</Line>\n          <Line>de l'hôpital militaire de cette ville, que le sieur Ignace</Line>\n          <Line>Rebli nates de Dabo, arrondissement de Sarrebourg</Line>\n          <Line>département de la Moselle, fils de Charles et de Christine Hent,</Line>\n          <Line>demeurant à Misseghin territoire d'Oran, Colon, époux</Line>\n          <Line>de Thérèse Walter, entré audit hôpital le quatre Juillet</Line>\n          <Line>présente année, y est décédé hier, vingt neuf Août</Line>\n          <Line>courant, à cinq heures du matin, à l'âge de quarante ans;</Line>\n          <Line>Accompagné de suisse Joseph Hézin âgé de trente</Line>\n          <Line>sept ans, employé, domicilié et demeurant à Kerganthah</Line>\n          <Line>banlieue d'Oran, et Antoine Schaluga, concierge de</Line>\n          <Line>cette Maison y demeurant, âgé de trente deux ans, domicilié</Line>\n          <Line>à Oran, Nous nous sommes transporté au lieu ci-</Line>\n          <Line>dessus indiqué et il nous a été déclaré, qu'au dit</Line>\n          <Line>Ignace Rebli, est veufement décédé depuis nous</Line>\n          <Line>avons dressé le présent acte, que les dits</Line>\n          <Line>testaments ont signé avec nous officier de</Line>\n          <Line>l'état civil auprès lequel faite</Line>\n          <Line>Le Maire</Line>\n          <Line>Mr Hézin</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 630</Line>\n        <Line>Antoine</Line>\n        <Line>Huine Chabrier</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1861-08-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le trente un Août, à</Line>\n          <Line>neuf heures du matin, Nous Charles Pascal Lepespe</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil</Line>\n          <Line>sur l'avis qui nous a été donné, par Mr Ader, officier</Line>\n          <Line>d'administration comptable de l'hôpital militaire de</Line>\n          <Line>cette ville, que le sieur Antoine Huine Chabrier</Line>\n          <Line>nates d'arlane, arrondissement de Timbret, département</Line>\n          <Line>de l'uy de Dôme, fils de Jean Baptiste Prégoire, et do-</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/4f8bcd1782453457ca3b680d.png",
+    "sha256": "a4e4c6954535d5640def35adbff675f169ccf4f364f8f652a4ad132735635df2",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.154327,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "70d3441b8709a1ec0e5066a1eb13d24e56fcf9c5882835d89b24aa5a543c2860",
+    "visual_hash": "0f7783e431abf5507669bc51cc28cad2822eafdf3191b864483a4985fbe9e2f9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.743581000017,
+  "load_seconds": 2.188437624979997,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2217934848,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1050,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3a6ed29d46bbe255a547a229",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0455.jpg",
+    "canvas_id": "ark:/61561/b4d2d340412e1a46ce72a8646722a0b1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b4d2d340412e1a46ce72a8646722a0b1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b4d2d340412e1a46ce72a8646722a0b1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "GREBLI, IGNACE"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0455.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/3a6ed29d46bbe255a547a229.jpg",
+      "sha256": "e2cf31d21c9359b949642088e2abf20348e8e59f692533a10df90af08213ea7f",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.164551,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "51420b57a9081625ff9896a75d10f2090175ab05382cd6b41a13e2986f9a69d1",
+      "visual_hash": "c3cf5f4b82fbbf92969c8110c9e028ec9badffd59fee94b8daa7341e38d6c06c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e2cf31d21c9359b949642088e2abf20348e8e59f692533a10df90af08213ea7f",
+    "bytes": 1099083,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/4f8bcd1782453457ca3b680d.png",
+    "page_id": "4f8bcd1782453457ca3b680d",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4312,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/3a6ed29d46bbe255a547a229.jpg",
+    "crop_sha256": "a4e4c6954535d5640def35adbff675f169ccf4f364f8f652a4ad132735635df2"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "317f105b4f05830a9b37155314b6ed55f5fa5960b61403f0517bb26839414097",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b9d9244ce157a583815be414",
+  "page_id": "869b33833ae49b753b3a49da",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial record from Oran, Algeria, dated 1847, concerning a declaration by Charles Pascal Lepesque and testimony by Francisco Garcia regarding a dispute.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 308.</Line>\n        <Line>Mamel.</Line>\n        <Line>Hernandez</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Partie M Edioni, israelite native d'Oran</Line>\n        <Line>âgée de dix huit ans, Sans profession, Son épouse</Line>\n        <Line>est décédé dans l'habitation de ses auteurs à l'âge</Line>\n        <Line>de onze mois. Et l'utre fait du présent acte de</Line>\n        <Line>divorçé le premier Comparant à Signé avec Mons-</Line>\n        <Line>Officier de l'état civil, et le Suiv<Emphasis type=\"underline\">r</Emphasis> Hypolite Dumas</Line>\n        <Line>employé en cette Mairie, lequel ayant prête serment</Line>\n        <Line>nous a servi d'interprète. Le Second Comparant à déposer</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lepesque</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit Cent quarante Sept, le</Line>\n        <Line>neuf Juin, à neuf heures et demie Perelier, devant</Line>\n        <Line>Nom Charles Pascal Lepesque, Maire de la ville d'Oran</Line>\n        <Line>(Algérie) Officier de l'état civil Sous Comparant les</Line>\n        <Line>Siens Batista Garcia, âgé d'atteinte Cinq ans, journalier</Line>\n        <Line>domicilié et demeurant à Oran, carrefour de la porte rouge</Line>\n        <Line>et Francisco Garcia, âgé d'atteinte huit ans, journalier domi-</Line>\n        <Line>cilié et demeurant à Oran, rue Mont Babar, lesquels nous ont</Line>\n        <Line>declaré qu'hier, Jeudi Soir, présente année, à quatre heures</Line>\n        <Line>du soir, le nommé Manarel, natif de Rosales</Line>\n        <Line>province d'Atiante (Espagne) fils légitime du sieur</Line>\n        <Line>Isidro Hernandez, natif de Rosales, âgé</Line>\n        <Line>de quarante ans, journalier domicilié et demeurant à</Line>\n        <Line>Oran, faubourg Kergantnaz, et de Berisa Ros, native</Line>\n        <Line>de Rosales, âgé d'atteinte Soix ans, Sans profession Son épouse</Line>\n        <Line>est décédé dans l'habitation de ses auteurs à l'âge de trois</Line>\n        <Line>ans. Et l'utre fait du présent acte de divorce, le premier</Line>\n        <Line>Comparant a Signé avec Mons Officier de l'état civil, et le Suiv<Emphasis type=\"underline\">r</Emphasis></Line>\n        <Line>Hypolite Dumas, employé en cette Mairie lequel ayant prête</Line>\n        <Line>Serment nous a servi d'interprète, le Second Comparant à declaré ne savoir rien</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lepesque</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 309.</Line>\n        <Line>Etienne.</Line>\n        <Line>Poye.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit Cent quarante Sept, le dix</Line>\n        <Line>onze Juin à huit heures et demie du matin, : Mons</Line>\n        <Line>Charles Pascal Lepesque, Maire de la ville d'Oran, religie</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/869b33833ae49b753b3a49da.png",
+    "sha256": "317f105b4f05830a9b37155314b6ed55f5fa5960b61403f0517bb26839414097",
+    "width": 2229,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.194992,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6d2523b264a5d2445cd32f96022e5c9b82b8fee6fc15f7a0db16311d4a0f4d37",
+    "visual_hash": "828eae5bc36149785b9bbc01f92d224d8b7a7e557f341bcf50c2a20851e292f9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.643093209015206,
+  "load_seconds": 2.19836799998302,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2222850048,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1062,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ff37dac7d802535aae5ec05e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0645.jpg",
+    "canvas_id": "ark:/61561/73caa5072eaf9f039050afdee914f299/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-73caa5072eaf9f039050afdee914f299/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-73caa5072eaf9f039050afdee914f299",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DUMAS, JOSEPH"
+    },
+    "declared_width": 4298,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0645.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4298,
+    "info_height": 3168,
+    "width": 4298,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/ff37dac7d802535aae5ec05e.jpg",
+      "sha256": "13a8345a152b421d2c2bf4f0a293cb2261a0537321e13256806cdd0edf4d9625",
+      "width": 4298,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.194183,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "06dfc1b952c107ce175c00f951a7ba4c927e3fdfdf812d99afc9846763cc1240",
+      "visual_hash": "3d0dc320b4ccab76983685c7759a2ae1a5d4530eb266c97570c5a66089672515",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "13a8345a152b421d2c2bf4f0a293cb2261a0537321e13256806cdd0edf4d9625",
+    "bytes": 1180079,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/869b33833ae49b753b3a49da.png",
+    "page_id": "869b33833ae49b753b3a49da",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2229,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/ff37dac7d802535aae5ec05e.jpg",
+    "crop_sha256": "317f105b4f05830a9b37155314b6ed55f5fa5960b61403f0517bb26839414097"
+  }
+}

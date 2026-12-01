@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "622b7ab8781e1889bfe0ffee4d3146c65cb771e31c489f19e8a184fd9ed3c145",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d603cfe30a04f8c56ec60a2a",
+  "page_id": "52cae6dfe91d32e4696bf5ed",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a declaration made by Pasmona Fenoyar regarding the death of her husband Jean Fenoyar, dated September 11, 1838.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>avec nous, officier de l'Etat-civil, le présent</Line>\n        <Line>acte de décès, après lecture faite ./.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Antonio Pastor</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire.</Line>\n        <Line>D. Lefébure</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 130.</Line>\n        <Line>Pasmona</Line>\n        <Line>Fenoyar</Line>\n        <Line>+</Line>\n        <Line>Sept. 11.</Line>\n        <Line>Le maire</Line>\n        <Line>D. Lefébure</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1838-09-11\">\n        <Paragraph>\n          <Line>L'an mil huit cent trente, le onze a</Line>\n          <Line>Septembre, à neuf heures et demie du matin,</Line>\n          <Line>devant nous, Charles-Fascal Lefébure, maire,</Line>\n          <Line>officier de l'Etat-civil à Oran (afrique), est</Line>\n          <Line>Comparu le Sieur Jean Fenoyar, âgé</Line>\n          <Line>de trente-dix ans, Cordonnier, demeurant</Line>\n          <Line>près de la porte rouge, rue de mer et Hébir,</Line>\n          <Line>N°. 7, lequel a déclaré que hier, à midi,</Line>\n          <Line>il est décédé, au domicile paternel et</Line>\n          <Line>maternel, la nommée Pasmona</Line>\n          <Line>Fenoyar, âgée de dix-huit mois, fille</Line>\n          <Line>dudit Comparant, &amp; de Borothéa-</Line>\n          <Line>Balera, âgée de trente cinq ans,</Line>\n          <Line>sa femme légitime.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>La présente déclaration, faite en</Line>\n          <Line>présence des sieurs Antonio Baldanza,</Line>\n          <Line>âgé de vingt-sept ans, Charpentier,</Line>\n          <Line>demeurant rue de la marine, N° 1; &amp;</Line>\n          <Line>de Miguel Carracco, âgé de vingt-</Line>\n          <Line>deux ans, Cordonnier, demeurant près de</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/52cae6dfe91d32e4696bf5ed.png",
+    "sha256": "622b7ab8781e1889bfe0ffee4d3146c65cb771e31c489f19e8a184fd9ed3c145",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.142258,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e30070ac771350828a42bdf0388e721d1f43826c32f3e5df77ca32137219ef53",
+    "visual_hash": "d6c916262103b892bc8f7fd10de0709c2792835f9a56c8230c772439bbf94f64",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.452297833006014,
+  "load_seconds": 2.3779336250008782,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 3281600512,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 739,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3897c73281ce4b778ffa7bc5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0666.jpg",
+    "canvas_id": "ark:/61561/51f6c426c34098d06b1e9afd4e6e23a9/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-51f6c426c34098d06b1e9afd4e6e23a9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-51f6c426c34098d06b1e9afd4e6e23a9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "QUESADA, [SANS]"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0666.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "0f59059019e3fe456ca200056d27c10bb36b1206af5e8e8e020a7dca47d886e6",
+    "bytes": 852821,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/52cae6dfe91d32e4696bf5ed.png",
+    "page_id": "52cae6dfe91d32e4696bf5ed",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/3897c73281ce4b778ffa7bc5.jpg",
+    "crop_sha256": "622b7ab8781e1889bfe0ffee4d3146c65cb771e31c489f19e8a184fd9ed3c145"
+  }
+}

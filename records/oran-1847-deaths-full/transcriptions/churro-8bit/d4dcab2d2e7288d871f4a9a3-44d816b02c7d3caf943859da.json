@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9f80be73f537ab3b7111cbf03d8e758ef5d2f2f6812069fc857a34cdf6c70c8b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "44d816b02c7d3caf943859da",
+  "page_id": "d4dcab2d2e7288d871f4a9a3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a birth registration for Jean Jacques Muller, dated November 15, 1868, in Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 825</Line>\n        <Line>Jean Jacques</Line>\n        <Line>Muller</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1868-11-15\">\n        <Paragraph>\n          <Line>domicilié et demeurant à Oran même maison</Line>\n          <Line>que le Second Comparant est Décédée dans —</Line>\n          <Line>L'habitation Conjuguale à l'âge de Soixante ans</Line>\n          <Line>Et, lecture faite du présent acte de décès</Line>\n          <Line>le premier Comparant a déclaré ne pouvoir signer</Line>\n          <Line>pour Cause de Télite, le Second a dit ne —</Line>\n          <Line>Savoir écrire. Nous officiers de l'état Civil</Line>\n          <Line>avons Signé avec le Sieur Antoine Schacaluga</Line>\n          <Line>lequel ayant prêté Serment nous Servi d'interprete</Line>\n          <Line>Signé: Schacaluga et Lespes maire</Line>\n          <Line>Pour Copie Conforme</Line>\n          <Line>Le maire</Line>\n          <Line>D. Lespes</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>En mil huit cent quarante Sept le</Line>\n          <Line>quinze novembre à quatre heures de relevée, nous</Line>\n          <Line>Charles Pascal Lespes, maire de la Ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état Civil, sur l'avis qui</Line>\n          <Line>nous a été donné par Madame la Supérieure</Line>\n          <Line>Directrice de l'hôpital Civil de cette Ville que</Line>\n          <Line>le nommé Jean Jacques Muller, natif —</Line>\n          <Line>d'Oran fils naturel de père inconnu et de</Line>\n          <Line>Catherine Muller née le quatre novembre courant</Line>\n          <Line>au dit hopital y est décédé le quinze novembre</Line>\n          <Line>dite année à trois heures du matin à l'âge</Line>\n          <Line>de onze jours accompagné des Sieurs Antoine</Line>\n          <Line>Schacaluga âgé de trente quatre ans, domicilié</Line>\n          <Line>et demeurant à Oran rue philippe, et Joseph</Line>\n          <Line>Salas âgé de Vingt quatre ans, employé domici-</Line>\n          <Line>lié et demeurant à Oran rue de Tunis —</Line>\n          <Line>nous nous sommes transportés au lieu</Line>\n          <Line>Ci-dessus indiqué et il nous a été déclaré</Line>\n          <Line>que le dit Jean Jacques Muller est réellement décédé</Line>\n          <Line>dequoi nous avons dressé le présent acte de décès</Line>\n          <Line>que les dits témoins ont Signé avec nous officiers</Line>\n          <Line>de l'état Civil après lecture faite.</Line>\n          <Line>Signé: Schacaluga, Salas et Lespes maire</Line>\n          <Line>Pour copie conforme</Line>\n          <Line>Le maire</Line>\n          <Line>D. Lespes</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d4dcab2d2e7288d871f4a9a3.png",
+    "sha256": "9f80be73f537ab3b7111cbf03d8e758ef5d2f2f6812069fc857a34cdf6c70c8b",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.091629,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c2a10172ce8e441a9756cf5b219ba5af1bac9c1920ea990860bcc4e7526530c7",
+    "visual_hash": "869ebdcb2cf480605f97e026dd3e870c04b48b14c55d3fa6c8f8b71b02370754",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.499924291012576,
+  "load_seconds": 2.2687674170010723,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1709588480,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 913,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b78b1390719c2240fbff5e29",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0467.jpg",
+    "canvas_id": "ark:/61561/99930598ac5c7abd37ebb33fec8213cc/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-99930598ac5c7abd37ebb33fec8213cc/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-99930598ac5c7abd37ebb33fec8213cc",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "MULLER, JEAN, JACQUES"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0467.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/b78b1390719c2240fbff5e29.jpg",
+      "sha256": "c0ce27685d4699d04f3c008637edd7bf99ab23c4175cba0ec77ba471d9ede5ce",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.072357,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3db34b0952ab943e8db6fd65b9aa47ee9782d669a6a321b58b382c228e1284af",
+      "visual_hash": "527a7c10cc74a1375995c131949e6c5a96a8224f7878c8f0b2e7f3f7ee2567cd",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c0ce27685d4699d04f3c008637edd7bf99ab23c4175cba0ec77ba471d9ede5ce",
+    "bytes": 742272,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d4dcab2d2e7288d871f4a9a3.png",
+    "page_id": "d4dcab2d2e7288d871f4a9a3",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/b78b1390719c2240fbff5e29.jpg",
+    "crop_sha256": "9f80be73f537ab3b7111cbf03d8e758ef5d2f2f6812069fc857a34cdf6c70c8b"
+  }
+}

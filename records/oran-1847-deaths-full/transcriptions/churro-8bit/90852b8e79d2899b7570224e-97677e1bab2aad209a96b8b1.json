@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e8c04ec871b727cfd64a6b615a04d2c945681f28dba8313c7bc283cc7ba570a9",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "97677e1bab2aad209a96b8b1",
+  "page_id": "90852b8e79d2899b7570224e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration from Oran, Algeria, dated 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Stamp description=\"Circular stamp with a central figure (possibly a bust or allegorical figure) and surrounding text 'HOTEL DE LA SARTHE' and 'F.25'.\"/>\n      <Paragraph>\n        <Line>Louis Brilox, nati<Emphasis type=\"underline\">f</Emphasis> de Paris, Département de la</Line>\n        <Line>S<Emphasis type=\"underline\">ne</Emphasis>, âgé de trente un ans, marchand de</Line>\n        <Line>Comestibles, Domicilié et Demeurant à Oran, place</Line>\n        <Line>Cardinet, et Alexandie Voux, âgé de vingt</Line>\n        <Line>neuf ans, négociant, Domicilié et Demeurant à</Line>\n        <Line>Oran, rue de Tunis; lesquels nous ont</Line>\n        <Line>Déclaré qu’Ainsi quatre novembre, présentés</Line>\n        <Line>année, à quatre heures du Soir, la nommée</Line>\n        <Line>Félicité, native d’Oran, fille légitime du</Line>\n        <Line>premier Déclarant, et de Félicité Bernard, native</Line>\n        <Line>de l’île d’air, Département de la Charente In-</Line>\n        <Line>ferieure, âgé de trente ans, demeurant dans l’habitation de ses parents, à l’âge de</Line>\n        <Line>Sept mois et vingt Deux jours. Et, le tout fait du premier</Line>\n        <Line>acte de Deux, les comparant, ont signé avec nous</Line>\n        <Line>Officiers de l’état civil.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Brilox</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>A<Emphasis type=\"underline\">n</Emphasis> Rous</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis>. 774.</Line>\n        <Line>hammo.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L’An mil huit cent quarante-Sept, le Sept</Line>\n        <Line>novembre, à huit heures et Demie du matin, –</Line>\n        <Line>Devant Nous Charles Pascal Joseph, Maire de</Line>\n        <Line>la ville d’Oran, (Algérie) Officier de l’état civil</Line>\n        <Line>Sont comparus les Sieurs Jean Benhammo,</Line>\n        <Line>inactif, nati<Emphasis type=\"underline\">f</Emphasis> d’Alger, âgé de qua-</Line>\n        <Line>rante huit ans, colporteur, domicilié et demeu-</Line>\n        <Line>rant à Oran, rue Napoléon N<Emphasis type=\"underline\">o</Emphasis>. 30 et Jean</Line>\n        <Line>Bernain, inactif, âgé de vingt ans, domicilié</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/90852b8e79d2899b7570224e.png",
+    "sha256": "e8c04ec871b727cfd64a6b615a04d2c945681f28dba8313c7bc283cc7ba570a9",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.183044,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "204ec9fc1832f151e307b1a75971f41376feef95e8d1a715c31efc3432714832",
+    "visual_hash": "1d41ee941485e805500021576302b632098f313d14473e187f1014f5cecb8f81",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 37.317571874998976,
+  "load_seconds": 2.1320644170045853,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 922189824,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 839,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3e9992b464a4440d8581e042",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0124.jpg",
+    "canvas_id": "ark:/61561/53d9ce1208a18999722d38aed3f26a3b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-53d9ce1208a18999722d38aed3f26a3b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-53d9ce1208a18999722d38aed3f26a3b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "BULLOT, FELICITE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0124.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/3e9992b464a4440d8581e042.jpg",
+      "sha256": "51f5073ce2ba7c970866691129e2225c232378895ec858031fc1bd99ea66da82",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.169647,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "97a04b07bd4239742099822c8de0342b56b68c2e26b131a5427e13a883592763",
+      "visual_hash": "fc9a3107460d85f8f87bc9e63ac0d675d1f8bc80470af2154b8f6892de52cbb5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "51f5073ce2ba7c970866691129e2225c232378895ec858031fc1bd99ea66da82",
+    "bytes": 1108741,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/90852b8e79d2899b7570224e.png",
+    "page_id": "90852b8e79d2899b7570224e",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/3e9992b464a4440d8581e042.jpg",
+    "crop_sha256": "e8c04ec871b727cfd64a6b615a04d2c945681f28dba8313c7bc283cc7ba570a9"
+  }
+}

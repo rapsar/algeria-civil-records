@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c27bf45db8533226944af8823a5f9a1335b750931638fcbef2d84647647ce087",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c83f0b30951376f46a0c43c6",
+  "page_id": "8befd645c01b1c23a2f6f952",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial act concerning the death of Antoine Torny and the subsequent publication of the death notice.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>Domicilié et demeurant à Dian, Cottoléane,</Line>\n        <Line>Charentier, fils de Joseph, et de Madeleine</Line>\n        <Line>Torny, entré audit Hospital, le vingt cinq</Line>\n        <Line>Octobre présente année, y est décédé le vingt</Line>\n        <Line>huit Octobre dernier, âme funestes et</Line>\n        <Line>Demie Dumatie, al âge de quarante quatre</Line>\n        <Line>ans, dans autres renseignemens; Accompagné</Line>\n        <Line>des Seurs Antoine Schachaga, âgé de</Line>\n        <Line>trente quatre ans, Affubleur public, domicilié</Line>\n        <Line>et demeurant à Dian, rue Philippe, et</Line>\n        <Line>Joseph Talas, âgé de vingt quatre ans,</Line>\n        <Line>employé, domicilié et demeurant à Dian,</Line>\n        <Line>rue de Tourni; Nous nous sommes transportés</Line>\n        <Line>au lieu ci-dessus indiqué, et il nous a été</Line>\n        <Line>déclaré que le dit Antoine Torny, est veilleur</Line>\n        <Line>décedé. Depuis nous avons crevé le premier</Line>\n        <Line>acte de Décès, que les dits témoins ont</Line>\n        <Line>signé avec Nous Officiers de l'Etat</Line>\n        <Line>Civil, après lecture faite, = approuvé</Line>\n        <Line>la charge, du mot Sans, et</Line>\n        <Line>transportés.</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>10f. 760.-</Line>\n        <Line>Pierre</Line>\n        <Line>Palette.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Salas</Line>\n        <Line>Le Maire</Line>\n        <Line>D. Lefebvre</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'An mil huit cent quarante Sept,</Line>\n        <Line>le premier novembre, à deux heures trois quarts</Line>\n        <Line>de relevé, Nous Charles Pascal Temps, Maire</Line>\n        <Line>de la ville d'Oran (Algérie) Officiers de</Line>\n        <Line>l'état civil; Sur l'avis qui nous a été donné</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/8befd645c01b1c23a2f6f952.png",
+    "sha256": "c27bf45db8533226944af8823a5f9a1335b750931638fcbef2d84647647ce087",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.206421,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e073bbc17ab4a5a0b26075959de55921997ad44ce4d3eeb4ba12081e33f58365",
+    "visual_hash": "3b43ab5c39aa5adf8fee0787342d90b8dfbc1247e5e9356ae575ad3d4d3a3780",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.25683512497926,
+  "load_seconds": 2.781930540979374,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 882098176,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 705,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "64e2dab5500b0e75270944c2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0117.jpg",
+    "canvas_id": "ark:/61561/1896d772a4e644f405a24d5c92f62287/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1896d772a4e644f405a24d5c92f62287/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1896d772a4e644f405a24d5c92f62287",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "NICOLAI, JEAN"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0117.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/64e2dab5500b0e75270944c2.jpg",
+      "sha256": "71904b4b0597e50c778d898f8224fa2d3bc35e44dc488757712fed4d50a61756",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.181564,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3ee28a6945274ad214b29ae51cff602a075dd04505d0f0e11d05e6404ecd8cee",
+      "visual_hash": "e8db39b3eb0bbe14af534de9079b21a1ca49c61f85386357654369530878e428",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "71904b4b0597e50c778d898f8224fa2d3bc35e44dc488757712fed4d50a61756",
+    "bytes": 1114529,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/8befd645c01b1c23a2f6f952.png",
+    "page_id": "8befd645c01b1c23a2f6f952",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/64e2dab5500b0e75270944c2.jpg",
+    "crop_sha256": "c27bf45db8533226944af8823a5f9a1335b750931638fcbef2d84647647ce087"
+  }
+}

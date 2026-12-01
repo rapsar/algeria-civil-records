@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0486c9201b95a9a483532260be4e781921c8e8c2e3932cffc9fd5f3df75ebc77",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e381a2bd2a979daf93becee5",
+  "page_id": "458babc70cf8f0e03d5689e8",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page from a French notarial or administrative register, likely from the 19th century, detailing declarations and birth records.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>64</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>en mil huit cent trente-cinq ans ; le père <Addition>faillie</Addition></Line>\n        <Line>demeurant à Oran rue de Napoléon, n° 80. —</Line>\n        <Line>La présente déclaration faite en présence</Line>\n        <Line>des sieurs Gaspard Rooger, âgé de Vingt-quatre</Line>\n        <Line>ans, Commis du Commerce, rue de Suez, n° 13 ;</Line>\n        <Line>&amp; Jean-Baptiste Debboris, âgé de trente-six</Line>\n        <Line>ans, Limonadier, demeurant rue Napoléon,</Line>\n        <Line>n° 72.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont le Comparant &amp; les témoins</Line>\n        <Line>signé avec nous, officier de l'Etat civil,</Line>\n        <Line>le présent acte de décès, après lecture —</Line>\n        <Line>faite ; Le Comparant déclare ne</Line>\n        <Line>savoir signeur.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>G. Rooger</Line>\n        <Line>Deboris</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No. 133.</Line>\n        <Line>Laurènce</Line>\n        <Line>Bordenave.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent trente-sept, le</Line>\n          <Line>dix-sept Septembre, à trois heures de</Line>\n          <Line>relevée, devant nous, Charles-Fascat Lefébure,</Line>\n          <Line>maire, officier de l'Etat-civil à Oran (Algérie)</Line>\n          <Line>est comparu le sieur Jacques Bordenave,</Line>\n          <Line>âgé de trente-six ans, Cafetier, demeurant</Line>\n          <Line>rue de la Marine, n° 27 lequel a déclaré</Line>\n          <Line>que ce matin, à trois heures, il est décédé,</Line>\n          <Line>au domicile paternel &amp; maternel, un</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/458babc70cf8f0e03d5689e8.png",
+    "sha256": "0486c9201b95a9a483532260be4e781921c8e8c2e3932cffc9fd5f3df75ebc77",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.116241,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d2839ea59d830df7f290469f394738f1923665cf69d3dc7799a14fea1afbbbcc",
+    "visual_hash": "f1eefca3414a87b8ea45d5378c110c65fd5b8ecb857aa7251733f7b7b4c7c696",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.024626707992866,
+  "load_seconds": 2.426188833997003,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 3011936256,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 713,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "fe849a6c3543d05abc243cc0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0667.jpg",
+    "canvas_id": "ark:/61561/5a981dadc22b2ba04d8585b7ab2c85f4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5a981dadc22b2ba04d8585b7ab2c85f4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5a981dadc22b2ba04d8585b7ab2c85f4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BORDENAVE, LAURENCE"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0667.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "f6e0b40b171a894619fe23bdd2ced48293e0c1b49452e92acb62cf75f58fcf27",
+    "bytes": 819658,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/458babc70cf8f0e03d5689e8.png",
+    "page_id": "458babc70cf8f0e03d5689e8",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/fe849a6c3543d05abc243cc0.jpg",
+    "crop_sha256": "0486c9201b95a9a483532260be4e781921c8e8c2e3932cffc9fd5f3df75ebc77"
+  }
+}

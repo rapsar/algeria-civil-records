@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e0709c6c8448b78d9a695ae3d2320e2bb61561482aa6e429b7e0194fb79f7cf4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1c5ad3e793075ae8b0a2b162",
+  "page_id": "b1ec8cf1a1234a4a67ed40f3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, likely from the 19th century, detailing birth announcements or similar official acts.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 69.</Line>\n        <Line>Enfant mort né de</Line>\n        <Line>Fatima</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>du milieu le nommé Antonio, natif de Novelda, fils</Line>\n          <Line>legitime du premier déclarant, et de Manuela Perez</Line>\n          <Line>native de Novelda, âgé de trente deux ans, sans</Line>\n          <Line>profession, domicilié et demeurant à Oran, même maison,</Line>\n          <Line>est décédé au domicile de ses parents, à l'âge d'un</Line>\n          <Line>et un mois. Et lecture faite aux sus nommés</Line>\n          <Line>du présent acte de décès, les comparants ont dé-</Line>\n          <Line>claré ne savoir écrire. Nous officier de l'état</Line>\n          <Line>civil avons signé avec le sieur hyppolite Dumain</Line>\n          <Line>employé en cette Mairie, lequel nous a servi d'inter-</Line>\n          <Line>prète après avoir prêté serment entre nos mains.</Line>\n          <Line>P. Lefebvre</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante vingt, le six Février,</Line>\n          <Line>à midi, devant nous Charles Pascal Lefebvre, Maire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état civil, sont</Line>\n          <Line>comparus les sieurs ali ben soura, arabe, âgé de</Line>\n          <Line>quarante ans, propriétaire, domicilié et demeurant</Line>\n          <Line>16 Maison rue de Moscou, et abdelkader ben mohammed</Line>\n          <Line>arabe, âgé de cinquante ans, sans profession, domici-</Line>\n          <Line>lié, et demeurant à oran, rue de la Moscoua; les</Line>\n          <Line>quels nous ont déclaré, qu'hier cinq février présente année,</Line>\n          <Line>à une heure du soir la nommée Fatima, nègresse</Line>\n          <Line>native du Soudan, célibataire, domestique, âgée de vingt cinq</Line>\n          <Line>ans, domicilié et demeurant même maison que le</Line>\n          <Line>premier déclarant, y est accouchée d'un enfant du</Line>\n          <Line>sexe féminin, qui nous est présenté sans vie.</Line>\n          <Line>Et lecture faite du présent acte, les comparants</Line>\n          <Line>nous ont déclaré ne savoir écrire. Nous officier de</Line>\n          <Line>l'état civil avons signé, avec le sieur Antoine</Line>\n          <Line>Schaaluga, lequel nous a servi d'interprète,</Line>\n          <Line>après avoir prêté serment entre nos mains.</Line>\n          <Line>Su profession est celle de concierge de cette Mairie.</Line>\n          <Line>Schaaluga</Line>\n          <Line>Le Maire</Line>\n          <Line>S. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/b1ec8cf1a1234a4a67ed40f3.png",
+    "sha256": "e0709c6c8448b78d9a695ae3d2320e2bb61561482aa6e429b7e0194fb79f7cf4",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.198044,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "96433cae1afc956fab769a3dfec686e807211cd5d6d2e2b9a3ed93116dda7e08",
+    "visual_hash": "4505b243b6b7aa99bbc9209498b42e091e5681f016e74e7daf6e2affcbe0551f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.46247745800065,
+  "load_seconds": 2.167716833006125,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2269855744,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 930,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7b4de3c298d67b5c08afee6e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0265.jpg",
+    "canvas_id": "ark:/61561/6b5a809998f21b4e59a2aad57e81df9c/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-6b5a809998f21b4e59a2aad57e81df9c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-6b5a809998f21b4e59a2aad57e81df9c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "BENT FATIMA, [SANS]"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0265.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/7b4de3c298d67b5c08afee6e.jpg",
+      "sha256": "678a7e32f09502c6ae09f5f08fe82436bf8dbecaedc36cb30046651499610914",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.198502,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "33aab9cc0318ea28e555d92231a3ab0b7deff2d82f83cbd9929fe4fbd24886fb",
+      "visual_hash": "5b4fdb2869590978be8a38c0d0766e3d738f78f8b085f0b7166eb4cbb54e3af8",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "678a7e32f09502c6ae09f5f08fe82436bf8dbecaedc36cb30046651499610914",
+    "bytes": 1204127,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/b1ec8cf1a1234a4a67ed40f3.png",
+    "page_id": "b1ec8cf1a1234a4a67ed40f3",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/7b4de3c298d67b5c08afee6e.jpg",
+    "crop_sha256": "e0709c6c8448b78d9a695ae3d2320e2bb61561482aa6e429b7e0194fb79f7cf4"
+  }
+}

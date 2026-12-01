@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d95a17103651e1e4f38259f2d2c2c97fe76ac8086dc657d73df60797ea4fff4a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "648a9804d5f27037c3e248fb",
+  "page_id": "52959d3388315793b52d5fbf",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated July 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 515,</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Maklouf</Line>\n        <Line>Karsenti,</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-07-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante huit, levingt sept Juillet à</Line>\n          <Line>huit heures et demie du matin, devant nous Charles Pascal</Line>\n          <Line>Leroy, Maire de la Ville d'Oran (algérie) officier de l'état</Line>\n          <Line>civil, sont comparus les suivrs Joseph Karsenti, circuliste</Line>\n          <Line>Natif d'Oran, âgé de vingt six ans, négociant domicilié</Line>\n          <Line>et demeurant à Oran, rue de la Mare, n°1; et Beddouss</Line>\n          <Line>Aïm, invalide, âgé de trente sept ans, bijoutier, domicilié</Line>\n          <Line>et demeurant à Oran, même rue que le précédent, lesquels</Line>\n          <Line>nous ont déclaré, qu'hier vingt six Juillet présente année</Line>\n          <Line>à une heure et demie, le nommé Maklouf, invalide</Line>\n          <Line>né à Oran levingt cinq Juillet mil huit cent quarante</Line>\n          <Line>six, fils légitime du premier déclarant, et de</Line>\n          <Line>Rezzaltob Mosa, invalide, native d'Alger, âgé de vingt</Line>\n          <Line>un ans, sans profession, son épouse, est décédé au</Line>\n          <Line>domicile de ses auteurs à l'aide d'un jour. Et lecture</Line>\n          <Line>faite du present acte de deces, les comparant</Line>\n          <Line>parlant Français ont signé avec nous Officiers</Line>\n          <Line>de l'état civil.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 516.</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Charles Aimé</Line>\n        <Line>Chopard.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-07-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante huit, levingt sept Juillet à</Line>\n          <Line>midi et demie, devant nous Charles Pascal Leroy, Maire de la Ville</Line>\n          <Line>d'Oran (algérie) officier de l'état civil, sont comparus les suivrs</Line>\n          <Line>Joseph Ripps, âgé de vingt six ans, rentier,</Line>\n          <Line>et <Deletion>Philippe</Deletion> <Addition>Charles Aimé</Addition> Chopard, domicilié et demeurant à Oran, rue</Line>\n          <Line>Philippe; et Louis Baland, âgé de trente quatre</Line>\n          <Line>ans, marchand de tabac, domicilié et demeurant à Oran rue</Line>\n          <Line>Honsecoot n°3; lesquels nous ont déclaré que le jour d'hier vingt sept</Line>\n          <Line>Juillet présente année, à quatre heures et demie du matin</Line>\n          <Line>le nommé Charles Aimé Chopard, Nativé de Ville</Line>\n          <Line>arrondissement de Fontarlier, département du Doubs,</Line>\n          <Line>propriétaire, domicilié et demeurant à Oran, rue Mont-</Line>\n          <Line>Cabor, époux, légation de dame Françoise Irland-Suillaume</Line>\n          <Line>Native de Roquem, arrondissement de Baume</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/52959d3388315793b52d5fbf.png",
+    "sha256": "d95a17103651e1e4f38259f2d2c2c97fe76ac8086dc657d73df60797ea4fff4a",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.195114,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "19db73e04c875bc0733dbd732561ff4a28546223b5319f239116caa1435105be",
+    "visual_hash": "2635628a6f595bf3fa6e2fbdcb7f49fd7eec384cf2046265da1c8ef18202e1ea",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.760893083002884,
+  "load_seconds": 3.1480161669896916,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1216741376,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1068,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "51ee73eda13bfa3577ebff3c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0418.jpg",
+    "canvas_id": "ark:/61561/321b5e4520860ebe062647cac5e33c99/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-321b5e4520860ebe062647cac5e33c99/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-321b5e4520860ebe062647cac5e33c99",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "KARSENTI, MAKLOUF"
+    },
+    "declared_width": 4315,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0418.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4315,
+    "info_height": 3168,
+    "width": 4315,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/51ee73eda13bfa3577ebff3c.jpg",
+      "sha256": "bd8ce3ff8e97ec84d4824b1b28817b994954b280ec65e1469a0556ddec0dcec0",
+      "width": 4315,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.186966,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3918108e27f5c59ccd5dbe5576d0a050b5c12c8a64526d0ff8a53460bfa6b18b",
+      "visual_hash": "3f05d74977db1affc6ba9921aaf481f4b67c48f901809f29689c392e185b9335",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "bd8ce3ff8e97ec84d4824b1b28817b994954b280ec65e1469a0556ddec0dcec0",
+    "bytes": 1190533,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/52959d3388315793b52d5fbf.png",
+    "page_id": "52959d3388315793b52d5fbf",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/51ee73eda13bfa3577ebff3c.jpg",
+    "crop_sha256": "d95a17103651e1e4f38259f2d2c2c97fe76ac8086dc657d73df60797ea4fff4a"
+  }
+}

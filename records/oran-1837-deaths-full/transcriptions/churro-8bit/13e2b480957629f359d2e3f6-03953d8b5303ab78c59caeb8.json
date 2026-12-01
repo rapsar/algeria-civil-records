@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "22a8a65a28e69d630a55adf6a73f98518038533320761b4a0f6281ee6c1511d8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "03953d8b5303ab78c59caeb8",
+  "page_id": "13e2b480957629f359d2e3f6",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from Oran, Algeria, dated February 1838.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 21.</Line>\n        <Line>Françoise</Line>\n        <Line>Welsfort.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>heure du soir, est décédé en son domicile ordinaire même</Line>\n          <Line>maison que le S. Hamounda, le nommé Emir Bokasha,</Line>\n          <Line>tire mortif d'Oran, âgé de cinquante-cinq ans, soldat</Line>\n          <Line>aux sports réguliers de cette ville.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Et le S. Hamounda déclaré ne savoir signet, après</Line>\n          <Line>qu'il lui a été donné lecture du présent acte de décès</Line>\n          <Line>qu'avec avoir signé avec le S. Moussapha ben Abdallah</Line>\n          <Line>et Joseph Abraham, Sous-Inspecteur de Police, faisant</Line>\n          <Line>fonctions d'interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le maire Mortola</Line>\n          <Line>P. Chepfer</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1838-02-27\">\n        <DateLine>\n          <Line>Samedi huit cent trente-sept, le seize</Line>\n          <Line>Février, à une heure après midi, Devant</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Meur, Charles-Pascal Lassagar, Maire,</Line>\n          <Line>Officier de l'état-civil à Oran (Algérie)</Line>\n          <Line>sont comparus :</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Les Srs Charles-François-Louis Hamitot de</Line>\n          <Line>Riessenbach, âgé de quarante-neuf ans, Colonel du vingt</Line>\n          <Line>quatrième régiment d'infanterie; et Joseph Henrion</Line>\n          <Line>Da, âgé de vingt-huit ans, domestique et l'contre</Line>\n          <Line>demeurant rue d'Orléans, n° 14 ;</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Lequel nous ont déclaré qu'hier, à neuf heures</Line>\n          <Line>et demie du soir, est décédé, au domicile paternel et</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 46.56654641601199,
+  "load_seconds": 2.6689607909938786,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2833235968,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 706,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "bd3d15bbb06e5610bd3d0ab3",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0614.jpg",
+    "canvas_id": "ark:/61561/75e274afa8f909aa57f39f3fc6f6b0dc/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-75e274afa8f909aa57f39f3fc6f6b0dc/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-75e274afa8f909aa57f39f3fc6f6b0dc",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "WELSFORT, FRANCOISE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0614.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "26e855efac04b70f79a6264096a4a66d6e7bbdd4b82b3f9017b5e44d7996af4c",
+    "bytes": 627161,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/13e2b480957629f359d2e3f6.png",
+    "page_id": "13e2b480957629f359d2e3f6",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/bd3d15bbb06e5610bd3d0ab3.jpg",
+    "crop_sha256": "22a8a65a28e69d630a55adf6a73f98518038533320761b4a0f6281ee6c1511d8"
+  }
+}

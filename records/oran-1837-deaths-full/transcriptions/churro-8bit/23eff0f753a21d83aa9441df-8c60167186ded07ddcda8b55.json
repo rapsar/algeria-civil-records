@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9d4ec06eeb5fac05ec7cb2faadbec2f9a076e146294e23f2c747254920715a79",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8c60167186ded07ddcda8b55",
+  "page_id": "23eff0f753a21d83aa9441df",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a death declaration and a subsequent legal proceeding (N°. 119) from a French notary's repertoire, likely 19th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>marchand, demeurant rue de Natisbonne, n°3 ;</Line>\n        <Line>Lesquels ont déclaré que hier, à sept heures du</Line>\n        <Line>soir, il est décédé, au domicile paternel &amp; maternel,</Line>\n        <Line>le nommé Judas Maklouf, âgé de quatorze</Line>\n        <Line>mois, fils de Maklouf ben aïm, âgé de trente-</Line>\n        <Line>cinq ans, marchand, rue d'austerlitz, n° 24</Line>\n        <Line>de Ibaouda ben Jacob, âgée de vingt-cinq</Line>\n        <Line>ans, sa femme légitime.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et a signé avec nous, officier de l'Etat-civil,</Line>\n        <Line>le témoin Darmon, le présent acte de décès,</Line>\n        <Line>Le Sr Lérido ayant déclaré ne savoir signer,</Line>\n        <Line>ainsi que le Sieur Isaac Boussair, faisant</Line>\n        <Line>fonctions d'interprète, lequel déclare également</Line>\n        <Line>ne savoir signer.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire.</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 119.</Line>\n        <Line>Josépha</Line>\n        <Line>Martinez.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent trente-neuf</Line>\n          <Line>moût, à huit heures du matin, devant nous,</Line>\n          <Line>Charles Pascal Lebèps, maire, officier de</Line>\n          <Line>l'Etat-civil à Oran. (afrigue), sont comparus:</Line>\n          <Line>Les Sieurs andré-auguste Galland, âgé</Line>\n          <Line>de quarante ans, négociant, demeurant</Line>\n          <Line>rue de Vienne, n°. 32; et Claude Verdet,</Line>\n          <Line>âgé de vingt-neuf ans, commis</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/23eff0f753a21d83aa9441df.png",
+    "sha256": "9d4ec06eeb5fac05ec7cb2faadbec2f9a076e146294e23f2c747254920715a79",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.135834,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d58a2391dfde20da812402fa777b3a3618f94ba7608b279d77dc2db0d524d3c8",
+    "visual_hash": "92a4c352ca38321615015dcb3942ac9d64614da0b6eebd646c7f9be55a251da5",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.48786300000211,
+  "load_seconds": 2.5907650419976562,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 3001892864,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 696,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "875ca37e92ba2b9dee52423f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0660.jpg",
+    "canvas_id": "ark:/61561/e609514c54c3f46c43e7ebb30592e516/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e609514c54c3f46c43e7ebb30592e516/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e609514c54c3f46c43e7ebb30592e516",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "LEGUERREAU, OLIVIER, GUILLAUME"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0660.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "da68c1cf41b32dfdbb921f7cc546e3cf75392b7a27d9ca1e5f51c59f0c4715e2",
+    "bytes": 887776,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/23eff0f753a21d83aa9441df.png",
+    "page_id": "23eff0f753a21d83aa9441df",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/875ca37e92ba2b9dee52423f.jpg",
+    "crop_sha256": "9d4ec06eeb5fac05ec7cb2faadbec2f9a076e146294e23f2c747254920715a79"
+  }
+}

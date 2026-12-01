@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "481c7aef754d60571edaf8e1bdc2b327462ba39aff6a6a564917edf3b33b30db",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ced6bc6eaa35bbcb5d0707e5",
+  "page_id": "912350b9dad9fcdbff5c0cd4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated September 1846.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 633</Line>\n        <Line>Rubin</Line>\n        <Line>Darmon</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-09-02\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le deux sep-</Line>\n          <Line>tembre à neuf heures du matin, devant nous</Line>\n          <Line>Charles Pascal Lepes, Maire de la ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état civil, est comparu le sieur Jouda</Line>\n          <Line>Ouassan, âgé de vingt cinq ans, marchand d'étoffes</Line>\n          <Line>domicilié et demeurant à Oran, rue Napoléon</Line>\n          <Line>N° 8. et Jouda Eoledano, âgé de vingt un ans</Line>\n          <Line>tailleur, domicilié et demeurant à Oran, même</Line>\n          <Line>maison que le précédent, lesquels nous déclaré</Line>\n          <Line>que hier, premier septembre courant, à trois heures</Line>\n          <Line>après midi, le nommé Rubin Darmon</Line>\n          <Line>Israélite, fils légitime du sieur Hardokai Darmon</Line>\n          <Line>Israélite domicilié et demeurant à Oran rue de Vienne,</Line>\n          <Line>âgé de trente six ans, marchand d'étoffes, momenta-</Line>\n          <Line>nément en voyage, et de dame Zara Eoledano</Line>\n          <Line>Israélite, sœur du second déclarant, âgée de vingt</Line>\n          <Line>sept ans, sans profession, son épouse légitime</Line>\n          <Line>Et décidés dans l'habitation de ses auteurs, à l'âge</Line>\n          <Line>de un an quatre mois. Le dit matér de cette ville, ainsi</Line>\n          <Line>que ses père et mère. Et lecture faite du présent acte</Line>\n          <Line>de décès, le premier déclarant a dit ne savoir écrire,</Line>\n          <Line>nous officier de l'état civil avons signé avec les sieurs</Line>\n          <Line>Jouda Eoledano, et Hyppolite Dumain, a dernier</Line>\n          <Line>employé en cette Maison lequel au vne prête de main</Line>\n          <Line>nous a servi d'interprète.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>1</Line>\n        <Line>ay</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Le Maire</Line>\n        <Line>P. Lepes</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 634</Line>\n        <Line>Juan Simon.</Line>\n        <Line>Bucardo.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-09-03\">\n        <Paragraph>\n          <Line>Et demain</Line>\n          <Line>1er Septembre</Line>\n          <Line>1846</Line>\n          <Line>L'an mil huit cent quarante six le trois septembre, à</Line>\n          <Line>midi, devant nous Charles Pascal Lepes, Maire de la</Line>\n          <Line>Ville d'Oran (Algérie) officier de l'état civil, sont compa-</Line>\n          <Line>rus les sieurs Juan Bucardo, natif de Cartagena</Line>\n          <Line>province de Murcie (Espagne) âgé de vingt sept ans, barbier,</Line>\n          <Line>domicilié et demeurant à Oran, rue Napoléon, et</Line>\n          <Line>Julian Cendero, âgé de vingt un ans, manœuvre, domi-</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/912350b9dad9fcdbff5c0cd4.png",
+    "sha256": "481c7aef754d60571edaf8e1bdc2b327462ba39aff6a6a564917edf3b33b30db",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.171341,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ca0e40c0625c92a085eda385983f5ecaf0d8c73b74def91b4b80546b34e06d24",
+    "visual_hash": "d9c45c4be5f5814568bec165e5023ca08d75dd7a0899e8026e3e4a30f626c9be",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.03975012499723,
+  "load_seconds": 2.0638717910042033,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 3140878336,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1079,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5a4e46d072041ec3cf992ce1",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0457.jpg",
+    "canvas_id": "ark:/61561/125e14b00389bdd689abf9c409e1edf0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-125e14b00389bdd689abf9c409e1edf0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-125e14b00389bdd689abf9c409e1edf0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "DARMON, RUBIN"
+    },
+    "declared_width": 4316,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0457.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4316,
+    "info_height": 3168,
+    "width": 4316,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/5a4e46d072041ec3cf992ce1.jpg",
+      "sha256": "b835b12299c70e8a00f6804d2e4a81a6cd4aa2f8986b01a14b78b27c7b80adad",
+      "width": 4316,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.170593,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6a1e8a11862bc10b8dce3ad94fce7a71458e30b9734e314d950d7e500d45dde3",
+      "visual_hash": "c940ee9bbd596c69669381297550bf9c238cce363f6298fbafe8787f893a00f4",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b835b12299c70e8a00f6804d2e4a81a6cd4aa2f8986b01a14b78b27c7b80adad",
+    "bytes": 1116279,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/912350b9dad9fcdbff5c0cd4.png",
+    "page_id": "912350b9dad9fcdbff5c0cd4",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2238,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/5a4e46d072041ec3cf992ce1.jpg",
+    "crop_sha256": "481c7aef754d60571edaf8e1bdc2b327462ba39aff6a6a564917edf3b33b30db"
+  }
+}

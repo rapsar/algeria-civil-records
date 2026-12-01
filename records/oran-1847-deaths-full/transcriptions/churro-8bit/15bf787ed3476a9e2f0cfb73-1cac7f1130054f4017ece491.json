@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b495b31690eed14a9cbdb58adf041c584ffefcad644543e6d72ee23c9f07e0de",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1cac7f1130054f4017ece491",
+  "page_id": "15bf787ed3476a9e2f0cfb73",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a death notice and a subsequent entry concerning Louis Fontaine.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>48</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Ayoun israelite, âgé de trente deux ans</Line>\n        <Line>propriétaire domicilié et demeurant à Oran</Line>\n        <Line>rue de la Pierre N°2 lesquels nous ont déclaré</Line>\n        <Line>qu'hier Vingt-quatre Octobre présente année à</Line>\n        <Line>Cinq heures du soir le nommé Judas ben</Line>\n        <Line>Maïm israelite natif d'Oran âgé de quarante</Line>\n        <Line>Cinq ans domicilié et demeurant à Oran —</Line>\n        <Line>impasse Quatre Bras et de Moriem bient</Line>\n        <Line>Ketifa, israelite native d'Oran âgé de</Line>\n        <Line>trente ans sans profession son épouse, est</Line>\n        <Line>décédé dans l'habitation de ses auteurs à</Line>\n        <Line>l'âge de deux ans. Et lecture faite du</Line>\n        <Line>présent Acte de Décès, les Comparans par=</Line>\n        <Line>lant français ont signé avec nous officiels</Line>\n        <Line>de l'état civil.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Signé : Youda ben Ayoun, Yousef et Plessys maire</Line>\n        <Line>Pour Copie Conforme</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 732</Line>\n        <Line>Louis</Line>\n        <Line>Fontaine</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Oran mil huit cent quarante sept</Line>\n          <Line>le Vingt cinq Octobre à midi et dernier Nous</Line>\n          <Line>Charles Pascal Lefébure maire de la Ville d'Oran</Line>\n          <Line>(Algérie), Officier de l'état civil (Secrétaire</Line>\n          <Line>d'Administration Comptable de l'hôpital</Line>\n          <Line>militaire de cette Ville) que le nommé</Line>\n          <Line>Louis Fontaine natif de l'arrondissement</Line>\n          <Line>de L'Orne, fils de Jacques et de marie Jardin,</Line>\n          <Line>Charretier, célibataire, domicilié et demeurant</Line>\n          <Line>à Oran extra muros, proche la porte Saint André</Line>\n          <Line>entré au dit hopital le onze Octobre mil huit cent</Line>\n          <Line>quarante sept y est décédé le Vingt trois Octobre</Line>\n          <Line>courant, à deux heures du matin, à l'âge de Vingt</Line>\n          <Line>six ans, accompagné des Sieurs Antoine Schacaluga</Line>\n          <Line>âgé de trente quatre ans, afficheur public domicilié</Line>\n          <Line>et demeurant à Oran rue Philippe et Joseph</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/15bf787ed3476a9e2f0cfb73.png",
+    "sha256": "b495b31690eed14a9cbdb58adf041c584ffefcad644543e6d72ee23c9f07e0de",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.088058,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d96b86233f5ca3e64a692c0f4c34d81849999160d09f8ea716f1634ea5531224",
+    "visual_hash": "920010cddb1f7f4237dacb934cfd7dbb1202d2b14c8da98aa6cf5d97ea54e78d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.08378645798075,
+  "load_seconds": 2.0452688749937806,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2531573760,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 876,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "90500e146049867a66411fa3",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0430.jpg",
+    "canvas_id": "ark:/61561/9c1d41f0298eed310219df4b1ab2d358/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9c1d41f0298eed310219df4b1ab2d358/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9c1d41f0298eed310219df4b1ab2d358",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "CUELLA, ANDRES"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0430.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/90500e146049867a66411fa3.jpg",
+      "sha256": "dbdb66244c54742c975c5f32439af1bd242b4d53f1b7ff01d887dd3dc521eb22",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.090363,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d836f4fa684e32067a3bfa7cc7d3fb1e17378610555c9d1d84bb174652692773",
+      "visual_hash": "1f8fded815dceb0ee7eb7cc9360819fcc184c1d36a156c436b919e63c8e6eac3",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "dbdb66244c54742c975c5f32439af1bd242b4d53f1b7ff01d887dd3dc521eb22",
+    "bytes": 789069,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/15bf787ed3476a9e2f0cfb73.png",
+    "page_id": "15bf787ed3476a9e2f0cfb73",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/90500e146049867a66411fa3.jpg",
+    "crop_sha256": "b495b31690eed14a9cbdb58adf041c584ffefcad644543e6d72ee23c9f07e0de"
+  }
+}

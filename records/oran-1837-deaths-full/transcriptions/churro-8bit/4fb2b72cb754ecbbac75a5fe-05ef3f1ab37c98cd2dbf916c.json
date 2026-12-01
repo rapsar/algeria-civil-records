@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3d7c6e2b49a22e9887801be9640da1fdd9df8c2c1dec317ca914a91f8437c9bd",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "05ef3f1ab37c98cd2dbf916c",
+  "page_id": "4fb2b72cb754ecbbac75a5fe",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a hearing or declaration, likely from a police or administrative register, dated October 28, 1897.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>2897</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>N°-4. Lesquels nous ont Déclaré, comme le</Line>\n        <Line>constate le certificat de Mr. le Docteur Blanc,</Line>\n        <Line>que hier, à quatre heures du soir, est décédé au</Line>\n        <Line>domicile du dit Sieur Jacob, Htet, sa fille, âgée</Line>\n        <Line>de un an et demi, nommée Hara.</Line>\n        <Line>Et ont les comparant Déclaré ne savoir</Line>\n        <Line>signer le présent acte de décès, dont il leur</Line>\n        <Line>a été donné lecture, et qu'a signé avec nous,</Line>\n        <Line>officier de l'Etat-civil, le Sieur Josef abraham,</Line>\n        <Line>sous-inspecteur de Police, faisant fonction</Line>\n        <Line>d'Interprète./.</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 160.</Line>\n        <Line>Marianne</Line>\n        <Line>Buendia</Line>\n        <Line>mm</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>P. Lefebvre</Line>\n      </Paragraph>\n      <RecordEntry date=\"1897-10-28\">\n        <DateLine>\n          <Line>L'an mil huit cent trente-sept, le vingt</Line>\n          <Line>octobre, à deux heures de relevée, Devant nous,</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Charles Pascal Lesseps, Maire, officier de</Line>\n          <Line>l'Etat-civil à oran (afrique), sont comparus</Line>\n          <Line>ses Sieurs Meynoud Cazes, âgé de vingt-huit</Line>\n          <Line>ans, serrurier Demeurant à oran rue</Line>\n          <Line>de Vienne, N° 6; Et mariano Buendia,</Line>\n          <Line>âgé de trente ans, charpentier, Demeurant</Line>\n          <Line>aussi rue de Vienne, N° 6: lesquels</Line>\n          <Line>nous ont Déclaré, comme le constate le</Line>\n          <Line>certificat de Mr. le Docteur Blanc, que</Line>\n          <Line>hier est décédé à quatre heures du soir,</Line>\n          <Line>au Domicile Désigné ci-dessus, un enfant</Line>\n          <Line>naturel reconnu, du dit mariano Buendia,</Line>\n          <Line>de nacrice (Espagne), et de clara —</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/4fb2b72cb754ecbbac75a5fe.png",
+    "sha256": "3d7c6e2b49a22e9887801be9640da1fdd9df8c2c1dec317ca914a91f8437c9bd",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.139816,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "041d21a9122e75cc3215e41e3c969aa20851c6424f7ab9743b75ef7e07ea3dff",
+    "visual_hash": "a45363a26670e588c86782fb12b134ca4255dfbbfe3d7199ed84802202930e90",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 37.27480129200558,
+  "load_seconds": 2.249675583996577,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2920939520,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 795,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8c5c49744cee8c5b509c2291",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0681.jpg",
+    "canvas_id": "ark:/61561/dcf0b56822f0bc5a81dfd398489ca34a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-dcf0b56822f0bc5a81dfd398489ca34a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-dcf0b56822f0bc5a81dfd398489ca34a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BUENDIA, MARIANNE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0681.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "7329184f456879be4466924ddf1f1d19a188148d029dc533cae394c7d41f2e84",
+    "bytes": 937922,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/4fb2b72cb754ecbbac75a5fe.png",
+    "page_id": "4fb2b72cb754ecbbac75a5fe",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/8c5c49744cee8c5b509c2291.jpg",
+    "crop_sha256": "3d7c6e2b49a22e9887801be9640da1fdd9df8c2c1dec317ca914a91f8437c9bd"
+  }
+}

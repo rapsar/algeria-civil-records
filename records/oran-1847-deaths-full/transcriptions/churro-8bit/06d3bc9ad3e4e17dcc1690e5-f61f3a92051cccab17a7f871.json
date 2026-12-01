@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "fae7d890e53e2349447b6b7e0d07399c26ef0dad437237f02dbebbdb4353107a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f61f3a92051cccab17a7f871",
+  "page_id": "06d3bc9ad3e4e17dcc1690e5",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, 1 page.</PhysicalDescription>\n    <Description>Record of a marriage declaration by Aïcha Darmon and David Rimit, dated 1841.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N° 824.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Aïcha</Line>\n        <Line>Darmon</Line>\n        <Line>épouse</Line>\n        <Line>de David</Line>\n        <Line>Rimit</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'An, mil huit cent quarante un</Line>\n        <Line>le quinze novembre, à trois heures du matin</Line>\n        <Line>devant Nous Charles Pascal Lescop, Maire</Line>\n        <Line>de la ville d'Oran (Algérie) Officier</Line>\n        <Line>de l'état civil Sont comparus les Sires</Line>\n        <Line>Jacob Stut, maillit âgé de cinquante</Line>\n        <Line>ans, Cordonnier, domicilié et demeurant</Line>\n        <Line>à Oran, rue d'Austerlitz; et Zoula</Line>\n        <Line>Senaudy, maillit, âgé de vingt cinq</Line>\n        <Line>ans, porteur d'eau, domicilié et demeurant</Line>\n        <Line>à Oran, rue Wagram; lesquels nous</Line>\n        <Line>ont déclaré qu'hier quatorze novembre</Line>\n        <Line>présente année, à trois heures du matin</Line>\n        <Line>la nommée Aïcha Darmon, israëli-</Line>\n        <Line>native de Tlemcen, épouse de David</Line>\n        <Line>Rimit, maillit, natif de Tlemcen, âgé</Line>\n        <Line>de Soixante cinq ans, fabricant de Bâto-</Line>\n        <Line>domicilié et demeurant à Oran, même</Line>\n        <Line>maison que le Second comparant, en</Line>\n        <Line>décidé dans l'habitation conjuguée à</Line>\n        <Line>l'âge de Soixante ans. Et, lecture</Line>\n        <Line>faite du présent acte dédiés, le premier</Line>\n        <Line>comparant a déclaré ne pouvoir signer</Line>\n        <Line>pour cause de cécité, le second a dit</Line>\n        <Line>ne savoir écrire, Nous Officiers de l'état civil</Line>\n        <Line>avons signé avec le Sieur Antoine Schacaluge</Line>\n        <Line>lequel ayant prêté serment, nous avons d'interpellé</Line>\n        <Line>et Schacaluge</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lescop</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/06d3bc9ad3e4e17dcc1690e5.png",
+    "sha256": "fae7d890e53e2349447b6b7e0d07399c26ef0dad437237f02dbebbdb4353107a",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.188553,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "50c567c8fdcaca9f58c4b16a0c9e15b2bbcab3988aaf6979f7a250639b15b246",
+    "visual_hash": "4091a934e3d75fb8e7044d80c99f3b8123f5eee44f5238d0ea2f52d2dba9dc24",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 35.89025366702117,
+  "load_seconds": 2.115725708019454,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2318548992,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 770,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "893e13234fe73bf0eb500704",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0148.jpg",
+    "canvas_id": "ark:/61561/cf14d4d9084f3dd966cd1840f2626c69/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-cf14d4d9084f3dd966cd1840f2626c69/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-cf14d4d9084f3dd966cd1840f2626c69",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DARMON, AICHA"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0148.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4301,
+    "info_height": 3168,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/893e13234fe73bf0eb500704.jpg",
+      "sha256": "f2ddfd8def091e1ba48dae3082041e27a2a02167341d731aa7cfe7e946b756a2",
+      "width": 4301,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.192154,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f98087acdb7bc144bc0ced72c7976b06eb0394f69a4ec514a5e798c32f2db5da",
+      "visual_hash": "6785f5a91b8a62c76206816d2971403ddf65962e5a03afd4171b1f71fe6f86e7",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f2ddfd8def091e1ba48dae3082041e27a2a02167341d731aa7cfe7e946b756a2",
+    "bytes": 1157644,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/06d3bc9ad3e4e17dcc1690e5.png",
+    "page_id": "06d3bc9ad3e4e17dcc1690e5",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/893e13234fe73bf0eb500704.jpg",
+    "crop_sha256": "fae7d890e53e2349447b6b7e0d07399c26ef0dad437237f02dbebbdb4353107a"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d956490ecffc78ba57e02472214ed3bd323845001e0843d74603c2778b6b9bbc",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "9d1da1a0177ce1338a7b582f",
+  "page_id": "1a169a3b1e8ebbc214333f01",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of deaths or administrative entries from a hospital or similar institution, dated around 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 819</Line>\n        <Line>François</Line>\n        <Line>Garcia</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Ville que le nommé Jose Blasco, natif de Santa</Line>\n          <Line>Cala province d'Alicante (Espagne) fils de Vicente</Line>\n          <Line>et de Josefa Arrol, journalier célibataire, entré au dit</Line>\n          <Line>hôpital le quinze septembre présente année y est</Line>\n          <Line>décédé, le douze novembre Courant à six heures</Line>\n          <Line>du matin, à l'âge de Vingt ans accompagné</Line>\n          <Line>des sieurs Antoine Schacaluga, âgé de trente quatre</Line>\n          <Line>ans, afficheur public, demeurant rue Philippe, et</Line>\n          <Line>Joseph Salas âgé de Vingt quatre ans, employé, demeu-</Line>\n          <Line>rant rue de Turin, tous deux domiciliés à Oran,</Line>\n          <Line>nous nous sommes transportés au lieu ci-dessus indi-</Line>\n          <Line>qué, où il nous a été déclaré, que le dit Joseph</Line>\n          <Line>Blasco est réellement décédé. Depuis nous</Line>\n          <Line>avons dressé le présent acte de décès, que les</Line>\n          <Line>dits témoins ont signé avec nous, officier de</Line>\n          <Line>l'état civil, après lecture faite.</Line>\n          <Line>Signé : Schacaluga, Salas et Messery maire</Line>\n          <Line>Tous Copie Conforme</Line>\n          <Line>Ex maire</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>En mil huit cent quarante sept le quinze</Line>\n          <Line>novembre à neuf heures du matin. Nous Charles</Line>\n          <Line>Casal Lescyn Maire de la ville d'Oran (Algérie),</Line>\n          <Line>officier de l'état civil sur l'avis qui nous a été</Line>\n          <Line>donné par M. Oudor, officier d'administration</Line>\n          <Line>Comptable de l'hôpital militaire de Cette</Line>\n          <Line>que le nommé François Garcia, natif de</Line>\n          <Line>Anta province d'Almerie (Espagne) fils de</Line>\n          <Line>Barthelmi et de nora et pignon de la mère in-</Line>\n          <Line>connue, journalier célibataire entré au dit hôpi-</Line>\n          <Line>tal le sept novembre présente année y est</Line>\n          <Line>décédé le neuf novembre Courant à une heure du</Line>\n          <Line>soir à l'âge de Vingt ans, sans autre renseignement</Line>\n          <Line>Accompagné des sieurs Antoine Schacaluga âgé</Line>\n          <Line>de trente quatre ans afficheur public, demeurant</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/1a169a3b1e8ebbc214333f01.png",
+    "sha256": "d956490ecffc78ba57e02472214ed3bd323845001e0843d74603c2778b6b9bbc",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.076965,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "958a2bc1a4101100c4523f49dd6e87cb8ae13715033ada9991a0e25d9fb0fc0d",
+    "visual_hash": "f1a91705472c0a7677c4d77f315b6717dbf34727d9a084ff559454a6e2370361",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.02492791702389,
+  "load_seconds": 2.0510188329790253,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1261928448,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 894,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "079055e266ab93f6a564b79a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0464.jpg",
+    "canvas_id": "ark:/61561/196b93da705a31a05132ec510a91ba8c/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-196b93da705a31a05132ec510a91ba8c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-196b93da705a31a05132ec510a91ba8c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "FOSMAN, MARIA, LUISA"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0464.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/079055e266ab93f6a564b79a.jpg",
+      "sha256": "513882114acf173100717ba32c5943ec45561bd5b71d1d9e7f18a5d0c7e79cd4",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.080933,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fc1e057fd2f77cd183d084a755d17a5c6347a3930bc2b720bb526c7a37ba09d5",
+      "visual_hash": "2079c1863b602d0620e510472eae2510f0ee6d9f31377b0fa83c3c60eb54ec2b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "513882114acf173100717ba32c5943ec45561bd5b71d1d9e7f18a5d0c7e79cd4",
+    "bytes": 754319,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/1a169a3b1e8ebbc214333f01.png",
+    "page_id": "1a169a3b1e8ebbc214333f01",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4303,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/079055e266ab93f6a564b79a.jpg",
+    "crop_sha256": "d956490ecffc78ba57e02472214ed3bd323845001e0843d74603c2778b6b9bbc"
+  }
+}

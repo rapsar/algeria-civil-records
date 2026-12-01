@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "11a109faeab6d44fb31bed5cd0255b74335604bc07435a1a7c84870f8f9e1eb5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0e7ef3c9bb4e3e65a95a46b9",
+  "page_id": "9f7e62f36ea6da52b3f100e7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>79</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 162.</Line>\n        <Line>Rose Valéro.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-10-22\">\n        <Paragraph>\n          <Line>L'an mil huit cent trente Sept, le vingt-deux Octobre</Line>\n          <Line>à huit heures du matin, Devant nous, Charles Pascal</Line>\n          <Line>Lessep's, Maire, officier de l'Etat-Civil à Oran (algerie),</Line>\n          <Line>sont comparut :</Line>\n          <Line>Les Sieurs félix Nicolat, âgé de vingt et un ans</Line>\n          <Line>accomplis, connus, demeurant rue Philippe, N° 101 et 103;</Line>\n          <Line>et haro (Joseph), âgé de vingt-deux ans, Cigarrier,</Line>\n          <Line>demeurant rue de Vienne, N° 12; Lesquels nous ont</Line>\n          <Line>déclaré que hier, à une heure après midi, en son domicile</Line>\n          <Line>sis rue Digo N° 4, est décédée la nommée Rose Valéro,</Line>\n          <Line>âgée de vingt ans, native d'Alicante, (Espagne), sans</Line>\n          <Line>profession, ainsi que le constate le Certificat du Docteur Blanve.</Line>\n          <Line>Les dits comparans ont signé le présent acte de décès</Line>\n          <Line>avec nous, officier de l'Etat-Civil, après lecture.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Nicolat Haro</Line>\n          <Line>Le Maire,</Line>\n          <Line>P. Lessep's</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 163.</Line>\n        <Line>athalie-Caroline</Line>\n        <Line>hubert</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-10-24\">\n        <Paragraph>\n          <Line>L'an mil huit cent trente-sept, le Vingt-</Line>\n          <Line>quatre octobre, à neuf heures du matin,</Line>\n          <Line>Devant nous, Charles-Pascal Lessep's,</Line>\n          <Line>maire, officier de l'Etat-civil à oran</Line>\n          <Line>(algerie), est comparu le sieur</Line>\n          <Line>Charles-Louis hubert, âgé de vingt-</Line>\n          <Line>huit ans, marchand boucher, demeurant</Line>\n          <Line>rue Philippe, N° 23, en cette ville,</Line>\n          <Line>lequel nous a déclaré que hier, à</Line>\n          <Line>onze heures du soir, est décédé au</Line>\n          <Line>Domicile Paternel, un enfant du sexe</Line>\n          <Line>féminin, nommé athalie-Caroline</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/9f7e62f36ea6da52b3f100e7.png",
+    "sha256": "11a109faeab6d44fb31bed5cd0255b74335604bc07435a1a7c84870f8f9e1eb5",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.106628,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3487ad1b3668d08dee4ad35e6fd7dffa060be456364f1f376e869e313ffa754e",
+    "visual_hash": "b12d5584327bdaf98979c6035ff7551a84dd061c36ffe7b4786b60e10314bc73",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.37675154200406,
+  "load_seconds": 2.7122007080033654,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1325121536,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 869,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a5b26d2e6e416781d585bef2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0682.jpg",
+    "canvas_id": "ark:/61561/dcf0b56822f0bc5a81dfd398489ca34a/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-dcf0b56822f0bc5a81dfd398489ca34a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-dcf0b56822f0bc5a81dfd398489ca34a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BUENDIA, MARIANNE"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0682.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "aef889471265523c02795b8a09ee0ba67593a56cbc6bcc27d4c31f0709e7c691",
+    "bytes": 900048,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/9f7e62f36ea6da52b3f100e7.png",
+    "page_id": "9f7e62f36ea6da52b3f100e7",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/a5b26d2e6e416781d585bef2.jpg",
+    "crop_sha256": "11a109faeab6d44fb31bed5cd0255b74335604bc07435a1a7c84870f8f9e1eb5"
+  }
+}

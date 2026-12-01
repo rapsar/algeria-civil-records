@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2028ec2df4c354eed0f691f61f11c550b5b7635457e78e19426601d64240fd5a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c80e3078351592855a0be0a3",
+  "page_id": "681c09fc63d7f133994b846e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, likely 19th century.</PhysicalDescription>\n    <Description>Record of declarations and statements, part of a police or administrative register.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>29</PageNumber>\n    </Header>\n    <Body>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Soixante douze ans, Cure, demeurant rue de Lody, N°15;</Line>\n          <Line>Lesquels nous ont Déclaré qu'hier, à trois heures du Soir,</Line>\n          <Line>est décédé au Domicile sis rue de Lioben, N°1, Le nommé Mohammed</Line>\n          <Line>Salem, âgé de Soixante-Quinze ans, Cure.</Line>\n          <Line>Et a le Sieur Imam Ali, déclarant, Signé avec nous le</Line>\n          <Line>présent acte de décer; et le Sieur Ossin Mustapha, a</Line>\n          <Line>déclaré ne le savoir, après qu'il leur a été fait Lecture, et</Line>\n          <Line>le Sieur Joseph Abraham, Sous-Inspecteur de police,</Line>\n          <Line>suivant fonction d'interprète, a Signé avec nous.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Letseps</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°61.</Line>\n        <Line>Mariem Seban</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1839-05-09\">\n        <DateLine>\n          <Line>Au Mail huit Cent trente-sept, le sept Mai, à neuf heures</Line>\n          <Line>du matin; Devant nous, Charles Pascal Lesseps, Maire, Officier</Line>\n          <Line>de l'état-civil à Oran (Afrique), Sous Comparut:</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Les Sieurs Judas Seban, âgé de trente-huit ans, Crieur, demeurant</Line>\n          <Line>impasse quatre-bras N°6, et Brahim Aknin, âgé de</Line>\n          <Line>Vingt-quatre ans, demeurant Impasse Tarriz, N°7.; Lesquels</Line>\n          <Line>nous ont déclaré qu'hier, à trois heures de relevée, est décédé au</Line>\n          <Line>Domicile Sis rue Vienne N°14, la nommée Mariem Seban,</Line>\n          <Line>âgée de Soixante ans, Veuve du Sieur Joseph Seban, Comme</Line>\n          <Line>le Constate le Certificat de M. le Docteur Blanc.</Line>\n          <Line>Et ont les comparans; après lecture du présent acte de</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 28.152867834000062,
+  "load_seconds": 1.6202471670003433,
+  "peak_mlx_bytes": 4524351290,
+  "process_peak_rss_bytes": 2361917440,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 758,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "10c91c773e349b7570fa9766",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0632.jpg",
+    "canvas_id": "ark:/61561/4cd7ce35e069f08e171cebe9ef606f15/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4cd7ce35e069f08e171cebe9ef606f15/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4cd7ce35e069f08e171cebe9ef606f15",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "ABDEL KADER BEN KADDOUR BEN MIDOUR, [SANS]"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0632.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "c6e949b79577e7cf3c060a2358b77174995dc84d40e7f4d075e8ff673d58e5fb",
+    "bytes": 914756,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/681c09fc63d7f133994b846e.png",
+    "page_id": "681c09fc63d7f133994b846e",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/10c91c773e349b7570fa9766.jpg",
+    "crop_sha256": "2028ec2df4c354eed0f691f61f11c550b5b7635457e78e19426601d64240fd5a"
+  }
+}

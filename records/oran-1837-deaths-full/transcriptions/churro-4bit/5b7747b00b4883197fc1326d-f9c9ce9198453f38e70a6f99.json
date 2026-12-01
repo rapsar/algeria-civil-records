@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "18078c9e62882beab085a556b68a280cc3e619a5c759cf1ac2515a1dd31a7722",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f9c9ce9198453f38e70a6f99",
+  "page_id": "5b7747b00b4883197fc1326d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, part of the French colonial archives.</PhysicalDescription>\n    <Description>Transcription of page 34 of a register, likely from the late 18th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>34</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Mariem Ben-aim, âgée de dix-neuf ans, fille de feu Aim</Line>\n        <Line>Ben Soussen, et de Serraim Ben Soussen, Domiciliée à</Line>\n        <Line>Jerusalem: Epouse du dit Sieur Joseph Teboul. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et l'on la comparent, après lecture du présent acte</Line>\n        <Line>de décès, déclaré ne savoir signer; et le Sieur Joseph Abraham,</Line>\n        <Line>Sous-Inspecteur de police, faisant fonction d'Interprète,</Line>\n        <Line>a Signé avec nous, officier de l'état-civil.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire.</Line>\n        <Line>S. Leveprès</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 73.</Line>\n        <Line>Anna Oeil.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Par Mil huit cent trente-sept, le trois Juin, à huit</Line>\n        <Line>heures du matin; Devant nous, Charles Pascal Lesseps,</Line>\n        <Line>Maire, officier de l'état-civil à Oran (Afrique), Son</Line>\n        <Line>Comparant: Les Sieurs Isaac Oeil, âgé de Cinquante</Line>\n        <Line>ans, porteur d'eau, demeurant rue de Parisbonne, No 6;</Line>\n        <Line>et Josef Ben-Arnoul, âgé de trente ans, Boucher, demeurant</Line>\n        <Line>Impasse quatre-bras, No 14; Lesquels nous ont déclaré</Line>\n        <Line>qu'hier, à sept heures du matin, est décédé, au domicile</Line>\n        <Line>paternel et Maternel, à l'âge de cinq mois, la Nommée</Line>\n        <Line>Anna, fille du Susdit Isaac Oeil, et de Rama ben-Arnoul,</Line>\n        <Line>âgée de quarante ans.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et l'on les comparent, après lecture du présent</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 27.05928425000093,
+  "load_seconds": 1.5655699590024597,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2793783296,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 682,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "09f38c15ed5cd32fe5c94e71",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0637.jpg",
+    "canvas_id": "ark:/61561/66592d00b8614c9e396c5885eaa7732b/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-66592d00b8614c9e396c5885eaa7732b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-66592d00b8614c9e396c5885eaa7732b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "AMSALEM, ISAAC"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0637.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "a5e6a3d2d4fa6013bd11cca6a391f0ec7f5470918faef89d690b66b1f4ebbcdb",
+    "bytes": 830710,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/5b7747b00b4883197fc1326d.png",
+    "page_id": "5b7747b00b4883197fc1326d",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/09f38c15ed5cd32fe5c94e71.jpg",
+    "crop_sha256": "18078c9e62882beab085a556b68a280cc3e619a5c759cf1ac2515a1dd31a7722"
+  }
+}

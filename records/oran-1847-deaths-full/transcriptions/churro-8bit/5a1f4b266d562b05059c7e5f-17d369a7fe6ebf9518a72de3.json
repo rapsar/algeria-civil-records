@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "df0a0fcebf8bf8281e3f04e6e544a49f856666e6a831e522c7751b1bb9db28d0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "17d369a7fe6ebf9518a72de3",
+  "page_id": "5a1f4b266d562b05059c7e5f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration in Oran, Algeria, dated December 4, 1847, concerning Ferdinand Winter and Marie Louise.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>332</PageNumber>\n    </Header>\n    <Body>\n      <RecordEntry date=\"1847-12-04\">\n        <Paragraph>\n          <Line>le quatre Décembre à trois heures relevée devant</Line>\n          <Line>nous Charles Pascal Lepers Maire de la Ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état Civil sont Comparus</Line>\n          <Line>les Sieurs Ferdinand Winter, âgé de Vingt sept</Line>\n          <Line>ans musicien au premier régiment de la Légion</Line>\n          <Line>Etrangère, en Garnison à Oran y demeurant au</Line>\n          <Line>fort Saint philippes, Domicilié à Moulhouse,</Line>\n          <Line>département du haut Rhin et Charles traut=</Line>\n          <Line>mann, âgé de trente ans, tailleur d'habits,</Line>\n          <Line>domicilié et demeurant à Oran, rue Napoléon,</Line>\n          <Line>lesquels nous ont déclaré que ce jour d'hui quatre</Line>\n          <Line>Décembre présente Année, à quatre heures du matin</Line>\n          <Line>la nommée Marie Louise née à Oran le douze</Line>\n          <Line>Septembre mil huit cent quarante sept fille</Line>\n          <Line>naturelle de père inconnu et de M<Emphasis type=\"underline\">e</Emphasis> Héloïse Florentine</Line>\n          <Line>Malartie, native de Bordeaux, département de la</Line>\n          <Line>Gironde, âgée de vingt un ans, sans profession</Line>\n          <Line>provinciale, domiciliée à Oran demeurant à Mortagnac</Line>\n          <Line>province d'Oran est Décédée à Morganskatz faubourg</Line>\n          <Line>d'Oran, à l'âge de deux mois Vingt un jours.</Line>\n          <Line>Et, lecture faite du présent acte de Décès, les</Line>\n          <Line>Comparans ont Signé avec nous, officier de</Line>\n          <Line>l'état Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Signé: Winter, trautmann et Plesseps maire</Line>\n          <Line>Pour Copie Conforme</Line>\n          <Line>Le maire</Line>\n          <Line>D. Lefseps</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent sept le</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 918</Line>\n        <Line>un</Line>\n        <Line>Veresa</Line>\n        <Line>un</Line>\n        <Line>Quesada</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/5a1f4b266d562b05059c7e5f.png",
+    "sha256": "df0a0fcebf8bf8281e3f04e6e544a49f856666e6a831e522c7751b1bb9db28d0",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.072311,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f6f0973ff109276477ffe33dee217ed86e2dbd780411074b0034379a1c1e46ca",
+    "visual_hash": "c6a55de0cb7736a5f3d158a5b97ba558ca7bc0cdba26868fd8f61ec179d2354b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.39944349997677,
+  "load_seconds": 2.1297082919918466,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2199633920,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 814,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "05d9f6207893ca3dab5de135",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0504.jpg",
+    "canvas_id": "ark:/61561/8dcdaeaab4ed25b2b8c8d4ff815eeb54/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8dcdaeaab4ed25b2b8c8d4ff815eeb54/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8dcdaeaab4ed25b2b8c8d4ff815eeb54",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "MALARTIC, MARIE, LOUISE"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0504.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/05d9f6207893ca3dab5de135.jpg",
+      "sha256": "7b9cb156226f4ebe51fc27f3a586aa2047bd7dd77c7409660bfcebf829d4aa86",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.066147,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "57e10d5b07691fcd7fc4e5e8b2400b535fab595a085c416c66fe2e2e6a9a2014",
+      "visual_hash": "8ac3d12c1aa550f167f42cb0167f4ec3e211a8e25477b70d8b3ef38d403c9423",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7b9cb156226f4ebe51fc27f3a586aa2047bd7dd77c7409660bfcebf829d4aa86",
+    "bytes": 622132,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/5a1f4b266d562b05059c7e5f.png",
+    "page_id": "5a1f4b266d562b05059c7e5f",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/05d9f6207893ca3dab5de135.jpg",
+    "crop_sha256": "df0a0fcebf8bf8281e3f04e6e544a49f856666e6a831e522c7751b1bb9db28d0"
+  }
+}

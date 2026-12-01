@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "fc985faa7bcafaf87bc0f59c6d6334e2c7d9b3cea5694a0d3bc574cdfca9d3a1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "38e24a4ae6439641af4c6206",
+  "page_id": "b1c29c6031c8e9e3a4bc2ccc",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Page 364 of a French notarial or administrative record, likely from Oran, Algeria, dated around 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>364</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>demeurant à Oran rue de Turin, époux légitime</Line>\n        <Line>de Bonifacia Oltra, native de Monava province</Line>\n        <Line>d'Alicante (Espagne) agée de Vingt six ans, sans</Line>\n        <Line>profession Son épouse est Décédé dans l'habitation</Line>\n        <Line>Conjugale à l'age Sardit. Et lecture faite du</Line>\n        <Line>présent acte de Décès, les Comparans ont</Line>\n        <Line>déclaré ne savoir écrire Nous officier de</Line>\n        <Line>l'état Civil, Délégué, avons Signé avec le</Line>\n        <Line>Sieur Hyppolite Dumain, employé en cette</Line>\n        <Line>Mairie, lequel ayant prêté Serment nous</Line>\n        <Line>a Servi d'Interprète.</Line>\n        <Line>Signé h Dumain et Me Jonguier adjoint Délégué.</Line>\n        <Line>Pour Copie conforme</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lhopital</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 981</Line>\n        <Line>Antonia Encarnacion</Line>\n        <Line>Gil</Line>\n        <Line>au</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante Sept le</Line>\n        <Line>Vingt cinq Décembre à Dix heures du matin</Line>\n        <Line>devant nous Antoine Marius Jonguier pre=</Line>\n        <Line>mier Adjoint au Maire de la Ville d'Oran</Line>\n        <Line>(Algérie) officier de l'état Civil Délégué sont</Line>\n        <Line>Comparus les sieurs Antonio Gil natif</Line>\n        <Line>de Mojalen, province d'Alicante (Espagne)</Line>\n        <Line>âgé de Vingt six ans, portefaix, domicilié et</Line>\n        <Line>demeurant à Kerganthah banlieue d'Oran</Line>\n        <Line>et Jose Gamus âgé de trente Cinq ans</Line>\n        <Line>journalier domicilié et demeurant au dit</Line>\n        <Line>lieu, lesquels nous ont Déclaré qu'hier</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/b1c29c6031c8e9e3a4bc2ccc.png",
+    "sha256": "fc985faa7bcafaf87bc0f59c6d6334e2c7d9b3cea5694a0d3bc574cdfca9d3a1",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.070419,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a6021efaacaee0a9650f909cc5b3d802591764de0461a294c6f5182caea98608",
+    "visual_hash": "75d2ed4c0e0868d44ec7745ba882de86794441dd490b81bdf0074b5dcbb15762",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 37.29519716699724,
+  "load_seconds": 2.2534718749811873,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1554726912,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 717,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "75e179b0692a1e5e8b8f8b23",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0536.jpg",
+    "canvas_id": "ark:/61561/d531e84d5c7ca10a175d9591a97e06b5/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d531e84d5c7ca10a175d9591a97e06b5/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d531e84d5c7ca10a175d9591a97e06b5",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "GIL, ANTONIA, ENCARNACION"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0536.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/75e179b0692a1e5e8b8f8b23.jpg",
+      "sha256": "6d03db79a982ca4870452cffb8397263f8b72d1011b19d3e57ffe644f2239b8b",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.063354,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "5a5cf50d84c7450833c0110049d78a26c77ead4c14765db0dceb7be1f3175186",
+      "visual_hash": "2f92dd6deeea081ebbe9121a0f08efd786dab9b58dfdfc406bb98da9ae05c431",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "6d03db79a982ca4870452cffb8397263f8b72d1011b19d3e57ffe644f2239b8b",
+    "bytes": 619377,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/b1c29c6031c8e9e3a4bc2ccc.png",
+    "page_id": "b1c29c6031c8e9e3a4bc2ccc",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4312,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/75e179b0692a1e5e8b8f8b23.jpg",
+    "crop_sha256": "fc985faa7bcafaf87bc0f59c6d6334e2c7d9b3cea5694a0d3bc574cdfca9d3a1"
+  }
+}

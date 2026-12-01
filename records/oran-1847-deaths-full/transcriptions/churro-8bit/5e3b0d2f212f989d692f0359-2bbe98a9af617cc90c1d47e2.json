@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "92606a72992054f924e269f2c6a6a6e2aa4baec5d572c56357723cfadd4e8b35",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2bbe98a9af617cc90c1d47e2",
+  "page_id": "5e3b0d2f212f989d692f0359",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial record from Oran, Algeria, dated 1847, concerning the death of Aissa E. Ayeb and subsequent legal proceedings.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>13</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"ROYAL TIMBRE 1F25\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 116.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>le nommé Aissa E. Ayeb arabe de la pro-</Line>\n        <Line>vince d'Alger, célibataire, marin, domicilié et demeu-</Line>\n        <Line>rant à Oran à la mosquée Dile Djama, rue Phi-</Line>\n        <Line>lippe, y est décédé, à l'âge de trente ans, sans autres</Line>\n        <Line>renseignements. Et après lecture du présent acte</Line>\n        <Line>de décès, les Comparans ont déclaré ne savoir écrire ;</Line>\n        <Line>Nous officier de l'état-civil avons signé avec le faiseur</Line>\n        <Line>Hippolite Dumain, employé en cette Maison, le-</Line>\n        <Line>quel ayant prêté serment nous a servi d'inter-</Line>\n        <Line>prète pour la langue espagnole.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 117</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante-sept, le six Mars</Line>\n        <Line>à midi, devant Nous Charles Pascal Lesseps Maire</Line>\n        <Line>de la ville d'Oran (Algérie) officier d'état-civil,</Line>\n        <Line>sont comparus les faits Ramon Gil, natif d'Orihuel,</Line>\n        <Line>la, province d'Alacante (Espagne) âgé de vingt sept</Line>\n        <Line>ans, Cordonnier, domicilié et demeurant à Oran, rue</Line>\n        <Line>d'Austerlitz, et Antonio Claro, âgé de trente-quatre</Line>\n        <Line>ans, Cordonnier domicilié et demeurant à Oran, rue</Line>\n        <Line>Mont-Rabor, lesquels nous ont déclaré qu'hier, cinq</Line>\n        <Line>Mars présente année à quatre heures et demie du soir</Line>\n        <Line>la nommée Yvansanta, née à Oran, le huit Sep-</Line>\n        <Line>tembre mil huit cent quarante-quatre, fille légitime</Line>\n        <Line>du premier déclarant et de dame Angela Mugeras,</Line>\n        <Line>Native de Bursie (Espagne) âgée de trente ans, sans pro-</Line>\n        <Line>fession son épouse, est décédée dans l'habitation de</Line>\n        <Line>ses auteurs à l'âge de deux ans cinq mois, vingt-cinq jours.</Line>\n        <Line>Après lecture du présent acte de décès, les Comparans ont</Line>\n        <Line>déclaré ne savoir écrire ; Nous officier d'état-civil</Line>\n        <Line>avons signé avec le sieur Antoine Scharaluga, lesquels</Line>\n        <Line>ayant prêté serment nous avons d'interprète.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante-sept, le sept Mars, à</Line>\n        <Line>huit heures et demie du matin, devant Nous Charles</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/5e3b0d2f212f989d692f0359.png",
+    "sha256": "92606a72992054f924e269f2c6a6a6e2aa4baec5d572c56357723cfadd4e8b35",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.180801,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "fb86917a38b149215fc8b8f1fd782fb35e3ea00e4dc8f1b30f823f75eac99a20",
+    "visual_hash": "501c1e30473a162ff4d5611757f17a9613da832e59c24bfd5e6ad9a5d87d69d1",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.04072349998751,
+  "load_seconds": 2.1984274169954006,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1584218112,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1019,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8c0b0a180b0106833692b17a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0584.jpg",
+    "canvas_id": "ark:/61561/4562c173934bb9a1afe406c1f468fc8d/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4562c173934bb9a1afe406c1f468fc8d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4562c173934bb9a1afe406c1f468fc8d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "SERVAJEAN, MARIE, CLOTILDE"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0584.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/8c0b0a180b0106833692b17a.jpg",
+      "sha256": "74b408da5ef4e3fa32eebb6ac3078023ffd4d51bcf9980dd8e477a20f5e4bebd",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.168243,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7517cf4de9ed5ab9717a49c22d75cfc99b2b3bb1db5a3d8a8c169938a117afa3",
+      "visual_hash": "fb316dd7d5307fefc0ad9586104084e6d4b31da36dbe1a226b817afa327f265f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "74b408da5ef4e3fa32eebb6ac3078023ffd4d51bcf9980dd8e477a20f5e4bebd",
+    "bytes": 1120926,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/5e3b0d2f212f989d692f0359.png",
+    "page_id": "5e3b0d2f212f989d692f0359",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4312,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/8c0b0a180b0106833692b17a.jpg",
+    "crop_sha256": "92606a72992054f924e269f2c6a6a6e2aa4baec5d572c56357723cfadd4e8b35"
+  }
+}

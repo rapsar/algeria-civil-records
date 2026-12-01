@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c574468f967dbb88e9cf8601c56a841446751fbb3c7ff4796013a3a17a08a131",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e920de250b248b76c249fbb5",
+  "page_id": "a2b1cd5fed705006a2015048",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations and witness statements from a legal proceeding, likely 19th century Paris.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>2</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>et Joseph ben Etaï, âgé de vingt-six ans,</Line>\n        <Line>marchand de tabac, rue Philippe, n° 143 ;</Line>\n        <Line>Lesquels nous ont déclaré qu'ils, à cinq heures</Line>\n        <Line>du matin, est décédé en son domicile, rue de Lisbonne,</Line>\n        <Line>n° 2, à l'âge de soixante ans, le nommé Hestaud,</Line>\n        <Line>fils de Monchi et d'Aurélie Jacob, instituteur,</Line>\n        <Line>époux de Meriem Jeanne Soud.</Line>\n        <Line>Et ont les déclarant signé avec nous le</Line>\n        <Line>présent acte de décès, après qu'il leur</Line>\n        <Line>en a été donné lecture.</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16°. 4.</Line>\n        <Line>Antonio</Line>\n        <Line>Picone.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>100 C<Emphasis type=\"underline\">ts</Emphasis> M<Emphasis type=\"underline\">e</Emphasis> <Illegible reason=\"scribbled\" extent=\"ca. 1 word\"/> <Emphasis type=\"underline\">P</Emphasis> <Emphasis type=\"underline\">d</Emphasis> <Emphasis type=\"underline\">Affaire</Emphasis></Line>\n        <Line>Léon Bentura Le maire <Emphasis type=\"underline\">P</Emphasis> <Emphasis type=\"underline\">d</Emphasis> <Emphasis type=\"underline\">Affaire</Emphasis></Line>\n        <Line>18<Emphasis type=\"underline\">e</Emphasis> <Emphasis type=\"underline\">déc</Emphasis> <Emphasis type=\"underline\">18</Emphasis><Emphasis type=\"underline\">8</Emphasis><Emphasis type=\"underline\">e</Emphasis></Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent trente sept, le neuf Janvier,</Line>\n        <Line>à neuf heures du matin, devant M<Emphasis type=\"underline\">e</Emphasis> Charles</Line>\n        <Line>Pascat Lefébure, Maire, Officier de la Légion d'honneur</Line>\n        <Line>à Oran (Algérie), sont comparus :</Line>\n        <Line>Les Sieurs Francesco Ferro, âgé de vingt huit</Line>\n        <Line>ans, sieur, demeurant rue de la Chévrade, n° 8.</Line>\n        <Line>et Angelo Macare, âgé de quarante ans, sieur,</Line>\n        <Line>rue de la Marine, n° 4 ;</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 50.08875904099841,
+  "load_seconds": 2.3647456250037067,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 3240050688,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 795,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "05bfb92132ffc5769f8cedb2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0605.jpg",
+    "canvas_id": "ark:/61561/702d88bf432510c2e3961e8876b6e309/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-702d88bf432510c2e3961e8876b6e309/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-702d88bf432510c2e3961e8876b6e309",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "PICONE, ANTONIO"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0605.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "9428f45fefdb7c429bcf808b40c56b931c3082b1b833ba5658ae57d2af7a8890",
+    "bytes": 629382,
+    "cached": true,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/a2b1cd5fed705006a2015048.png",
+    "page_id": "a2b1cd5fed705006a2015048",
+    "side": "right",
+    "crop_box": [
+      2070,
+      0,
+      4301,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/05bfb92132ffc5769f8cedb2.jpg",
+    "crop_sha256": "c574468f967dbb88e9cf8601c56a841446751fbb3c7ff4796013a3a17a08a131"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "49ccbf1882375986d50cc20386686ec66b3c9712ec5a16c28dc1937226ee3f78",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "cdb735d21414873e111528b2",
+  "page_id": "851f1a1cfe56a782430ffb6a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of administrative decisions from a military hospital, dated September 1841.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 600.</Line>\n        <Line>Nicolas</Line>\n        <Line>Dumoulin</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1841-09-16\">\n        <Paragraph>\n          <Line>Paris, mil huit Cent quarante Sept, le dix</Line>\n          <Line>Septembre, à trois heures du Soir, Nous Charles Pas-</Line>\n          <Line>cal Lepers, Maire de la Ville d'Oran (Algérie) Officier</Line>\n          <Line>de l'Etat Civil, Sur l'avis qui nous a été donné par</Line>\n          <Line>Mr Ader, Officier d'administration Comptable de</Line>\n          <Line>L'hôpital militaire de cette ville que le nommé Nicolas</Line>\n          <Line>Dumoulin, natal de Metzing commune de Mousselle</Line>\n          <Line>les-Pattelanges, Canton de Chanquemines, Département</Line>\n          <Line>de la Moselle fils de Michel et de Marguerite Klein</Line>\n          <Line>maçon, demeurant à Kergantaz, entré au dit hô-</Line>\n          <Line>pital le seize août présente année, y est décédé le</Line>\n          <Line>huit Septembre courant, à neuf heures et Demie du</Line>\n          <Line>matin, à l'âge de vingt un ans, Acomptagui</Line>\n          <Line>des biens Gontare Pointal, âgé de trente trois</Line>\n          <Line>ans, employé, domicilié et demeurant à Oran</Line>\n          <Line>rue de Duede, et Joseph Salas, âgé de vingt</Line>\n          <Line>trois ans, employé, domicilié et demeurant à</Line>\n          <Line>Oran, rue de Madid, nom, nom demeure trans-</Line>\n          <Line>portés au lieu ci-dessus indiqué et il, nom à été déclaré</Line>\n          <Line>que ledit Nicolas Dumoulin, cruellement Décédé, Désirons</Line>\n          <Line>nous avons donné le present acte d'avis que les dit témoins ont</Line>\n          <Line>Signé avec Nous Officier d'Etat civil, après le present facte.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>Pointal</Line>\n          <Line>Salas.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 601.</Line>\n        <Line>Isidore</Line>\n        <Line>Nicolen</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1841-09-18\">\n        <Paragraph>\n          <Line>L'an, mil huit Cent quarante Sept, le dix</Line>\n          <Line>Septembre à trois heures et Demie du Soir, Nous Charles</Line>\n          <Line>Pascal Lepers, Maire de la Ville d'Oran (Algérie) Officier</Line>\n          <Line>de l'Etat Civil, Sur l'avis qui nous a été donné par</Line>\n          <Line>Mr Ader Officier d'administration, Comptable de</Line>\n          <Line>L'hôpital militaire de cette ville que le nommé</Line>\n          <Line>Isidore Nicolet, natal de Vanchelle les-Quenouilles</Line>\n          <Line>Canton d'Abbeville, Département de la Somme</Line>\n          <Line>de Dominique et de Marie Rose Rouaux, demeurant</Line>\n          <Line>à Menaghim, entré au dit hôpital, le quinze</Line>\n          <Line>août présente année y est décédé le dix Septembre</Line>\n          <Line>dite année à neuf heures du matin, à l'âge de vingt un</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/851f1a1cfe56a782430ffb6a.png",
+    "sha256": "49ccbf1882375986d50cc20386686ec66b3c9712ec5a16c28dc1937226ee3f78",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.246765,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0d2508a9f2062254f30aaf944fa5924970caec6fd00482d87163aa3194945e69",
+    "visual_hash": "454b4ffe4b5e04090b5fb535b0372c947ed90b035cb7a258ca405cbd1254d5f3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.901346500002546,
+  "load_seconds": 2.1569552079890855,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2363555840,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1071,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7d5654ac754959ef15e24b0d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0041.jpg",
+    "canvas_id": "ark:/61561/3a25c8562c0834fd42d643d7accd6515/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3a25c8562c0834fd42d643d7accd6515/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3a25c8562c0834fd42d643d7accd6515",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DUMOULIN, NICOLAS"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0041.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/7d5654ac754959ef15e24b0d.jpg",
+      "sha256": "183b67d4525a613f5ab3ab5af068276c0590bb448e2d3db806cd70285d2c028b",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.23439,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8ac3c88d5bead8b569d9117f020a79a9013b3ba50e548e775651b17a3e7b2db1",
+      "visual_hash": "94a78d850bb9db023fe67ab0405e7bd582380fb02740b471b6a5256d3f70838c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "183b67d4525a613f5ab3ab5af068276c0590bb448e2d3db806cd70285d2c028b",
+    "bytes": 1359248,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/851f1a1cfe56a782430ffb6a.png",
+    "page_id": "851f1a1cfe56a782430ffb6a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/7d5654ac754959ef15e24b0d.jpg",
+    "crop_sha256": "49ccbf1882375986d50cc20386686ec66b3c9712ec5a16c28dc1937226ee3f78"
+  }
+}

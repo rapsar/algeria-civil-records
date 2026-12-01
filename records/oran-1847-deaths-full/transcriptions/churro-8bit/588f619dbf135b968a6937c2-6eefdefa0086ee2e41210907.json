@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "fc455448cd2f678767bca67040c77e7e5068c431b452b95915bba1d09fddbc25",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6eefdefa0086ee2e41210907",
+  "page_id": "588f619dbf135b968a6937c2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record entry concerning Pierre Valette, a soldier, and related attestations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>48</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>par M<Above>r</Above> Ader, Officier d'Administration, Comptable</Line>\n        <Line>de l'hôpital militaire De cette ville, que le</Line>\n        <Line>nommé, Pierre Valette, natal de Calmyar, canton</Line>\n        <Line>de Doughe, département du <Emphasis type=\"underline\">Barr</Emphasis>, fils d'Antoine,</Line>\n        <Line>et de Suzanne, célibataire, <Deletion>obtint</Deletion><Addition>admis</Addition> au Figuiers</Line>\n        <Line>Sanitaire d'Oran, entré au dit hôpital le vingt</Line>\n        <Line>Octobre, présente année, y est décédé le vingt huit</Line>\n        <Line>Octobre dernier, âgé de <Emphasis type=\"underline\">huit</Emphasis> heures et Demi du matin,</Line>\n        <Line>âgé d'âge de vingt quatre ans; <Emphasis type=\"underline\">Accompagné</Emphasis></Line>\n        <Line>des Suivrs Antoine Schacaluga, âgé de trente</Line>\n        <Line>quatre, Afficheur public, domicilié et Demeurant</Line>\n        <Line>à Oran, rue Philippe, et Joseph Salas, âgé de</Line>\n        <Line>vingt trois ans, employé, Domicilié et Demeurant</Line>\n        <Line>à Oran, rue de Tunis, Nous nous sommes</Line>\n        <Line>transportés au lieu ci-dessus indiqué, et il</Line>\n        <Line>nous a été déclaré que le dit Pierre</Line>\n        <Line>Valette, est <Emphasis type=\"underline\">véritablement</Emphasis> décédé. De qui</Line>\n        <Line>nous avons <Emphasis type=\"underline\">donné</Emphasis> le présent acte</Line>\n        <Line>de décès que les dits <Emphasis type=\"underline\">sénoirs</Emphasis>, Antoine</Line>\n        <Line>Schacaluga, et Joseph Salas, ont signé</Line>\n        <Line>avec Nous Officiers de l'état civil.</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 761.-</Line>\n        <Line>Jean</Line>\n        <Line>Nicolai</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>D. Céphès</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'An mil huit cent quarante Sept,</Line>\n        <Line>le premier novembre, a trois heures de</Line>\n        <Line>relevée, Nous Charles Pascal Genest, Maire</Line>\n        <Line>de la ville d'Oran, (Algérie) Officier</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/588f619dbf135b968a6937c2.png",
+    "sha256": "fc455448cd2f678767bca67040c77e7e5068c431b452b95915bba1d09fddbc25",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.152435,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e381654882cd5b23e416a6c1b8aefb55d67af2248d8e84c59e2e5e65a679d3b8",
+    "visual_hash": "a7303d379b0b327ad6335f416cc07b6328e063c848f0265f6c87e241803227e6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.02187291599694,
+  "load_seconds": 2.781930540979374,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 882098176,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 824,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "64e2dab5500b0e75270944c2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0117.jpg",
+    "canvas_id": "ark:/61561/1896d772a4e644f405a24d5c92f62287/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1896d772a4e644f405a24d5c92f62287/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1896d772a4e644f405a24d5c92f62287",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "NICOLAI, JEAN"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0117.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/64e2dab5500b0e75270944c2.jpg",
+      "sha256": "71904b4b0597e50c778d898f8224fa2d3bc35e44dc488757712fed4d50a61756",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.181564,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3ee28a6945274ad214b29ae51cff602a075dd04505d0f0e11d05e6404ecd8cee",
+      "visual_hash": "e8db39b3eb0bbe14af534de9079b21a1ca49c61f85386357654369530878e428",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "71904b4b0597e50c778d898f8224fa2d3bc35e44dc488757712fed4d50a61756",
+    "bytes": 1114529,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/588f619dbf135b968a6937c2.png",
+    "page_id": "588f619dbf135b968a6937c2",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/64e2dab5500b0e75270944c2.jpg",
+    "crop_sha256": "fc455448cd2f678767bca67040c77e7e5068c431b452b95915bba1d09fddbc25"
+  }
+}

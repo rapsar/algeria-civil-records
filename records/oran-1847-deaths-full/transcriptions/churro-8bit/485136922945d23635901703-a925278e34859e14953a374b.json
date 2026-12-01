@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "cea902c4294a2c23c83b2e22398c85fde29190925f1ec766224ebb8e8377b3b0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a925278e34859e14953a374b",
+  "page_id": "485136922945d23635901703",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration from Oran, Algeria, dated April 25, 1857, concerning Charles Pascal Resseps and Noura.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Ch<Emphasis type=\"underline\">o</Emphasis> 206.</Line>\n        <Line>Noura.</Line>\n        <Line>Jehou.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-04-25\">\n        <Paragraph>\n          <Line>et Demeurant à Oran, rue de Fleurs n<Emphasis type=\"underline\">o</Emphasis> 3.</Line>\n          <Line>momentanément à Mascara et de Zara Hénadj</Line>\n          <Line>Israëlite native d’Oran, âgé de Vingt Deux ans</Line>\n          <Line>Sans profession son épouse est Décédée dans l’habi-</Line>\n          <Line>tation de son auteur à l’âge d’un an et Oran même.</Line>\n          <Line>Et lecture faite du présent acte de Décès, le second</Line>\n          <Line>comparaissant a dit ne savoir écrire, le premier ne</Line>\n          <Line>pouvai écrire a cause de la Jollemité du jour du</Line>\n          <Line>Sabbat, Nous Officier de l’état civil avons signé</Line>\n          <Line>les comparans par leur francois.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Signé: P. Resseps Marie</Line>\n          <Line>Je Marie.</Line>\n          <Line>P. Lepesq</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’an mil huit Cent quinante Sept le</Line>\n          <Line>Vingt quatuor avril, à une heure et demie du</Line>\n          <Line>soir, devant Nous Charles Pascal Resseps, Maire</Line>\n          <Line>de la ville d’Oran (Algerie) Officier de l’état civil</Line>\n          <Line>sont comparus les Suivis Jehou ben Jehou, Israëlite</Line>\n          <Line>âgé de trente huit ans, boucher, domicilié et</Line>\n          <Line>Demeurant à Oran, rue Richepause, et Jehou ben</Line>\n          <Line>Fredj Israëlite, âgé de Vingt Cinq ans, marchand</Line>\n          <Line>de Cornetilles, domicilié et demeurant à Oran, rue de</Line>\n          <Line>Fleurs, lesquels nous ont déclaré qu’En Vingt trois</Line>\n          <Line>avril présente année à huit heures du soir la nommée</Line>\n          <Line>Noura, Israëlite native d’Oran, fille légitime de</Line>\n          <Line>Mahlouf Jehou, Israëlite native d’Oran, âgé de</Line>\n          <Line>Trente Cinq ans, teinturier domicilié et demeurant</Line>\n          <Line>à Oran rue Richepause, et de dame Oïohar Jehou</Line>\n          <Line>Israëlite native d’Oran, âgé de Vingt Deux ans</Line>\n          <Line>Sans profession, son épouse est Décédée dans l’habitation</Line>\n          <Line>de ses auteurs à l’âge de dix mois, le premier est en ce</Line>\n          <Line>moment à Sidi Bel Abbes, Et lecture faite du présent</Line>\n          <Line>acte de Décès le premier déclarant a dit ne savoir écrire</Line>\n          <Line>le second ne pouvai écrire a cause de la Jollemité</Line>\n          <Line>du jour de Sabbat Nous Officier de l’état civil avons</Line>\n          <Line>signé les comparans par leur francois, approuvé le</Line>\n          <Line>mot rayé en Co.</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/485136922945d23635901703.png",
+    "sha256": "cea902c4294a2c23c83b2e22398c85fde29190925f1ec766224ebb8e8377b3b0",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.220398,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "2e00244f647001d41a3d177af92084e8881d387b1105ffbb491eaa3477dbd81c",
+    "visual_hash": "9b0e93b7bbd1034e8e8b63a5695c2edb5561684d79bab3127a9491f383c02a52",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.47373854200123,
+  "load_seconds": 2.226067541021621,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2309570560,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1038,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "327dc1d85b64a6df4d5a8682",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0248.jpg",
+    "canvas_id": "ark:/61561/968ca0fd1a43943434a6f21886b271c9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-968ca0fd1a43943434a6f21886b271c9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-968ca0fd1a43943434a6f21886b271c9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "LASCHKAR, SEMHA"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0248.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/327dc1d85b64a6df4d5a8682.jpg",
+      "sha256": "702f46bf7d032ae8a80d7c119594b4422c35dee3c17397ea27f2adde72bc6f7b",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.249146,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6efcc65206a0f83724cdb988cd900d704a8c1fa477a6d40d80faaa77d51210d7",
+      "visual_hash": "f63d96572e1562f0f721178039d5066211c5d8dd6ff940e2d1bc22633ff4a029",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "702f46bf7d032ae8a80d7c119594b4422c35dee3c17397ea27f2adde72bc6f7b",
+    "bytes": 1276139,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/485136922945d23635901703.png",
+    "page_id": "485136922945d23635901703",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4302,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/327dc1d85b64a6df4d5a8682.jpg",
+    "crop_sha256": "cea902c4294a2c23c83b2e22398c85fde29190925f1ec766224ebb8e8377b3b0"
+  }
+}

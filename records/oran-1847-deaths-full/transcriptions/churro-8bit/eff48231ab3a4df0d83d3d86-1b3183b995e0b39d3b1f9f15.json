@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3861e2d76810f453f34ad83828f4ae46c23cd87ca98f3ae1c447a73ada17c7bb",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1b3183b995e0b39d3b1f9f15",
+  "page_id": "eff48231ab3a4df0d83d3d86",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of two birth registrations from Oran, Algeria, dated September 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 994.</Line>\n        <Line>Manuel</Line>\n        <Line>Passo.</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-09-01\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Sept le quinze</Line>\n          <Line>Septembre, à neuf heures et demie de relevé, Devant nous</Line>\n          <Line>Charles Pascal Emery, Marie Delavalle D'Oran, (Algérie)</Line>\n          <Line>Officier de l'etat Civil, Conçernant les Sieurs Benalou</Line>\n          <Line>Carreg, natié de Cartagène province d'Alhucemas Espagne</Line>\n          <Line>âgé de Vingt deux ans ouvrier boulanger, domicilié et</Line>\n          <Line>Demeurant à Oran, rue du Moulin-Rouge, et François</Line>\n          <Line>Auguste Olivier, âgé de trente un ans, maître Boulanger,</Line>\n          <Line>Domicilié et Demeurant à Oran, rue Boulevard Oudinot,</Line>\n          <Line>lesquels nous ont déclaré que aujourd'hui quinze</Line>\n          <Line>Septembre présente année, a borné leurs Domiciles</Line>\n          <Line>le nommé Manuel, natié d'Oran, fils legitime</Line>\n          <Line>du premier déclarant, et de Enamauén Lopez, natié</Line>\n          <Line>d'Alhucemas (Espagne), âgé de dix neuf ans, Sans pro-</Line>\n          <Line>fession, Son épouse est décédé dans l'habitation de</Line>\n          <Line>ses auteurs à l'âge de Cinq mois. Et lecture faite</Line>\n          <Line>du present texte de dix, les comparans par-</Line>\n          <Line>lant français ont signé avec nous Officiers de</Line>\n          <Line>l'etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Bernabe Passo <Emphasis type=\"other\">[rature]</Emphasis></Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 795.</Line>\n        <Line>Manuel</Line>\n        <Line>Passo.</Line>\n        <Line>-</Line>\n        <Line>Jeanne</Line>\n        <Line>Palaget</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-09-01\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Sept le quinze Septembre</Line>\n          <Line>à deux heures de relevé, Nous Charles Pascal Emery-</Line>\n          <Line>Marie Delavalle D'Oran (Algérie) Officiers de l'etat</Line>\n          <Line>Civil Sur l'avis qui nous a été donné par Madame</Line>\n          <Line>La Seconde Destinée de l'hôpital Civil d'Oran</Line>\n          <Line>que la nommé Jeanne Salaget, natié de</Line>\n          <Line>Manny Departement du Guy-de-Dôme, fille</Line>\n          <Line>de Pierre, et de Michel Arabin, entrée au dit hôpital</Line>\n          <Line>le Vingt Cinq août présente année, y est décédée le</Line>\n          <Line>Cinq Septembre Dite année, à neuf heures du soir</Line>\n          <Line>à l'âge de dix sept ans, Accompagné des Sieurs</Line>\n          <Line>Antoine Schacaluga, âgé de trente trois ans, Affreux</Line>\n          <Line>Publie, domicilié et Demeurant à Oran, rue Philippe</Line>\n          <Line>et Joseph Solas, âgé de Vingt trois ans, employé</Line>\n          <Line>domicilié et Demeurant à Oran même rue, nous</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/eff48231ab3a4df0d83d3d86.png",
+    "sha256": "3861e2d76810f453f34ad83828f4ae46c23cd87ca98f3ae1c447a73ada17c7bb",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.222702,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "06ddd89d9cfd5fe854c4f361f73a88cd67419cb1240a2fa38fa0075959c1e0a7",
+    "visual_hash": "a42b2876da5ca42274ccd4d053b697868a08b689158dff5095a0ccaa754f8290",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.56883837500936,
+  "load_seconds": 2.1325994589715265,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 1873231872,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1101,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "1a5e75e40fc3534bfcecf52e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0039.jpg",
+    "canvas_id": "ark:/61561/571717d230be637bd5c7fbc7316f811a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-571717d230be637bd5c7fbc7316f811a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-571717d230be637bd5c7fbc7316f811a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DAVID, FRANCOIS"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0039.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/1a5e75e40fc3534bfcecf52e.jpg",
+      "sha256": "2f612df008daf2dfe5a274588db56fe7d7e8fa0e6ee9f87c7a4f24f6ad28c0d1",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.229813,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6094d3c36f608fb1fc7ef2396e6fab2719ffa1e40baa53c210a451c5c5c9921b",
+      "visual_hash": "6f99152e6d36ec94a67acdee0336bc9fc1724a56a0815376eb262fda1ac4a7d7",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2f612df008daf2dfe5a274588db56fe7d7e8fa0e6ee9f87c7a4f24f6ad28c0d1",
+    "bytes": 1367758,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/eff48231ab3a4df0d83d3d86.png",
+    "page_id": "eff48231ab3a4df0d83d3d86",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/1a5e75e40fc3534bfcecf52e.jpg",
+    "crop_sha256": "3861e2d76810f453f34ad83828f4ae46c23cd87ca98f3ae1c447a73ada17c7bb"
+  }
+}

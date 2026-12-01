@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "de5d6e109b337d0968cdd4031eab1048b74858b3eec4ec41623575616d418bc1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "66cb0646251cf3ce255d4aa0",
+  "page_id": "74f0fce4b85bfae5f829980d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Excerpt from a legal or administrative record concerning Antoine Favret.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>11</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>approuvé le mot</Line>\n        <Line>Cinq à la quatrième</Line>\n        <Line>interligne /.</Line>\n        <Line>Le Maire</Line>\n        <Line>D. Bessepar</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Attendu que, de la Déposition des témoins entendus, il résulte que le Sieur</Line>\n        <Line>Antoine Favret, marchand, est décédé à la Marta, lors de l'Expedition</Line>\n        <Line>du Général Crezal contre Abdelkader, le Vingt-huit Juin mil huit cent trente-cinq ;</Line>\n        <Line>Mendu que le décès de cet individu n'a été constaté ni par l'autorité</Line>\n        <Line>Civile, ni par l'autorité Militaire ; que dès lors il y a nécessité de suppléer</Line>\n        <Line>à cette formalité ;</Line>\n        <Line>Par ces motifs,</Line>\n        <Line>Dit que le Sieur Antoine Favret est décédé à la Marta le Vingt-huit</Line>\n        <Line>Juin mil huit cent trente-Cinq ;</Line>\n        <Line>Ordonne à l'Officier de l'Etat Civil d'Oran d'inscrire sur des registres</Line>\n        <Line>corriant, actes de décès, le présent jugement et d'en faire mention sur ceux</Line>\n        <Line>de l'Epoque où le dit décès a eu lieu ;</Line>\n        <Line>Charge le Ministère Public de l'Exécution du présent jugement.</Line>\n        <Line>En ait et prononcé en audience publique, au palais de Justice à Oran, le</Line>\n        <Line>Vingt-sept février mil huit cent trente-Sept, et par M. l'ordon. Juge,</Line>\n        <Line>Présent M. Ecœffries, juge Suppléant f. f. de Substitut du Procureur Général</Line>\n        <Line>assistés du Greffier.</Line>\n        <Line>Signé l'ordon, et Forcioli, Greffier.</Line>\n        <Line>Enregistré à Oran, le 2 mars 1837, f° 128, C.3, Droit de deux</Line>\n        <Line>francs en Cèdeux, Signé Couvreur.</Line>\n        <Line>Pour l'Expedition délivrée à M. le Substitut du Procureur Général.</Line>\n        <Line>Le Greffier, Signé Forcioli.</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 28.430899832997966,
+  "load_seconds": 1.5767313329997705,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 1952825344,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 770,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "44ed629cf5a7b5a58930c04f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0619.jpg",
+    "canvas_id": "ark:/61561/5b95ffdda38913455fa442e6ba369129/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5b95ffdda38913455fa442e6ba369129/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5b95ffdda38913455fa442e6ba369129",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "FAUVET, ANTOINE"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0619.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "0084c5ad3d0c4c7a37fbcb00d139778e3f47f124b8532edbacd4dadc1f580026",
+    "bytes": 743341,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/74f0fce4b85bfae5f829980d.png",
+    "page_id": "74f0fce4b85bfae5f829980d",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4312,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/44ed629cf5a7b5a58930c04f.jpg",
+    "crop_sha256": "de5d6e109b337d0968cdd4031eab1048b74858b3eec4ec41623575616d418bc1"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9d12c76867194ca071ff16066398ae72070e0e82f86e0fe4db8f0d9553e4ac0a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ea3eecf957e33c0d8f3a745d",
+  "page_id": "bd408ffbfce217a7d2ccc92d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage or civil registration from the Prud'hommes Court, Paris, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>85</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE ROYAL 1.25\"/>\n      <Paragraph>\n        <Line>l'état civil, sont comparus les Suivants</Line>\n        <Line>César Martin, âgé de trente six ans, employé</Line>\n        <Line>aux Ponts et Chaussées, domicilié et demeurant</Line>\n        <Line>à Dian, rue Joubert, et Etienne Roux, âgé</Line>\n        <Line>de vingt cinq ans, employé aux Ponts et Chaussées</Line>\n        <Line>domicilié et demeurant à Dian, rue Tassiano, 10,</Line>\n        <Line>lesquels nous ont déclaré qu'ils, seuz ensemble</Line>\n        <Line>présente année, à deux heures du Soir, les</Line>\n        <Line>nommé Martine Sara, natal de Saint Jean</Line>\n        <Line>de Morine province de la Savoie, royaume</Line>\n        <Line>de Sardaigne, célibataire, domicilié</Line>\n        <Line>à Misinghin territoire d'Oran, demeurant</Line>\n        <Line>en cette ville, rue du Médine, est décédé dans</Line>\n        <Line>son habitation, et âgé de vingt ans. A</Line>\n        <Line>lecture faite du présent acte et déçu les</Line>\n        <Line>comparans ont signé avec Nous Officiers</Line>\n        <Line>de l'état civil</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 836.</Line>\n        <Line>Jean Joseph</Line>\n        <Line>Girard.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L. Martin</Line>\n        <Line>Et Roux</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>En, huit cent quarante Sept, le</Line>\n        <Line>dix Sept novembre, à midi, devant Nous</Line>\n        <Line>Charles Pascal Leupi, Maire de la Ville d'Oran,</Line>\n        <Line>(Algérie) Officiers de l'état civil, sont comparus</Line>\n        <Line>les Suivants Jean Joseph Girard, natal de la</Line>\n        <Line>Fitte France (département des Vosges), âgé</Line>\n        <Line>de trente un ans, Marchal-ferrant, domicilié</Line>\n        <Line>et demeurant à Dian, impasse Pélissier; et</Line>\n        <Line>Enlorgue Jacques Leblond, âgé de vingt Sept ans.</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/bd408ffbfce217a7d2ccc92d.png",
+    "sha256": "9d12c76867194ca071ff16066398ae72070e0e82f86e0fe4db8f0d9553e4ac0a",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.186218,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "4362c6359a88a89c2e43a25edf6866ca5f841ba3a61c207665b9e3089f6eac6d",
+    "visual_hash": "ea1b1326a579ceb9d374eabf1ce43b957c542cbfbeeaba6c4fc19984ddab4314",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 35.441962749988306,
+  "load_seconds": 2.14562779199332,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1949712384,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 783,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a2b20e093645774136b56bc4",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0153.jpg",
+    "canvas_id": "ark:/61561/675847a88b1f5ac5266cd79a52727a8c/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-675847a88b1f5ac5266cd79a52727a8c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-675847a88b1f5ac5266cd79a52727a8c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "GERARD, JEAN, JOSEPH"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0153.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/a2b20e093645774136b56bc4.jpg",
+      "sha256": "335429c0ebf5ea7c02d2661f8f7f3f5bc3a9911125cff771c6d40266e27284b9",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.173538,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4093291e1126c492d0d678a8091f09ae9d2361f59cc7d875d2ced6ebcc87cb9a",
+      "visual_hash": "8360b207deb024aa8e3a84324043244d4f5caeced90018c745197c0ef1298e71",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "335429c0ebf5ea7c02d2661f8f7f3f5bc3a9911125cff771c6d40266e27284b9",
+    "bytes": 1102961,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/bd408ffbfce217a7d2ccc92d.png",
+    "page_id": "bd408ffbfce217a7d2ccc92d",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/a2b20e093645774136b56bc4.jpg",
+    "crop_sha256": "9d12c76867194ca071ff16066398ae72070e0e82f86e0fe4db8f0d9553e4ac0a"
+  }
+}

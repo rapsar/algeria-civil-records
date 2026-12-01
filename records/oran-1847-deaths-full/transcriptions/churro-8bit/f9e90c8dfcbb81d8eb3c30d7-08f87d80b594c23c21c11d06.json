@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "1f2e12c9b7ababaab180f4ac52d2eb392a000922a8f456ae65df2b1a90519ad7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "08f87d80b594c23c21c11d06",
+  "page_id": "f9e90c8dfcbb81d8eb3c30d7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a birth notification and a declaration of paternity in Oran, Algeria, dated October 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N°726 -</Line>\n        <Line>Abdellah</Line>\n        <Line>ben</Line>\n        <Line>Mohammed</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>jeudi hui, vingt trois Octobre présent année</Line>\n          <Line>au matin, le nommé Francisco</Line>\n          <Line>de Saubla, natif de Roja de Almena <Emphasis type=\"underline\">Murdi</Emphasis>,</Line>\n          <Line>fils légitime du premier déclaré, et de</Line>\n          <Line>Salvina Sanchez, natale aussi de Roja</Line>\n          <Line>de Almena, âgé de vingt cinq ans, Sans pro-</Line>\n          <Line>fession, domicilié dans l'habi-</Line>\n          <Line>tation de ses parents, à l'âge de neuf mois</Line>\n          <Line>et quatre jours. Et, après lecture des</Line>\n          <Line>précis acte de décès, les comparant</Line>\n          <Line>au Déclaré ne Savoir rien. Nous</Line>\n          <Line>Officiers de l'état civil, avons signé</Line>\n          <Line>avec le Sieur Hippolyte Demaine</Line>\n          <Line>employé de cette Mairie, lequel</Line>\n          <Line>ayant prêté Sonneur nous a Servi</Line>\n          <Line>d'interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Lestepas</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1857-10-23\">\n        <DateLine>\n          <Line>L'an mil huit Cent quarante Sept, le</Line>\n          <Line>vingt trois Octobre, à trois heures du Soir, devant</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>nous Charles Pascal Lamps, Maire Delaruelle</Line>\n          <Line>d'Oran (Algérie) Officier de l'état Civil, Son com-</Line>\n          <Line>pagnon les Sieurs Fradji ben Asuali, nègre,</Line>\n          <Line>âgé de trente Sept ans, propriétaire, domicilié</Line>\n          <Line>et demeurant à Oran, rue Mont Eslabon; et</Line>\n          <Line>Ali Graca, couloughé, âgé de quarante ans Café-</Line>\n          <Line>tier, domicilié et demeurant à Oran, rue Monttello</Line>\n          <Line>N°11, Lesquels nous ont déclaré, qu'ils, vingt</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/f9e90c8dfcbb81d8eb3c30d7.png",
+    "sha256": "1f2e12c9b7ababaab180f4ac52d2eb392a000922a8f456ae65df2b1a90519ad7",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.16655,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c596836ba1393e27b2eb54459a93d0da75b75b686cc09ef43cb10728d763111e",
+    "visual_hash": "5dacd9b89a7b0cf7433db78c4244e88110b544f5032a633e14f9499a592cf692",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.21517379098805,
+  "load_seconds": 2.1619861660001334,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1903099904,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 777,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a658a4e173ea7540d6515f6a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0101.jpg",
+    "canvas_id": "ark:/61561/6fcf579825b6ce518617627fa02b3620/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-6fcf579825b6ce518617627fa02b3620/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-6fcf579825b6ce518617627fa02b3620",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DUMAS, [SANS]"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0101.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/a658a4e173ea7540d6515f6a.jpg",
+      "sha256": "c8f205ae52249e3147e1741935d942f12e96bc00c9e7eb6bd278fb0c432bbf80",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.180115,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7e6d679963102e2066a3caee2a21929dcfbebd174c97d62178ed9c91978c563f",
+      "visual_hash": "0a792085f93d03504fa8cfd8d6f85e8da1843b955e57fae4b6d6a2f9fdee4815",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c8f205ae52249e3147e1741935d942f12e96bc00c9e7eb6bd278fb0c432bbf80",
+    "bytes": 1155932,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/f9e90c8dfcbb81d8eb3c30d7.png",
+    "page_id": "f9e90c8dfcbb81d8eb3c30d7",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/a658a4e173ea7540d6515f6a.jpg",
+    "crop_sha256": "1f2e12c9b7ababaab180f4ac52d2eb392a000922a8f456ae65df2b1a90519ad7"
+  }
+}

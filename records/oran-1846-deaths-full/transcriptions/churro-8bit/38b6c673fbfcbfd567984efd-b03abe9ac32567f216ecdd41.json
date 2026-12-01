@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8cbe66d54c5ccf63582d66a7c82bef7021ad6d01b6b4da39cfdc964f11f54a8b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b03abe9ac32567f216ecdd41",
+  "page_id": "38b6c673fbfcbfd567984efd",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1856.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 675</Line>\n        <Line>Jouda</Line>\n        <Line>oumouzir.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1856-09-16\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le seize Septembre</Line>\n          <Line>à midi, devant nous Charles Pascal Lepesps, Maire de</Line>\n          <Line>la ville d'Oran (algerie) officier de l'état civil, sont</Line>\n          <Line>Comparus les Suivrs Messaoud Amouzir, israëlite</Line>\n          <Line>Natif d'Oran, âgé de vingt trois ans, marchand de</Line>\n          <Line>quincaillerie, Domicilié et demeurant à Oran rue</Line>\n          <Line>Mont. Ebabor, et Aaron Ochack, âgé de vingt un</Line>\n          <Line>ans, marchand de quincaillerie, Domicilié et demeu-</Line>\n          <Line>rant à Oran, rue d'austerlitz, lesquels nous ont déclaré</Line>\n          <Line>qu'hier quinze Septembre, présente année à</Line>\n          <Line>midi, le nommé Jouda, israëlite, natif d'Oran,</Line>\n          <Line>fils légitime du premier déclarant et de Esther</Line>\n          <Line>Cohen, israëlite, native de Clemen, âgée de dix sept</Line>\n          <Line>ans, Sans profession, Son épouse, est décédé dans</Line>\n          <Line>l'habitation de Ses auteurs, à l'âge d'un an et huit mois</Line>\n          <Line>Et Lecture faite du présent acte de décès, les compa-</Line>\n          <Line>rants partant Français, ont déclaré ne savoir écrire</Line>\n          <Line>Nous officier de l'état civil, avons Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>D. Lepesps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 676.</Line>\n        <Line>Jean Baptiste</Line>\n        <Line>Marchand</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1856-09-10\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le dix Sept</Line>\n          <Line>Septembre, à midi, devant nous Charles Pascal</Line>\n          <Line>Lepesps, Maire de la ville d'Oran (algerie) officier</Line>\n          <Line>de l'état civil, sont Comparus les Suivrs, Claude</Line>\n          <Line>Louis Edouard Janvier, natif de Besançon</Line>\n          <Line>Département du Doubs, âgé de quarante ans,</Line>\n          <Line>Maitre armurier au quatrième régiment</Line>\n          <Line>d'Infanterie de ligne, en garnison à Oran, domicilié</Line>\n          <Line>au dito Besançon, et Adme Lamorlette, âgé de</Line>\n          <Line>vente cinq ans, Maitre tailleur, au premier</Line>\n          <Line>Bataillon d'Infanterie légère d'Afrique, en</Line>\n          <Line>garnison à Oran, y domicilié ; lesquels nous ont</Line>\n          <Line>déclaré que cependant huit, dix Sept Septembre</Line>\n          <Line>présente année, à sept heures du matin, le nommé</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/38b6c673fbfcbfd567984efd.png",
+    "sha256": "8cbe66d54c5ccf63582d66a7c82bef7021ad6d01b6b4da39cfdc964f11f54a8b",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.136444,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "142950388c99168deef7b92299a23faeb2ac8043cb9845db44fa3ef27c325aa2",
+    "visual_hash": "cfcc97a20b518490dbe454d7ea6403fd286398cc4bec0d150a238ba47fd0c00f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.778758250002284,
+  "load_seconds": 2.2117464170150924,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1399930880,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1016,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c2da6e504557e4f25496818e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0471.jpg",
+    "canvas_id": "ark:/61561/07af4b0b5ebe9642e6ac5b3fc20a6afa/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-07af4b0b5ebe9642e6ac5b3fc20a6afa/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-07af4b0b5ebe9642e6ac5b3fc20a6afa",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "GARCIA, MARIA DEL ROSARIO"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0471.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/c2da6e504557e4f25496818e.jpg",
+      "sha256": "68a7cfb36f70b98c0ab8e441ac32b82e44ab1fddcdc9b7c4a093045ded660e3d",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.12793,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "49191d6e7d07b0bb8ba7ba95eb98fb2d7d03bb6195114779deb5f466daf4b4d7",
+      "visual_hash": "7ea7fb954300969af3c42bca7c81e0be7329ad9bf15ec56e1952c6133bdf3b0e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "68a7cfb36f70b98c0ab8e441ac32b82e44ab1fddcdc9b7c4a093045ded660e3d",
+    "bytes": 1026600,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/38b6c673fbfcbfd567984efd.png",
+    "page_id": "38b6c673fbfcbfd567984efd",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/c2da6e504557e4f25496818e.jpg",
+    "crop_sha256": "8cbe66d54c5ccf63582d66a7c82bef7021ad6d01b6b4da39cfdc964f11f54a8b"
+  }
+}
