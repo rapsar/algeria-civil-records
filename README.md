@@ -63,7 +63,7 @@ algeria-civil-records export --register oran-1846-deaths --model churro-8bit
 
 Saved model text and provenance are under `records/<register-id>/transcriptions/<explicit-model-name>/`. CHURRO `.txt` files contain its original XML output; matching JSON includes text, source URLs, hashes, crop geometry and inference settings. CHURRO produces XML directly; the pipeline derives human-readable exports from it.
 
-Exports appear under `records/<register-id>/entry-exports/<model>/`: entry JSON, Markdown and self-contained HTML with collapsed entries headed by name and an explicitly readable act date. Ambiguous/malformed entry drafts remain blank. Missing page readings retain a gap so neighboring acts are not joined across them. Entry matching and dates remain unverified. Multiple experimental readings for the same crop require selecting a run before exporting.
+Exports appear under `records/<register-id>/entry-exports/<model>/` as entry JSON, Markdown and self-contained HTML with collapsed entries headed by name and an explicitly readable act date. The exporter marks missing scans and leaves entry drafts blank when they cross a gap. An interrupted run can export saved page readings and assemble drafts from the available catalogue links. Entry matching and dates remain unverified. Multiple experimental readings for the same crop require selecting a run before exporting.
 
 Original model output is preserved separately from human-reviewed entry annotations. Previously assembled 1837 drafts and cautions are stored under `entry-drafts/`; generated reading copies can be rebuilt and are excluded from Git by default.
 

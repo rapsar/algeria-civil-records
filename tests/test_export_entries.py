@@ -1,5 +1,9 @@
+import tempfile
 import unittest
-from algeria_civil_records.export_entries import page_lines,candidates,is_opening,name_score
+from pathlib import Path
+
+from algeria_civil_records.export_entries import page_lines,candidates,is_opening,name_score,export
+from algeria_civil_records.utils import read_json, stable_id, write_json, write_jsonl
 
 
 def page(pid,body):
@@ -73,3 +77,78 @@ class RegisterReadingTests(unittest.TestCase):
             self.assertEqual(result.count('</article>'),2)
             self.assertIn('<title>Register</title>',result)
             self.assertNotIn('Oran · 1837',result)
+
+
+class PartialExportTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.cfg = {'data':tmp.name,'register':{'register_id':'fixture','municipality':'Oran',
+                                               'register_year':1846,'record_type':'death'},
+                    'models':{'churro-8bit':{'repo':'fixture/churro','quantize_bits':8}}}
+        self.folder = Path(tmp.name)/'registers/fixture'
+        self.out = self.folder/'entry-exports/churro-8bit'
+
+    def add_scan(self, name, body=None):
+        service='https://recherche-bases-anom.culture.gouv.fr/iiif/'+name
+        scan={'image_id':stable_id(service),'service_url':service,'source_url':service+'/full/max/0/default.jpg'}
+        if body is None:
+            return scan, None
+        source=dict(scan,page_id=name,side='left',crop_sha256=name,sha256=name,crop_box=[0,0,10,10],
+                    coordinate_system='fixture')
+        reading=page(name,body)['result']
+        reading.update(source=source,image_sha256=name)
+        write_json(self.folder/'transcriptions/churro-8bit'/f'{name}-fixture.json',reading)
+        return scan, source
+
+    def add_catalogue_entry(self, suffix, scan=None):
+        row={'ark':'ark--61561-'+suffix,'manifest_url':'https://recherche-bases-anom.culture.gouv.fr/'+suffix}
+        if scan:
+            manifest={'metadata':[{'label':'Nom principal','value':'Alpha, Alice'}],
+                      'sequences':[{'canvases':[{'@id':'canvas-'+suffix,'images':[{'resource':{
+                          'service':{'@id':scan['service_url']}}}]}]}]}
+            write_json(self.folder/'manifests'/f'{suffix}.json',manifest)
+        return row
+
+    def test_skipped_scan_prevents_draft_from_using_following_page(self):
+        words=' '.join(f'mot{i}' for i in range(70))
+        first,a=self.add_scan('001','<Paragraph><Line>L’an mil huit cent quarante-six</Line>'
+                              '<Line>Devant nous le maire Alpha Alice</Line><Line>'+words+'</Line></Paragraph>')
+        gap,_=self.add_scan('002')
+        last,c=self.add_scan('003','<Paragraph><Line>Continuation of an unrelated entry, lecture et signé</Line></Paragraph>')
+        row=self.add_catalogue_entry('aa',first)
+        write_jsonl(self.folder/'images.jsonl',[first,gap,last])
+        write_jsonl(self.folder/'pages.jsonl',[a,c])
+        write_jsonl(self.folder/'catalogue-entries.jsonl',[row])
+
+        rows,summary=export(self.cfg)
+        self.assertEqual(summary['missing_source_scans'],1)
+        self.assertEqual(rows[0]['text'],'')
+        self.assertIn('missing_source_scan',rows[0]['blank_reasons'])
+        candidates=read_json(self.out/'segmentation-candidates.json')
+        self.assertNotIn('unrelated',candidates[0]['text'])
+        self.assertIn('Continuation of an unrelated entry',(self.out/'register.html').read_text())
+
+    def test_partial_catalogue_uses_saved_links_and_keeps_missing_manifest_blank(self):
+        scan,source=self.add_scan('001','<Paragraph><Line>Available reading</Line></Paragraph>')
+        missing=self.add_catalogue_entry('aa')
+        linked=self.add_catalogue_entry('bb',scan)
+        write_jsonl(self.folder/'pages.jsonl',[source])
+        write_jsonl(self.folder/'catalogue-entries-partial.jsonl',[missing])
+        write_jsonl(self.folder/'catalogue-image-links.jsonl',[linked,linked])
+
+        rows,summary=export(self.cfg)
+        self.assertEqual(summary['catalogue_coverage'],'partial')
+        self.assertEqual(summary['missing_catalogue_manifests'],1)
+        self.assertEqual([r['entry_id'] for r in rows],[missing['ark'],linked['ark']])
+        self.assertEqual(rows[0]['blank_reasons'],['catalogue_manifest_unavailable'])
+        self.assertIn('Available reading',(self.out/'register.html').read_text())
+
+    def test_page_readings_export_without_catalogue(self):
+        _,source=self.add_scan('001','<Paragraph><Line>Available reading</Line></Paragraph>')
+        write_jsonl(self.folder/'pages.jsonl',[source])
+        rows,summary=export(self.cfg)
+        self.assertEqual(rows,[])
+        self.assertEqual(summary['catalogue_coverage'],'unavailable')
+        self.assertEqual(summary['saved_page_readings'],1)
+        self.assertIn('Available reading',(self.out/'register.html').read_text())

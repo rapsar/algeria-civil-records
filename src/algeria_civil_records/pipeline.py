@@ -1,6 +1,7 @@
 """Incremental processing adapted from the working full-register runner."""
 import subprocess,sys,time,shutil
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from .individual_404 import Client,log_failure,check_network,http_status
 from .acquisition_health import ServiceUnavailable
 from .image_quality import repeated_images,ImageRejected
@@ -150,8 +151,13 @@ def _stream(cfg,config_path,model,keep_images=False,local_only=False,discovery=N
         write_jsonl(folder/'pages.jsonl',list(known_pages.values()))
         worker_started=time.time()
         try:
-            subprocess.run([sys.executable,'-m','algeria_civil_records.transcribe','--config',str(config_path),
-                            '--model',model,'--page-manifest',str(folder/'stream-current-pages.jsonl')]+(['--offline'] if local_only else []),check=True,cwd=ROOT)
+            with TemporaryDirectory(prefix='algeria-ocr-') as tmp:
+                result_manifest=Path(tmp)/'results.json'
+                subprocess.run([sys.executable,'-m','algeria_civil_records.transcribe','--config',str(config_path),
+                                '--model',model,'--page-manifest',str(folder/'stream-current-pages.jsonl'),
+                                '--result-manifest',str(result_manifest)]+(['--offline'] if local_only else []),
+                               check=True,cwd=ROOT)
+                outputs=read_json(result_manifest)
         except subprocess.CalledProcessError as exc:
             validation_failures=[]
             for page in pages:
@@ -165,21 +171,17 @@ def _stream(cfg,config_path,model,keep_images=False,local_only=False,discovery=N
                        'pages':pages,'failures':validation_failures,'error':str(exc)})
             print('Rejected page retained for review; continuing to later scans',flush=True)
             continue
-        artifacts=[];spec=cfg['models'][model]
+        if set(outputs)!={page['page_id'] for page in pages}:
+            raise ValueError('Worker outputs do not cover the requested pages')
+        artifacts=[]
+        output_folder=(folder/'transcriptions'/model).resolve()
         for page in pages:
-            matches=[]
-            for path in (folder/'transcriptions'/model).glob(f'{page["page_id"]}-*.json'):
-                result=read_json(path)
-                if (result['image_sha256']==page['crop_sha256'] and result.get('transcription_status')=='reviewed_nontext'
-                    and result.get('requested_model_id')==spec['repo'] and result.get('input_image_validation',{}).get('reviewed_nontext')):
-                    matches.append(path);continue
-                if (result['image_sha256']==page['crop_sha256'] and result['model_id']==spec['repo']
-                    and result['requested_revision']==spec['revision'] and result['max_tokens']==spec['max_tokens']
-                    and result.get('system_prompt')==spec.get('system_prompt')
-                    and result.get('conversion',{}).get('bits')==spec.get('quantize_bits')):
-                    matches.append(path)
-            if not matches:raise ValueError('Worker returned without a matching saved reading')
-            path=max(matches,key=lambda p:p.stat().st_mtime)
+            path=(ROOT/outputs[page['page_id']]).resolve()
+            if path.parent!=output_folder or path.suffix!='.json':
+                raise ValueError('Worker produced an output path outside the expected model files')
+            result=read_json(path)
+            if result.get('page_id')!=page['page_id'] or result.get('image_sha256')!=page['crop_sha256']:
+                raise ValueError('Worker produced a result for a different page or crop')
             for artifact in [path,path.with_suffix('.txt')]:
                 artifacts.append({'path':str(artifact),'sha256':digest(artifact)})
         # Commit text/provenance checksums before deleting any image. On interruption,
