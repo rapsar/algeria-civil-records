@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c97ae49b1320ad38c13751d4c4f2a005ab75884b4a35ddf848c99010148c33ae",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "fa129362dd9953930e3ea9b8",
+  "page_id": "ebdd89ce73ad501502a06c44",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before notary P. F. Renaud in Oran, Algeria, dated June 1, 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>10</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 450</Line>\n        <Line>Marie Emilie</Line>\n        <Line>Ferrer</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <RecordEntry date=\"1848-06-01\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le premier Juin, à neuf heures</Line>\n          <Line>du matin, devant nous Jean Felix Renaud (Libon) Maire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état civil, a comparu</Line>\n          <Line>le sieur Jean Honoré Ferrez, maréchal ferrant, âgé de</Line>\n          <Line>vingt neuf ans, domicilié et demeurant à Kegantbak, faubourg</Line>\n          <Line>d'Oran; lequel nous a déclaré qu'il, lui, tente un Mai, à dix</Line>\n          <Line>heures du matin, il est né en son domicile un enfant du sexe</Line>\n          <Line>féminin qu'il vous présente, et auquel il déclare vouloir donner</Line>\n          <Line>les prénoms de Marie-Emilie, déclarant l'avoir eu</Line>\n          <Line>de vingt heures, son épouse, demeurant avec lui. Les dites</Line>\n          <Line>présentation et déclaration faite en présence des sieurs, Jean</Line>\n          <Line>Augustin Alexandre Lecuyer, âgé de vingt six ans, horloger</Line>\n          <Line>demeurant rue Napoléon, et Louis Girard, âgé de trente</Line>\n          <Line>ans horloger, demeurant à Oran, même rue, tous deux y</Line>\n          <Line>domiciliés. Et, lecture faite du présent acte de naissance, les</Line>\n          <Line>Comparans ont signé avec nous, officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Ferrez</Line>\n          <Line>Lecuyer</Line>\n          <Line>Louis Girard</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 451</Line>\n        <Line>Marie Louise</Line>\n        <Line>Casile</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-06-01\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le premier Juin à neuf</Line>\n          <Line>heures un quart du matin, devant nous Jean Felix Renaud</Line>\n          <Line>(Libon), Maire de la ville d'Oran (Algérie) officier de l'état civil</Line>\n          <Line>a comparu, le sieur Paulin Mari Gaston Carayol, Veuve</Line>\n          <Line>de L'Enigisthement et dard domainier, âgé de vingt huit ans, domicilié</Line>\n          <Line>et demeurant à Oran, rue de l'arsenal, lequel nous a déclaré</Line>\n          <Line>qu'il, lui, tente un Mai, à midi, la nommée Pauline Casile, son</Line>\n          <Line>profession, Alébatarie, âgé de vingt ans, domiciliée et demeurant à</Line>\n          <Line>Oran, rue de l'arsenal, est accouché en son domicile, d'un enfant</Line>\n          <Line>du sexe féminin qui nous est présenté, issu de père inconnu, et</Line>\n          <Line>auquel on donner les prénoms de Marie Louise; les dites</Line>\n          <Line>présentation et déclaration faite en présence des sieurs</Line>\n          <Line>Ernest Alexandre Lecointe, âgé de vingt six ans, se numérinaire</Line>\n          <Line>des domaines, demeurant à Oran, rue Napoléon, et Jean</Line>\n          <Line>Amilcar, Bouille, âgé de vingt six ans, se numérinaire des</Line>\n          <Line>domaines, demeurant à Oran, même rue, tous deux y domiciliés.</Line>\n          <Line>Et lecture faite du présent acte de naissance, les comparans</Line>\n          <Line>ont signé avec nous, officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Lecointe</Line>\n          <Line>A. Bouille</Line>\n          <Line>Le Maire</Line>\n          <Line>P. F. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/ebdd89ce73ad501502a06c44.png",
+    "sha256": "c97ae49b1320ad38c13751d4c4f2a005ab75884b4a35ddf848c99010148c33ae",
+    "width": 2319,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.195053,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ae814ca066f2c3e4f9cc68487bba6559e5f4b7b1690d84a7ba9ab76b9f470508",
+    "visual_hash": "9c144460f218537ad1622d7e3aa9482eb22e94bdb06932905d6e19331d80ca67",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.56156954204198,
+  "load_seconds": 2.1185493750381283,
+  "peak_mlx_bytes": 6090611950,
+  "process_peak_rss_bytes": 924221440,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1292,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ae855eead90d876e9e9a57fd",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0207.jpg",
+    "canvas_id": "ark:/61561/a81f90ea7639e594fc4e685994a374d6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a81f90ea7639e594fc4e685994a374d6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a81f90ea7639e594fc4e685994a374d6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "CHATAIL, AIMEE, FRANCOISE"
+    },
+    "declared_width": 4478,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0207.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4478,
+    "info_height": 3104,
+    "width": 4478,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/ae855eead90d876e9e9a57fd.jpg",
+      "sha256": "5199bccd4effa5751c2fff5c38cb47ac58897c4cb412a126670489668ff82e4a",
+      "width": 4478,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.165237,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c72ea27fa5632153bcb3d5850190e8d205b32d36918413e72ce893605ca1f2c1",
+      "visual_hash": "968d480ec682d059c6e8a9f53b4890042b0acbbb059a0f175da148b2fd073c93",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5199bccd4effa5751c2fff5c38cb47ac58897c4cb412a126670489668ff82e4a",
+    "bytes": 1230744,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/ebdd89ce73ad501502a06c44.png",
+    "page_id": "ebdd89ce73ad501502a06c44",
+    "side": "right",
+    "crop_box": [
+      2159,
+      0,
+      4478,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/ae855eead90d876e9e9a57fd.jpg",
+    "crop_sha256": "c97ae49b1320ad38c13751d4c4f2a005ab75884b4a35ddf848c99010148c33ae"
+  }
+}

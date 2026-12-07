@@ -1,0 +1,125 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a9831e8064701147c4468441508eff1cc3d62a45cd76910cd87f8012641a92cd",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "704936fab1fa895b6d070154",
+  "page_id": "c2bdb64f776e3a28a628a72c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a declaration or testimony, likely related to a death or legal matter, dated 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>88</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>approuvé le mot</Line>\n        <Line>just, à la premiere</Line>\n        <Line>ligne : Le maire</Line>\n        <Line>P. Celsepax</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>† <Deletion>et</Deletion> <Addition>ont</Addition> comparu les sieurs David</Line>\n        <Line>Benichou, âgé de quarante un ans, Journalier,</Line>\n        <Line>Demeurant Impasse Léopold N° 4, et Joseph</Line>\n        <Line>Ben Kalifa, âgé de trente neuf ans, fabricant,</Line>\n        <Line>Demeurant aussi en cette ville, Impasse Ybras,</Line>\n        <Line>N° 11; lesquels nous ont déclaré que hier, à</Line>\n        <Line>midi, ainsi qu'il est constaté par le certificat</Line>\n        <Line>ci-annexé de Mr. le Docteur Blanc, est décédé,</Line>\n        <Line>au Domicile Paternel et maternel, le nommé</Line>\n        <Line>Joseph Ben Sussen, âgé de dix mois, fils de</Line>\n        <Line>Jacob Ben Sussen, absent depuis huit mois, et</Line>\n        <Line>de Sultana Ben Kalifa, Son épouse légitime,</Line>\n        <Line>tous deux de mascara et domiciliés à</Line>\n        <Line>oran, y demeurant rue Napoléon N° 70.</Line>\n        <Line>Les dits témoins non Parents du défunt.</Line>\n        <Line>Et les dits comparans, requis de</Line>\n        <Line>signer le présent acte de décès, ont</Line>\n        <Line>déclaré ne savoir ; et nous, officier de</Line>\n        <Line>l'Etat-civil, l'avons signé cever le sieur</Line>\n        <Line>Dusef abraham, Sous-Inspecteur de police,</Line>\n        <Line>faisant fonctions d'Interprète.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>P. Celsepax</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 183.</Line>\n        <Line>Juan Pastor</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cents trente-sept, le trente,</Line>\n        <Line>novembre, nous disons le premier décembre,</Line>\n        <Line>à huit heures du matin, Devant nous, Charles-</Line>\n        <Line>Pascal Lesseps maire, officier de l'Etat-civil</Line>\n        <Line>à oran (afrigue), sont comparus, les sieurs</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/c2bdb64f776e3a28a628a72c.png",
+    "sha256": "a9831e8064701147c4468441508eff1cc3d62a45cd76910cd87f8012641a92cd",
+    "width": 2254,
+    "height": 3136,
+    "format": "PNG",
+    "ink_fraction": 0.121735,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9eebb0a03c6f3dd2d2bedf648e5d1e339eae29baae0008d5c7f60814a280780d",
+    "visual_hash": "284e1b6441ae1d8bbf22ec27e33ba3dab96a1cd99d4c070422b79f915a620960",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.67607849999331,
+  "load_seconds": 2.375608790986007,
+  "peak_mlx_bytes": 6101656356,
+  "process_peak_rss_bytes": 2903212032,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 821,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f655ce601177df4469f2abd0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0010.jpg",
+    "canvas_id": "ark:/61561/c1a436e111d9487550c007cd70ee8147/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-c1a436e111d9487550c007cd70ee8147/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-c1a436e111d9487550c007cd70ee8147",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BEN SUSSEN, JOSEPH"
+    },
+    "declared_width": 4347,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0010.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4347,
+    "height": 3136,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1837-deaths-full/f655ce601177df4469f2abd0.jpg",
+      "sha256": "038566186c7547182785a92bafcba8ae5436256b0207acf82b131da0fd570837",
+      "width": 4347,
+      "height": 3136,
+      "format": "JPEG",
+      "ink_fraction": 0.143951,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9f418ffc65bd3ab77d4e0b108fca9cb4be16526de96a7795295f0736f568d4dc",
+      "visual_hash": "f70181228f398bd074ae05580532b04675fe3cfe1a529ce8fcc16e22fc64312f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "038566186c7547182785a92bafcba8ae5436256b0207acf82b131da0fd570837",
+    "bytes": 1024943,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/c2bdb64f776e3a28a628a72c.png",
+    "page_id": "c2bdb64f776e3a28a628a72c",
+    "side": "right",
+    "crop_box": [
+      2093,
+      0,
+      4347,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/f655ce601177df4469f2abd0.jpg",
+    "crop_sha256": "a9831e8064701147c4468441508eff1cc3d62a45cd76910cd87f8012641a92cd"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4d5e9b9b8907800067d8e7df6114cfccc2e92641dfc22ca2b3a0dd5fac05e9ba",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "fdfce042908635ae345a4fe0",
+  "page_id": "274b649c4dac1f2abe37483d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of handwritten paper, likely a page from a register.</PhysicalDescription>\n    <Description>Record of a declaration made by Charles-Pascal Letessier, an officer of the civil state, concerning the death of Jules Denis Bois, a soldier. The declaration was made before the notary Duraud on September 28, 1870.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No. 139.</Line>\n        <Line>me</Line>\n        <Line>Jules Denis</Line>\n        <Line>Bois.</Line>\n        <Line>XXXX</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'au mil huit cent trente Sept, le vingt-trois</Line>\n        <Line>Septembre, à huit heures du matin, devant nous,</Line>\n        <Line>Charles-Pascal Letessier, maire, officier de l'Etat</Line>\n        <Line>civil à Oran (afrique), est comparu le sieur</Line>\n        <Line>Duraud, (Alexis-alphonse), âgé de Vingt-neuf ans,</Line>\n        <Line>Guéris, au deuxième corps de guerre, de cette division,</Line>\n        <Line>demeurant rue Wagram, No 9; Lequel a déclaré</Line>\n        <Line>qu'hier, à dix heures et demie du soir, il est</Line>\n        <Line>décédé, au domicile maternel, le nommé Jules</Line>\n        <Line>devis Bois, fils reconnu par le dit duraud, et</Line>\n        <Line>de Victoire françoise Bosq, légitimement mariés</Line>\n        <Line>avec lui le six courant. La mère âgée vingt-</Line>\n        <Line>quatre ans, et l'enfant décédé âgé de deux ans. –</Line>\n        <Line>La present declaration faite en présence du sieur</Line>\n        <Line>Badin, Victor-Joseph, âgé de Vingt Sept ans,</Line>\n        <Line>Secrétaire à l'état-major de la Division, demeurant</Line>\n        <Line>au château-neuf; et Roche, francois, âgé de trente</Line>\n        <Line>trois ans, demeurant Place d. l'hôpital, No 2, et</Line>\n        <Line>constitut. et a le comparant signé avec nous, officier</Line>\n        <Line>de l'Etat-civil, le present acte de décès, ainsi que les</Line>\n        <Line>deux témoins ses décernmis et qualifiés, après</Line>\n        <Line>lecture.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Duraud</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Bois</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>D. Letessier</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>approuvé le mot</Line>\n        <Line>maternel à la</Line>\n        <Line>neuvième ligne;</Line>\n        <Line>Le maire</Line>\n        <Line>D. Letessier</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/274b649c4dac1f2abe37483d.png",
+    "sha256": "4d5e9b9b8907800067d8e7df6114cfccc2e92641dfc22ca2b3a0dd5fac05e9ba",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.136795,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "21cefed8bef6adba931dae87a240f84b1aa1afc73d5b548142a67e0e22631730",
+    "visual_hash": "2ae00f9e2b8887b8939f6d3c251e5cbbcc8eccdd428d00dbfa465ce26a1fdc1c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 37.80416558300203,
+  "load_seconds": 2.001532791997306,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2759966720,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 855,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2cf4c6065b7d4385909fec77",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0671.jpg",
+    "canvas_id": "ark:/61561/e1addbb1082c6099aa9e4ded2e8b2b54/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e1addbb1082c6099aa9e4ded2e8b2b54/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e1addbb1082c6099aa9e4ded2e8b2b54",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BOSQ, VICTOIRE, FRANCOISE"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0671.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "e5ec364af4e2bef9aafdcc281c541a828c3b7ca25027c7ed3bfe58a9468892c0",
+    "bytes": 949562,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/274b649c4dac1f2abe37483d.png",
+    "page_id": "274b649c4dac1f2abe37483d",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/2cf4c6065b7d4385909fec77.jpg",
+    "crop_sha256": "4d5e9b9b8907800067d8e7df6114cfccc2e92641dfc22ca2b3a0dd5fac05e9ba"
+  }
+}

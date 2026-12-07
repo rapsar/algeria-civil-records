@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "fb98de83f0264c5eed4009759e9d0e100ed32bd8e244bff2a55ad84673d2e76c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "9ed7b232f600abb4e5a4be74",
+  "page_id": "81b13c73af02c6451016a43c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage declarations recorded in Oran, Algeria, on May 28, 1888.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 442.</Line>\n        <Line>Antonia</Line>\n        <Line>Quesada</Line>\n        <Line>Espagnoles</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1888-05-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le vingt huit mai à neuf heures</Line>\n          <Line>du matin, devant nous Jean Pierre Renaud-Libon, chevalier de la</Line>\n          <Line>Légion d'honneur, maire de la ville d'Oran, algérie, officier du service</Line>\n          <Line>civil, et comparant le sieur Manuel Quesada, natif de Barcelone,</Line>\n          <Line>l Espagne, âgé de trente ans, journalier, domicilié à Oran</Line>\n          <Line>à Oran rue Monthabor, lequel nous a déclaré que le sieur Antonia</Line>\n          <Line>Quesada, âgé de vingt huit ans, sans profession, son épouse</Line>\n          <Line>légitime demeurant pour lui, il déclare donner à l'enfant la prenom de Antonia, espagnoles</Line>\n          <Line>et déclarons, faits en présence du sieur Jose Fernandez, agé de</Line>\n          <Line>Quinze ans, journalier, domicilié et demeurant à Oran, rue de la</Line>\n          <Line>Domane, et Miguel Quesada, son frère, âgé de quinze ans,</Line>\n          <Line>journalier, domicilié à Oran rue de Berlins, et l'enfant</Line>\n          <Line>faite de ses mains par le sieur Jose Fernandez avec les inscrits</Line>\n          <Line>par nous, officiers de l'etat civil, avons signé avec les inscrits</Line>\n          <Line>Joseph Solas</Line>\n          <Line>interprète en attestant.</Line>\n          <Line>P. Renaud Libon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 443.</Line>\n        <Line>Juan</Line>\n        <Line>Gil</Line>\n        <Line>Es</Line>\n        <Line>pagnoles</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1888-05-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le vingt huit mai à neuf</Line>\n          <Line>heures du matin, devant nous Jean Pierre Renaud-Libon,</Line>\n          <Line>chevalier de la Légion d'honneur, maire de la ville d'Oran, algérie,</Line>\n          <Line>officier du service civil, et comparant le sieur Jose Gil, natif</Line>\n          <Line>de Mahon, (possesseur espagnol) âgé de trente six ans, jardinier,</Line>\n          <Line>domicilié et demeurant route de la Serbie, banlieue d'Oran, légitime</Line>\n          <Line>nous a déclaré que l'âge d'être, vingt huit ans, et que son habitation est</Line>\n          <Line>lieuse du jour, il est né dans son habitation son enfant du sexe</Line>\n          <Line>masculin qu'il nous présente et lui déclarant le prenom de Juan</Line>\n          <Line>Pons, natif de la même langue et de race, âgé de trente six</Line>\n          <Line>ans, sans profession, son épouse légitime demeurant pour lui,</Line>\n          <Line>il déclare vouloir donner à l'enfant le prenom de Juan ;</Line>\n          <Line>espagnoles et déclarons faits en présence des sieurs Joseph</Line>\n          <Line>Mansano, âgé de trente six ans, journalier, domicilié et demeurant</Line>\n          <Line>à Oran, place du Personnel, et Augustin Gil, âgé de</Line>\n          <Line>vingt huit ans, journalier, domicilié et demeurant à la même</Line>\n          <Line>place, et l'enfant fait de ses mains avec les inscrits</Line>\n          <Line>par nous, officiers de l'etat civil, avons signé avec les inscrits</Line>\n          <Line>Joseph Solas interprète en</Line>\n          <Line>celle manière.</Line>\n          <Line>P. Renaud Libon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/81b13c73af02c6451016a43c.png",
+    "sha256": "fb98de83f0264c5eed4009759e9d0e100ed32bd8e244bff2a55ad84673d2e76c",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.229462,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9a885220ac913f5154e9915a87610e6676bcc0862100d036081c1bf5cdb71ab0",
+    "visual_hash": "873e66e24d7938a3ffdabddb839c09b84ef826e77ae7fad24c7f1dc36f1c9faa",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 101.28228987500188,
+  "load_seconds": 2.092461584001285,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2515795968,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1205,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "48e4e5852c1d4c55d6284669",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0704.jpg",
+    "canvas_id": "ark:/61561/2f58505fc2b1b0416705d517504e0b84/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2f58505fc2b1b0416705d517504e0b84/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2f58505fc2b1b0416705d517504e0b84",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "QUESADA, ANTONIA"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0704.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/48e4e5852c1d4c55d6284669.jpg",
+      "sha256": "9ba72c88a645a4bcfbd4a4f0d40769fa4a1c4f18ce190abf70c93003a173bef8",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.189789,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e6a4a3567b428dfa545a26694cc51e304c6dded0ec4dd643f9d9990df7077e1b",
+      "visual_hash": "53f3a27c199f2459a30d2c43e06a252960d472dde9f3e8aa654dfa34e7b5e398",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "9ba72c88a645a4bcfbd4a4f0d40769fa4a1c4f18ce190abf70c93003a173bef8",
+    "bytes": 1327815,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/81b13c73af02c6451016a43c.png",
+    "page_id": "81b13c73af02c6451016a43c",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/48e4e5852c1d4c55d6284669.jpg",
+    "crop_sha256": "fb98de83f0264c5eed4009759e9d0e100ed32bd8e244bff2a55ad84673d2e76c"
+  }
+}

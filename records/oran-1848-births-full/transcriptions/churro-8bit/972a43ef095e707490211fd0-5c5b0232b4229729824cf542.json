@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "59147fadbc4c76c6bedb04b0c1f124f81129223acaad4c3833c456ae4fa00f13",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5c5b0232b4229729824cf542",
+  "page_id": "972a43ef095e707490211fd0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a birth declaration in Oran, Algeria, dated December 8, 1848, concerning Jose Agueda and Josefa Fernandez.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>36</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N.º 928.</Line>\n        <Line>Antonio. Vicente</Line>\n        <Line>Agueda</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>vingt-trois ans, cordonnier, demeurant impasse Wagram,</Line>\n        <Line>tous les deux domiciliés à Oran. Et, après lecture</Line>\n        <Line>du present acte de naissance, le sieur Jouma</Line>\n        <Line>Levi a déclaré ne savoir écrire. Nous, Officiers de</Line>\n        <Line>l'Etat-civil, avons signé avec les deux témoins.</Line>\n        <Line>Tous parlent français.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>J. F. Renaud (Lecour</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line><Initial type=\"simple\">L</Initial>'an Mil huit cent quarante huit, le huit Décembre,</Line>\n        <Line>à huit heures du matin, devant Nous, Jean-Félix</Line>\n        <Line>Renaud (Lecour), Maire de la ville d'Oran (Algérie),</Line>\n        <Line>Officier de l'Etat-civil, est comparu le sieur Jose</Line>\n        <Line>Agueda, âgé de vingt huit ans, maçon, domicilié à</Line>\n        <Line>Oran, demeurant rue de l'Arsenal, lequel nous a</Line>\n        <Line>déclaré que a-jourdhui huit Décembre, à six heures et</Line>\n        <Line>demie du matin, la nommée Josefa Fernandez, sa</Line>\n        <Line>belle-sœur, native d'Elche, province d'Alicante</Line>\n        <Line>(Espagne), âgée de vingt cinq ans, sans profession,</Line>\n        <Line>épouse légitime du sieur Vicente Agueda, natif du</Line>\n        <Line>même lieu, âgé de vingt-cinq ans, journalier,</Line>\n        <Line>en ce moment empêché, demeurant à Oran, surdite rue, est accouchée, dans l'habitation</Line>\n        <Line>conjuguale, d'un enfant du sexe masculin,</Line>\n        <Line>premier né de deux jumeaux, qui Nous est</Line>\n        <Line>présenté, et auquel on donne les prénoms</Line>\n        <Line>d'Antonio-Vicente. Ces présentation et déclara-</Line>\n        <Line>tion faites en présence des sieurs Joaquin Lledo</Line>\n        <Line>âgé de trente six ans, journalier, demeurant rue</Line>\n        <Line>de l'Arsenal, et Juan Guillen, âgé de vingt-</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1848-births-full/972a43ef095e707490211fd0.png",
+    "sha256": "59147fadbc4c76c6bedb04b0c1f124f81129223acaad4c3833c456ae4fa00f13",
+    "width": 2323,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.143036,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9b033b48eb1dba064abab3a30752f6f5ad3253d4741f6761dec2ac81fb58e7b6",
+    "visual_hash": "a69170d0eec59de7d4a4450e10597028cd22f36e4c9eb634725bf8e6e73998b4",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.43004499998642,
+  "load_seconds": 2.1554786250344478,
+  "peak_mlx_bytes": 6090611950,
+  "process_peak_rss_bytes": 1089617920,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 834,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "bfdc0a5f69cee85d955cb959",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0392.jpg",
+    "canvas_id": "ark:/61561/a8911b1096a2a9c0bc48628a8e37f941/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a8911b1096a2a9c0bc48628a8e37f941/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a8911b1096a2a9c0bc48628a8e37f941",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1848",
+      "Nom principal": "AMOUZIR, DJIOHAR"
+    },
+    "declared_width": 4485,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0392.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4485,
+    "info_height": 3104,
+    "width": 4485,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1848-births-full/bfdc0a5f69cee85d955cb959.jpg",
+      "sha256": "e8a40a962862b7f2ac0b119d80cfe6283284d4cafd66be0ef680293e676f6436",
+      "width": 4485,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.139938,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f544fff05af0908a5adc7949f66e69aebed5d82574bff8d260e4da1ae8833008",
+      "visual_hash": "b4ba206bd02ef3014b8dd525b29501debbed6acecea912778c17e33d6d63916c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e8a40a962862b7f2ac0b119d80cfe6283284d4cafd66be0ef680293e676f6436",
+    "bytes": 954460,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1848-births-full/972a43ef095e707490211fd0.png",
+    "page_id": "972a43ef095e707490211fd0",
+    "side": "right",
+    "crop_box": [
+      2162,
+      0,
+      4485,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1848-births-full/bfdc0a5f69cee85d955cb959.jpg",
+    "crop_sha256": "59147fadbc4c76c6bedb04b0c1f124f81129223acaad4c3833c456ae4fa00f13"
+  }
+}

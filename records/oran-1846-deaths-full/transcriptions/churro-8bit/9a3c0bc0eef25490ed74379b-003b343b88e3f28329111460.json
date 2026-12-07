@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "897bb06c51100ff7b79ce9fe30131451e85585720d05409a01563a56b52fe1e7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "003b343b88e3f28329111460",
+  "page_id": "9a3c0bc0eef25490ed74379b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of declarations made before a notary or official in Oran, Algeria, dated January 1836.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 19.</Line>\n        <Line>Abdelkader</Line>\n        <Line>Miloud</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Demeurant <Deletion>De</Deletion> même maison que le précédent, lesquels</Line>\n        <Line>nous ont déclaré que ceyourdhin vingt deux Janvier</Line>\n        <Line>à huit heures du Matin, le nommé Ramon</Line>\n        <Line>natif d'Elche, province d'Alicante Espagne,</Line>\n        <Line>fils légitime du Sieur Gregorio Esclapez natif</Line>\n        <Line>d'Elche, âgé de Cinquante ans, Journalier, domicilié</Line>\n        <Line>et demeurant à Oran, même maison que les déclarant</Line>\n        <Line>et de Josefa Anton, native d'Elche, âgée de quarante</Line>\n        <Line>cinq ans Sans profession, Son épouse, est décidé</Line>\n        <Line>au domicile de ses auteurs à l'âge de Cinquante</Line>\n        <Line>et lecture faite du présent acte de décès les compa</Line>\n        <Line>rants ont déclaré ne savoir écrire, nous officier</Line>\n        <Line>de l'état-civil avons signé avec le Sieur Hypolite</Line>\n        <Line>Dumain, employé en cette Mairie, lequel ayant</Line>\n        <Line>prêté serment nous a Servi d'interprète</Line>\n        <Line>Le Maire.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'An mil huit cent quarante six, le vingt trois</Line>\n        <Line>Janvier à huit heures et demie du matin, devant</Line>\n        <Line>nous, Charles Pascal Lefébure, Maire de la ville d'Oran</Line>\n        <Line>(Algérie) Officier de l'état-civil, sont comparus les Sieurs</Line>\n        <Line>Mohammed ben Miloud, maure natif d'Oran, âgé</Line>\n        <Line>de soixante ans, jardinier propriétaire domicilié et de</Line>\n        <Line>meurant à Oran, rue Toubert, et Hamidou le Sahri</Line>\n        <Line>coulonghis, âgé de trente un ans, cafetier, domicilié</Line>\n        <Line>et demeurant à Oran rue de la Moscowa, lesquels</Line>\n        <Line>ont déclaré qu'hier vingt deux Janvier, présenté aussi</Line>\n        <Line>à dix heures du Matin, le nommé Abdelkader</Line>\n        <Line>Maure, natif d'Oran, âgé de vingt ans</Line>\n        <Line>Sans profession, domicilié et demeurant fils légitime</Line>\n        <Line>du premier déclarant et de Medjda bent Dervich, coulonghis</Line>\n        <Line>native d'Oran, âgée de vingt cinq ans, Sans profession domicilié</Line>\n        <Line>et demeurant, même maison, Son épouse, est décidé au domicile de</Line>\n        <Line>ses auteurs à l'âge d'un an et quatre mois</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/9a3c0bc0eef25490ed74379b.png",
+    "sha256": "897bb06c51100ff7b79ce9fe30131451e85585720d05409a01563a56b52fe1e7",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.211594,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9677105437072869bade9ec73a7ccab957999b8ee50733d4f5d6815dbd3f71b2",
+    "visual_hash": "5990ca30a24df9aa15cd8170fdac62ea6c42cf88a1d99ef973c54e08b1e1f40e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.295927666011266,
+  "load_seconds": 2.3855135000194423,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 3213656064,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 941,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "bdca833b08d135a5200a49aa",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0259.jpg",
+    "canvas_id": "ark:/61561/84426b24f339802bbae511ce90e04104/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-84426b24f339802bbae511ce90e04104/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-84426b24f339802bbae511ce90e04104",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "DARMON, ZARA"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0259.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/bdca833b08d135a5200a49aa.jpg",
+      "sha256": "3fc8866a40faf90eabe6c31adad4f230470ccbbbf9d95b66c94b956b1e112c31",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.214432,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "81bf9e92b53937db88a5663941a7da07a9aa22444a2afbd2562032cff808944b",
+      "visual_hash": "e2e5ef5e99d31c5d7229a3e059d7be3c91613e2e3342ec734c54984bcded6747",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "3fc8866a40faf90eabe6c31adad4f230470ccbbbf9d95b66c94b956b1e112c31",
+    "bytes": 1291553,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/9a3c0bc0eef25490ed74379b.png",
+    "page_id": "9a3c0bc0eef25490ed74379b",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/bdca833b08d135a5200a49aa.jpg",
+    "crop_sha256": "897bb06c51100ff7b79ce9fe30131451e85585720d05409a01563a56b52fe1e7"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b528f41ad8bf01ad617753c9798becaca9175ce67894de385d47209f846bcc2d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "74426a0587f7c559aeffd79b",
+  "page_id": "91344b52b6aaedfc99ba502f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a declaration made in Oran, Algeria, on January 3, 1859, concerning the death of Maria Conception Moreno and the subsequent notification to the parties involved.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 4</Line>\n        <Line>Maria Philomene</Line>\n        <Line>Cudina</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Orihuela province d'Alacante (Espagne) âgé de</Line>\n        <Line>trente huit ans, menuisier, domicilié et demeurant</Line>\n        <Line>à Kerganthal Sanbourg d'Oran, et Jose Maria Lobos,</Line>\n        <Line>âgé de trente-huit ans, menuisier, domicilié et demeurant</Line>\n        <Line>à Kerganthal sus dit ; lesquels nous ont déclaré qu'hier</Line>\n        <Line>premier janvier à onze heures du matin la nommée</Line>\n        <Line>Maria Conception Moreno, née d'Oran fille</Line>\n        <Line>légitime du premier déclarant et de Josefa Narano,</Line>\n        <Line>native d'Orihuela sus dit, âgée de trente-cinq ans,</Line>\n        <Line>sans profession son épouse, est décédée dans l'habitat</Line>\n        <Line>de ses auteurs à l'âge de un an huit mois. Et</Line>\n        <Line>lecture faite du présent acte de décès les comparans</Line>\n        <Line>parlant français, ont signé avec nous officier</Line>\n        <Line>de l'état-civil. Approuvé le mot Orihuela</Line>\n        <Line>surchargé</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Joaquin Munoz</Line>\n        <Line>Jose Maria Lobos</Line>\n        <Line>Le Maire</Line>\n        <Line>J. L. Renaud (Liber)</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le trois janvier, a deux heures de relevé, devant</Line>\n        <Line>Monsieur Jean Felix Renaud (Liber), Maire de la ville</Line>\n        <Line>d'Oran (Algérie), officier de l'etat civil, sont</Line>\n        <Line>comparus les Sieurs Jean Cudina, nati de Murcia</Line>\n        <Line>(Espagne), âgé de vingt huit ans, Coutellier, domicilié et</Line>\n        <Line>demeurant rue du Mess-el-Kebir et Jules Lepes, âgé de</Line>\n        <Line>vingt deux ans, boulanger, domicilié et demeurant à Oran</Line>\n        <Line>rue Mess-el-Kebir ; lesquels nous ont déclaré qu'hier</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/91344b52b6aaedfc99ba502f.png",
+    "sha256": "b528f41ad8bf01ad617753c9798becaca9175ce67894de385d47209f846bcc2d",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.143677,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "172d07dfd22890e19ba64e0833f7db6fa8e15c018374e6a533b6c577694f08de",
+    "visual_hash": "f9c96301d577e6f3b500cc5cf938bf9ce4d589ef0c40583ec8c967ad7810e6c3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.832478625001386,
+  "load_seconds": 2.9384940409800038,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 1079476224,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 768,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "616bf056d21523d2f1ae389f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0025.jpg",
+    "canvas_id": "ark:/61561/2721b1d25ff53cf8d27ee73c2e024845/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2721b1d25ff53cf8d27ee73c2e024845/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2721b1d25ff53cf8d27ee73c2e024845",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MUNOZ, MARIA, CONCEPTION"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0025.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4301,
+    "info_height": 3168,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/616bf056d21523d2f1ae389f.jpg",
+      "sha256": "b314637bf330b750c3a2ee41ef6318f2b5e702e28406dbfebafb57553cb68674",
+      "width": 4301,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.183044,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "772117a0a144b8b4c43a7ca59e33550efccb94a066c1d6789d0be46bdee8872a",
+      "visual_hash": "da778b6fedfb4b0e5dc08e6615296636eb44906faf43207ffdf2ad3bb23a6b45",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b314637bf330b750c3a2ee41ef6318f2b5e702e28406dbfebafb57553cb68674",
+    "bytes": 1240952,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/91344b52b6aaedfc99ba502f.png",
+    "page_id": "91344b52b6aaedfc99ba502f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/616bf056d21523d2f1ae389f.jpg",
+    "crop_sha256": "b528f41ad8bf01ad617753c9798becaca9175ce67894de385d47209f846bcc2d"
+  }
+}

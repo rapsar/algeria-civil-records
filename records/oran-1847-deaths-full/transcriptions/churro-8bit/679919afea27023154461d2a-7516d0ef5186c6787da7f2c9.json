@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9123447ad0f64c718d4cc03de8f9c74ecda4daa4ab2754c910ce7a27898f92f5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "7516d0ef5186c6787da7f2c9",
+  "page_id": "679919afea27023154461d2a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page 23 of a French notarial register, likely from the 19th century, detailing various acts or entries.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>23</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE ROYAL 1F25\"/>\n      <Paragraph>\n        <Line>à Missirghin, territoire de cette Ville, et Baroch</Line>\n        <Line>Exbib, âgé de vingt-un ans, marchand d'étoffes domi-</Line>\n        <Line>cilié et demeurant à Oran, rue de Fleurs n°12, lesquels</Line>\n        <Line>nous ont déclaré, qu'hier, dix-huit Mars, présente</Line>\n        <Line>année, à deux heures de relevée, le Memme Baroch</Line>\n        <Line>Darmon, natif d'Oran, fils légitime du faix Joseph</Line>\n        <Line>Darmon, israélite comme lui, natif d'Oran, âgé de trente</Line>\n        <Line>ans, menuisier domicilié et demeurant à Oran,</Line>\n        <Line>dite rue de Fleurs n°12; et de Dame Henra</Line>\n        <Line>Laschkar, israélite, native de cette ville âgée de</Line>\n        <Line>vingt-quatre ans, sans profession et épouse, est</Line>\n        <Line>décédé dans l'habitation de ses auteurs à l'âge de cinq</Line>\n        <Line>ans; et après lecture du présent acte de décès, les Com-</Line>\n        <Line>parans parlant Français ont signé avec nous côte-</Line>\n        <Line>à-côte de l'état civil; le père absent pour cause de</Line>\n        <Line>maladie, le premier comparant, de passage à Oran,</Line>\n        <Line>est onze parent du défunt.</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 147</Line>\n        <Line>Sebastiana</Line>\n        <Line>Mulero</Line>\n        <Line>veuve Baltasar</Line>\n        <Line>Yvanes</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Le Maire</Line>\n        <Line>P. Lefseps</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-03-19\">\n        <DateLine>\n          <Line>Du mil huit cent quarante Sept, le dix neuf</Line>\n          <Line>Mars à une heure de relevée, Nous Charles Pascal</Line>\n          <Line>Lesseps, Maire de la ville d'Oran (Algérie) officier</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>de l'état-civil, sans l'avis qui nous a été donné par</Line>\n          <Line>Madame la Supérieure Directrice de l'hospice civil</Line>\n          <Line>de cette ville, que la nommée Sebastiana Mulero</Line>\n          <Line>nativé de Muscée (Espagne) Veuve du sieur Baltasar</Line>\n          <Line>Yvanes, sans profession, domicilié et demeurant</Line>\n          <Line>à Oran, rue d'Austerlitz, entrée au dit hospice civil</Line>\n          <Line>le douze Mars, présente année, y est décédée le</Line>\n          <Line>dix-neuf Mars courant à une heure du matin,</Line>\n          <Line>à l'âge de cinquante ans; accompagné des sieurs</Line>\n          <Line>Joseph Charles Mezin, âgé de trente huit ans,</Line>\n          <Line>employé, domicilié et demeurant à Erganthal,</Line>\n          <Line>banlieue d'Oran, et Joaquin Grech, âgé de vingt</Line>\n          <Line>deux ans, employé domicilié et demeurant à Oran,</Line>\n          <Line>rue Napoléon, nous nous sommes transportés au</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/679919afea27023154461d2a.png",
+    "sha256": "9123447ad0f64c718d4cc03de8f9c74ecda4daa4ab2754c910ce7a27898f92f5",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.194931,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b5c79d462cff199a8da48ff13734626818917bb1a31f6e976d3dbee20d9f15ac",
+    "visual_hash": "9cdc44b65914062841be00603fba1d7190779187a75eed99ec1ba6815d1fc1cc",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.844078583002556,
+  "load_seconds": 2.2083899170102086,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1757593600,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1081,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b4186da0138dce00043bcf49",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0594.jpg",
+    "canvas_id": "ark:/61561/95286097939ebd7a55d942733cee2b97/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-95286097939ebd7a55d942733cee2b97/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-95286097939ebd7a55d942733cee2b97",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DARMON, BAROCH"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0594.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/b4186da0138dce00043bcf49.jpg",
+      "sha256": "fcc23e8ced9e0aa06d22d24992e143d1dcce2b2edadb4ebd7fa7270b24eb40c0",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.179672,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6cd39535743b9e9085f6ad4b19e70a7b6c79cf924931d3aec2b9fd92b7e762a8",
+      "visual_hash": "42bbc1f9c43c37e992435070fbef9d431cf14c50e5189778ebdbf0454ed2b645",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fcc23e8ced9e0aa06d22d24992e143d1dcce2b2edadb4ebd7fa7270b24eb40c0",
+    "bytes": 1108409,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/679919afea27023154461d2a.png",
+    "page_id": "679919afea27023154461d2a",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/b4186da0138dce00043bcf49.jpg",
+    "crop_sha256": "9123447ad0f64c718d4cc03de8f9c74ecda4daa4ab2754c910ce7a27898f92f5"
+  }
+}

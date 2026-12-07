@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e71e829a03ace9f4f00ecf5e47fe404d0a4ae665611394538a5c98c89ddef0ff",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "770b3b6b8fcf17f97fa22d61",
+  "page_id": "70190498de656a4a093828af",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated October 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1160</Line>\n        <Line>Marie</Line>\n        <Line>Diaz</Line>\n        <Line>Epigynole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt un</Line>\n          <Line>Octobre, à onze heures vingt minutes du matin</Line>\n          <Line>devant nous Jean Felix Renaud, Libon, Maire de la</Line>\n          <Line>Ville d'Oran (Algérie) officier de l'Etat civil, sont comparus,</Line>\n          <Line>le sieur Antonio Diaz, âgé de quarante ans, menuisier</Line>\n          <Line>domicilié et demeurant à Oran, rue Diego ; et Josef</Line>\n          <Line>Remino, âgé de trente six ans, muletier, domicilié et</Line>\n          <Line>demeurant à Oran, rue de Moscou ; lesquels nous ont</Line>\n          <Line>déclaré qu'hier, à onze heures du soir, la nommée Maria</Line>\n          <Line>Diaz, née à Elche, province d'Espagne, —</Line>\n          <Line>fille légitime du premier déclarant et de dame Maria</Line>\n          <Line>Cascabels, sans profession, âgée de vingt cinq ans, son</Line>\n          <Line>épouse, est décédée aux dépens de ses soins et mère</Line>\n          <Line>à l'âge de onze ans, neuf mois. Et, lecture faite du</Line>\n          <Line>premier acte de décès les comparans ont déclaré ne</Line>\n          <Line>avoir encore, pour officier de l'Etat civil avoir</Line>\n          <Line>signé avec le sieur Joseph Salas, interprète en</Line>\n          <Line>cette Maison.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud Libon</Line>\n          <Line>L. Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1161</Line>\n        <Line>Marquise</Line>\n        <Line>Altiere</Line>\n        <Line>Epouse de</Line>\n        <Line>Joseph Altieri</Line>\n        <Line>Italienne.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-21\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante neuf le vingt un Octobre à onze</Line>\n          <Line>heures et demie du matin, devant nous Jean Felix Renaud Libon,</Line>\n          <Line>Maire de la Ville d'Oran (Algérie) officier de l'Etat civil,</Line>\n          <Line>sont comparus, les S<Emphasis type=\"underline\">rs</Emphasis> Luigi Seghessa, âgé de vingt huit ans</Line>\n          <Line>Convoitant de la Maison, domicilié à Oran, Rue</Line>\n          <Line>housseval, et Joseph Altieri, âgé de Trente Neuf Ans, marchand</Line>\n          <Line>de Comestibles, domicilié à Deraumont à Oran, rue d'Alhamaïn,</Line>\n          <Line>lesquels, parlant français, nous ont déclaré, qu'hier Vingt de-</Line>\n          <Line>cembre à onze heures du soir, la nommée Marguerite Altieri, née</Line>\n          <Line>à Oran, fille légitime du second Comparant, et de Dame</Line>\n          <Line>Geremnia Curiola, âgée de vingt cinq ans sans profession,</Line>\n          <Line>son épouse, est décédée au domicile des Prés Anciens,</Line>\n          <Line>à l'âge de dix ans. — Et lecture faite du premier</Line>\n          <Line>acte de décès, le Président de l'Enfant a dit ne savoir écrire,</Line>\n          <Line>Nous, Officiers de l'Etat civil avons signé avec le premier</Line>\n          <Line>Comparant.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Alighessa</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud Libon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/70190498de656a4a093828af.png",
+    "sha256": "e71e829a03ace9f4f00ecf5e47fe404d0a4ae665611394538a5c98c89ddef0ff",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.156189,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5ca79d1dd30997835c67fe00919f0a46c39c31255592ce0ba3c69cd278b46acd",
+    "visual_hash": "5fb9b74811aa0499f86961d815a57d84900221152021a3321b1678d437a35793",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.229620083002374,
+  "load_seconds": 2.24531070899684,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2641559552,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1189,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "dfa2bfcb56ce70f3fb35bab5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0348.jpg",
+    "canvas_id": "ark:/61561/5e08f73f6dbf1238626b97e862de4ad9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5e08f73f6dbf1238626b97e862de4ad9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5e08f73f6dbf1238626b97e862de4ad9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "DIAZ, MARIA"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0348.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/dfa2bfcb56ce70f3fb35bab5.jpg",
+      "sha256": "fe8e91b9f8f4841419c98cf749e1420e59092c73e076876041a0f23b238b61ea",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.159241,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ffef95fed6c87cb9110e136aeb0fd4fcb124a419da06f3b08846d7c26668176f",
+      "visual_hash": "a2c94c0ad0b4aaa5bef70d5ad99efe2a1aa1885e53262f642e73c3be03a3fcf2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fe8e91b9f8f4841419c98cf749e1420e59092c73e076876041a0f23b238b61ea",
+    "bytes": 1122480,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/70190498de656a4a093828af.png",
+    "page_id": "70190498de656a4a093828af",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/dfa2bfcb56ce70f3fb35bab5.jpg",
+    "crop_sha256": "e71e829a03ace9f4f00ecf5e47fe404d0a4ae665611394538a5c98c89ddef0ff"
+  }
+}

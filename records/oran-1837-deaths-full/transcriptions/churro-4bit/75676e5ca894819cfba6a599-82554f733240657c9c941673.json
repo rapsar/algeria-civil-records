@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "eddfcb2156fa75217283a70a9e2b218613f76ff369f77c7a9378f24160c08c35",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "82554f733240657c9c941673",
+  "page_id": "75676e5ca894819cfba6a599",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated April 1838.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>1</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 47.</Line>\n        <Line>Antonia Rusca</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1838-04-09\">\n        <DateLine>\n          <Line>L’an Mil huit Cent trente-sept le Sept Avril, à</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>trois heures de relevée, Devant nous, Charles-Pascal</Line>\n          <Line>Lesseps, Maire, Officier de l’Etat-Civil à Oran</Line>\n          <Line>(Afrique), Sont Comparus :</Line>\n          <Line>Les Sieurs Giacomo Zino, âgé de Quarante-cinq</Line>\n          <Line>ans, Marchand, demeurant Rue Napoléon, N° 109 ; et</Line>\n          <Line>Antonio Danino, âgé de Quarante-six ans, Portefaix,</Line>\n          <Line>demeurant Rue Napoléon, N° 109 ;</Line>\n          <Line>Lesquels nous ont déclaré qu’aujourd’hui, à huit</Line>\n          <Line>heures du matin, est décédé au domicile conjugal, Dame</Line>\n          <Line>Antonia Rusca, âgée de trente-trois ans, Native d’Alicante</Line>\n          <Line>(Espagne), Epouse du Sieur Jean-baptiste Rusca, âgé de Cinquante</Line>\n          <Line>trois ans, Nativ de Gênes (Sardaigne), Marchand, demeurant Rue</Line>\n          <Line>de la Marine, N° 25.</Line>\n          <Line>Et ont les comparant Signé avec nous le present acte</Line>\n          <Line>de Décès, après qu’il leur en a été donné lecture.</Line>\n          <Line>Giacomo Zino</Line>\n          <Line>Antonio Danino</Line>\n          <Line>P. Lesseps</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 48.</Line>\n        <Line>Jean Pierre Toussaint</Line>\n        <Line>Richelme</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1838-04-09\">\n        <DateLine>\n          <Line>L’an Mil huit Cent trente-sept, le Sept Avril, à quatre</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>heures de relevée, Devant nous, Charles Pascal Lesseps,</Line>\n          <Line>Maire, Officier de l’Etat-Civil à Oran, (Afrique),</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 28.92861074999746,
+  "load_seconds": 1.4547034579991305,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2364309504,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 781,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b38800a526c9481a48c3ec35",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0627.jpg",
+    "canvas_id": "ark:/61561/421740288b418018276944b705575d3e/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-421740288b418018276944b705575d3e/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-421740288b418018276944b705575d3e",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "RUSCA, ANTONIA"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0627.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "1eba9c363a95bc5ec88ff4213c57156c66b82b3f976bdd0f51b7647a6ca3f46c",
+    "bytes": 808700,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/75676e5ca894819cfba6a599.png",
+    "page_id": "75676e5ca894819cfba6a599",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/b38800a526c9481a48c3ec35.jpg",
+    "crop_sha256": "eddfcb2156fa75217283a70a9e2b218613f76ff369f77c7a9378f24160c08c35"
+  }
+}

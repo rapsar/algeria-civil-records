@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2401e56d574d6549ac6c0d1141427453bbe9d70eb9673a95a62bc63d644c33a3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a6ab15a9430c79f085d48760",
+  "page_id": "9ab0931ddc74c63ec7ca2a15",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a death declaration for Alexandre Strames, dated December 24, 1847, in Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>l'hôpital militaire d'Oran que le nommé Alexandre</Line>\n        <Line>Strames, natif de Saint geran, Département du Tarn</Line>\n        <Line>fils de Strames et de Elisabeth Sargotte, Célibat</Line>\n        <Line>Cultivateur, demeurant à Sidi marouf, propriété</Line>\n        <Line>de Mr Calmels et Mistral entré au dit hâpital</Line>\n        <Line>le Vingt quatre novembre présente année y est</Line>\n        <Line>décédé le neuf Décembre Courant à sept heures</Line>\n        <Line>du matin à l'âge de Vingt quatre ans. Accompagné</Line>\n        <Line>des sieurs Gustave Pourtalès, âgé de trente trois</Line>\n        <Line>ans employé domicilié et demeurant à Oran rue</Line>\n        <Line>de Tunis et Joseph Salas, âgé de Vingt quatre</Line>\n        <Line>ans, employé domicilié et demeurant à Oran</Line>\n        <Line>rue philippe, nous nous sommes transportés au</Line>\n        <Line>lieu ci-dessus indiqué et il nous a été déclaré</Line>\n        <Line>que le dit Alexandre Strames est réellement</Line>\n        <Line>décédé. Dequoi nous avons dressé le présent acte</Line>\n        <Line>de décès, que les dits témoins ont signé avec</Line>\n        <Line>nous, officier de l'état civil, après lecture</Line>\n        <Line>faite</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Signé : G Pourtalès, Salas et Pesseps maire</Line>\n        <Line>Pour Copie Conforme</Line>\n        <Line>Le maire</Line>\n        <Line>P. Pesseps</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante sept le</Line>\n        <Line>Vingt Décembre à huit heures du matin, devant</Line>\n        <Line>nous Charles Pascal Pesseps maire de la Ville</Line>\n        <Line>d'Oran (Algérie) officier de l'état Civil, sont</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 964</Line>\n        <Line>Moïse</Line>\n        <Line>Boumendil</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/9ab0931ddc74c63ec7ca2a15.png",
+    "sha256": "2401e56d574d6549ac6c0d1141427453bbe9d70eb9673a95a62bc63d644c33a3",
+    "width": 2239,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.069092,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "4e22afb4540c3055411faf3fe4bda973b5008684e83d05667cfa94b9a108bc86",
+    "visual_hash": "fe5915359cff953c931f54f2606c93264fdab20c55f5be3b3088e53db3b4c6b9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 34.729167208017316,
+  "load_seconds": 2.191170540987514,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1737965568,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 715,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "83596a908e9365a40e643913",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0527.jpg",
+    "canvas_id": "ark:/61561/8bd37e6765cf3d083834f0a1de45b09a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8bd37e6765cf3d083834f0a1de45b09a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8bd37e6765cf3d083834f0a1de45b09a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "CLERIN, ARTHUR, PAUL, PROSPER, LEON"
+    },
+    "declared_width": 4319,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0527.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4319,
+    "info_height": 3168,
+    "width": 4319,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/83596a908e9365a40e643913.jpg",
+      "sha256": "35fc465fc4df0c656f2f91fe96e95605d442c3a1136eca7f134ef60d3c274634",
+      "width": 4319,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.061127,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d6108374d537f7e2248615ac818756ecd6f33ca693d961e01505a8b607e3a640",
+      "visual_hash": "5a92c42fff117a2ae8d8684fccb27c07171e4fe2a892febca29e340a548cebf9",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "35fc465fc4df0c656f2f91fe96e95605d442c3a1136eca7f134ef60d3c274634",
+    "bytes": 619240,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/9ab0931ddc74c63ec7ca2a15.png",
+    "page_id": "9ab0931ddc74c63ec7ca2a15",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2239,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/83596a908e9365a40e643913.jpg",
+    "crop_sha256": "2401e56d574d6549ac6c0d1141427453bbe9d70eb9673a95a62bc63d644c33a3"
+  }
+}

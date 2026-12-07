@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e1cafa3c514cefc8ded8fcc156de8647e54b46905a6dea96f5262de391fed30d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8fb903a1d29fe9a69396a3d2",
+  "page_id": "cb0f5dedd4413ad2e2931c84",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, likely 19th century.</PhysicalDescription>\n    <Description>Record of declarations and events, possibly related to a legal or administrative process.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>21</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>No 23, déclarante) ;</Line>\n        <Line>Lesquels nous ont déclaré qu'hier, à trois heures</Line>\n        <Line>de l'après-midi, est Disidé à Moësserquin, au Camps,</Line>\n        <Line>un enfans du Sexe Masculin, Nommé Louis, âgé</Line>\n        <Line>de quatre mois, fils légitime de Colas Jaquet, et de</Line>\n        <Line>Clotilde Latour, Son Epouse ;</Line>\n        <Line>Et ont les Comparant Signé avec nous le</Line>\n        <Line>présens acte de Décès, après qu'il leur en a été</Line>\n        <Line>donné Lecture.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Clotilde Colas y Tramerz</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lessep</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>17042.</Line>\n        <Line>Joseph Bourtaire</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit Cent trente seize, le Vingt-Six</Line>\n        <Line>Mars, à une heure de relevée, Devant nous, Charles-</Line>\n        <Line>Pascal Lessep, Maire, Officier de l'Etat-Civil à</Line>\n        <Line>Oran (Afrique), Son Comparant.</Line>\n        <Line>Les Sieurs Jean Baptiste Mezger, âgé de Vingt-</Line>\n        <Line>huit ans, Boulanger, demeurant Rue Sainte Marie,</Line>\n        <Line>à la Mututention des Subsistances Militaires ; et</Line>\n        <Line>Georges Barthelin, ex-Boulanger de la Dite</Line>\n        <Line>Administration, âgé de Trente-Six ans, demeurant</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 25.69122970799799,
+  "load_seconds": 1.4419344999987516,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2362261504,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 596,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "711030844d0c89f3654ba48f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0624.jpg",
+    "canvas_id": "ark:/61561/0a7898c4e9049b0cf743c4996b485ca0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0a7898c4e9049b0cf743c4996b485ca0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0a7898c4e9049b0cf743c4996b485ca0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BOURLAIRE, JOSEPH"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0624.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "41cf18c019e8674f9cd938925889adf796fb634b47b8ad133a0a8e65be8bc94a",
+    "bytes": 844502,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/cb0f5dedd4413ad2e2931c84.png",
+    "page_id": "cb0f5dedd4413ad2e2931c84",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/711030844d0c89f3654ba48f.jpg",
+    "crop_sha256": "e1cafa3c514cefc8ded8fcc156de8647e54b46905a6dea96f5262de391fed30d"
+  }
+}

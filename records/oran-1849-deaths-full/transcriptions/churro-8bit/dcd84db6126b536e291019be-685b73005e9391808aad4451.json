@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2de4e15f7b731cdaf959b9b26f4cfae7da7e35ea353f2783e662a496aef3b776",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "685b73005e9391808aad4451",
+  "page_id": "dcd84db6126b536e291019be",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or oaths from October 1847, Oyonnax.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14</PageNumber>\n      <Heading type=\"other\">\n        <Line>47.</Line>\n      </Heading>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1044</Line>\n        <Line>Pierre</Line>\n        <Line>Verlee</Line>\n        <Line>Belge</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-10-10\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le dix huit octobre</Line>\n          <Line>à une heure un quart du soir, devant nous Jean Félix</Line>\n          <Line>Renaud (Lebon) Maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>l'état-civil, sont comparus les sieurs pierre Buffeteau, âgé</Line>\n          <Line>de trente trois ans, Elève d'administration à l'hôpital</Line>\n          <Line>militaire d'Oran, et pierre Leroux, âgé de</Line>\n          <Line>vingt sept ans, sergent infirmier major au dit hôpital</Line>\n          <Line>locaux deux et demie ans; lesquels nous ont déclaré que les</Line>\n          <Line>douze octobre courant, à quatre heures du soir, le nommé</Line>\n          <Line>Pierre Verlee, natif à Hideghem (Belgique) fils de</Line>\n          <Line>Philippe, et de dame Denise Munac, furent à la</Line>\n          <Line>Compagnie noire rang du premier régiment de la Légion étrangère</Line>\n          <Line>en garnison à Oran, Albatrace, est décédé à l'hôpital</Line>\n          <Line>militaire d'Oran à l'âge de huit ans, trois mois</Line>\n          <Line>Et lecture faite de leurs déclarations signées avec nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Leroux</Line>\n          <Line>P J Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1045</Line>\n        <Line>Joseph Simon</Line>\n        <Line>Charlin</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-10-10\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le dix huit octobre</Line>\n          <Line>à une heure et demie du soir devant nous Jean Felix Renard</Line>\n          <Line>(Lebon) Maire de la ville d'Oran (Algérie) officier de l'état</Line>\n          <Line>civil, sont comparus les sieurs pierre Buffeteau, âgé de</Line>\n          <Line>trente trois ans, Elève d'administration à l'hôpital militaire</Line>\n          <Line>d'Oran, et pierre Augustin Leroux, âgé de vingt sept ans</Line>\n          <Line>Sergeant infirmier major au dit hôpital locaux deux et demie</Line>\n          <Line>ans; lesquels nous ont déclaré que le douze octobre</Line>\n          <Line>courant, à cinq heures et demie du soir, le nommé Joseph</Line>\n          <Line>Simon Charlin natif de Marbans, canton de</Line>\n          <Line>Thiers département de l'Ain, fils de Gabriel et de Catherine</Line>\n          <Line>Caneblanc, fusiliers à la sixième compagnie de troisième Bataillon</Line>\n          <Line>du neuvième régiment de ligne, est décédé au dit hôpital</Line>\n          <Line>à l'âge de vingt sept ans. Et lecture faite de leurs déclarations</Line>\n          <Line>signées avec nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Leroux</Line>\n          <Line>P J Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1046</Line>\n        <Line>François</Line>\n        <Line>Reyert</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-10-10\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le dix huit</Line>\n          <Line>octobre, à une heure trois quarts du soir, devant nous</Line>\n          <Line>Jean Felix Renaud (Lebon) Maire de la ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état civil, sont comparus les sieurs</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/dcd84db6126b536e291019be.png",
+    "sha256": "2de4e15f7b731cdaf959b9b26f4cfae7da7e35ea353f2783e662a496aef3b776",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.210495,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1bc2a09850899c838183782c1c691f82e7d7c83badaf4467cd72a2e243b3b2e1",
+    "visual_hash": "cd837122d057cc59b49f9d3bf7e99aa7e4c49171e427166bdc1cc27506bf33f4",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.91861695901025,
+  "load_seconds": 2.103643833019305,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 2002878464,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1286,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3d90d0c25c47cf19859cedfa",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0317.jpg",
+    "canvas_id": "ark:/61561/319b43da2743588617ddab51058ef688/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-319b43da2743588617ddab51058ef688/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-319b43da2743588617ddab51058ef688",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "VERLEE, PIERRE"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0317.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/3d90d0c25c47cf19859cedfa.jpg",
+      "sha256": "90fc88e9624d6c012ee06878b6af87052aac13bccbdf2324e794274bbeb6d3e4",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.182892,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fa65b257c0ddd9855d82f5b57b25ecdf56adcabc51545b735fc1bf609a739fc2",
+      "visual_hash": "6ea8d1946eb0e341d595818f0fd8180171ba4653a3227ea16514d40b0135cb5f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "90fc88e9624d6c012ee06878b6af87052aac13bccbdf2324e794274bbeb6d3e4",
+    "bytes": 1317124,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/dcd84db6126b536e291019be.png",
+    "page_id": "dcd84db6126b536e291019be",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/3d90d0c25c47cf19859cedfa.jpg",
+    "crop_sha256": "2de4e15f7b731cdaf959b9b26f4cfae7da7e35ea353f2783e662a496aef3b776"
+  }
+}

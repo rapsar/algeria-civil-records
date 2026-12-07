@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e1a92e22e29f3fe76f8b5fd795d8c495ef55a6c94308cfaa98540e1787e0ecc8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "87dc677241612beed6516027",
+  "page_id": "6085ce7642d47506b51f3231",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Page 71.</PhysicalDescription>\n    <Description>Page 71 of a French marriage register from Oran, Algeria, dated 1858. Contains entries for Louise Clavenard and Soultana Schrounk.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>71</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 108.</Line>\n        <Line>Louise</Line>\n        <Line>Clavenard</Line>\n        <Line>française</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>du présent acte de naissance, la déclarante et le second témoin ont</Line>\n          <Line>dit ne savoir écrire, nous officiers de l'état-civil avons signé</Line>\n          <Line>avec le premier témoin et le sieur Joseph Dalas interprète en</Line>\n          <Line>cette manière</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Messieurs</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>D. F. Renaud (debon)</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le trente janvier à deux heures</Line>\n          <Line>du soir, devant nous Jean Félix Renaud (lebon) maire de la</Line>\n          <Line>ville d'Oran (Algérie) officier de l'état-civil, Chevalier de la</Line>\n          <Line>Légion d'honneur; est comparu le sieur André Clavenard, âgé</Line>\n          <Line>de trente-cinq ans, Bourrelier, domicilié et demeurant rue Na-</Line>\n          <Line>poléon; lequel nous a déclaré que le vingt-huit Janvier Courant à trois heures du soir, il est né en son habitation un</Line>\n          <Line>enfant du sexe féminin qu'il nous présente de lui déclarant</Line>\n          <Line>et de dame Claudine Marquier, agée de vingt-cinq ans, sans</Line>\n          <Line>profession son épouse légitime demeurante avec lui. Il déclare</Line>\n          <Line>donner à l'enfant le prénom de Louise. Ces présentations</Line>\n          <Line>et déclaration faites en présence des sieurs Jean Siméon,</Line>\n          <Line>âgé de quarante-trois ans, Bourrelier, demeurant à Oran rue</Line>\n          <Line>d'Orléans, et Guillaume Lacaume, agé de trente-deux ans,</Line>\n          <Line>voyageur de Commerce, demeurant à Oran rue Napoléon; tous</Line>\n          <Line>deux domiciliés à Oran. Et lecture faite du présent acte</Line>\n          <Line>de naissance les Comparans ont signé avec nous officiers</Line>\n          <Line>de l'état-civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Clavenard</Line>\n          <Line>Lacaume</Line>\n          <Line>Siméon</Line>\n          <Line>Le Maire</Line>\n          <Line>D. F. Renaud (debon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 109.</Line>\n        <Line>Soultana</Line>\n        <Line>Schrounk</Line>\n        <Line>—</Line>\n        <Line>Israélite</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le trente-un janvier à</Line>\n          <Line>neuf heures du matin, devant nous Jean Félix Renaud (lebon)</Line>\n          <Line>maire de la ville d'Oran (Algérie) officier de l'état-civil</Line>\n          <Line>Chevalier de la légion d'honneur; est comparu le sieur Jouwa</Line>\n          <Line>Ghennoun, âgé de cinquante deux ans, Chacua du Rabbin,</Line>\n          <Line>domicilié et demeurant à Oran rue de Vienne; lequel nous a</Line>\n          <Line>déclaré que le vingt-huit Janvier Courant à quatre heures du</Line>\n          <Line>soir, il est né dans son habitation un enfant du sexe fémi-</Line>\n          <Line>nin, qu'il nous présente de lui déclarant et de dame</Line>\n          <Line>Nedjma Schrounk, agée de trente ans, sans profession son</Line>\n          <Line>épouse légitime demeurante avec lui. Il déclare vouloir donner à</Line>\n          <Line>l'enfant le prénom de Soultana. Ces présentations et décla-</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/6085ce7642d47506b51f3231.png",
+    "sha256": "e1a92e22e29f3fe76f8b5fd795d8c495ef55a6c94308cfaa98540e1787e0ecc8",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.158325,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "8a3a81ff8ef4ee4bd3d1e8ed3f8ac3bb2d379ecc562325c1cdb842a6199f41ee",
+    "visual_hash": "425c1897bfb7d81ba4015aa9d4e66b3bdfa08f69e97f9053d206a85386ec0db2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.54124841699377,
+  "load_seconds": 2.171480958000757,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2221309952,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1248,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e80260d5b9fbd08b3b615f61",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0613.jpg",
+    "canvas_id": "ark:/61561/86210068201b3523349ce71dfb00fa12/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-86210068201b3523349ce71dfb00fa12/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-86210068201b3523349ce71dfb00fa12",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "RETINO, GUILLAUME"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0613.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/e80260d5b9fbd08b3b615f61.jpg",
+      "sha256": "505b205fec849f7c18a4c86a0e801edfd459ba745a11d6e2e21b7a46aacd71a2",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.152969,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "bd90a8ce78b171a7a98498b36b100a24cd7ae9de50ad9f60c4e3394f94a9582e",
+      "visual_hash": "b6781a8d7f4f824e52322591b6f2b9f83b2ef0156f22b84a962241a52336cb95",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "505b205fec849f7c18a4c86a0e801edfd459ba745a11d6e2e21b7a46aacd71a2",
+    "bytes": 1402548,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/6085ce7642d47506b51f3231.png",
+    "page_id": "6085ce7642d47506b51f3231",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/e80260d5b9fbd08b3b615f61.jpg",
+    "crop_sha256": "e1a92e22e29f3fe76f8b5fd795d8c495ef55a6c94308cfaa98540e1787e0ecc8"
+  }
+}

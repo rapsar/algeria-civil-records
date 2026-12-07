@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d561b92ec85c75bc3e9221e761b304b3fc78e6f464b7c619edb6dd76b693d4be",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "079092dae213293c5e9e95da",
+  "page_id": "5ee314dd8490e11bd6418308",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of paper, handwritten entries in ink.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859. Includes entries for Bedara Camison and Antonio Perez.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1779.</Line>\n        <Line>Bedara</Line>\n        <Line>Camison.</Line>\n        <Line>Israélite</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-03\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le trois</Line>\n          <Line>Novembre, à une heure vingt minutes du soir, Devant</Line>\n          <Line>nous Jean Felix Renaud Lebon, maire de la Ville</Line>\n          <Line>d'Oran (Algérie) officier de l'Etat civil, sont comparus,</Line>\n          <Line>les Sieurs Isaac ben Saïd, Bigarier, demeurant à Oran</Line>\n          <Line>rue du Rempart, Etacharie ben Jehou, Imprimeur</Line>\n          <Line>âgé de Trente ans, demeurant à Oran, rue de Milan,</Line>\n          <Line>lesquels nous ont déclaré, que la nommée Bedara</Line>\n          <Line>Camison, Epouse légitime de Mimoun ben Athar,</Line>\n          <Line>est décédée à l'âge de Soixante dix ans, en la demeure de</Line>\n          <Line>son Mari, rue d'Austerlitz, le deux Novembre courant à dix</Line>\n          <Line>heures du soir. Et lecture faite du présent acte, les déclarants in-</Line>\n          <Line>capables d'écrire ont déclaré ne savoir le faire, en consé-</Line>\n          <Line>quence, Nous Officiers de l'Etat civil avons Seul Signé. =</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1780</Line>\n        <Line>Antonio</Line>\n        <Line>Perez</Line>\n        <Line>—</Line>\n        <Line>Espagnol</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-03\">\n        <Paragraph>\n          <Line>L'an mil huit cent quatorze neuf le trois Novembre</Line>\n          <Line>à une heure trente et demie de relevé. Devant Nous</Line>\n          <Line>Jean Felix Renaud Lebon maire de la ville d'Oran,</Line>\n          <Line>(Algérie) Officier de l'Etat Civil, sont comparus</Line>\n          <Line>les Sieurs José Perez, âgé de quarante quatre ans,</Line>\n          <Line>journalier, domicilié et demeurant à Oran rue du</Line>\n          <Line>rempart et francisco Garais, âgé de vingt</Line>\n          <Line>sept ans, cordonnier, domicilié et demeurant à Oran</Line>\n          <Line>rue de Lodi. Lesquels nous ont déclaré que le nommé</Line>\n          <Line>Antonio Perez, âgé de trente deux mois, né</Line>\n          <Line>en Elgeares, province de Murcie (Espagne),</Line>\n          <Line>fils légitime du premier délaçant de dame</Line>\n          <Line>Josefa Rocio, est décédé hier à onze heures du</Line>\n          <Line>soir au domicile de ses parents. Et lecture faite du</Line>\n          <Line>présent acte de décès les comparants, parlent</Line>\n          <Line>français, ont dit ne savoir écrire Nous officier</Line>\n          <Line>de l'Etat Civil avons signé. =</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Alphabetisé en petit rang</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/5ee314dd8490e11bd6418308.png",
+    "sha256": "d561b92ec85c75bc3e9221e761b304b3fc78e6f464b7c619edb6dd76b693d4be",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.158234,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f26d934f4896abca19c3a16efcb505b49c816514461ef6d5409d6d9e149d3ea6",
+    "visual_hash": "3e67f489755f785c405d386f0979766311cd90ae0b10b58a27967c3518dc228d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.80839320801897,
+  "load_seconds": 2.263379249954596,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2390999040,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1068,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8e674b561ecc1a1c031b0713",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0031.jpg",
+    "canvas_id": "ark:/61561/d00db3f8fbc343e8fc3b6f568c69366b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d00db3f8fbc343e8fc3b6f568c69366b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d00db3f8fbc343e8fc3b6f568c69366b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "CAMUSON, BEDARA"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0031.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/8e674b561ecc1a1c031b0713.jpg",
+      "sha256": "de059a2a8f767760df354b7ce5b1f921de3d36576444873a0cc4c97fa9961fe3",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.162994,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4579042b67f3688f0baa56080b5aeb9108cc287183ad23ea4872c60b9eba1e6e",
+      "visual_hash": "9b046b599c88c2606296a787dc36c2b664e530d0168ce33b3a7b036b140a6325",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "de059a2a8f767760df354b7ce5b1f921de3d36576444873a0cc4c97fa9961fe3",
+    "bytes": 1060794,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/5ee314dd8490e11bd6418308.png",
+    "page_id": "5ee314dd8490e11bd6418308",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/8e674b561ecc1a1c031b0713.jpg",
+    "crop_sha256": "d561b92ec85c75bc3e9221e761b304b3fc78e6f464b7c619edb6dd76b693d4be"
+  }
+}

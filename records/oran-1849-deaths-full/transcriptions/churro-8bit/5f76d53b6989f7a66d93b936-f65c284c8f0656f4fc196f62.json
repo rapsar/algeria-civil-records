@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5688dcfe79362a6760ac043b4acc0513b8dad8bdd4c9e4d984cd4695dc217769",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f65c284c8f0656f4fc196f62",
+  "page_id": "5f76d53b6989f7a66d93b936",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of laid paper, handwritten in ink. Two entries in the left margin.</PhysicalDescription>\n    <Description>Notarial record from Paris, dated October 29, 1803, concerning the marriage of Maria Torregrosa to Francisco de Jesus Antonio Morales, and a subsequent act by the same notary.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1523.</Line>\n        <Line>Maria</Line>\n        <Line>Torregrosa</Line>\n        <Line>om</Line>\n        <Line>Espagnole.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1803-10-29\">\n        <Paragraph>\n          <Line>L'an Mil huit Cent quarante neuf, le</Line>\n          <Line>vingt neuf Octobre, à deux heures trente Cinq minutes</Line>\n          <Line>du soir, devant Monsieur Felix Renaud Lebon,</Line>\n          <Line>Maréchal de ville et Avoué Alguacil Escribano</Line>\n          <Line>de Paris, Juge Conjoint, les Suivis Antoine Morales, âgé</Line>\n          <Line>de trente un ans, Marchand de fruits, domicilié et</Line>\n          <Line>demeurant à Paris, rue d'Orléans; et Valeriano</Line>\n          <Line>Lide, âgé de vingt Six ans, boulanger, domicilié</Line>\n          <Line>et demeurant à Eugantake, lesquels parlant français</Line>\n          <Line>nous ont déclaré, qu'ainsi, à deux heures du soir,</Line>\n          <Line>la nommée Maria Torregrosa, née à Coniviesa</Line>\n          <Line>(Espagne) fille légitime de feu Torre Torregrosa, et de</Line>\n          <Line>dame Joaquina Garcia, domiciliée et</Line>\n          <Line>demeurant à Paris, rue de Madrid, en a décidé au domicile de sa</Line>\n          <Line>mère, a l'âge de douze ans, Et l'ont fait signer un acte de décès</Line>\n          <Line>les déclarant ou dit ne savoir écrire. Nous avons signé F. F. <Emphasis type=\"underline\">Renaud Lebon</Emphasis></Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1524.</Line>\n        <Line>Mano Torra,</Line>\n        <Line>om</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1803-10-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf Octobre a</Line>\n          <Line>deux heures quarante minutes de l'après midi. Devant nous</Line>\n          <Line>Felix Renaud Lebon, maire de la ville d'Oran (Algérie)</Line>\n          <Line>sont comparus, les Suivis Andres Alvaçete, âgé de trente</Line>\n          <Line>cinq ans, journalier domicilié et demeurant à la Moragua</Line>\n          <Line>faubourg d'Oran, et Antonio Navarro, âgé de trente quatre ans,</Line>\n          <Line>journalier domicilié et demeurant même lieu que le</Line>\n          <Line>premier déclarant; Lesquels nous ont déclaré que le nommé</Line>\n          <Line>Mano Ferna, âgé de treize ans, natal de Creillante</Line>\n          <Line>(Espagne), fils légitime d'Antonio et de dame Maria</Line>\n          <Line>Pomares, est décédé hier à huit heures du soir au</Line>\n          <Line>domicile de ses père et mère. Et l'ont fait signer un</Line>\n          <Line>premier acte de décès et les comparants, parlant français,</Line>\n          <Line>ont dit ne savoir écrire nous officier de l'Etat Civil avons</Line>\n          <Line>signé.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>F. F. <Emphasis type=\"underline\">Renaud Lebon</Emphasis></Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/5f76d53b6989f7a66d93b936.png",
+    "sha256": "5688dcfe79362a6760ac043b4acc0513b8dad8bdd4c9e4d984cd4695dc217769",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.172089,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b4d9762a8175bd5a515b60bc1c5276a8af6d806c8dd29973ba3072122d5865af",
+    "visual_hash": "eb7800134fdd8251963c8aba6b5268c0a1137b540da1abc58257ad9a5cd342bc",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.44749620795483,
+  "load_seconds": 2.2139001669711433,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 918568960,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1091,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e698fcb6a845f99a237ec028",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0653.jpg",
+    "canvas_id": "ark:/61561/79bb44466f0026710ba26b7d38293dc7/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-79bb44466f0026710ba26b7d38293dc7/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-79bb44466f0026710ba26b7d38293dc7",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "TORREGROSA, MARIA"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0653.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/e698fcb6a845f99a237ec028.jpg",
+      "sha256": "6509d2b55ad44ec0c193fd38dd8b7125d0fb12ea1b55f949f5b44f9d05a57ada",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.181885,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0883f9ae0019de17ef21da487a69b67d999a3cdf9c275bdb84d7678a2f3e3aba",
+      "visual_hash": "8a91b23fb4555a9607553ddff4cd993697a5fb198dc678973929c50fc7555eac",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "6509d2b55ad44ec0c193fd38dd8b7125d0fb12ea1b55f949f5b44f9d05a57ada",
+    "bytes": 1165110,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/5f76d53b6989f7a66d93b936.png",
+    "page_id": "5f76d53b6989f7a66d93b936",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/e698fcb6a845f99a237ec028.jpg",
+    "crop_sha256": "5688dcfe79362a6760ac043b4acc0513b8dad8bdd4c9e4d984cd4695dc217769"
+  }
+}

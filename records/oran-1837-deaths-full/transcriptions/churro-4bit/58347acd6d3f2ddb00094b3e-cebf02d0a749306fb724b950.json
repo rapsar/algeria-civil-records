@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b67005f036e39720c7a2bf6e0fc9276e7f9bdd8467e19d167154d8f5813b32fc",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "cebf02d0a749306fb724b950",
+  "page_id": "58347acd6d3f2ddb00094b3e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial deed from 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>189.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Antoine</Line>\n        <Line>Cabana</Line>\n        <Line>annu.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>En mil huit cent trente-sept, le</Line>\n        <Line>cinq décembre, à deux heures de relevée ; devant</Line>\n        <Line>vous, Charles-Pascal Lefébure, officier</Line>\n        <Line>de l'Etat-civil à oran (afrigue), sous</Line>\n        <Line>comparsus, les sieurs Joseph Cubana, âgé De</Line>\n        <Line>dix sept ans, fils du défunt dénommé ci-après,</Line>\n        <Line>demeurant à oran rue d'Orléans N°20 ; Joseph</Line>\n        <Line>Maria Castagneto, âgé de cinquante six ans,</Line>\n        <Line>mâle maçon, demeurant en cette ville,</Line>\n        <Line>place blanche, N°2 ; et Jean Mangini,</Line>\n        <Line>fabricant de vermicelle, demeurant aussi à</Line>\n        <Line>oran rue de la marine, N°2 ; lesquels</Line>\n        <Line>nous ont déclaré qu'aujourd'hui, à huit</Line>\n        <Line>heures et demie du matin, est décédé en son</Line>\n        <Line>domicile sis en la dite rue d'orléans N°20</Line>\n        <Line>le sieur Antoine Calcea, âgé de</Line>\n        <Line>quarante-huit ans, cordonnier, marié</Line>\n        <Line>à la dame angela Daguina, âgée de</Line>\n        <Line>cinquante-deux ans, tous deux natisse</Line>\n        <Line>de Sestri Di Ponente (royaume de Sardaigne)</Line>\n        <Line>Le décès constaté par certificat ci-après</Line>\n        <Line>de n°. le Docteur Christiani.</Line>\n        <Line>Et le dit témoin Joseph-maria</Line>\n        <Line>Castagneto a signé avec nous, officier de l'Etat</Line>\n        <Line>civil, le présent acte de décès ; les</Line>\n        <Line>autres comparans Joseph Cubana et</Line>\n        <Line>Jean Mangini, requis de signer, ont déclaré</Line>\n        <Line>ne savoir. /.</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lefébure</Line>\n        <Line>Gieseppe Maria</Line>\n        <Line>Castagneto</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 28.959591792001447,
+  "load_seconds": 1.5771070000046166,
+  "peak_mlx_bytes": 4558490863,
+  "process_peak_rss_bytes": 2081734656,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 765,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2f26bee2206026d22e55bc11",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0014.jpg",
+    "canvas_id": "ark:/61561/afc6924694f49898e18d1e6ff22b365c/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-afc6924694f49898e18d1e6ff22b365c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-afc6924694f49898e18d1e6ff22b365c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "CABANA, ANTOINE"
+    },
+    "declared_width": 4338,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0014.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4338,
+    "height": 3136,
+    "format": "JPEG",
+    "sha256": "4083b8f21ab01dbb6985bc42cbdf716f065331be7579dac0955a42abeacb6aa1",
+    "bytes": 1014595,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/58347acd6d3f2ddb00094b3e.png",
+    "page_id": "58347acd6d3f2ddb00094b3e",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2249,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/2f26bee2206026d22e55bc11.jpg",
+    "crop_sha256": "b67005f036e39720c7a2bf6e0fc9276e7f9bdd8467e19d167154d8f5813b32fc"
+  }
+}

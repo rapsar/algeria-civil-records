@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f4f1ca3837783a144b11bba3f86e637747a95ea83cd126500e0175dfa6c97e57",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a89785d1ea8e9a084b0ced11",
+  "page_id": "181efec5f0c87af7729a97f4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book. Ink on paper.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, dated 1839 and 1840, concerning the death of Teresa Copero and the birth of Antonio Carbonell.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1839.</Line>\n        <Line>+ Theresa</Line>\n        <Line>Copero</Line>\n        <Line>+ Enfant mort né</Line>\n        <Line>Espegnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1839-11-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le cinq</Line>\n          <Line>Novembre à midi vingt minutes, Devant nous Jean</Line>\n          <Line>Felix Renaud Lebon, Maire de la Ville d'Oran / Algérie /</Line>\n          <Line>Officier de l'Etat civil ; sont comparus les Sires</Line>\n          <Line>Jean Candella Cigarrer, âgé de vingt huit ans, demeu-</Line>\n          <Line>rant à la mosquée de Marquemah de Jaques Loria</Line>\n          <Line>âgé de quarante sept ans, Journalier demeurant à Oran,</Line>\n          <Line>Rue de Messel Kebir, lesquels parlant français ont dé-</Line>\n          <Line>claré que la nommée Theresa Copero est accouchée</Line>\n          <Line>d'un enfant du sexe masculin, lequel nous est présenté</Line>\n          <Line>mort / Sans autres renseignements / Et lecture faite,</Line>\n          <Line>les comparants ont déclaré ne savoir écrire, en conséquence,</Line>\n          <Line>Nous officier de l'Etat Civil avons seul signé le</Line>\n          <Line>présent acte.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1840.</Line>\n        <Line>Antonio</Line>\n        <Line>Carbonell</Line>\n        <Line>Espegnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1840-11-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt cinq Novembre</Line>\n          <Line>à midi et demie Devant nous Jean Felix Renaud Lebon,</Line>\n          <Line>Maire de la ville d'Oran / Algérie / Officier de l'Etat Civil</Line>\n          <Line>sont comparus les Sires Manuel Saez, âgé de</Line>\n          <Line>trente sept ans, Journalier, domicilié et demeurant à</Line>\n          <Line>Oran rue de Lodi et Antonio Saez, âgé de trente un</Line>\n          <Line>mois et demi, domicilié et demeurant en cette ville</Line>\n          <Line>rue de Dresden. Lesquels parlant français, nous ont</Line>\n          <Line>déclaré que le nommé Antonio Carbonell, âgé de</Line>\n          <Line>quatorze ans, fils d'Antoine, âgé de vingt neuf ans,</Line>\n          <Line>son pere, domicilié et demeurant tous deux en cette</Line>\n          <Line>ville, est décédé hier à huit heures du matin au domicile</Line>\n          <Line>paternel. Et lecture faite du présent acte de décès le premier</Line>\n          <Line>déclarant a dit ne savoir écrire Nous officier de l'Etat</Line>\n          <Line>Civil avons signé avec le second.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/181efec5f0c87af7729a97f4.png",
+    "sha256": "f4f1ca3837783a144b11bba3f86e637747a95ea83cd126500e0175dfa6c97e57",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.200226,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "aa7f9759c0c5d7efb45b87b15b99f559c5ecac8b9b473940857e2f20e56fd4d4",
+    "visual_hash": "0b44a368367ac92ebb1c8820c0d27c64058da141c71fc73f89919d047e526be8",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.52960345899919,
+  "load_seconds": 2.036610290990211,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 987463680,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1015,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7cb3c4e80f72673befcf7709",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0046.jpg",
+    "canvas_id": "ark:/61561/7565e05ed8cc9aadc5ea49413b6c5ed3/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7565e05ed8cc9aadc5ea49413b6c5ed3/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7565e05ed8cc9aadc5ea49413b6c5ed3",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "ROPERO, [SANS]"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0046.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/7cb3c4e80f72673befcf7709.jpg",
+      "sha256": "646059385d51289755da66f1a583d57d3f0b76c8a2f45fe815d235bea8f07acb",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.179504,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "024006ab7a93fdfc469f40cfdeed28472ddb311ef5e13e77a891c3e1e73c1836",
+      "visual_hash": "b5a1069ce5bb6bcd851c4244734e9753462d3e8030a82036c3134b69e3f6660d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "646059385d51289755da66f1a583d57d3f0b76c8a2f45fe815d235bea8f07acb",
+    "bytes": 1108201,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/181efec5f0c87af7729a97f4.png",
+    "page_id": "181efec5f0c87af7729a97f4",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/7cb3c4e80f72673befcf7709.jpg",
+    "crop_sha256": "f4f1ca3837783a144b11bba3f86e637747a95ea83cd126500e0175dfa6c97e57"
+  }
+}

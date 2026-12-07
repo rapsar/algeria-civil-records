@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "39b4ab915cd3d42b9d69aff9e0182718cd06275f3dc269a4853128a497067da0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "12e447265bbe5fe05acf65ae",
+  "page_id": "c263752512966688d66138c0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a declaration made before a notary in Oran, Algeria, concerning a dispute or legal matter, dated January 16, 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>3/13</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>n°4 à l'âge de trente-neuf ans, le nommé Jean-</Line>\n        <Line>Brulier-Gubelin, bâtonnier, demeurant à Oran, en son</Line>\n        <Line>domicile sus-défini, notif de la Voilette (Vd), fille de</Line>\n        <Line>Jean Gubelin, et de Dame Madeleine Goulier, en ses</Line>\n        <Line>premières noces de Dame Silvère Virginie Béchieron,</Line>\n        <Line>et en secondes noces de Dame Constance Berlanne,</Line>\n        <Line>elle-dernière décédée à Oran, le trente Octobre</Line>\n        <Line>mil huit cent trente-quatre.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et, out les débarrass signé avec nous le présent</Line>\n        <Line>acte de Droit, après qu'il lui en a été fait retour.</Line>\n        <Line>Par dessus</Line>\n        <Line>Le maire</Line>\n        <Line>D. Leprince</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16. C.</Line>\n        <Line>Meriem</Line>\n        <Line>bent Chéroum Azéroual.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-01-16\">\n        <DateLine>\n          <Line>Le douze Janvier,</Line>\n          <Line>1837</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>L'an mil huit cent trente-sept, nous fûmes</Line>\n          <Line>reçu, devant Monsieur Charles Pascal Lassaye,</Line>\n          <Line>Maire, Officier de l'Etat-civil à Oran, et figure</Line>\n          <Line>seul comparut :</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Les S<Emphasis type=\"underline\">rs</Emphasis> Ismaël ben Aïn, âgé de trente quatre</Line>\n          <Line>ans, marchand, demeurant impasse des quatre</Line>\n          <Line>Aras, n°4 ; et Isaac ben Aïn, âgé de huit</Line>\n          <Line>ans, marchand, rue de Naples, n° 23.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Lesquels nous ont déclaré qu'ils, à midi</Line>\n          <Line>et dînée, au domicile du déclarant, à l'âge de</Line>\n          <Line>soixante ans, le nommé Meriem bent Chéroum</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 44.137677042002906,
+  "load_seconds": 2.506374250006047,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 3394109440,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 798,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b332f706ad9aba431be95153",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0606.jpg",
+    "canvas_id": "ark:/61561/702d88bf432510c2e3961e8876b6e309/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-702d88bf432510c2e3961e8876b6e309/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-702d88bf432510c2e3961e8876b6e309",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "PICONE, ANTONIO"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0606.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "e4802dc5a62211637e763c65109dcd31741fe36b35cbc00f397e91b8c55bf1f6",
+    "bytes": 644803,
+    "cached": true,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/c263752512966688d66138c0.png",
+    "page_id": "c263752512966688d66138c0",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/b332f706ad9aba431be95153.jpg",
+    "crop_sha256": "39b4ab915cd3d42b9d69aff9e0182718cd06275f3dc269a4853128a497067da0"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5886abec41c0ed5f16db1665950fa3095fd4526ef40ef77b76264787ca532fad",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c7bf73b540030b44936c073b",
+  "page_id": "7ceb0f6b1e92ec9c437f5a6c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 604.</Line>\n        <Line>Jose Antonio</Line>\n        <Line>Domingo</Line>\n        <Line>Altes</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-08-06\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le six Août, à huit</Line>\n          <Line>heures trois quarts du matin, devant nous Jean Felix Rebauz</Line>\n          <Line>(Libon) Maire de la ville d'Oran (Algérie) officier de l'état</Line>\n          <Line>civil a comparu, Dame Ventura Piner, épouse Simon</Line>\n          <Line>Jaye femme, âgée de cinquante ans, domicilié et demeurant</Line>\n          <Line>à Oran, rue Touville, laquelle nous a déclaré que le quatre</Line>\n          <Line>Août courant, à dix heures du soir, la nommée Rosa</Line>\n          <Line>Altes, âgée de vingt cinq ans, couturière, domicilié et</Line>\n          <Line>demeurant à Oran, rue Sainte Marie, est accouché en</Line>\n          <Line>son domicile d'un enfant du sexe masculin, qui nous est présenté</Line>\n          <Line>issu de père inconnu et auquel on donne les prénoms de</Line>\n          <Line>Jose Antonio Domingo; les dites présentation</Line>\n          <Line>et déclaration faites en présence des sieurs Ramon Marty</Line>\n          <Line>âgé de vingt huit ans, marchand demeurant à Oran</Line>\n          <Line>Impasse Philippe, et Francisco Garcia, âgé de trente deux ans</Line>\n          <Line>journalier, demeurant à Oran rue de Lodi, tous deux domiciliés</Line>\n          <Line>en cette Ville; Et chacun fait de présent acte de naissance, les comparant</Line>\n          <Line>en dit ne savoir écrire, à l'exception du sieur Ramon Marty</Line>\n          <Line>qui a signé avec nous, officier de l'état civil, tous par lettres</Line>\n          <Line>françaises. L'accouché est célibataire.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Ramon Marty</Line>\n          <Line>J. F. Rebauz (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 605.</Line>\n        <Line>Antonio Domingo</Line>\n        <Line>Hernandez</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-08-06\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le six Août, à neuf heures</Line>\n          <Line>du matin, devant nous, Jean Felix Rebauz (Libon) Maire de la ville</Line>\n          <Line>d'Oran (Algérie) officier de l'état civil, a comparu, le sieur</Line>\n          <Line>Antonio Hernandez, âgé de vingt six ans, journalier, domicilié</Line>\n          <Line>et demeurant à Oran, rue de Lisbonne; lequel nous a déclaré</Line>\n          <Line>que le quatre Août courant, à Six heures du soir, la nommée</Line>\n          <Line>Josefa Sensi, âgée de vingt trois ans sans profession, épouse</Line>\n          <Line>légitime du déclarant est accouché en son domicile d'un</Line>\n          <Line>enfant du sexe masculin qui nous est présenté et auquel</Line>\n          <Line>on donne les prénoms de Antonio Domingo.</Line>\n          <Line>les dites présentation et déclaration faites en présence des</Line>\n          <Line>sieurs Antonio Puch, âgé de trente six ans, journalier, demeurant à</Line>\n          <Line>Oran, même maison que le précédent, et Marius Gallardo, âgé de</Line>\n          <Line>trente un ans, journalier demeurant à Bergantibah, faubourg d'Oran, tous deux</Line>\n          <Line>domiciliés en cette Ville. Et, chacun fait de présent acte de naissance, les comparant,</Line>\n          <Line>par lettres françaises, ont déclaré ne savoir écrire, Nous officier de l'état civil</Line>\n          <Line>avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Rebauz (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Stamp description=\"TIMBRE 25c\"/>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/7ceb0f6b1e92ec9c437f5a6c.png",
+    "sha256": "5886abec41c0ed5f16db1665950fa3095fd4526ef40ef77b76264787ca532fad",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.229279,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "328a75dbb069d61618c43949600bdd00ccb84a87b2fc43c7a307600457e68c80",
+    "visual_hash": "c3c07617b05c8977dd7f9de5b53594a735a0b4e5711b62fd0a3115c0dbd71cb2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.07648133300245,
+  "load_seconds": 2.3829515829565935,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1583726592,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1247,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f4efc4b65d41347b3ff9f553",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0248.jpg",
+    "canvas_id": "ark:/61561/0959b482cfda1a0730943d109d193686/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0959b482cfda1a0730943d109d193686/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0959b482cfda1a0730943d109d193686",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "HERNANDEZ, ANTONIO, DOMINGO"
+    },
+    "declared_width": 4481,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0248.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4481,
+    "info_height": 3104,
+    "width": 4481,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/f4efc4b65d41347b3ff9f553.jpg",
+      "sha256": "fcfe0323115fcc8e2e29513728fde415f122448a3100dd47a44a6acaa76cf10e",
+      "width": 4481,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.214981,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "86d9f5fce95bcf357245fa5a549a6d4a8c7de64032ff23e0727a0dd58b22f4b8",
+      "visual_hash": "4d5786f4027d2435acb7199db4c92f13bf85f616525f27f88dff44ad7ea13465",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fcfe0323115fcc8e2e29513728fde415f122448a3100dd47a44a6acaa76cf10e",
+    "bytes": 1315930,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/7ceb0f6b1e92ec9c437f5a6c.png",
+    "page_id": "7ceb0f6b1e92ec9c437f5a6c",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2320,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/f4efc4b65d41347b3ff9f553.jpg",
+    "crop_sha256": "5886abec41c0ed5f16db1665950fa3095fd4526ef40ef77b76264787ca532fad"
+  }
+}

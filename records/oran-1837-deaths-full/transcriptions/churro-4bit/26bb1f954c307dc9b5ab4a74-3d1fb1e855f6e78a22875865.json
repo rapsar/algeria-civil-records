@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b416a4b45ddf541b95596864e63344c7418d4fee036c9c535353e2271b96d3b6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3d1fb1e855f6e78a22875865",
+  "page_id": "26bb1f954c307dc9b5ab4a74",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Excerpt from a French administrative or legal document from the 19th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>98</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Lesseps, Maire, officier de l'Etat-civil à</Line>\n        <Line>Oran (afrique), sont comparus les sieurs Joseph</Line>\n        <Line>Cremadès, âgé de quarante-trois ans,</Line>\n        <Line>tailleur de pierres, demeurant rue</Line>\n        <Line>de Berlin, maison sans No, en cette</Line>\n        <Line>ville ; Et Rose Lopez, âgé de trente-</Line>\n        <Line>huit ans, Journalier, demeurant</Line>\n        <Line>dans la même maison que le</Line>\n        <Line>précédent, Fémin ; lesquels nous</Line>\n        <Line>ont déclaré que hier, à six heures</Line>\n        <Line>du soir, est décidé en son domicile</Line>\n        <Line>sur dit, rue de Berlin, maison sans No,</Line>\n        <Line>le sieur Jean-manuel de Abila</Line>\n        <Line>fils légitime et major d'antoiné de</Line>\n        <Line>Abila, demeurant à Malaga (espagne),</Line>\n        <Line>et de Jean Rosa espores, Décidé</Line>\n        <Line>Depuis un an, au dit malaga à</Line>\n        <Line>l'âge de trente-quatre ans, né</Line>\n        <Line>à Juan (espagne), le vingt</Line>\n        <Line>neuf août mil huit cent trois,</Line>\n        <Line>profession de serrurier.</Line>\n        <Line>Et les dits comparans,</Line>\n        <Line>nous ayant produit un certificat</Line>\n        <Line>de n°. le Docteur Blanc ;</Line>\n        <Line>constatant le dit décès, requis</Line>\n        <Line>de signer le présent acte, ont</Line>\n        <Line>déclaré ne savoir ; et nous,</Line>\n        <Line>officier de l'Etat-civil, l'avons</Line>\n        <Line>signé, après lecture faite.</Line>\n        <Line>Le Maire</Line>\n        <Line>D. Lespes</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 26.238856124997255,
+  "load_seconds": 1.5308511670009466,
+  "peak_mlx_bytes": 4558807844,
+  "process_peak_rss_bytes": 2371649536,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 648,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a73fde947e3d265fd0fab5fb",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0013.jpg",
+    "canvas_id": "ark:/61561/fad9cafcf6e874154fc852d41ced2e44/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-fad9cafcf6e874154fc852d41ced2e44/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-fad9cafcf6e874154fc852d41ced2e44",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "ABILA, JEAN, MANUEL DE"
+    },
+    "declared_width": 4345,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0013.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4345,
+    "height": 3136,
+    "format": "JPEG",
+    "sha256": "70d176dca3f5ad26b89f764083c6711fccb952fa92b7dee3a361b92cce70352e",
+    "bytes": 930888,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/26bb1f954c307dc9b5ab4a74.png",
+    "page_id": "26bb1f954c307dc9b5ab4a74",
+    "side": "right",
+    "crop_box": [
+      2092,
+      0,
+      4345,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/a73fde947e3d265fd0fab5fb.jpg",
+    "crop_sha256": "b416a4b45ddf541b95596864e63344c7418d4fee036c9c535353e2271b96d3b6"
+  }
+}

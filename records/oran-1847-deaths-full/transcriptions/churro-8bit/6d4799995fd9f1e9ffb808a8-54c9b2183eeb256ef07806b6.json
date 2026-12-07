@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e6e0f672e97f1f63f9679d617483c4848a6ae6cfca7c2f7a729437e290aece25",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "54c9b2183eeb256ef07806b6",
+  "page_id": "6d4799995fd9f1e9ffb808a8",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of paper, handwritten in ink.</PhysicalDescription>\n    <Description>Record of a death declaration for Antoine Vousy, dated November 1, 1847, in Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 759</Line>\n        <Line>Antoine</Line>\n        <Line>Vousy</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Signé: Schacaluga, Salas et Plessers maire</Line>\n        <Line>Pour Copie Conforme</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lefebvre</Line>\n      </Paragraph>\n      <RecordEntry date=\"1847-11-01\">\n        <Paragraph>\n          <Line>En mil huit Cent quarante sept –</Line>\n          <Line>le premier novembre à deux heures et demie</Line>\n          <Line>de relevée; Nous Charles Pascal Lesseps Maire</Line>\n          <Line>de la Ville d’Oran (Algérie) officier de l’état-civil</Line>\n          <Line>sur l’avis qui nous a été donné par Mr Order</Line>\n          <Line>officier d’administration Comptable de l’hôpital</Line>\n          <Line>militaire de cette Ville, que le nommé Antoine</Line>\n          <Line>Vousy, natal de Vignan, Lombard-Vénitien –</Line>\n          <Line>empire d’Autriche, domicilié et demeurant à Oran</Line>\n          <Line>Célibataire Charretier, fils de Joseph et de</Line>\n          <Line>Madeleine Vousy, entré au dit hôpital le</Line>\n          <Line>Vingt cinq Octobre présente année, y est décédé</Line>\n          <Line>le Vingt huit octobre dernier à neuf heures et</Line>\n          <Line>demie du matin à l’âge de quarante quatre ans, –</Line>\n          <Line>sans autres renseignemens. Accompagné des sieurs</Line>\n          <Line>Antoine Schacaluga, âgé de trente quatre ans</Line>\n          <Line>afficheur public, domicilié et demeurant à Oran</Line>\n          <Line>rue de Louis Philippe et Joseph Salas âgé</Line>\n          <Line>de vingt quatre ans, employé, domicilié et demeu=</Line>\n          <Line>=rant rue de Turin. Nous nous sommes trans=</Line>\n          <Line>=portés au lieu ci-dessus indiqué et il nous</Line>\n          <Line>a été déclaré que le dit Antoine Vousy</Line>\n          <Line>est réellement Décédé. Dequir nous avons</Line>\n          <Line>Dressé le present acte de décès que les dits</Line>\n          <Line>témoins ont Signé avec nous Officiers de</Line>\n          <Line>l’état Civil après lecture faite approuvé</Line>\n          <Line>deux mots rayés nuls.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Signé: Schacaluga, Salas et Plessers maire</Line>\n          <Line>Pour Copie Conforme</Line>\n          <Line>Le maire</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/6d4799995fd9f1e9ffb808a8.png",
+    "sha256": "e6e0f672e97f1f63f9679d617483c4848a6ae6cfca7c2f7a729437e290aece25",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.072357,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "349387a7fcc2aabf6097161a480235f230bae75968f3630ab0433ff9b3dd65d8",
+    "visual_hash": "63b165c5f7f261f7d6e45029f4fae7e86d978d812f9075bbb425ebe9580021be",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.071576166985324,
+  "load_seconds": 2.1268444579909556,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2182086656,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 866,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ec4702aea11f1f68bce5f51f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0441.jpg",
+    "canvas_id": "ark:/61561/4164051197afd3dadecb3f45909382ca/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4164051197afd3dadecb3f45909382ca/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4164051197afd3dadecb3f45909382ca",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "GIVORS, JEAN, LOUIS"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0441.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/ec4702aea11f1f68bce5f51f.jpg",
+      "sha256": "7e1ce6a77ea9b10c13cdb6d10b26221242270cdb24f347d634fbc42ccb387273",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.056122,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "76cdf7b0a1965d0de7256e61bf6527190018aaaf950656bff92a62e5d166372a",
+      "visual_hash": "a70b8b72daf3ca6a3b598b18451000cc3aa541b36e7f933797b5f443ed439716",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7e1ce6a77ea9b10c13cdb6d10b26221242270cdb24f347d634fbc42ccb387273",
+    "bytes": 661222,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/6d4799995fd9f1e9ffb808a8.png",
+    "page_id": "6d4799995fd9f1e9ffb808a8",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/ec4702aea11f1f68bce5f51f.jpg",
+    "crop_sha256": "e6e0f672e97f1f63f9679d617483c4848a6ae6cfca7c2f7a729437e290aece25"
+  }
+}

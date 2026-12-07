@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "832d3cde5be41b0ca11f88381f6b5deb436a858d42069398982d0952b369bf02",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d5a4280d300d02b7b5c5dc99",
+  "page_id": "067516d6f14b1d1661df0e0f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Transcription of a historical document, likely a legal or administrative record.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>à Oran (Afrique), sont comparus le S. Pedro Enrik,</Line>\n        <Line>âgé de trente-un ans, portefaix, natif de Mahon,</Line>\n        <Line>demeurant rue de la Douane, n°1; et Jose Gil, âgé</Line>\n        <Line>de vingt-deux ans, cordonnier, rue de Berlin, n°6;</Line>\n        <Line>Lesquels nous ont déclaré qu'aujourd'hui, à</Line>\n        <Line>quatre heures et demie du matin, est décidé,</Line>\n        <Line>au domicile de son père et de sa mère, à l'âge de</Line>\n        <Line>soixante-sept jours, le nommé Cristobal - Romeo, fils</Line>\n        <Line>du susdit Sieur Pedro Enrik, et de dame Esperanza</Line>\n        <Line>Correa, son épouse, maisonnière, âgé de vingt</Line>\n        <Line>trois ans, sans profession.</Line>\n        <Line>Et le S. Jose Gil signé le présent acte de</Line>\n        <Line>décès, après qu'il lui en a été fait lecture, ainsi</Line>\n        <Line>qu'au S. Pedro Enrik qui a déclaré ne savoir</Line>\n        <Line>signer.</Line>\n        <Line>Jose Gil Le maire</Line>\n        <Line>D. G. Estépao</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16e. 11.</Line>\n        <Line>Mouchi Teboul</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Le mil huit cent trente-sept, le vingt Janvier, à</Line>\n        <Line>nuit, devant Monsr Charles-Pascal Lépine, Maire,</Line>\n        <Line>Officier de l'etat-civil à Oran (Afrique), sont</Line>\n        <Line>comparus - les Sceurs Relifa Teboul, âgé de</Line>\n        <Line>vingt-trois ans journalier, demeurant rue de Wagram,</Line>\n        <Line>n°7; et Ninonne Subbalt, âgé de vingt-un ans</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 26.93651837500147,
+  "load_seconds": 1.5019623330008471,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2633646080,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 649,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "23062314ce0fda103241ebd2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0609.jpg",
+    "canvas_id": "ark:/61561/debf236af705823a88ff8832d6f1567d/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-debf236af705823a88ff8832d6f1567d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-debf236af705823a88ff8832d6f1567d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "ENRIK, CRISTOBAL, ROMEO"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0609.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "1fe2a5f35843268cdf4eca13ea9051b8c2a345c6d0591b1031513ff68ab0c144",
+    "bytes": 630689,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/067516d6f14b1d1661df0e0f.png",
+    "page_id": "067516d6f14b1d1661df0e0f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/23062314ce0fda103241ebd2.jpg",
+    "crop_sha256": "832d3cde5be41b0ca11f88381f6b5deb436a858d42069398982d0952b369bf02"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "961e9db38ce0b67f3617703b1a20d3a15e02156cf730af3bccbad8c9423eff1e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "260a14ed2fc3d5a999ad42bd",
+  "page_id": "63fe5ccc421f77f12ffee313",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a 19th-century French notarial register.</PhysicalDescription>\n    <Description>Record of a declaration made by Dominique Ravana concerning the death of Anna-Maria Ravana, dated September 9, 1837, in Oran.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N° 128.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Anna-maria</Line>\n        <Line>Ravana.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit Cent trente-sept,</Line>\n        <Line>le neuf septembre, à une heure &amp; demie</Line>\n        <Line>de relevée, devant nous, Charles-Fascal</Line>\n        <Line>Lebseps, Maire, officier de l'Etat civil à</Line>\n        <Line>Oran (afrigue), est comparu le sieur</Line>\n        <Line>Dominique Ravana, âgé de</Line>\n        <Line>cinquante-cinq ans, marié, demeurant</Line>\n        <Line>place d'Orléans, n° 6; lequel a déclaré,</Line>\n        <Line>que ce jour, à sept heures du matin, il</Line>\n        <Line>est décédé, au domicile paternel &amp; maternel,</Line>\n        <Line>la nommée Anna-maria Ravana,</Line>\n        <Line>âgée de dix-sept mois; fille dudit</Line>\n        <Line>declarant, &amp; de Buana Rabia, âgée</Line>\n        <Line>des quarante-deux ans, son Epouse légitime.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>La présente déclaration, faite en</Line>\n        <Line>présence des sieurs Nicolas Lgiteovich, âgé</Line>\n        <Line>de cinquante-deux ans, propriétaire, &amp;</Line>\n        <Line>à la porte-rouge, n° 2; &amp; Stephano</Line>\n        <Line>Bernard, âgé de cinquante-sept ans, &amp;</Line>\n        <Line>demeurant à la porte rouge, n° 2.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les Comparant &amp; le témoin</Line>\n        <Line>Bernard déclaré ne savoir signer, en</Line>\n        <Line>présence de nous, officier de l'Etat civil,</Line>\n        <Line>le présent acte de décès que le témoin</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>+</Line>\n        <Line>Lgiteovich: un</Line>\n        <Line>mot rayé nul à la</Line>\n        <Line>seizième ligne.</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lebseps</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/63fe5ccc421f77f12ffee313.png",
+    "sha256": "961e9db38ce0b67f3617703b1a20d3a15e02156cf730af3bccbad8c9423eff1e",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.14003,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9630de15ffe8554a592985a0a3e5fb71e017c062eb18b651adb783f0cd622259",
+    "visual_hash": "dca76ff9deef4388582ecb3c424bb257530e625112527965791175d9dd9b22c1",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.52387262499542,
+  "load_seconds": 2.5893379580084,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 3064233984,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 765,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b9696c241c6fd9442ee7ed19",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0665.jpg",
+    "canvas_id": "ark:/61561/51f6c426c34098d06b1e9afd4e6e23a9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-51f6c426c34098d06b1e9afd4e6e23a9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-51f6c426c34098d06b1e9afd4e6e23a9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "QUESADA, [SANS]"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0665.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "1d4abd20b51ec2700f592ee8acd2130dbae13d7273ffb43c0481d1d0d3ec2b4e",
+    "bytes": 866669,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/63fe5ccc421f77f12ffee313.png",
+    "page_id": "63fe5ccc421f77f12ffee313",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/b9696c241c6fd9442ee7ed19.jpg",
+    "crop_sha256": "961e9db38ce0b67f3617703b1a20d3a15e02156cf730af3bccbad8c9423eff1e"
+  }
+}

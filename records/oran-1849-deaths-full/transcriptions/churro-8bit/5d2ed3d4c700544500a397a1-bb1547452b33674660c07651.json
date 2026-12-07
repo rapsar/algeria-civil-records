@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d7c54573615753646d15d8c27752cfbf7a07e95844af5447217ca635b69797dc",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "bb1547452b33674660c07651",
+  "page_id": "5d2ed3d4c700544500a397a1",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated October 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>83</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 324.</Line>\n        <Line>Antonio.</Line>\n        <Line>Martinez</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le Vingt Sept octobre à huit</Line>\n          <Line>heures trente cinq minutes du matin. Devant nous Jean</Line>\n          <Line>Félix Renaud Lebon, maire de la Ville d'Oran (Algérie) officier de</Line>\n          <Line>L'état civil de la Ville d'Oran, sont comparus le sieur Auguste</Line>\n          <Line>Désiré Squirlo, agé de trente un ans, employé domicilié à Oran</Line>\n          <Line>à la rue Philippe, et Jacques Léopold Ferdinand Thierry agé</Line>\n          <Line>de Vingt Sept ans, employé, et demeurant à l'hôpital civil</Line>\n          <Line>de la Ville d'Oran, lesquels nous ont déclaré que le nommé Antonio</Line>\n          <Line>Martinez, sans autre renseignement est décédé à l'hôpital</Line>\n          <Line>civil d'Oran, le Vingt six octobre courant. Et lecture</Line>\n          <Line>faite du présent acte de décès les déclarants ont signé</Line>\n          <Line>avec nous officier de L'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>A. Squirlo</Line>\n          <Line>J. Thierry</Line>\n          <Line>Le Maire</Line>\n          <Line>F. J. L. Mace</Line>\n          <Line>(Clerc)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 325.</Line>\n        <Line>Magdelena</Line>\n        <Line>Stréya</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le Vingt Sept octobre</Line>\n          <Line>à huit heures quarante minutes du matin. Devant nous</Line>\n          <Line>Jean Félix Renaud Lebon, maire de la Ville d'Oran (Algérie), officier</Line>\n          <Line>de L'état civil, sont comparus le sieur Maurice Bernard</Line>\n          <Line>agé de Soixante ans, entrepreneur de constructions, domicilié</Line>\n          <Line>à Oran, rue Philippe, et Jean Jacques Giacomoni</Line>\n          <Line>agé de trente cinq ans, contrôleur des revenus municipaux.</Line>\n          <Line>Domicilié à Djenaneit à Oran rue de Vers-el Kibie, lesquels</Line>\n          <Line>nous avons déclaré que le Vingt six octobre à onze heures du</Line>\n          <Line>soir la nommée Magdelena Stréya, veuve de Jean Paul</Line>\n          <Line>né à Carthagène (Espagne) est décédée à l'hospice de</Line>\n          <Line>la Ville d'Oran à l'âge de Soixante cinq ans</Line>\n          <Line>Et lecture faite du présent acte de décès les déclarants</Line>\n          <Line>ont signé avec nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Maurice Bernard</Line>\n          <Line>J. J. Giacomoni</Line>\n          <Line>Le Maire</Line>\n          <Line>F. J. L. Mace</Line>\n          <Line>(Clerc)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/5d2ed3d4c700544500a397a1.png",
+    "sha256": "d7c54573615753646d15d8c27752cfbf7a07e95844af5447217ca635b69797dc",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.163986,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a49d16f9a0baa79609d76f0076b513c518f85d089c94da0e100a85b43683f119",
+    "visual_hash": "e22639b67c3ab2701bebe6892193de7fd70f916460c682f1664ecd50e6149abd",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.22605412499979,
+  "load_seconds": 2.528914333030116,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1293156352,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1063,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "bc19974ff24b17407d17c942",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0130.jpg",
+    "canvas_id": "ark:/61561/a91309a4530133ebeab4e779f41f1e22/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a91309a4530133ebeab4e779f41f1e22/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a91309a4530133ebeab4e779f41f1e22",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "VAILLIES, VICENTE"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0130.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/bc19974ff24b17407d17c942.jpg",
+      "sha256": "ee63496f2f4a4193bef86d9a8e2f683f454d02dc17f04771ef31c75ae1a7b2a7",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.189331,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "bb6fda344f04d4867a5343065d01462d5d82c4f9521edc70e1fe6bb519955234",
+      "visual_hash": "f1f114e303665a12a34ecfdaa5b087f7c34c96c66ed3ea1d7139c586dbfc73ce",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ee63496f2f4a4193bef86d9a8e2f683f454d02dc17f04771ef31c75ae1a7b2a7",
+    "bytes": 1237281,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/5d2ed3d4c700544500a397a1.png",
+    "page_id": "5d2ed3d4c700544500a397a1",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/bc19974ff24b17407d17c942.jpg",
+    "crop_sha256": "d7c54573615753646d15d8c27752cfbf7a07e95844af5447217ca635b69797dc"
+  }
+}

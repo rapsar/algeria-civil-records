@@ -1,0 +1,125 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6b1a8670dfde90eb4d269e0be1f89db09a1db276f2254fc74984ea016aa245ba",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f39a7858154083e8bb533bde",
+  "page_id": "c3312e425c260379cf1ebde4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a register, likely notarial or administrative, dated 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 173</Line>\n        <Line>Ben Hassem</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-11-08\">\n        <Paragraph>\n          <Line>L'an mil huit trente-sept, le</Line>\n          <Line>huit novembre, à neuf heures du matin, —</Line>\n          <Line>sont comparus, les sieurs Bouza, âgé —</Line>\n          <Line>de cinquante-deux ans, mendiant maure, —</Line>\n          <Line>Demeurant place de l'Eglise, et mahomet</Line>\n          <Line>missoni, âgé de vingt-un ans, Journalier,</Line>\n          <Line>demeurant au même domicile, Devant nous,</Line>\n          <Line>maire, officier de l'Etat-civil à oran, afrique,</Line>\n          <Line>lesquels ont déclaré que hier, au domicile</Line>\n          <Line>précité, ainsi que le constate le certificat</Line>\n          <Line>ci-annexé du cadi, est décédé un enfant</Line>\n          <Line>du sexe masculin, du nom de Ben Hassem</Line>\n          <Line>âgé de deux ans, fils légitime et mineur</Line>\n          <Line>du dit Bouza et de Sadia ben Bati</Line>\n          <Line>âgée de quarante-quatre ans, son épouse.</Line>\n          <Line>Et les dits comparans requis de —</Line>\n          <Line>signer le présent acte de décès, ont</Line>\n          <Line>déclaré ne savoir écrire; et nous, —</Line>\n          <Line>officier de l'Etat-civil, l'avons signé, —</Line>\n          <Line>après lecture faite, avec le sieur Yusef</Line>\n          <Line>abraham sous-Inspecteur de police, —</Line>\n          <Line>faisant fonction d'interprète. ce décès</Line>\n          <Line>a eu lieu hier à cinq heures du matin</Line>\n          <Line>où <Gap reason=\"illegible\" extent=\"ca. 1 word\"/> <Emphasis type=\"underline\">bay</Emphasis>.</Line>\n          <Line>P. Lefsepag</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 174.</Line>\n        <Line>Enfant de Montaudry</Line>\n        <Line>mort une heure après</Line>\n        <Line>sa naissance.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-11-08\">\n        <Paragraph>\n          <Line>L'an mil huit trente-sept, le huit,</Line>\n          <Line>novembre le neuf novembre, à huit heures</Line>\n          <Line>du matin, Devant nous, charles-Pascal Lefseps,</Line>\n          <Line>maire, officier de l'Etat-civil à oran (afrique),</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/c3312e425c260379cf1ebde4.png",
+    "sha256": "6b1a8670dfde90eb4d269e0be1f89db09a1db276f2254fc74984ea016aa245ba",
+    "width": 2253,
+    "height": 3136,
+    "format": "PNG",
+    "ink_fraction": 0.131607,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "17e26cd6ff837cceeff68b3debe1b901be1d6c51edcf6583405783864146d7b8",
+    "visual_hash": "cf48dcebe427048e5a25ababe9d81a99fd2c55f5ecf6a3742c39b05acaadd291",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.3241542080068,
+  "load_seconds": 2.1788150829961523,
+  "peak_mlx_bytes": 6101655774,
+  "process_peak_rss_bytes": 2596372480,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 852,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c5a84b1cc03c48d320263d48",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0006.jpg",
+    "canvas_id": "ark:/61561/ec3b13181aea83c45da2c4ab7ae7089e/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ec3b13181aea83c45da2c4ab7ae7089e/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ec3b13181aea83c45da2c4ab7ae7089e",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "MONTAUDRY, [SANS]"
+    },
+    "declared_width": 4345,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0006.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4345,
+    "height": 3136,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1837-deaths-full/c5a84b1cc03c48d320263d48.jpg",
+      "sha256": "0c5c895e6767eed73b683ed3d07c3d85efa5f00e92be1581bab8d5f9fdb4a191",
+      "width": 4345,
+      "height": 3136,
+      "format": "JPEG",
+      "ink_fraction": 0.134933,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4a5e4c53fcc15779580808941d52d3063da7c80e43931d42c7874665297b6452",
+      "visual_hash": "f75817cb9a084e0469a52b187d7b97f47baaf3cbae2be6ac9e4911e5d755488c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "0c5c895e6767eed73b683ed3d07c3d85efa5f00e92be1581bab8d5f9fdb4a191",
+    "bytes": 986128,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/c3312e425c260379cf1ebde4.png",
+    "page_id": "c3312e425c260379cf1ebde4",
+    "side": "right",
+    "crop_box": [
+      2092,
+      0,
+      4345,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/c5a84b1cc03c48d320263d48.jpg",
+    "crop_sha256": "6b1a8670dfde90eb4d269e0be1f89db09a1db276f2254fc74984ea016aa245ba"
+  }
+}

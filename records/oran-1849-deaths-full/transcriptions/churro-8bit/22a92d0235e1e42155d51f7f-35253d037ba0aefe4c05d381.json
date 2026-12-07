@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d11e79438995b8d578f65fd64f1b4622194ae5eba39e81d469cde801e628b8a8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "35253d037ba0aefe4c05d381",
+  "page_id": "22a92d0235e1e42155d51f7f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a declaration made before the notary Renard Lebon in Oran, Algeria, on November 12, 1857, concerning the death of Ammoud ben Mehtar.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>n° 1941.</Line>\n        <Line>Josefa Tresca</Line>\n        <Line>Quesada</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-11-12\">\n        <Paragraph>\n          <Line>En Oran le quatorze novembre mil huit cent quarante neuf, le douze</Line>\n          <Line>novembre à sept heures cinquante minutes du matin</Line>\n          <Line>devant Monsieur Jean Felix Renard Lebon, Notaire de la</Line>\n          <Line>Ville d'Oran (Algérie) officier de l'Etat Civil, Sous Com-</Line>\n          <Line>parant, les Suivrs Mmeles Serrantes Jonmalier, âgé</Line>\n          <Line>de quarante ans, domicilié et demeurant à Oran,</Line>\n          <Line>rue de la Mairie; et Francoise Ternouder, Jonmalier,</Line>\n          <Line>âgé de vingt trois ans, domicilié et demeurant à Oran,</Line>\n          <Line>même rue, lesquels parlant français, nous ont</Line>\n          <Line>déclaré que la nommée Josefa Ternoua, Quesada,</Line>\n          <Line>originai de San Miguel (Espagne) âgé de</Line>\n          <Line>quinze ans, fille légitime d'antonio Quesada Jonmalier,</Line>\n          <Line>et de dame Josefa Larcon, Sans profession Son épouse</Line>\n          <Line>en décédé le onze novembre courant, à huit heures</Line>\n          <Line>du matin, au domicile de ses auteurs rue de la Mairie.</Line>\n          <Line>Et l'utre fait du présent acte de décès les comparans</Line>\n          <Line>ont dit ne savoir vivre, Nous officier de l'état civil, avons</Line>\n          <Line>signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>n° 1942.</Line>\n        <Line>Ammoud</Line>\n        <Line>ben</Line>\n        <Line>Mehtar</Line>\n        <Line>musulman</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-11-12\">\n        <Paragraph>\n          <Line>Au mil huit cent quarante neuf le douze novembre a huit</Line>\n          <Line>heures du matin, devant nous Jean Felix Renard Lebon, notaire</Line>\n          <Line>de la Ville d'Oran, algérien, officier de l'état civil, sous Con-</Line>\n          <Line>sealedes Jeunes Maïdi Mustapha, interprète de la langue arabe, âgé</Line>\n          <Line>de vingt deux ans, domicilié à Oran rue Sedimou,</Line>\n          <Line>B Hadj mohamed, marchand de Tabac, âgé de trente ans, demeurant</Line>\n          <Line>à Oran rue de la Moscoffa, lesquels parlant français nous ont</Line>\n          <Line>déclaré que le nommé Ammoud ben Mehtar, originaire</Line>\n          <Line>d'Orages, professeur de Caillers, âgé de soixante six ans,</Line>\n          <Line>est décédé aujourd'hui douze novembre 1857 à</Line>\n          <Line>huit heures du matin, en son domicile, rue Sedimou</Line>\n          <Line>et lecteur faite du présent acte de décès, le procureur en question</Line>\n          <Line>a suel signé au nous officier de l'état civil, le sieur</Line>\n          <Line>Hadj mohamed ayant déclaré ne savoir le faire, du cas</Line>\n          <Line>interpellé</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Mustapha</Line>\n          <Line>J. F. Renard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/22a92d0235e1e42155d51f7f.png",
+    "sha256": "d11e79438995b8d578f65fd64f1b4622194ae5eba39e81d469cde801e628b8a8",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.188217,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5278aa7ceabe4a72174f248fe110c9d0bac2906ba1348bbb4aa0ecbe6ac8c909",
+    "visual_hash": "1fa0e80f365b6865623a1775fc135488dea5f46d5c5ccf5926ca3b26a78ed351",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.70478545903461,
+  "load_seconds": 2.129237374989316,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2837757952,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1132,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b51f260a4a95041dce785f3b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0072.jpg",
+    "canvas_id": "ark:/61561/b52437b712bf471a3a9aaa93db93c3ef/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b52437b712bf471a3a9aaa93db93c3ef/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b52437b712bf471a3a9aaa93db93c3ef",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "FAUSTER, FRANCISCA"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0072.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/b51f260a4a95041dce785f3b.jpg",
+      "sha256": "890730009460ed002188421242e328722b88906844b8ca25d89bafcc85863068",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.187073,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "dddeb05488fbde899f34b3df8ee7017f7522acc260bc24b29e62947defef6c7c",
+      "visual_hash": "e5ea72f3c486a380c7b9df7177e0b617b673f0f391e7c53fd926b483806d02fc",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "890730009460ed002188421242e328722b88906844b8ca25d89bafcc85863068",
+    "bytes": 1148992,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/22a92d0235e1e42155d51f7f.png",
+    "page_id": "22a92d0235e1e42155d51f7f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/b51f260a4a95041dce785f3b.jpg",
+    "crop_sha256": "d11e79438995b8d578f65fd64f1b4622194ae5eba39e81d469cde801e628b8a8"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f6800c973e383a22db6ff572026812bbc346f896ab07d16ce813347fa49e4297",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "78e602a70795fb97a629fd49",
+  "page_id": "c79d7b4c916184a3e0a53339",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, dated August 1872.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 672.</Line>\n        <Line>André Eugène</Line>\n        <Line>Moussy.</Line>\n        <Line>Pr</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1872-08-18\">\n        <Paragraph>\n          <Line>Lundi huit août Cinquante Deux Année à huit heures du</Line>\n          <Line>matin, devant nous Pierre Nicolas Edouard David, adjoint au maire</Line>\n          <Line>de la ville d'Oran (Algérie) délégué pour remplir les fonctions d'officier de</Line>\n          <Line>l'Etat civil, par empruntement du maire et comparant le sieur Jean</Line>\n          <Line>Pierre Eugène Mauriz, natalisé de Visan (Var) âgé de Trente</Line>\n          <Line>deux ans, employé en ville marée, domicilié à la morgue</Line>\n          <Line>de Bagnols, faubourg d'Oran, lequel nous a déclaré que le jour d'hier trente</Line>\n          <Line>huit courant à trois heures et demie du soir, il a mis au monde</Line>\n          <Line>un enfant du sexe masculin qu'il nous présente de lui déclarant être dame</Line>\n          <Line>Louise Victoire herbin, native de Tarascon (Puisseguin) âgée de</Line>\n          <Line>vingt ans, sans profession, non épouse légitime d'un maréchal de France</Line>\n          <Line>et l'enfant le prétend de André Eugène. La présentation</Line>\n          <Line>et déclaration faite en présence des sieurs André Moussy, âgé d'Arles</Line>\n          <Line>maître d'hôtel, domicilié à Oran rue Saïd, &amp;</Line>\n          <Line>Pierre Cot, âgé de Trente six ans, entrepreneur de bâtiments, domicilié</Line>\n          <Line>dans le faubourg de Bagnols, rue Ramager, &amp; la Parfaite</Line>\n          <Line>de présent acte, la comparant est signé avec nous officier de l'état</Line>\n          <Line>civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>André Eugène</Line>\n          <Line>Moussy</Line>\n          <Line>Pr</Line>\n          <Line>Français</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 673.</Line>\n        <Line>Pedro</Line>\n        <Line>Garcia.</Line>\n        <Line>Pr</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1872-08-19\">\n        <Paragraph>\n          <Line>Lundi neuf huit Cinquante Deux Août à une heure de</Line>\n          <Line>relever, devant nous Pierre Nicolas Edouard David, adjoint au maire</Line>\n          <Line>de la ville d'Oran (Algérie) délégué pour remplir les fonctions d'officier</Line>\n          <Line>de l'état civil, par empruntement du maire, est comparant le sieur Benito</Line>\n          <Line>Garcia, natalisé de Barthezain, âgé de Trente six ans, journalier,</Line>\n          <Line>domicilié dans le faubourg de Bagnols, faubourg d'Oran, le</Line>\n          <Line>quel nous a déclaré que le neuf huit courant à trois heures du</Line>\n          <Line>matin, il est né dans son habitation en son domicile, par</Line>\n          <Line>empruntement de lui déclarant être dame Maria Garcia, natalisé de Tarascon</Line>\n          <Line>âgée de trente huit ans, sans profession, non épouse</Line>\n          <Line>légitime d'un maréchal de France, et de son enfant le nommé</Line>\n          <Line>Pedro. La présentation et déclaration faite en présence des sieurs</Line>\n          <Line>Guichon Gomez, âgé de trente ans, journalier, domicilié à Oran</Line>\n          <Line>rue Hennocq, &amp; Jean Salino, âgé de vingt sept ans,</Line>\n          <Line>journalier, domicilié à la morgue de Bagnols.</Line>\n          <Line>La comparant est signé avec nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>André Eugène</Line>\n          <Line>Moussy</Line>\n          <Line>Pr</Line>\n          <Line>Français</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/c79d7b4c916184a3e0a53339.png",
+    "sha256": "f6800c973e383a22db6ff572026812bbc346f896ab07d16ce813347fa49e4297",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.085434,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0ba3107d97b96aa0ea43980f28cb16a11c25b0ed637e78ac9ca6ee57f146e1b3",
+    "visual_hash": "54b3330f188f48d79e4e68f605dbc41ee116a0eb9a0db5f486de6eae4be21266",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.700499083002796,
+  "load_seconds": 2.163510625003255,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2431565824,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1281,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e87cbef301214092246fe674",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0050.jpg",
+    "canvas_id": "ark:/61561/4f9dca3a712b75401b1c4bfc2be1e05d/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4f9dca3a712b75401b1c4bfc2be1e05d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4f9dca3a712b75401b1c4bfc2be1e05d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "MAURY, ANDRE, EUGENE"
+    },
+    "declared_width": 4484,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0050.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4484,
+    "info_height": 3104,
+    "width": 4484,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/e87cbef301214092246fe674.jpg",
+      "sha256": "c089db518f03ef9615fea93f59e7c98122aa8856420c206e8d026b57715f5e20",
+      "width": 4484,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.069168,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "aaa6641de852c484ea0f0b7eedef78d307fc5e6b90d374bf2e10e6b5674499ab",
+      "visual_hash": "736501739fa4f5650b622bec1a36fb24d083f977ec18266583a7651a4c9da8c9",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c089db518f03ef9615fea93f59e7c98122aa8856420c206e8d026b57715f5e20",
+    "bytes": 773994,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/c79d7b4c916184a3e0a53339.png",
+    "page_id": "c79d7b4c916184a3e0a53339",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2322,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/e87cbef301214092246fe674.jpg",
+    "crop_sha256": "f6800c973e383a22db6ff572026812bbc346f896ab07d16ce813347fa49e4297"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "280fdd19ad2896e9c9d7ef8c63ace2233ab96fc3ef3a65ce676a11ec6ee76459",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d6441cb3aa56b9c0f6e9ee98",
+  "page_id": "272d36d0ba2241d8000a52f8",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <Language>Arabic</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Page from a historical register, likely a marriage or death record from Oran.</Description>\n    <Script>Latin</Script>\n    <Script>Arabic</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>119</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>4 porteur d'eau</Line>\n        <Line>401</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>en son domicile la nommée forjeï, fille du</Line>\n        <Line>bucodit, âgée de deux ans &amp; de morissa, âgée de</Line>\n        <Line>Vingt ans, sa femme légitime.</Line>\n        <Line>Cette déclaration faite en présence des sieurs <Illegible reason=\"blot\" extent=\"ca. 1 word\"/></Line>\n        <Line>ben Sussent, âgé de vingt six ans &amp; mesdames médiomé,</Line>\n        <Line>âgé de trente ans, maîtres d'école, demeurant</Line>\n        <Line>tous en deux rue de Zerrieh, n° 8.</Line>\n        <Line>Le présent acte de décès signé par nous, officier</Line>\n        <Line>de l'etat-civil, le déclarant, le témoin médiomé;</Line>\n        <Line>le témoin Sussent ayant déclaré ne le savoir,</Line>\n        <Line>en présence de Boucef abraham, Sous-Inspecteur</Line>\n        <Line>de police, faisant fonctions d'Interprète.</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>11° 95.</Line>\n        <Line>en</Line>\n        <Line>Fatssa</Line>\n        <Line>ben</Line>\n        <Line>Mouhamed.</Line>\n        <Line>non</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Le maire.</Line>\n        <Line>P. Lefebvre</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent trente-sept, le deux</Line>\n        <Line>aout, à neuf heures &amp; demie du matin, devant nous</Line>\n        <Line>Charles-Sascal Lesseps, maire, officier de l'etat-</Line>\n        <Line>civil à oran, (afrigue) est comparu:</Line>\n        <Line>Le sieur ali ben mouhamed, Spasis du 3e</Line>\n        <Line>escadron du Corps régulier des Spasis, âgé de trente</Line>\n        <Line>huit ans, demeurant à Sidi el Karouay, lequel nous</Line>\n        <Line>a déclaré que hier, à huit heures du matin, il est</Line>\n        <Line>décédé à son domicile fatoum &amp; matoum,</Line>\n        <Line>la nommée fatssa ben mouhamed, la</Line>\n        <Line>femme légitime, âgée de soixante &amp; dix ans</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 41.04208537499653,
+  "load_seconds": 1.8775065000008908,
+  "peak_mlx_bytes": 4524351290,
+  "process_peak_rss_bytes": 2076868608,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 825,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6cd35f02c113b955523fa94d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0647.jpg",
+    "canvas_id": "ark:/61561/1b46823095b57bf6cb43127a38872789/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1b46823095b57bf6cb43127a38872789/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1b46823095b57bf6cb43127a38872789",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "FORJEI BENT DAOUD BEN KALIFA, [SANS]"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0647.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "1f481d56171adc5cef2095630df233af73122883096110db34a6d133328c9434",
+    "bytes": 856115,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/272d36d0ba2241d8000a52f8.png",
+    "page_id": "272d36d0ba2241d8000a52f8",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4313,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/6cd35f02c113b955523fa94d.jpg",
+    "crop_sha256": "280fdd19ad2896e9c9d7ef8c63ace2233ab96fc3ef3a65ce676a11ec6ee76459"
+  }
+}

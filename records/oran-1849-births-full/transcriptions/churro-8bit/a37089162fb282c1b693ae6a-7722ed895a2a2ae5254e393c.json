@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "47cb7ba21d80fce9cb84372949d2e3f9ca41eef34e99ee1541393bcd37d56384",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "7722ed895a2a2ae5254e393c",
+  "page_id": "a37089162fb282c1b693ae6a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with official stamps and signatures.</PhysicalDescription>\n    <Description>Page from a marriage register, likely from Oran, Algeria, dated 1869.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14</PageNumber>\n      <FolioNumber>(1)</FolioNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c. REPUBLIQUE FRANCAISE. SEINE ET PAULINE.\"/>\n      <Paragraph>\n        <Line>de bureau à la Mairie d'Oran, demeurant rue des Madriers</Line>\n        <Line>Tous deux domiciliés en cette Mairie. Et lecture faite</Line>\n        <Line>du présent acte de naissance, les comparant ou</Line>\n        <Line>dire ne savoir écrire, à l'exception du suivi français.</Line>\n        <Line>Comme quia signé avec nous Officier de l'état civil,</Line>\n        <Line>Tous parlent français.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Garcia J. F. Henault (Clerc)</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 837.</Line>\n        <Line>Jose Maria</Line>\n        <Line>Orste.</Line>\n        <Line>Lorentz.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante neuf, le dix novembre</Line>\n        <Line>à neuf heures et demie du matin, devant nous</Line>\n        <Line>Jean Felix Renaud Lebon, Maire de la ville d'Oran</Line>\n        <Line>(Algérie) Officier de l'état civil, accompagnés</Line>\n        <Line>Cornelio Cipriano Lorentz, âgé de trente huit ans, tailleur</Line>\n        <Line>d'habits, domicilié et demeurant à Kugantaz faubourg</Line>\n        <Line>d'Oran, lequel nous a déclaré, qu'il est</Line>\n        <Line>né, en son domicile, un enfant du sexe masculin</Line>\n        <Line>qu'il nous présente déclarant, et de dame</Line>\n        <Line>Concarnacion Pena, âgée de vingt deux ans, couturière</Line>\n        <Line>demeurant rue Philippe, Jose Maria Orste, âgé de</Line>\n        <Line>vingt Six ans, tailleur d'habits, demeurant rue</Line>\n        <Line>Digo. Tous deux domiciliés en cette ville. Et lecture</Line>\n        <Line>faite du présent acte de naissance, le prêtre de l'enfant</Line>\n        <Line>a dit ne savoir écrire, nous officier de l'état civil</Line>\n        <Line>avons signé avec les autres Comparans, approuvé</Line>\n        <Line>la nature de ce mot. Tous parlent français.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>P. Carriere Jose Martinez</Line>\n        <Line>J. F. Henault (Clerc)</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>les prenoms</Line>\n        <Line>et l'inscrit de</Line>\n        <Line>l'enfant</Line>\n        <Line>Jose Martinez</Line>\n        <Line>Le Marié</Line>\n        <Line>J. F. Henault (Clerc)</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 838.</Line>\n        <Line>Eugene alexandre</Line>\n        <Line>Joseph</Line>\n        <Line>Depontis</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante neuf, le dix</Line>\n        <Line>novembre, à dix heures du matin, devant nous</Line>\n        <Line>Jean Felix Renaud Lebon, Maire de la ville</Line>\n        <Line>d'Oran (Algérie) Officier de l'état civil, a</Line>\n        <Line>comparu le Sain Albin Poncelz, âgé de huit</Line>\n        <Line>trois ans, tailleur, domicilié et demeurant à Oran</Line>\n        <Line>rue Philippe; lequel nous a déclaré qu'il</Line>\n        <Line>est né à Oran le dix</Line>\n        <Line>neuf novembre, courant à neuf heures du</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/a37089162fb282c1b693ae6a.png",
+    "sha256": "47cb7ba21d80fce9cb84372949d2e3f9ca41eef34e99ee1541393bcd37d56384",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.198334,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6b7532cf72c5bdb4c92dfb75b12d4cde28be44198ced47e45bcbac4c15f49b20",
+    "visual_hash": "dec1f99d07b1a52585fe23e649c54422833a25bb7f8de4e932b61a5b87b2eed3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.40203779103467,
+  "load_seconds": 2.0858889580122195,
+  "peak_mlx_bytes": 6116203836,
+  "process_peak_rss_bytes": 939491328,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1135,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8dea90511d6b387f5828012e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0312.jpg",
+    "canvas_id": "ark:/61561/93459e60177a9f2094cc0a0235758ad2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-93459e60177a9f2094cc0a0235758ad2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-93459e60177a9f2094cc0a0235758ad2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "ROCHER, EDOUARD, JULES"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0312.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/8dea90511d6b387f5828012e.jpg",
+      "sha256": "a2310f914f8037dbcded2a9184c96a994f511f6880302be8d363bb9d067fdeb6",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.215424,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4d0b749e87f360c731811292d9b7a394dce47440154be8ef79756a14d6b3d372",
+      "visual_hash": "841e587176a5d66e87dd4d1a078c549d417324ae3f51fe3771352a067802bb19",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "a2310f914f8037dbcded2a9184c96a994f511f6880302be8d363bb9d067fdeb6",
+    "bytes": 1354567,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/a37089162fb282c1b693ae6a.png",
+    "page_id": "a37089162fb282c1b693ae6a",
+    "side": "right",
+    "crop_box": [
+      2161,
+      0,
+      4483,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/8dea90511d6b387f5828012e.jpg",
+    "crop_sha256": "47cb7ba21d80fce9cb84372949d2e3f9ca41eef34e99ee1541393bcd37d56384"
+  }
+}

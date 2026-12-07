@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ec793d02f788e88a3b9d55e638b2a158689b34c8c102b86d7afff320565aac59",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "169c7ac1886517f92bcc3cdd",
+  "page_id": "73d94ea5252857c6b9db6af9",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>26</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1979.</Line>\n        <Line>Charles</Line>\n        <Line>Areno</Line>\n        <Line>Espagnol</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-19\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le seize novembre à huit</Line>\n          <Line>heures trente minutes, devant nous, Jean Felix Benard</Line>\n          <Line>lebon, Maire de la Ville d'Oran Algérie, officier de</Line>\n          <Line>l'Etat civil, sont comparus les sieurs françois Ricco,</Line>\n          <Line>maitre âgé de vingt neuf ans, domicilié à Oran Place d'Orléans;</Line>\n          <Line>et Manuel Martinès, maçon</Line>\n          <Line>âgé de quarante six ans, demeurant à Oran place de</Line>\n          <Line>l'hôpital, lesquels parlant français, nous ont déclaré</Line>\n          <Line>que le Nommé Charles areno, fils naturel reconnu par</Line>\n          <Line>le premier déclarant (noms de la mère inconnus) est né le</Line>\n          <Line>huit quinze Novembre courant à dix heures du soir, au</Line>\n          <Line>domicile de son père a l'apitot, à l'âge d'un an, et selon</Line>\n          <Line>faite du présent acte de décès les déclarations</Line>\n          <Line>ont dit ne savoir écrire, en conséquence</Line>\n          <Line>nous officier de l'Etat civil avons fait</Line>\n          <Line>signé, Approuvé la nature d'un mot reçu.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Benard (lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1980.</Line>\n        <Line>Josefa</Line>\n        <Line>Demas</Line>\n        <Line>Espagnole</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-19\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le seize novembre</Line>\n          <Line>à huit heures quarante cinq minutes du matin, devant</Line>\n          <Line>nous Jean felix Benard lebon, maire de la Ville d'Oran,</Line>\n          <Line>algérie, officier de l'état civil sont comparus les</Line>\n          <Line>siens Casimil Pietro, Journalier âgé de quarante six</Line>\n          <Line>ans demeurant à Oran Place de l'hôpital; et manuel</Line>\n          <Line>Martinès, maçon, âgé quarante six ans, domicilié à</Line>\n          <Line>Oran Place de l'hôpital, lesquels parlant français</Line>\n          <Line>nous ont déclaré que le nommé Josefa Demas, natale</Line>\n          <Line>de Ornil (Espagne) Célibataire, âgé de Trente six ans</Line>\n          <Line>exerçant la profession de boucherieuse, est né décédé</Line>\n          <Line>le huit Novembre courant à dix heures du soir, en son domicile</Line>\n          <Line>Place de l'hôpital; et Chezure faite du présent</Line>\n          <Line>acte de décès les Comparants ont dit ne savoir</Line>\n          <Line>écrire, en conséquence, nous officier de l'état civil</Line>\n          <Line>avons seul rempli cette formalité.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Benard (lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/73d94ea5252857c6b9db6af9.png",
+    "sha256": "ec793d02f788e88a3b9d55e638b2a158689b34c8c102b86d7afff320565aac59",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.111115,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1729f9bd773b71ce8431e1e8332f6ca8a5081e2942a45b98e827578129b8348e",
+    "visual_hash": "b9079cd9f4953e9ecbf85ce56834d90d5c892f74a883f13652051cd21cb084d6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.53630941704614,
+  "load_seconds": 2.20129741699202,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 920420352,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1100,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "21b01ab73384bb68ccac892f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0081.jpg",
+    "canvas_id": "ark:/61561/5ca5b7deef6a6c1d0cfb2a2871950b04/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5ca5b7deef6a6c1d0cfb2a2871950b04/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5ca5b7deef6a6c1d0cfb2a2871950b04",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "DEMAS, JOSEFA"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0081.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/21b01ab73384bb68ccac892f.jpg",
+      "sha256": "fde569a664a2b446d4fee7a687241ba438ef8338d65b1ccaabf9a3d9ef2bf6a2",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.128754,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8f1bbd26b3b26014257771d74e4e168f1f701565ea00a8eebadf6b014c4268a6",
+      "visual_hash": "504fc374499aff4d7f3252d493928e2e27dfc3fc783a506f5040203fc2fc611d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fde569a664a2b446d4fee7a687241ba438ef8338d65b1ccaabf9a3d9ef2bf6a2",
+    "bytes": 994036,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/73d94ea5252857c6b9db6af9.png",
+    "page_id": "73d94ea5252857c6b9db6af9",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/21b01ab73384bb68ccac892f.jpg",
+    "crop_sha256": "ec793d02f788e88a3b9d55e638b2a158689b34c8c102b86d7afff320565aac59"
+  }
+}

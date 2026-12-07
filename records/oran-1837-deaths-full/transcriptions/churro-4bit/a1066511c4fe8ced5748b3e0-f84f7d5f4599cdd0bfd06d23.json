@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "939c4546bb95f0e5477f8b41c93b632e2d51f015b4f93f9373de4de2b5569a1c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f84f7d5f4599cdd0bfd06d23",
+  "page_id": "a1066511c4fe8ced5748b3e0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Declaration regarding the death of Jean Bo, wife of David Poret, and the subsequent declaration made by L. Pous and Julian Pous.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>1694</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Jean Bo, âgé de vingt-un ans, tailleur,</Line>\n        <Line>Demeurant rue Philippe, n°54; lequel</Line>\n        <Line>nous a Déclaré, ainsi qu'il résulte du</Line>\n        <Line>certificat de m<Emphasis type=\"underline\">e</Emphasis> Docteur Hennequin,</Line>\n        <Line>que hier, à neuf heures et Demie du</Line>\n        <Line>soir, est Décédée au Domicile Paternel</Line>\n        <Line>et maternel, rue des Jeux, n°3, en</Line>\n        <Line>cette ville, la Nommise Madelaise</Line>\n        <Line>toretti, âgée de quatre mois, fille de</Line>\n        <Line>David poret, et de Barbara Pous,</Line>\n        <Line>son épouse légitime, lui Génois, et elle</Line>\n        <Line>espagnole.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>La Dite Déclaration faite en</Line>\n        <Line>présence des sieurs Laurent Pous</Line>\n        <Line>âgé de Vingt-trois ans, menuisier,</Line>\n        <Line>Demeurant rue Monthayer, n°20, et</Line>\n        <Line>oncle de la Défunte ; et ferred,</Line>\n        <Line>(Julian) âgé de Vingt-un ans, tonnelier,</Line>\n        <Line>Demeurant rue d'Antin, n°8, lesquels</Line>\n        <Line>ont Signé le présent acte de Décès,</Line>\n        <Line>ainsi que le dit Déclarant, avec nous,</Line>\n        <Line>officiers de l'Etat-civil, après</Line>\n        <Line>lecture faite.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L. Pous</Line>\n        <Line>Julian Pous</Line>\n        <Line>Le maire</Line>\n        <Line>P. LeFevrier</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>av<Emphasis type=\"underline\">d</Emphasis> 156.</Line>\n        <Line>Enfant mort né</Line>\n        <Line>de francois</Line>\n        <Line>Baratiarth.</Line>\n      </MarginalNote>\n      <DateLine>\n        <Line>L'an mil huit cent trente-sept le huit</Line>\n        <Line>octobre, à midi, Devant nous, Charles-Fascat</Line>\n      </DateLine>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 35.3014540410004,
+  "load_seconds": 1.850468374999764,
+  "peak_mlx_bytes": 4524351290,
+  "process_peak_rss_bytes": 2443739136,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 761,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "377180f8b1f7efa155d6dc2e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0679.jpg",
+    "canvas_id": "ark:/61561/94488287e6b2806816e8f6e182aec78a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-94488287e6b2806816e8f6e182aec78a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-94488287e6b2806816e8f6e182aec78a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BARATRIART, [SANS]"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0679.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "193d9161801163b0863242e0132ebc9dde404e37ac7664e078bbc72de17c1a01",
+    "bytes": 915052,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/a1066511c4fe8ced5748b3e0.png",
+    "page_id": "a1066511c4fe8ced5748b3e0",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/377180f8b1f7efa155d6dc2e.jpg",
+    "crop_sha256": "939c4546bb95f0e5477f8b41c93b632e2d51f015b4f93f9373de4de2b5569a1c"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2bf575dfcb0f89d4aa6bec9cbfae88b3549fe23ba9e9797574d701030f48ffc0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0393a1740e8f0c2a9c1b9f8d",
+  "page_id": "2701c287bd13204a9e1de652",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration by José Ramos and Anna Maria Rosillo in Oran, Algeria, dated December 18, 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>24 f: 30</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Décembre mil huit cent quarante neuf, soixante qua-</Line>\n        <Line>rante neuf, Caze Six, Douze francs quatre vingt</Line>\n        <Line>Dix Centimes ; dû au Gouffier un franc vingt cen-</Line>\n        <Line>times. — Signé : Geoffroy. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Cette transcription terminée, nous avons fait</Line>\n        <Line>mention de la rectification ordonnée, en marge de</Line>\n        <Line>l'acte rectifié, et nous en avons dessé le présent</Line>\n        <Line>acte, dont nous avons donné lecture au comparant</Line>\n        <Line>et que nous avons signé avec lui ; Approuvé un</Line>\n        <Line>mot rayé seul. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>J. Q. Henault Calbouy</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N 2186</Line>\n        <Line>Jose</Line>\n        <Line>Ramos.</Line>\n        <Line>---</Line>\n        <Line>Espagnol</Line>\n        <Line>---</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-12-18\">\n        <Paragraph>\n          <Line>L'An mil huit Cent quarante neuf le quatorze Décembre, à</Line>\n          <Line>Deux heures après midi, devant monsieur Felix Lomand Lebon</Line>\n          <Line>Maire de la Ville d'Oran, Algérie, officier de l'Etat Civil, sont</Line>\n          <Line>comparus les Suivrs Francisco Ramos, Maçon, âgé de trente</Line>\n          <Line>quatre ans, domicilié demeurant à Oran, Rue Damas el Kebir,</Line>\n          <Line>et Costes Mondés, Gondomier, âgé de Trente trois ans, domicilié et</Line>\n          <Line>demeurant à Oran, ronpte de Madrid, lesquels parlent français,</Line>\n          <Line>nous ont déclaré, par hier treize Décembre courant, à</Line>\n          <Line>Six heures du Soir, le nommé Jose Ramos, Nativité</Line>\n          <Line>d'aliçante / Espagne / fille légitime du premier déclarant,</Line>\n          <Line>et de Maria Anna Maria Rosillo, sans profession,</Line>\n          <Line>est déclaré à l'âge de seize mois, au Domicile de Sa</Line>\n          <Line>Autre, Rue de Mars el Kebir à Oran ; Et lecture faite</Line>\n          <Line>du présent acte de dûés, les comparants interpellés de le signer,</Line>\n          <Line>le Sieur Costes Mondés a déclaré ne savoir écrire, en conséquence le</Line>\n          <Line>premier déclarant a seul rempli cette formalité avec nous offici-</Line>\n          <Line>er de l'Etat civil. —</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>Jean. de Ramon</Line>\n          <Line>Do. Q. Henault Calbouy</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/2701c287bd13204a9e1de652.png",
+    "sha256": "2bf575dfcb0f89d4aa6bec9cbfae88b3549fe23ba9e9797574d701030f48ffc0",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.140244,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "67e27260490d990525bae65e96ac3e9249b7c19b8c55c4f6fe42b06bd7ec0f3b",
+    "visual_hash": "08a47649d7598e0257e96b0c83f232d08581de39f4576c673534ed211e7f948b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.17387791600777,
+  "load_seconds": 2.0849563750089146,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1078575104,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 954,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "93339f9427c51db9002cfaf7",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0134.jpg",
+    "canvas_id": "ark:/61561/91f13d1104aae5d8e2b0683572ef47e9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-91f13d1104aae5d8e2b0683572ef47e9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-91f13d1104aae5d8e2b0683572ef47e9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "RAMOS, JOSE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0134.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/93339f9427c51db9002cfaf7.jpg",
+      "sha256": "d4dd1b9427a003a685cbcde00bd962d743b546a4a99a9cda39488fcee8c7ef72",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.132904,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9a48626e1c2043846d96d163ee6eb0cff5fd92f8d5154ed7665f4c2a604e92f8",
+      "visual_hash": "21cb1f681d6b29e3d4f7ed8c844118e690e62b03284a81e870dc2a05d552c914",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d4dd1b9427a003a685cbcde00bd962d743b546a4a99a9cda39488fcee8c7ef72",
+    "bytes": 923197,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/2701c287bd13204a9e1de652.png",
+    "page_id": "2701c287bd13204a9e1de652",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/93339f9427c51db9002cfaf7.jpg",
+    "crop_sha256": "2bf575dfcb0f89d4aa6bec9cbfae88b3549fe23ba9e9797574d701030f48ffc0"
+  }
+}

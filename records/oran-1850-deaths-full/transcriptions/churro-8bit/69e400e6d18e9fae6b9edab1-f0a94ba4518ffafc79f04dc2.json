@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b3557cd21f5fdd720edebbc529d9028e598d03a21875a48b1970ac9d532d9cec",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f0a94ba4518ffafc79f04dc2",
+  "page_id": "69e400e6d18e9fae6b9edab1",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or testimonies from Oran, Algeria, dated November 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1199</Line>\n        <Line>Jean Cristiani</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-20\">\n        <Paragraph>\n          <Line>L’an mil huit cent cinquante, le vingt Novembre</Line>\n          <Line>à Dix heures du matin, Devant nous Pierre Ni-</Line>\n          <Line>colas Edouard David, Adjoint délégué pour</Line>\n          <Line>remplir les fonctions de Maire et d’officier de</Line>\n          <Line>l’Etat civil de la Ville d’Oran, sont comparus</Line>\n          <Line>les nommés Antoine Menoui, âgé de vingt cinq</Line>\n          <Line>ans, Sergent Infirmer Major à l’hôpital mi-</Line>\n          <Line>litaire d’Oran, et Georges Victor Bonarthe, âgé de</Line>\n          <Line>Vingt quatre ans, Caporal Infirmer Major au</Line>\n          <Line>dit Hôpital, tous deux y demeurant, lesquels</Line>\n          <Line>nous ont déclaré que le nommé Jean Cristiani</Line>\n          <Line>âgé de Vingt quatre ans, Natif de Morasaglia</Line>\n          <Line>(Corse) /fils de Paul Pierre et de Lucie Bouschini,</Line>\n          <Line>justicier au Soixante huitième de ligne, premier Bataillon,</Line>\n          <Line>quatrième Compagnie, est décédé le dix huit Bou-</Line>\n          <Line>can à Dix heures et demie du soir, au dit hospital.</Line>\n          <Line>Lecture faite, les comparants ont signé avec nous</Line>\n          <Line>officier de l’Etat civil. L’adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Edouard</Line>\n        <Line>Louis</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1200</Line>\n        <Line>Pierre Victor Debels</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-20\">\n        <Paragraph>\n          <Line>L’an mil huit cent cinquante le vingt Novembre</Line>\n          <Line>à midi, Devant nous Pierre Nicolas Edouard David,</Line>\n          <Line>Adjoint délégué pour remplir les fonctions de maire</Line>\n          <Line>et d’officier de l’Etat civil de la Ville d’Oran; sont com-</Line>\n          <Line>parus les nommés Antoine Menoui, âgé de vingt</Line>\n          <Line>cinq ans, Sergent Infirmer Major à l’hôpital</Line>\n          <Line>militaire d’Oran, et Georges Victor Bonarthe, âgé</Line>\n          <Line>de vingt quatre ans, Caporal Infirmer major au</Line>\n          <Line>dit Hôpital, tous deux y demeurant, lesquels</Line>\n          <Line>nous ont déclaré que le nommé Pierre Victor</Line>\n          <Line>Debels, âgé de vingt quatre ans, Natif</Line>\n          <Line>de Lille (Nord) /fils de Louis César Joseph</Line>\n          <Line>et de Hyacinthe Charlotte Joseph Castil,</Line>\n          <Line>deuxième Sapeur au trois ième Régiment du</Line>\n          <Line>Génie, deuxième Bataillon, troisième Compagnie</Line>\n          <Line>est décédée hier à trois heures du matin au dit</Line>\n          <Line>Hospital. Et lecture faite du présent acte de</Line>\n          <Line>décès, les comparants ont signé avec nous</Line>\n          <Line>officier de l’Etat civil. L’adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Edouard</Line>\n        <Line>Louis</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/69e400e6d18e9fae6b9edab1.png",
+    "sha256": "b3557cd21f5fdd720edebbc529d9028e598d03a21875a48b1970ac9d532d9cec",
+    "width": 2239,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.168152,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d1f9e49df6897d719977aedf1e7e13c7714e5230a46671660045dcef8dca7aeb",
+    "visual_hash": "a4e990731a8398bfc3604d1061b78ed70647a580235d8a038fc760f374bf025f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.422583292005584,
+  "load_seconds": 2.3679947910131887,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 2633957376,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1134,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "aee8072e2add81e1ef322f58",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0647.jpg",
+    "canvas_id": "ark:/61561/de3129ea339519d6857f1f5e97f38f02/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-de3129ea339519d6857f1f5e97f38f02/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-de3129ea339519d6857f1f5e97f38f02",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "DEBELS, PIERRE, VICTOR"
+    },
+    "declared_width": 4318,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0647.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4318,
+    "info_height": 3168,
+    "width": 4318,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/aee8072e2add81e1ef322f58.jpg",
+      "sha256": "d8069fca8cdf50a279a3b15b10d245be5a5b73226e76b42d5988fdcacc41e942",
+      "width": 4318,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.192673,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "996386a1c75ae5fd22b8aef4796365ad50d35d630fc275c17f25d08310afdf36",
+      "visual_hash": "8e865b2f8df8bfdaf168759b56b533236669afd9040ce4fbcd67e4d49a8973a2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d8069fca8cdf50a279a3b15b10d245be5a5b73226e76b42d5988fdcacc41e942",
+    "bytes": 1214885,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/69e400e6d18e9fae6b9edab1.png",
+    "page_id": "69e400e6d18e9fae6b9edab1",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2239,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/aee8072e2add81e1ef322f58.jpg",
+    "crop_sha256": "b3557cd21f5fdd720edebbc529d9028e598d03a21875a48b1970ac9d532d9cec"
+  }
+}

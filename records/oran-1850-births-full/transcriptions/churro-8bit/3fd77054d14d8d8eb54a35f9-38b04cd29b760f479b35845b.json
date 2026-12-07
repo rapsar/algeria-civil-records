@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9f1194debd3d887354aa93f23cca10ec8af79511dd0836859a6fda52184d3970",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "38b04cd29b760f479b35845b",
+  "page_id": "3fd77054d14d8d8eb54a35f9",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of two marriage declarations from Oran, Algeria, dated April 1857, recorded by notary P. P. Renaud (Caleux).</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>97</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 373.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-04-27\">\n        <Paragraph>\n          <Line>Dans mes lieux Près Cinquante Cinq et sept avril à une heure du</Line>\n          <Line>soir, devant nous Francois Bernard Libon, chevalier de la Légion</Line>\n          <Line>d'honneur, maire de la ville d'Oran, algérien, officier de l'Etat civil, en</Line>\n          <Line>Comparaison le Sieur Jayme Messarda, natif d'Alger, Espagnol, âgé</Line>\n          <Line>de Trente huit ans, domicilié à Oran, et Acarini du Maroc, âgé</Line>\n          <Line>de soixante, l'gendre nous a déclaré que le dix huit avril courant à onze heures</Line>\n          <Line>du matin, il est venu dans son habitation meublant du deux mais enquête</Line>\n          <Line>notre présente Delai disparaît, et du dame Maria Mansara, nolife d'Alger,</Line>\n          <Line>Espagnol, âgé de Trente ans, sans profession, sans épouse légitime personne</Line>\n          <Line>avec lui, il déclare vouloir donner à l'enfant le prénom de Coquino;</Line>\n          <Line>Présentation et déclaration faites en présence du Sieur Domingo Nicolas,</Line>\n          <Line>portefaix, âgé de quarante six, et domicilié à Oran, demeurant</Line>\n          <Line>précisément à Oran, impasse Philippe, et l'enfant</Line>\n          <Line>précisément née de nous Same, les Comparans ont dit en savoir écrite,</Line>\n          <Line>affaire de l'Etat civil avoir signé au logis Joseph Salat</Line>\n          <Line>présente en cette manière :</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salas &amp; Cie</Line>\n          <Line>P. P. Renaud (Caleux)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1857-04-27\">\n        <Paragraph>\n          <Line>Dans mes lieux Près Cinquante le dix Sept avril à quatre</Line>\n          <Line>heures du soirs, devant nous Francois Bernard Libon, chevalier de</Line>\n          <Line>la Légion d'honneur, maire de la ville d'Oran, algérien, officier de l'Etat</Line>\n          <Line>civil en Comparaison le Sieur Vicente Juan, natif de Alhucemas</Line>\n          <Line>journalier, âgé de vingt trois ans, domicilié à Oran rue</Line>\n          <Line>Pontheuz, lequel nous a déclaré que le dix huit avril courant, à une</Line>\n          <Line>heure du matin, il est venu dans son habitation en enfant du</Line>\n          <Line>Seigneur féminin qui nous présente de lui déclarant et de Dame</Line>\n          <Line>Josefa Escudero, nolife d'Alger, âgé de trente ans, sans profession,</Line>\n          <Line>pour épouse légitime de ceur lui il déclare vouloir</Line>\n          <Line>donner à l'enfant le prénom de Josefa Antonia ; en</Line>\n          <Line>présentation et déclaration faites en présence du Sieur</Line>\n          <Line>Vicente Alcaraz, magon, âgé de vingt deux ans, domicilié</Line>\n          <Line>à Oran, impasse du Hospital, et Mariano</Line>\n          <Line>Comas, âgé de quarante trois ans, journalier, domicilié</Line>\n          <Line>à Oran même en qui le déclarant, et celui-ci</Line>\n          <Line>faite des présent aux de nosseurs, les Comparans ont dit en savoir</Line>\n          <Line>écrite, nous, officier de l'Etat civil avons signé au logis Sieur</Line>\n          <Line>Joseph Salat interprète en cette manière.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salas &amp; Cie</Line>\n          <Line>P. P. Renaud (Caleux)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>18. 3/18.</Line>\n        <Line>Josefa</Line>\n        <Line>Antonia</Line>\n        <Line>Juan</Line>\n        <Line>Popagnol.</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/3fd77054d14d8d8eb54a35f9.png",
+    "sha256": "9f1194debd3d887354aa93f23cca10ec8af79511dd0836859a6fda52184d3970",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.192993,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "22bdac090ed8ae82d672d1c1dcb0e5e65b10750ce6f729c963a8d1398cd69cfd",
+    "visual_hash": "c1cc05a3f50c9bbbf322a28cecb56bb0fd4cad1d1edc423c3dc8414affb2bfaf",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 50.198104374998366,
+  "load_seconds": 2.032012499999837,
+  "peak_mlx_bytes": 6067194177,
+  "process_peak_rss_bytes": 1200717824,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1291,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0fb80b90dd62a58e7caf491c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0684.jpg",
+    "canvas_id": "ark:/61561/2fcb247a6d0ab9e0dba7ffb40bc625f0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2fcb247a6d0ab9e0dba7ffb40bc625f0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2fcb247a6d0ab9e0dba7ffb40bc625f0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "BRETON, JOSEPH, ANTOINE"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0684.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/0fb80b90dd62a58e7caf491c.jpg",
+      "sha256": "ca588bc99008b026c5497d01f97eba2cdeec32f3ed7ec4f2f5458a361a3cefd5",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.18689,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7892d84c67cfe288ef24d385d744461cbdf8012902a705d36b27321328c8e658",
+      "visual_hash": "7fb204702dea37c01c7309b603911e720b79eb6e1d5c530daadc8b911e94549e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ca588bc99008b026c5497d01f97eba2cdeec32f3ed7ec4f2f5458a361a3cefd5",
+    "bytes": 1463667,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/3fd77054d14d8d8eb54a35f9.png",
+    "page_id": "3fd77054d14d8d8eb54a35f9",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4312,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/0fb80b90dd62a58e7caf491c.jpg",
+    "crop_sha256": "9f1194debd3d887354aa93f23cca10ec8af79511dd0836859a6fda52184d3970"
+  }
+}

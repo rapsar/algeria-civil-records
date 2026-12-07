@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f413dffee0d189e28edcbe6a5d64cf804479de469bcbab1709dfae8a59971ccd",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d62071695926a51ef192c44a",
+  "page_id": "d33d4bb0e418ddb0100bd3a5",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of death declarations for Jean Baptiste Blot and Jean Castel, dated November 1858, from the Prud'hommes Court, Paris.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1279</Line>\n        <Line>Jean Baptiste</Line>\n        <Line>Blot</Line>\n        <Line>=</Line>\n        <Line>janvier</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante et Vingt Sept</Line>\n          <Line>Novembre à trois heures et demie de relevée, Devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, Adjoint dé-</Line>\n          <Line>légué pour remplir les fonctions d'admiare et</Line>\n          <Line>d'officier de l'Etat civil de la Ville d'Oran,</Line>\n          <Line>sont comparus les Suivrs Antoine Benoui,</Line>\n          <Line>agé de Vingt cinq ans, sergent Infirmier Major</Line>\n          <Line>à l'hôpital militaire d'Oran, et Georges Victor</Line>\n          <Line>Donasre, âgé de Vingt quatre ans, Caporal-</Line>\n          <Line>Infirmier Major au dit hôpital, tous deux</Line>\n          <Line>y demeurant, lesquels nous ont déclaré que</Line>\n          <Line>le nommé Jean Baptiste Blot, âgé de Vingt</Line>\n          <Line>Un ans, natif d'Albarnourt (Nord), fils de François</Line>\n          <Line>et d'honnore Maria, fusiliers au 68me Régiment de</Line>\n          <Line>ligne, 1er Baton, 2me Compagnie, est décédé le Vingt</Line>\n          <Line>cinq courant à cinq heures du Soir au dit hôpital</Line>\n          <Line>Lecture faite, les Comparants ont signé avec nous</Line>\n          <Line>officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Pierre Nicolas Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1280</Line>\n        <Line>Jean Castel</Line>\n        <Line>français</Line>\n        <Line>Voir le Num. 1220</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante et Vingt Sept No-</Line>\n          <Line>vembre à quatre heures de relevée, Devant Nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué</Line>\n          <Line>pour remplir les fonctions d'admiare et d'officier</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont compa-</Line>\n          <Line>rus les nommés Antoine Benoui, âgé de trente</Line>\n          <Line>Vingt cinq ans, sergent Infirmier Major à</Line>\n          <Line>l'hôpital militaire d'Oran, et Georges Victor</Line>\n          <Line>Donasre, âgé de Vingt quatre ans, Caporal-</Line>\n          <Line>Infirmier Major au dit hôpital, tous deux</Line>\n          <Line>y demeurant, lesquels nous ont déclaré, que</Line>\n          <Line>le nommé Jean Castel ex militaire, fils de</Line>\n          <Line>Michel Ange et de Marie Lambert sans aucun</Line>\n          <Line>autre renseignements, est décédé hier Vingt Six</Line>\n          <Line>Novembre courant à quatre heures du Matin</Line>\n          <Line>à l'hôpital Sardit. Et lecture faite du présent</Line>\n          <Line>acte de décès, les Comparants ont signé avec</Line>\n          <Line>nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Pierre Nicolas Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/d33d4bb0e418ddb0100bd3a5.png",
+    "sha256": "f413dffee0d189e28edcbe6a5d64cf804479de469bcbab1709dfae8a59971ccd",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.212814,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "025864ef865354e39832fbb08f0af196eace58b7c0dcb30f8d55d9648e6f7143",
+    "visual_hash": "467cdfb9210fda22f7a3ee37860a5b83dd23b65462228535780c6bdf63f939a0",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.93947016700008,
+  "load_seconds": 2.0920162500001425,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2606858240,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1157,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "4f4e237537264b2ab868c64a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0667.jpg",
+    "canvas_id": "ark:/61561/db78fc8763b33ab622b60721282af3e8/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-db78fc8763b33ab622b60721282af3e8/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-db78fc8763b33ab622b60721282af3e8",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "CASTEL, JEAN"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0667.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/4f4e237537264b2ab868c64a.jpg",
+      "sha256": "ef21d491ff22fa02510284f5d545ae590ed91f9dc9e548e152479801a5af7d8d",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.216599,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e40cda900a5a1a4ce6f18e033ecc327394dbb93604e1c1c5064d95f0d97b662c",
+      "visual_hash": "f9203afc842dfc6e6541f7215e2747843f4ec1db718562628cfad811ab6ff937",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ef21d491ff22fa02510284f5d545ae590ed91f9dc9e548e152479801a5af7d8d",
+    "bytes": 1249277,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/d33d4bb0e418ddb0100bd3a5.png",
+    "page_id": "d33d4bb0e418ddb0100bd3a5",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/4f4e237537264b2ab868c64a.jpg",
+    "crop_sha256": "f413dffee0d189e28edcbe6a5d64cf804479de469bcbab1709dfae8a59971ccd"
+  }
+}

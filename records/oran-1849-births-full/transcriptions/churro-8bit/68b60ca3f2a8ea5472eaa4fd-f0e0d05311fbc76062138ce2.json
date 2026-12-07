@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "81d34666592c5ddbf3e5a891dc06e2aec3c050400d2ec20543995b8b9849924c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f0e0d05311fbc76062138ce2",
+  "page_id": "68b60ca3f2a8ea5472eaa4fd",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two entries from a French civil register, likely from the 19th century, detailing declarations of pregnancy and birth.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16<Emphasis type=\"underline\">a</Emphasis> 185</Line>\n        <Line>Eugenia Antonia</Line>\n        <Line>Delbays</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt sept février</Line>\n          <Line>à une heure aprés midi, devant nous Jean Felix Renaud Libon</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil, a</Line>\n          <Line>comparu le sieur Manuel Delbays, cigareur, âgé dixingt</Line>\n          <Line>trois ans, domicilié et demeurant à Oran, lequel nous a déclaré</Line>\n          <Line>que le jour d'hier, à quatre heures du soir, il est né en son domicile</Line>\n          <Line>sis, rue Napoléon, un enfant du sexe féminin, qu'il nous</Line>\n          <Line>présente et auquel il déclare vouloir donner les prénoms</Line>\n          <Line>de Eugenia Antonia, déclarant l'avoir eu de dame</Line>\n          <Line>Maria Josefa Gomez, cigareure, âgée de vingt ans, Son</Line>\n          <Line>épouse, demeurant avec lui, les dites présentation et décla-</Line>\n          <Line>ration faites en présence des sieurs Fernando Danoz,</Line>\n          <Line>âgé de trente trois ans, barbier, demeurant rue Napoléon</Line>\n          <Line>et Juan Salabery, âgé de trente deux ans, imprimeur</Line>\n          <Line>demeurant rue de la Fontaine, tous deux domicilié à Oran</Line>\n          <Line>Et, après lecture du présent acte de naissance, les comparant</Line>\n          <Line>parlant français, ont signé avec nous, officier de l'état</Line>\n          <Line>civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Juan Salabery Fernando Danoz Manuel Delbays</Line>\n          <Line>J. F. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 186</Line>\n        <Line>Joseph Antoine</Line>\n        <Line>Rebuffi</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt Sept février, à une</Line>\n          <Line>heure et demie aprés midi, devant nous, Jean Felix Renaud Libon,</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil, a comparu</Line>\n          <Line>le sieur Joseph Rebuffi, cordonnier, âgé de quarante trois</Line>\n          <Line>ans, célibataire, domicilié et demeurant à Oran, lequel nous a</Line>\n          <Line>déclaré que le jour d'hier, à huit heures du soir, il est né en son</Line>\n          <Line>domicile sis rue de Mers el Kebir, un enfant du sexe masculin,</Line>\n          <Line>qu'il nous présente, se reconnaissant pour en être le père et l'avoir</Line>\n          <Line>eu de demoiselle Monserrat de Ortiz, couturière, âgée</Line>\n          <Line>de trente deux ans, demeurant avec lui. Il donne à l'enfant les</Line>\n          <Line>prenoms de Joseph Antoine, les dites présentation et déclaration</Line>\n          <Line>faites en présence des sieurs Antoine Bertin, âgé dixingt un ans,</Line>\n          <Line>cordonnier, demeurant rue de Mers el Kebir, et Salvador Reig, âgé</Line>\n          <Line>de trente trois ans, journalier, demeurant rue de Berlin, tous deux</Line>\n          <Line>domicilié à Oran. Et lecture faite du présent acte de naissance les</Line>\n          <Line>comparant parlant français ont signé avec nous, officier de l'état</Line>\n          <Line>civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Bertin Salvador Reig</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud Libon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/68b60ca3f2a8ea5472eaa4fd.png",
+    "sha256": "81d34666592c5ddbf3e5a891dc06e2aec3c050400d2ec20543995b8b9849924c",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.172913,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a582008d668b903d2037b244c881efb546a65061e3873943062d2950c4645bac",
+    "visual_hash": "2cd833d1a63fe452ec2445a1828ec20fa0f9b0a5d372eadea712dc8b629ea924",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.300691041047685,
+  "load_seconds": 2.198612791020423,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1404141568,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1227,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "05d67c9f9bd8bcb0996536eb",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0138.jpg",
+    "canvas_id": "ark:/61561/4191c3b756ebb75b0870dd87a58d5bf2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4191c3b756ebb75b0870dd87a58d5bf2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4191c3b756ebb75b0870dd87a58d5bf2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "DELBAYS, EUGENIA, ANTONIA"
+    },
+    "declared_width": 4481,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0138.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4481,
+    "info_height": 3104,
+    "width": 4481,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/05d67c9f9bd8bcb0996536eb.jpg",
+      "sha256": "8ff46241fb6e7dff05e2f85be567f7afab2f16b22c0c30921b0556c74a72fa59",
+      "width": 4481,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.198257,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "28f74733804cb14866e56b02d62f59002e8ffff3f82474802ffe69601556fbbf",
+      "visual_hash": "417ab31260aaa19ca2a56eaebb6ba76b4384e597b6900a59bcdd17d8c161ef3a",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "8ff46241fb6e7dff05e2f85be567f7afab2f16b22c0c30921b0556c74a72fa59",
+    "bytes": 1222156,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/68b60ca3f2a8ea5472eaa4fd.png",
+    "page_id": "68b60ca3f2a8ea5472eaa4fd",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2320,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/05d67c9f9bd8bcb0996536eb.jpg",
+    "crop_sha256": "81d34666592c5ddbf3e5a891dc06e2aec3c050400d2ec20543995b8b9849924c"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "72526fb782c4194a7f97c20afbbe587848e09b6966b991a926d34f1dcfb5a2d4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f10a2d9cecbd0b76a2cbf2b8",
+  "page_id": "03d4a69636f7c31eaa1183c4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a notary's book.</PhysicalDescription>\n    <Description>Record of a marriage ceremony, dated October 27, 1858, in Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>M. 612</Line>\n        <Line>Pauline</Line>\n        <Line>Lamy.</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-10-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit <Emphasis type=\"underline\">soixante</Emphasis> à neuf heures du</Line>\n          <Line>matin, devant nous Jean Jules Rennaud Libon, chevalier de</Line>\n          <Line>la Légion d'honneur, maire de la ville d'Oran, algérien, officier</Line>\n          <Line>de la Légion d'honneur, et comparant avec Jean Lamy, natif</Line>\n          <Line>de Mouskirch, mandaté par le Président, et qui demeure</Line>\n          <Line>à pied, domicilié et demeurant à la mosquée de Kergoulet,</Line>\n          <Line>à Oran, Seguet nous a instruit que le cinq août</Line>\n          <Line>courant à huit heures du soir, il est venu à son habitation</Line>\n          <Line>son enfant du sexe féminin qu'il nous présente de lui</Line>\n          <Line>daterait et de dame Marie Salomie Keller, native de</Line>\n          <Line>Reichstett, Bade, âgée de vingt huit ans, sans profession,</Line>\n          <Line>son épouse légitime demeurant à ce lieu, et doute demeuré à</Line>\n          <Line>l'enfant le prénom de Pauline, et procéda aux</Line>\n          <Line>observations faites en présence du sieur Noël Van Helden, frère de</Line>\n          <Line>la veuve, âgé de trente un ans, qui demeure à pied, et Bertrand</Line>\n          <Line>Auguste Montines, âgé de trente un ans, qui demeure à pied,</Line>\n          <Line>et tous les deux domiciliés à Oran, demeurant à la mosquée de Kergoulet,</Line>\n          <Line>et les deux parties ont signé</Line>\n          <Line>au nom officiel de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Pauline Keller</Line>\n          <Line>J. P. Rennaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>M. 613.</Line>\n        <Line>Antoine</Line>\n        <Line>Peck</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-10-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit à deux heures du</Line>\n          <Line>matin, devant nous Jean Jules Rennaud Libon, chevalier de la Légion</Line>\n          <Line>d'honneur, maire de la ville d'Oran, algérien, officier de la Légion d'honneur</Line>\n          <Line>et comparant du Parquet, âgé de vingt huit ans, domicilié à Oran rue du guéno, laquelle nous a déclaré que le sept août courant</Line>\n          <Line>à deux heures du soir après midi, la nommée Joséphine Picot,</Line>\n          <Line>native de Narbonne, cité batave, journalière, âgée de vingt neuf</Line>\n          <Line>ans, domiciliée à Oran, même rue et même maison</Line>\n          <Line>que la déclarante, et demeurant en son habitation d'une part, demeurant</Line>\n          <Line>au même endroit, et au même moment, et que la déclarante a déclaré</Line>\n          <Line>en présence du sieur Noël Van Helden, frère de la veuve, et Bertrand</Line>\n          <Line>Auguste Montines, âgé de trente huit ans, qui demeure à pied, et tous les deux</Line>\n          <Line>domiciliés à Oran, et tous les deux parties ont signé au nom officiel de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Antoine Peck</Line>\n          <Line>J. P. Rennaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/03d4a69636f7c31eaa1183c4.png",
+    "sha256": "72526fb782c4194a7f97c20afbbe587848e09b6966b991a926d34f1dcfb5a2d4",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.088013,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "4f725c7f519b59f09bee00aaefa4eac951262725951103bcdba3c7363fe58a29",
+    "visual_hash": "26d57d3bf57ada2f7195875a2c8b2da4097ff396c5584ca2495945c2cf14b4c2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.23888774999796,
+  "load_seconds": 2.0561980409984244,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1079951360,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1192,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f776d4e4d7480fe373690aff",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0035.jpg",
+    "canvas_id": "ark:/61561/14ad910953549e8f6c13ee53f02c6c6b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-14ad910953549e8f6c13ee53f02c6c6b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-14ad910953549e8f6c13ee53f02c6c6b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "LAMY, PAULINE"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0035.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/f776d4e4d7480fe373690aff.jpg",
+      "sha256": "bd5d5e6581584bbb46250b5295f446f1132f323d00f85ec9806d4f1b05ea24ca",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.080856,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "16f78887d83b68a5f597520d8e944b2e1270870b6ef7f4e0b533841bd0289325",
+      "visual_hash": "faac79cb007d065cad33a404257f71c21f1cada686f92228db9aef4d16979d49",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "bd5d5e6581584bbb46250b5295f446f1132f323d00f85ec9806d4f1b05ea24ca",
+    "bytes": 840424,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/03d4a69636f7c31eaa1183c4.png",
+    "page_id": "03d4a69636f7c31eaa1183c4",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2321,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/f776d4e4d7480fe373690aff.jpg",
+    "crop_sha256": "72526fb782c4194a7f97c20afbbe587848e09b6966b991a926d34f1dcfb5a2d4"
+  }
+}

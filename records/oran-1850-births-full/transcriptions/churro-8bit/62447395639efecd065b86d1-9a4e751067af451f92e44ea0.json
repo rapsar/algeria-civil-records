@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3273e0c42ff104c2be0033d6c05e09385cbe38f47318493e1a1f7aede6466f48",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "9a4e751067af451f92e44ea0",
+  "page_id": "62447395639efecd065b86d1",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Page from a French notarial register, likely from Oran, Algeria, dated around 1858. Contains entries related to birth registrations and declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>24</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"Circular stamp with a central figure (possibly Justice) holding scales and a sword, surrounded by text 'TIMBRE IMPERIAL 25c' and 'FRANCE'.\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°95</Line>\n        <Line>Josephine</Line>\n        <Line>Latil</Line>\n        <Line>françoise</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>de la marine, lequel nous a déclaré que hier vingt quatre</Line>\n          <Line>Janvier à deux heures du soir, il est né dans son habitation</Line>\n          <Line>un enfant du sexe masculin qu’il nous présente de lui</Line>\n          <Line>déclarant et de dame Josefa Lopez, âgée de vingt-huit</Line>\n          <Line>ans, sans profession, son épouse légitime, demeurant avec</Line>\n          <Line>lui. Il déclare vouloir donner à l’enfant le prénom</Line>\n          <Line>de Ramon. Ces présentation et déclaration faites en</Line>\n          <Line>présence des Sieurs Jose vivet, âgé de quarante huit ans,</Line>\n          <Line>journalier, et antonio Perello, âgé de vingt quatre ans, journa=</Line>\n          <Line>lier, demeurant à Oran rue de la Marine ainsi que le premier</Line>\n          <Line>témoin; tous deux domiciliés à Oran. Et lecture faite du</Line>\n          <Line>présent acte de naissance; les Comparans parant présents</Line>\n          <Line>ont dit ne savoir écrire, nous officier de l’état</Line>\n          <Line>civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. F. Reuault (Leboug</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>En mil huit cent cinquante le vingt six Janvier à neuf</Line>\n          <Line>heures et demie du matin, devant nous Jean Felix Renaud</Line>\n          <Line>Lebon, maire de la ville d’Oran (Algérie) officier de l’état-civil</Line>\n          <Line>Chercheur de la Légion d’honneur; est comparu le sieur Jean</Line>\n          <Line>Baptiste Latil, âgé de quarante-un ans, maçon, domicilié et</Line>\n          <Line>demeurant à Kerganthah faubourg d’Oran; lequel nous a</Line>\n          <Line>déclaré que le vingt quatre Janvier Courant à six heures du</Line>\n          <Line>soir la nommée Margarita Ayela, âgée de trente ans, céliba=</Line>\n          <Line>=taire, sans profession, domiciliée et demeurant avec le déclarant</Line>\n          <Line>est accouchée en son domicile d’un enfant du sexe féminin</Line>\n          <Line>qu’il nous présente se reconnaissant en être le père. Il</Line>\n          <Line>déclare vouloir donner à l’enfant le prénom de Josephine.</Line>\n          <Line>Ces présentation et déclaration faites en présence des Sieurs Jo=</Line>\n          <Line>=seph Berger, âgé de trente quatre ans, peigneur de Chambre,</Line>\n          <Line>domicilié et demeurant à Oran Boulevard des Ravis et</Line>\n          <Line>Louis Marquillane, âgé de trente-neuf ans, menuisier, do=</Line>\n          <Line>=micilié et demeurant à Kerganthah susdit. Et lecture</Line>\n          <Line>faite du présent acte de naissance les Comparans ont</Line>\n          <Line>signé avec nous officier de l’état-civil, approuvé la nature</Line>\n          <Line>d’un mot.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le notaire BPT LPT Elbor Guellane</Line>\n          <Line>Le Maire</Line>\n          <Line>P. F. Reuault (Leboug</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/62447395639efecd065b86d1.png",
+    "sha256": "3273e0c42ff104c2be0033d6c05e09385cbe38f47318493e1a1f7aede6466f48",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.167343,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "61087a51038cacb62fa3ca411dc00760363683b61c3ce06cd76f3d8569d91244",
+    "visual_hash": "e290754418f129e375e2893d6d11fa46499963bc12368790d2ea0ae8c95f96c1",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 53.81093991600028,
+  "load_seconds": 2.5134808750008233,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 3227746304,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1164,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e16bd550c5ece961747fec90",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0608.jpg",
+    "canvas_id": "ark:/61561/05d9518fdcc2879af11ac5a5a4cd5dc5/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-05d9518fdcc2879af11ac5a5a4cd5dc5/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-05d9518fdcc2879af11ac5a5a4cd5dc5",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "MILEGO, PASCUAL"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0608.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/e16bd550c5ece961747fec90.jpg",
+      "sha256": "f4e338901b181667070be6f70b7f6772d7de901c98e354f04fb4fdd9fd132356",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.148438,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "eea4a97d2cc1a244d4c1dac6bd268b92097c3c8ee02aec6afe925ceca8aa6771",
+      "visual_hash": "fccb23341fe741b034f984300a7be34d742a278dd1ccb20d389c5e473ecc8eb1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f4e338901b181667070be6f70b7f6772d7de901c98e354f04fb4fdd9fd132356",
+    "bytes": 1389352,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/62447395639efecd065b86d1.png",
+    "page_id": "62447395639efecd065b86d1",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4312,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/e16bd550c5ece961747fec90.jpg",
+    "crop_sha256": "3273e0c42ff104c2be0033d6c05e09385cbe38f47318493e1a1f7aede6466f48"
+  }
+}

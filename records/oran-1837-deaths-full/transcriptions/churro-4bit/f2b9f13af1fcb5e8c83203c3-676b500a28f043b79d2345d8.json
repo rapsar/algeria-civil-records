@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8cae50b756de04ffabcb7151b59352ae161554131f91af309ccab606adb72d10",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "676b500a28f043b79d2345d8",
+  "page_id": "f2b9f13af1fcb5e8c83203c3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Testimony or declaration related to an incident or interrogation.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>20</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Interprète de Me P. Lézéras, Ingénieur Civil, demeurant</Line>\n        <Line>rue de Mers-el-Kébir, No 3;</Line>\n        <Line>Lesquels nous ont déclaré qu'aujourd'hui, à sept</Line>\n        <Line>heures du matin, est décidé au domicile du déclarant</Line>\n        <Line>Ben-Jaïd Mohamed, la nommée Rama, nègresse, la</Line>\n        <Line>domestique, âgée de dix-sept ans.</Line>\n        <Line>Et que les Comparans déclaré ne savoir signer,</Line>\n        <Line>après qu'il leur a été donné lecture du présent acte</Line>\n        <Line>de Décès que nous avons signé avec le sieur Joseph</Line>\n        <Line>Abraham, Sous-Inspecteur de Police, faisant fonctions</Line>\n        <Line>d'Interprète.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire.</Line>\n        <Line>P. Lézéras</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 40.</Line>\n        <Line>Voy, auguste.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit Cent trente-sept, le Vingt</Line>\n        <Line>Cinq Mars, à midi, Devant nous, Charles Pascal</Line>\n        <Line>Lesseps, Maire, officier de l'Etat-Civil à Oran (Afrique),</Line>\n        <Line>Sont comparus les sieurs Mathieu, Joseph),</Line>\n        <Line>Concierge des Bâtiments militaires, âgé de Quarante</Line>\n        <Line>huit ans, demeurant à la mosquée, (Extra muros)</Line>\n        <Line>et Laure, (fréderic-Joseph), Sergent à la 5e Compagnie</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 25.662836209001398,
+  "load_seconds": 1.522299500000372,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2677424128,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 598,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2b8ff28af698d33074c26b79",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0623.jpg",
+    "canvas_id": "ark:/61561/6f59715a467a92ca8edeb9a084485b05/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-6f59715a467a92ca8edeb9a084485b05/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-6f59715a467a92ca8edeb9a084485b05",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "RAMA, [SANS]"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0623.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "807ddff51fe7e59a5ec4af07b3a4bfaf79d276e9c5b00594758a3fbabe3e5fa5",
+    "bytes": 773051,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/f2b9f13af1fcb5e8c83203c3.png",
+    "page_id": "f2b9f13af1fcb5e8c83203c3",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/2b8ff28af698d33074c26b79.jpg",
+    "crop_sha256": "8cae50b756de04ffabcb7151b59352ae161554131f91af309ccab606adb72d10"
+  }
+}

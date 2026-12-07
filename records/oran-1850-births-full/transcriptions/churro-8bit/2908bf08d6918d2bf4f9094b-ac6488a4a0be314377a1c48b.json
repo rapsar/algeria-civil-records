@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a36fbec0a809fbf9b4ff729682362162580e2856aa168fb272135d28500fbbf8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ac6488a4a0be314377a1c48b",
+  "page_id": "2908bf08d6918d2bf4f9094b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Two marriage declarations recorded in Oran, Algeria, dated April 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 323.</Line>\n        <Line>Jose</Line>\n        <Line>Antonio</Line>\n        <Line>Lopez.</Line>\n        <Line>Espagnolet.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit à onze heures du matin, devant nous Jean Felix Rebou, chevalier de l'ordre</Line>\n          <Line>d'Espagne, maire de la ville d'Oran, algérie, officier de l'etablissement civil, comparut le sieur Antonio Lopez, natif de la</Line>\n          <Line>ville de Cogny, sans enfant de sexe homme, âgé de quarante ans, domicilié et y vivant à Oran rue de la ville</Line>\n          <Line>Carbal, lequel nous a déclaré que le nom de Jose Antonio, célibataire, sans profession, âgé de Trente</Line>\n          <Line>ans, demeurant avec lui, est encore bien son habituel ; lui, nous avouant a deux heures du matin, dix enfoir</Line>\n          <Line>du sexe masculin, qu'il nous a présenté sa renonciation à en être sujet, et déclarer vouloir donner l'enfant</Line>\n          <Line>des enfants de Jose Antonio, en sa présence, faites en présence des sieurs Jose Magro, tailleur à habit, âgé de trente</Line>\n          <Line>huit ans, domicilié et y vivant à Oran rue de la ville Carbal, et Jose Murez, journalier, âgé de cinquante ans,</Line>\n          <Line>domicilié et y vivant à la mairie de Barqueta, faubourg d'Oran, et l'Etat civil nous signifie que le sieur Jose</Line>\n          <Line>Magro a interprété cette envois</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>D. F. Rebaud (Rebou)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 324.</Line>\n        <Line>Maria</Line>\n        <Line>Dolores</Line>\n        <Line>Albaladejo</Line>\n        <Line>Espagnolet.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit à onze heures trente</Line>\n          <Line>minutes du soir, devant nous Jean Felix Rebou, chevalier de l'ordre</Line>\n          <Line>d'Espagne, maire de la ville d'Oran, algérie, officier de l'etablissement civil, comparut le sieur</Line>\n          <Line>Jose Albaladejo, natif de la ville de Pena, province de Guipuzcoa, Espagne, âgé de Trente huit ans, domicilié</Line>\n          <Line>et y vivant à Oran rue de la ville Carbal, et la mairie de Barqueta, faubourg d'Oran, lequel nous a déclaré que</Line>\n          <Line>le sieur Jose Albaladejo a eu quatre heures du matin, et l'Etat civil nous signifie que le sieur Jose Albaladejo</Line>\n          <Line>a interprété cette envois</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>D. F. Rebaud (Rebou)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/2908bf08d6918d2bf4f9094b.png",
+    "sha256": "a36fbec0a809fbf9b4ff729682362162580e2856aa168fb272135d28500fbbf8",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.273178,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1ff57c62d090b05592e08582d47a49f2ccbf48787c2030b778ca9935cff28b2d",
+    "visual_hash": "61a48d8af67197e183871ed72de1bcf5761bd1e904e3c1266856df4c585c18f8",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.114515583001776,
+  "load_seconds": 2.1572463330012397,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2333605888,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 990,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "aa399f8c7829e5f34391c084",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0671.jpg",
+    "canvas_id": "ark:/61561/36168aa7d95aaf1f8cd5ac0755ecfe96/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-36168aa7d95aaf1f8cd5ac0755ecfe96/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-36168aa7d95aaf1f8cd5ac0755ecfe96",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "LOPEZ, JOSE, ANTONIO"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0671.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/aa399f8c7829e5f34391c084.jpg",
+      "sha256": "13942dc2614e97690c2080ab45e22e784370a22ea92aa567413e2300f0f71ff0",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.189285,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "cfe10cc87c0af4f6b30ce876bfcf6c3ef87b0de5a12be7aabceb7906b7a9d50d",
+      "visual_hash": "18d5c32dc2946832afce941b7d0e512064e237a23deb143b8d03118be1d9aef9",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "13942dc2614e97690c2080ab45e22e784370a22ea92aa567413e2300f0f71ff0",
+    "bytes": 1490761,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/2908bf08d6918d2bf4f9094b.png",
+    "page_id": "2908bf08d6918d2bf4f9094b",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/aa399f8c7829e5f34391c084.jpg",
+    "crop_sha256": "a36fbec0a809fbf9b4ff729682362162580e2856aa168fb272135d28500fbbf8"
+  }
+}

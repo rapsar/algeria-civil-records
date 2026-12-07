@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ea898085f17f072b0410efc9f7c25d81e82e9a9aaeed9538ba5c725a63f3d783",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8341d3e9ad04a33467996ea2",
+  "page_id": "a7598d8f0b0d9574c7d65260",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, concerning a dispute involving Pascal Lepespe, Louis Decroze, and Marie Albert.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1041</Line>\n        <Line>Marie</Line>\n        <Line>Albert</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Pascal Lepespe, Maire de la ville d'Oran, (Algérie)</Line>\n          <Line>officier de l'état-civil, sont comparus les sieurs Louis</Line>\n          <Line>Decroze, âgé de trente-neuf ans, sous inspecteur de</Line>\n          <Line>Police, domicilié et demeurant à Oran, rue d'Oran;</Line>\n          <Line>et Jean Ledot, âgé de trente-six ans, commis, do-</Line>\n          <Line>micilié et demeurant à Oran, place d'Orléans, les</Line>\n          <Line>quels nous ont déclaré qu'hier, vingt-huit février,</Line>\n          <Line>présente année, à quatre heures du soir, la nom-</Line>\n          <Line>mée Marie Françoise Gsell, native de</Line>\n          <Line>Barcelone en Espagne, sans profession, épouse</Line>\n          <Line>du sieur Pierre Reynal, natif de Blagnac, ar-</Line>\n          <Line>rondissement de Montpellier, âgé de quarante-</Line>\n          <Line>un ans, maître boulanger, do-</Line>\n          <Line>micilié et demeurant à Oran, rue d'Orléans; est</Line>\n          <Line>décédée dans l'habitation Conjugal à l'âge de</Line>\n          <Line>vingt-six ans. Et, après lecture du présent acte de décès</Line>\n          <Line>les avons comparant à déclaré ne savoir si vivre, nous officiain</Line>\n          <Line>de l'état-civil. avons signé avec le sieur Louis Decroze</Line>\n          <Line>Le Maire</Line>\n          <Line>D. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante Sept, le deux Mars</Line>\n          <Line>à huit heures du matin, devant Nous, Charles Pas-</Line>\n          <Line>cal Lepespe, Maire de la ville d'Oran, (Algérie) officier</Line>\n          <Line>de l'état-civil, sont comparus les sieurs François</Line>\n          <Line>Albert, natif de la Livinière, arrondissement de</Line>\n          <Line>St-Pons, département de l'Hérault, âgé de trente-</Line>\n          <Line>deux ans, maître Charretier, demeurant rue Philippe-</Line>\n          <Line>et Joseph Boumans, âgé de trente-quatre ans, tail-</Line>\n          <Line>leur de pierres, demeurant même rue, l'un et l'autre</Line>\n          <Line>domiciliés à Oran; lesquels nous ont déclaré que le</Line>\n          <Line>premier Nous Couvrait, à Sept heures et demie du</Line>\n          <Line>matin, la nommée Marie, fille légitime du pre-</Line>\n          <Line>mier déclarant, et de Dame Françoise Gourraud, na-</Line>\n          <Line>ture de Barcelone, arrondissement de Beziers, dépar-</Line>\n          <Line>tement susdit, âgée de trente-un ans, sans profession,</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/a7598d8f0b0d9574c7d65260.png",
+    "sha256": "ea898085f17f072b0410efc9f7c25d81e82e9a9aaeed9538ba5c725a63f3d783",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.153473,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "70bbcf4b805880942d9c5a5627ebc97dd0495999dc5e415b3b42717c09660072",
+    "visual_hash": "6045671596595af1f984c37b74c1a1b34cb3d3dddf6b282c01e3438e41443939",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.96580562501913,
+  "load_seconds": 2.023923290980747,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 888291328,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 976,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "adb308226925713d7019efc9",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0580.jpg",
+    "canvas_id": "ark:/61561/83a6c454482e46441c2444adb15e44ff/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-83a6c454482e46441c2444adb15e44ff/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-83a6c454482e46441c2444adb15e44ff",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DARMON, DJIOHAR"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0580.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/adb308226925713d7019efc9.jpg",
+      "sha256": "fdfb1f6c3ae91c5ac49c5ea984d974a021cd99afd4d41eb9ac8a1691c6410be7",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.153046,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "13df5e4a723271bc13dc2d8ed39b6fbcb49a9c8bc9f7f7823c232fbb9585ed03",
+      "visual_hash": "7066eef064743760cd2f54ebb1ec68bc95532eaa6fab96fe4dd1f6f9586e95f9",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fdfb1f6c3ae91c5ac49c5ea984d974a021cd99afd4d41eb9ac8a1691c6410be7",
+    "bytes": 1058945,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/a7598d8f0b0d9574c7d65260.png",
+    "page_id": "a7598d8f0b0d9574c7d65260",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4313,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/adb308226925713d7019efc9.jpg",
+    "crop_sha256": "ea898085f17f072b0410efc9f7c25d81e82e9a9aaeed9538ba5c725a63f3d783"
+  }
+}

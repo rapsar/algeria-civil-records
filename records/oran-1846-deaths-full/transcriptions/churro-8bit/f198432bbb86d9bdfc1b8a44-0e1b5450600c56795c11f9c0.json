@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "789fef987e039a8623618b5b42d70ee05c0b945061240d1b938e7a6027c3567d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0e1b5450600c56795c11f9c0",
+  "page_id": "f198432bbb86d9bdfc1b8a44",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial act concerning the marriage of Marie Raynal and Joseph Charles Mezin, dated 1846.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>21</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 311</Line>\n        <Line>Marie</Line>\n        <Line>Raynal</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>et de dame Madalena Stabelli, native de</Line>\n        <Line>Malte, pensionne Anglaise, âgée de Vingt Cinq</Line>\n        <Line>ans, Sans profession, Son épouse: est Décédée au</Line>\n        <Line>domicile de Ses auteurs à l'âge d'un mois, Vingt</Line>\n        <Line>Croix jours, et Lecture faite du présent acte de Décès</Line>\n        <Line>les comparans, parlant Français, ont Signé, à ce</Line>\n        <Line>Nous Officier de l'état civil.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Vincenzo Rancy B. Delacoste</Line>\n        <Line>LeMaire P. Lefébure</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante six, le Vingt-un Mai</Line>\n        <Line>à neuf heures du matin, Nous, Charles Pascal Lepes</Line>\n        <Line>Maire de la Ville d'Oran, Algérie, Officier de l'état Civil,</Line>\n        <Line>sur l'avis qui nous a été donné, par Madame la</Line>\n        <Line>Superintense directrice de l'hospice Civil d'Oran, que la</Line>\n        <Line>Nommée Marie Raynal, native de Sados, dejarte</Line>\n        <Line>ment du Cantal, fille légitime du sieur Antoine</Line>\n        <Line>Raynal, nattif du dit Sados, Cultivateur, Domicilié</Line>\n        <Line>et demeurant au Village de Sidi Chami, et de</Line>\n        <Line>défunte Marie Bugat, Son Epouse, Entré à l'hospice</Line>\n        <Line>Civil le dix Sept Avril mil huit cent quarante six,</Line>\n        <Line>y est Décédée huit Mai présente année, à dix</Line>\n        <Line>heures du matin à l'âge de Six ans; Acompagné</Line>\n        <Line>des sieurs Joseph Charles Mezin, âgé de trente Sept,</Line>\n        <Line>ans, employé, domicilié et demeurant à Kerganthos</Line>\n        <Line>banlieue d'Oran, et Antoine Schaaluga, âgé de trente</Line>\n        <Line>trois ans, Concierge de cette Maison, y demeurant</Line>\n        <Line>Domicilié à Oran, Nous nous sommes transporté</Line>\n        <Line>au lieu ci-dessus indiqué, et nous avons reconnu</Line>\n        <Line>que la dite Marie Raynal est née et Décédée</Line>\n        <Line>En Conséquence, nous avons Dresé le pré-</Line>\n        <Line>sent acte, en présence des dits Témoins</Line>\n        <Line>qui ont Signé avec Nous officier de l'état civil a pro-</Line>\n        <Line>testation faite H Mezin et Schaaluga</Line>\n        <Line>LeMaire P. Lefébure</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/f198432bbb86d9bdfc1b8a44.png",
+    "sha256": "789fef987e039a8623618b5b42d70ee05c0b945061240d1b938e7a6027c3567d",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.155731,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b68c8e4a0fc7819ff2a0e26313764b13f6b0bd4d487ef8b20b86c9b8ce776ede",
+    "visual_hash": "2045c52039d1f54405d21bb8c4ad76e8bc4e9c2b0fef900bd7625a9b5431f345",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.00533537499723,
+  "load_seconds": 2.272644999990007,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 1567031296,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 933,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "4acce43c63351a7d2fb8986b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0350.jpg",
+    "canvas_id": "ark:/61561/4cf3aa77e2754ed33dc32e8663607c99/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4cf3aa77e2754ed33dc32e8663607c99/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4cf3aa77e2754ed33dc32e8663607c99",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "RAYNAL, MARIE"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0350.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/4acce43c63351a7d2fb8986b.jpg",
+      "sha256": "2c94d42238ebf43f446d13d07cbfc4ee4f7b5c609ba9320c8d6dd0e8caca0cbe",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.157669,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "81eaa30fa2904b68354dbb87472093f5e66f1ebdf8c8e31329d6bd503a6e12ec",
+      "visual_hash": "ec2fe795a0047f3a305639a16d1ddadc3c16c177a710f5e4dcdc969c35e25052",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2c94d42238ebf43f446d13d07cbfc4ee4f7b5c609ba9320c8d6dd0e8caca0cbe",
+    "bytes": 1098248,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/f198432bbb86d9bdfc1b8a44.png",
+    "page_id": "f198432bbb86d9bdfc1b8a44",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/4acce43c63351a7d2fb8986b.jpg",
+    "crop_sha256": "789fef987e039a8623618b5b42d70ee05c0b945061240d1b938e7a6027c3567d"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b5b13d4dcf6b594289c55a4d43e99c55607bc3b7a5aac19db03d1b3f7d13a7b9",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1efb9965bbf289ea10843304",
+  "page_id": "c17e0dd643181f42bc2eb2ac",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of paper, handwritten title in black ink.</PhysicalDescription>\n    <Description>Title page for the year 1837, Tome 1, Registre mixte, Altes 1 à 209.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Heading type=\"main\">\n        <Line>DRAN</Line>\n      </Heading>\n      <Heading type=\"sub\">\n        <Line>ANNEE 1837</Line>\n      </Heading>\n      <Heading type=\"sub\">\n        <Line>I TOME</Line>\n      </Heading>\n      <Heading type=\"sub\">\n        <Line>DECES</Line>\n      </Heading>\n      <Heading type=\"sub\">\n        <Line>(REGISTRE MIXTE)</Line>\n      </Heading>\n      <Heading type=\"sub\">\n        <Line>ALTES 1 à 209</Line>\n      </Heading>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 32.549608624998655,
+  "load_seconds": 2.94530791699799,
+  "peak_mlx_bytes": 6067915043,
+  "process_peak_rss_bytes": 877068288,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 261,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "36667036ad454b53b6abd0e0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0604.jpg",
+    "canvas_id": "ark:/61561/da340aff8d242501f36fb952a5ed2fb7/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-da340aff8d242501f36fb952a5ed2fb7/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-da340aff8d242501f36fb952a5ed2fb7",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "EL KANOUI, MORDKAI"
+    },
+    "declared_width": 4317,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0604.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4317,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "01d8dd376c67aae134b51150ec76517992ce6af398bb959fef9a5fe3f4673f36",
+    "bytes": 545508,
+    "cached": true,
+    "resumed": false,
+    "path": "records/oran-1837-death-pilot/layout/kraken-framed/c17e0dd643181f42bc2eb2ac.png",
+    "page_id": "c17e0dd643181f42bc2eb2ac",
+    "side": "left",
+    "crop_box": [
+      401,
+      415,
+      2034,
+      2899
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-death-pilot/36667036ad454b53b6abd0e0.jpg",
+    "crop_sha256": "b5b13d4dcf6b594289c55a4d43e99c55607bc3b7a5aac19db03d1b3f7d13a7b9",
+    "framing": {
+      "method": "kraken-union-all-detections-v1",
+      "padding_pixels": 120,
+      "parent_page_id": "b4b78e9f5f31188dded49774",
+      "parent_sha256": "d6831342efb7f650983662ce2e3121f03f6729f26d643850888f1325708b1f5a",
+      "box_in_parent": [
+        401,
+        415,
+        2034,
+        2899
+      ],
+      "detection_sha256": "fcee6a6fe26f995901b5767827661aa6396fa2f45bc2f26d446dff87e81a4af4"
+    }
+  }
+}

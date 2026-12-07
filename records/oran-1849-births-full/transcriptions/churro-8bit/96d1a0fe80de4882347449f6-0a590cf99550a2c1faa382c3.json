@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7b98bcbd99c0d5cc18c77553361737f5f307aa453685d74178a90fb8880ee537",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0a590cf99550a2c1faa382c3",
+  "page_id": "96d1a0fe80de4882347449f6",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two declarations recorded in Oran, Algeria, on April 26, 1857, concerning the birth of children.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 353</Line>\n        <Line>Ceresa</Line>\n        <Line>Colmos</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-04-26\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante Neuf, le vingt six avril, devant</Line>\n          <Line>nous Jean Felix Bernard (liberté), Maire de la ville d'Oran</Line>\n          <Line>(Algérie), officier de l'état civil, a comparu le sieur Jayove</Line>\n          <Line>Alphonso, âgé de trente six ans, tailleur d'habits, domicilié</Line>\n          <Line>et demeurant à Oran rue de Dresde n°15, et qui, non à déclaré</Line>\n          <Line>que le jour d'hier Vingt six courant à une heure de matin, la</Line>\n          <Line>nommée Juana Hernandez, Journalière, âgée de trente deux</Line>\n          <Line>ans, domiciliée et demeurant à Oran rue de Dresde n°16, épouse</Line>\n          <Line>légitime du sieur Antonis Telsos, âgé de trente deux</Line>\n          <Line>ans, Journalier actuellement en plaint; est accouché en</Line>\n          <Line>son domicile d'un enfant du sexe féminin, et auquel on</Line>\n          <Line>donne le prénom de Ceresa, la dite présentation et</Line>\n          <Line>déclaration faites en présence des sieurs Juan Verdu, âgé</Line>\n          <Line>de cinquante deux ans, Journalier, rue de Dresde n°8 et</Line>\n          <Line>de Francisco Peral, âgé de trente six ans, Journalier</Line>\n          <Line>demeurant à Oran rue de Dresde, et tous domiciliés à Oran.</Line>\n          <Line>Et lecture faite du présent acte de naissance, le second</Line>\n          <Line>bébés a dit ne savoircrire Nous officier de l'état civil avons</Line>\n          <Line>signé avec le déclarant et le premier bénin et le sieur</Line>\n          <Line>Joseph Salas interprete en cette Maison <Addition>et</Addition> je dis Alphonso à dieu</Line>\n          <Line>Jayove Alfonso y Juan Verdu Le Notaire l'accomplit.</Line>\n          <Line>J. F. Bernard (Not.)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 354</Line>\n        <Line>Antonio</Line>\n        <Line>Coves</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-04-26\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante Neuf, le vingt six avril, devant</Line>\n          <Line>nous, Jean Felix Bernard (liberté), Maire de la ville d'Oran (Algérie) officier</Line>\n          <Line>de l'état civil a comparu le sieur Blas Coves, âgé de</Line>\n          <Line>trente deux ans, Journalier, domicilié et demeurant à Marguerites</Line>\n          <Line>quartier d'Oran, de quel nom et déclaré que le jour d'hier à</Line>\n          <Line>onze heures du soir il est né dans son habitation un enfant du</Line>\n          <Line>sexe Masculin, qu'il nous présente et auquel il déclare</Line>\n          <Line>vouloir donner le prénom d'Antonio; les dites présentation</Line>\n          <Line>et déclaration faite en présence de dame Margarita Bernard</Line>\n          <Line>âgée de trente trois ans, sauf profession son épouse légitime</Line>\n          <Line>demeurant en lui; les dites présentation et déclaration faites en présence</Line>\n          <Line>des sieurs Juan Amores, âgé de trente neuf ans, Journalier, domicilié</Line>\n          <Line>à Marguerites sur rue et Jayme Coves, âgé de trente huit ans,</Line>\n          <Line>Journalier, frère du déclarant demeurant à Marguerites, tous domiciliés</Line>\n          <Line>à Oran. Et lecture faite du présent acte de naissance les déclarant</Line>\n          <Line>ont dit ne savoir écrire Nous officier de l'état civil avons signé avec</Line>\n          <Line>le sieur Joseph Salas interprete en cette maison appuyé quatre mots signé</Line>\n          <Line>à midi.</Line>\n          <Line>J. F. Bernard (Not.)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/96d1a0fe80de4882347449f6.png",
+    "sha256": "7b98bcbd99c0d5cc18c77553361737f5f307aa453685d74178a90fb8880ee537",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.170395,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3113ca9aab1ba891b1d755c66008cdeb442cfe957f5fb3e43df688ec7cf7907d",
+    "visual_hash": "eb18326d6c24d190b306b9dfc171576d135b985db9ec28b1c7910344156a3ebf",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.5110464579775,
+  "load_seconds": 2.1988715000334196,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2221473792,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1290,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "45db0b445253ff374cd1ac1b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0182.jpg",
+    "canvas_id": "ark:/61561/487294f8b065277ceebb8cd917ab3787/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-487294f8b065277ceebb8cd917ab3787/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-487294f8b065277ceebb8cd917ab3787",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "TOLMOS, TERESA"
+    },
+    "declared_width": 4482,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0182.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4482,
+    "info_height": 3104,
+    "width": 4482,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/45db0b445253ff374cd1ac1b.jpg",
+      "sha256": "e36461565a2529d04d212dc56b87404b9bec06d3db0cc50d488661c2c98414bc",
+      "width": 4482,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.194244,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "20946bbf059919b3c5d490531f72bdac3e99aec528dd6f18cd15e63739d7ca3a",
+      "visual_hash": "30d1086ffad904c50c7f0bbfdfe471e47d1915f16563cf80e916f24d8978ba77",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e36461565a2529d04d212dc56b87404b9bec06d3db0cc50d488661c2c98414bc",
+    "bytes": 1234172,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/96d1a0fe80de4882347449f6.png",
+    "page_id": "96d1a0fe80de4882347449f6",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2321,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/45db0b445253ff374cd1ac1b.jpg",
+    "crop_sha256": "7b98bcbd99c0d5cc18c77553361737f5f307aa453685d74178a90fb8880ee537"
+  }
+}

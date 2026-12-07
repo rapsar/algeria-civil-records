@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "023036da57e1ded69167dcedefecded7e3c74921e753bd6e621e4769f527d770",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b9cad27e46e0ae6a7f74a567",
+  "page_id": "7a3500e0f396652c9964a534",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of an incident or declaration, likely from a police or court register, dated around 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 816.</Line>\n        <Line>Jean.</Line>\n        <Line>Vigneron.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Baboz, natif de Coursans Canton de Beaufort, Départe-</Line>\n          <Line>ment du Jura, fils de Joseph, et de Jeanne Marie Vilt, demeurant</Line>\n          <Line>à Jean Jougion, entré au de l'hôpital, le onze Juillet</Line>\n          <Line>précisem<Emphasis type=\"underline\">e</Emphasis> année, y est décédé le dit jour, à trois heures du</Line>\n          <Line>Soir, a l'âge de vingt huit ans, sans antécédents.</Line>\n          <Line>Accompagné des Sires Francisco Garcia, âgé de trente neuf</Line>\n          <Line>ans, journalier, domicilié et demeurant à Oran, rue Mont</Line>\n          <Line>Estabor, et Joseph Salas, âgé de vingt trois ans, employé</Line>\n          <Line>domicilié et demeurant à Oran, rue Philippe, nous avons</Line>\n          <Line>sommes transportés au lieu ci dessus indiqué, et il nous</Line>\n          <Line>a été déclaré que le dit Eugène Baboz est réellement</Line>\n          <Line>décédé. De quoi nous avons désiré, le présent acte de</Line>\n          <Line>décès, qu'il Suaud, Témoin après lecture faite a Sigui</Line>\n          <Line>avec Mons. Officier de l'état Civil, et les Sires Philippe, et</Line>\n          <Line>Demain, employé en cette Maison, lequel ayant prit</Line>\n          <Line>serment nous a servi d'interprète, le premier Témoin</Line>\n          <Line>a dit ne savoir écrire.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salas. J. Domina</Line>\n          <Line>Le 1er adjoint Delégue</Line>\n          <Line>Mr Jougion</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante Sept, le dix douze</Line>\n          <Line>et deux heures de relevé, Mons. Antoine Manns Jougion</Line>\n          <Line>premier adjoint au Maire de la ville d'Oran Calquée</Line>\n          <Line>délégué pour remplir les fonctions d'Officier de l'état</Line>\n          <Line>Civil, Sur l'avis qui nous a été donné par Mr. Adar</Line>\n          <Line>Officier de l'administration, Comptable de l'hôpital mi-</Line>\n          <Line>litaire de cette ville que le nommé Jean Vigneron</Line>\n          <Line>natif de Longuille - les Sainte-Ande, Canton de Poulque-</Line>\n          <Line>mont, Departement de la Mouille, fils de Mathias</Line>\n          <Line>et de Dame Bétinire, époux de Marie Hitz, Cultivateur</Line>\n          <Line>entré au de l'hôpital, le neuf Juillet présent année</Line>\n          <Line>y est décédé, le onze Août courant à cinq heures et</Line>\n          <Line>demi du matin a l'âge de quarante neuf ans, accom-</Line>\n          <Line>pagné des Sires Francisco Garcia, âgé de trente neuf</Line>\n          <Line>ans, journalier, domicilié et demeurant à Oran, rue</Line>\n          <Line>Mont Estabor, et Joseph Salas, âgé de vingt trois ans, employé</Line>\n          <Line>domicilié et demeurant à Oran, rue Philippe</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/7a3500e0f396652c9964a534.png",
+    "sha256": "023036da57e1ded69167dcedefecded7e3c74921e753bd6e621e4769f527d770",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.228043,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "7d6a9e430168c221985be5004d30d2e606f92266c6a8fe83d198bc74e1af8178",
+    "visual_hash": "1ece250e747d8eb813067fd61b3fc9308fe0467797ad80851c96bed64f4aa502",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.2536486669851,
+  "load_seconds": 2.1915684590057936,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 908984320,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1059,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "28583f6f12f19744b3141fc9",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0014.jpg",
+    "canvas_id": "ark:/61561/f9ede557ebe42c417ad7bf9529028a4f/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f9ede557ebe42c417ad7bf9529028a4f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f9ede557ebe42c417ad7bf9529028a4f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "VIGNERON, JEAN"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0014.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/28583f6f12f19744b3141fc9.jpg",
+      "sha256": "da23e2fbd84155ce339b98f51c929b381a9b0796d77851e68b735914efd96049",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.21756,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "1911ad4080e0d8d637252b2fccaafa7e956c086501a1592270a07aa7143f3dad",
+      "visual_hash": "a5eb37a46f5fa467901a6dd184832e1f0bb2525dfdaaea92127a7bae99907735",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "da23e2fbd84155ce339b98f51c929b381a9b0796d77851e68b735914efd96049",
+    "bytes": 1344975,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/7a3500e0f396652c9964a534.png",
+    "page_id": "7a3500e0f396652c9964a534",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/28583f6f12f19744b3141fc9.jpg",
+    "crop_sha256": "023036da57e1ded69167dcedefecded7e3c74921e753bd6e621e4769f527d770"
+  }
+}

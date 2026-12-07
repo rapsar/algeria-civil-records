@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d8911d6b9a230f2f8550d1ea96e6455690041204b5c04782d4716242a8751f4c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1706b7d9c1275a661b525ca4",
+  "page_id": "1eea3beb8e171057f49d8753",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a notary's book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1882-1883, concerning marriage declarations and other legal acts.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>83.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>18° 1882.</Line>\n        <Line>Thérèze</Line>\n        <Line>Jalabert</Line>\n        <Line>Eponse de</Line>\n        <Line>Sebastien</Line>\n        <Line>Estève.</Line>\n        <Line>française</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1882-10-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt-un octobre</Line>\n          <Line>à trois heures de relevée, Devant nous Jean Felix Benau (Règle</Line>\n          <Line>maire de la ville d'Oran) officier de l'état civil, s'est présenté</Line>\n          <Line>le sieur Sébastien Estève, âgé de quarante quatre ans, menuisier,</Line>\n          <Line>demeurant à Oran, rue du ravin, lequel nous ont déclaré, que la nommée Thérèze Jalabert, épouse</Line>\n          <Line>du premier déclarant, nataire de persignan (pyrenees orientales)</Line>\n          <Line>est décédée le jour d'hier à cinq heures du soir dans le domicile</Line>\n          <Line>conjugal, à l'âge de quarante quatre ans. Et lecture</Line>\n          <Line>faite du présent acte de décès, les déclarants ont signé</Line>\n          <Line>non le premier qui a déclaré ne savoir, avec nous officier</Line>\n          <Line>de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Gibbal</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Flouard (Liber)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>18° 1183</Line>\n        <Line>Joaquina</Line>\n        <Line>Castillo.</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1883-10-21\">\n        <Paragraph>\n          <Line>A l'An mil huit Cent quarante neuf,</Line>\n          <Line>le Vingt un Octobre, à trois heures dix minutes,</Line>\n          <Line>Devant nous Jean Felix Benau (Lébon, Maire</Line>\n          <Line>de la Ville d'Oran / Algérie /), Officier de l'état civil,</Line>\n          <Line>lors comparus, les Sieurs Fernando Ubaladejo,</Line>\n          <Line>âgé de trente cinq ans, marin, domicilié à</Line>\n          <Line>Oran, rue Ste Marie, et Francisco Leba, âgé de</Line>\n          <Line>trente cinq ans, journalier, domicilié à Oran,</Line>\n          <Line>Rue de Moscou, lesquels, parlant</Line>\n          <Line>français, nous ont déclaré, qu'hier Vingt Octobre,</Line>\n          <Line>à une heure du soir, la nommée Joaquina</Line>\n          <Line>Castillo, née à Murcia / Espagne /, âgée de</Line>\n          <Line>Vingt trois ans, sans profession célibataire, do-</Line>\n          <Line>miciliée et demeurant à Oran, même Maison que</Line>\n          <Line>le premier déclarant, fille légitime du Sr Manuel</Line>\n          <Line>Castillo, âgé de quarante ans, journalier, en</Line>\n          <Line>ce moment en Espagne, et de Doña Antonia</Line>\n          <Line>Granés, décédée en Espagne aussi, est décédée au 20e</Line>\n          <Line>du présent acte de décès, les décla-</Line>\n          <Line>rants ont dit ne savoir écrire, nous officier de l'état</Line>\n          <Line>civil, avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire.</Line>\n          <Line>J. Flouard (Liber)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/1eea3beb8e171057f49d8753.png",
+    "sha256": "d8911d6b9a230f2f8550d1ea96e6455690041204b5c04782d4716242a8751f4c",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.178894,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6330fd788f7fa08f52a1d08807e616ecb7a1d98ce7854b8dd3a38117026c38a0",
+    "visual_hash": "5aab5a70278f31a7ff080f2701ae1876480b4fa7af0e0591302fedb07388c32a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.26580566598568,
+  "load_seconds": 2.131035917031113,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2087223296,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1147,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e62111fe8c64c0c393eafd73",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0353.jpg",
+    "canvas_id": "ark:/61561/a9c23416e542e9c0cd6833ff5a86e265/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a9c23416e542e9c0cd6833ff5a86e265/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a9c23416e542e9c0cd6833ff5a86e265",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "NAVARRO, ANTONIA"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0353.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4301,
+    "info_height": 3168,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/e62111fe8c64c0c393eafd73.jpg",
+      "sha256": "1bfdcbd2e4886944c51dc98d778436ad4f2eef01d51665f089700abbeea04eb4",
+      "width": 4301,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.18721,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0b76e8b26ed1a8a70157d42eb1a7cccda88a0e62ffcc548b202bf0bf04e72170",
+      "visual_hash": "7f7f102066f8e582d2860bee4f41ba1ca624113fb1e3bb62f8a410161d3593b2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1bfdcbd2e4886944c51dc98d778436ad4f2eef01d51665f089700abbeea04eb4",
+    "bytes": 1160190,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/1eea3beb8e171057f49d8753.png",
+    "page_id": "1eea3beb8e171057f49d8753",
+    "side": "right",
+    "crop_box": [
+      2070,
+      0,
+      4301,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/e62111fe8c64c0c393eafd73.jpg",
+    "crop_sha256": "d8911d6b9a230f2f8550d1ea96e6455690041204b5c04782d4716242a8751f4c"
+  }
+}

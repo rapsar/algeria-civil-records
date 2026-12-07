@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7f7ce6a0986a7f4c472bb3ce9101021d82b740bb39481b3d7ecd7869622cb7f9",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "98a82b2a1d5aeae7a8c0add7",
+  "page_id": "7d239bce3f96b13dba858e7e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations and events, likely from a notary's or magistrate's office, dated around 1846.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>et demeurant à oran, plateau de l'arsenal,</Line>\n        <Line>lesquels nous ont déclaré qu'hier vingt cinq</Line>\n        <Line>Janvier présente année, à cinq heures du soir</Line>\n        <Line>la nommée Angela Garcia native d'Elche</Line>\n        <Line>province d'alicante (Espagne) épouse de</Line>\n        <Line>du sieur Juan Guillo, natif d'Elche, âgé</Line>\n        <Line>de trente trois ans, journalier, domicilié et de-</Line>\n        <Line>-meurant à oran, rue Poutcha N° 6, est dé-</Line>\n        <Line>-cédé au Domicile conjugal, à l'âge de</Line>\n        <Line>quarante trois ans. Et lecture faite du</Line>\n        <Line>présent acte de décès, les comparans ont</Line>\n        <Line>déclaré ne savoircrire; nous officier de</Line>\n        <Line>l'état civil avons signé avec le sieur hyppo-</Line>\n        <Line>lito Dumain, employé en cette Mairie, lequel nous</Line>\n        <Line>a servi d'interprète, après avoir prêté serment.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>H. Quinon</Line>\n        <Line>Le Maire</Line>\n        <Line>F. Cepis</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 55.</Line>\n        <Line>Jacob.</Line>\n        <Line>Beck.</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cents quarante six, le vingt</Line>\n        <Line>six Janvier à deux heures de relever, devant nous</Line>\n        <Line>Charles Pascal Lefesse, Maire de la ville d'oran (algerie)</Line>\n        <Line>officier de l'état civil, sont comparus les sieurs Victor</Line>\n        <Line>Beck, natif d'obrotzbach, Département du Bas</Line>\n        <Line>rhin, âgé de quarante ans, journalier, domicilié</Line>\n        <Line>et demeurant à Kergauthas, banlieue d'oran,</Line>\n        <Line>et Joseph Leuso, âgé de trente huit ans, maçon,</Line>\n        <Line>domicilié et demeurant au dit lieu, maçon;</Line>\n        <Line>lesquels nous ont déclaré que ce jour d'hui vingt</Line>\n        <Line>six Janvier présente année, à neuf heures du-</Line>\n        <Line>matin, le nommé Jacob, natif d'obrotzbach, fils</Line>\n        <Line>légitime du premier déclarant, et de Maria Eis-</Line>\n        <Line>benschtein, native du dit obrotzbach, âgé de</Line>\n        <Line>de trente ans, son épouse légitime, est décédé</Line>\n        <Line>au Domicile de ses auteurs, à l'âge d'un an</Line>\n        <Line>et six mois. Et lecture faite du présent acte de décès</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/7d239bce3f96b13dba858e7e.png",
+    "sha256": "7f7ce6a0986a7f4c472bb3ce9101021d82b740bb39481b3d7ecd7869622cb7f9",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.197479,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e0147ecddeb5210142071d60c26d0a5fe11419733e942b13c6b5f8095b366f38",
+    "visual_hash": "8ed00638bdbf2b6227f21441950a700488526621187c14a894968c9cf09326aa",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.64205658301944,
+  "load_seconds": 2.4365446659794543,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2937585664,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 905,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e12630f6db18c33448af47ae",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0261.jpg",
+    "canvas_id": "ark:/61561/884972aad11c54ade35f2a93863e6475/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-884972aad11c54ade35f2a93863e6475/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-884972aad11c54ade35f2a93863e6475",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "GARCIA, ANGELA"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0261.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/e12630f6db18c33448af47ae.jpg",
+      "sha256": "b4384811875879b3f8d0e598a1a51c4351c18284720623b8fea8fcd6e2ff2583",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.198639,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "65f5a4630de41605820a5cb541836e79e2fcd4b20237685f06c52e0de51a533a",
+      "visual_hash": "1313c70c4b5e83b3999cfaae9590842603e9586becf38084aeb1e815d38edac0",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b4384811875879b3f8d0e598a1a51c4351c18284720623b8fea8fcd6e2ff2583",
+    "bytes": 1217188,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/7d239bce3f96b13dba858e7e.png",
+    "page_id": "7d239bce3f96b13dba858e7e",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/e12630f6db18c33448af47ae.jpg",
+    "crop_sha256": "7f7ce6a0986a7f4c472bb3ce9101021d82b740bb39481b3d7ecd7869622cb7f9"
+  }
+}

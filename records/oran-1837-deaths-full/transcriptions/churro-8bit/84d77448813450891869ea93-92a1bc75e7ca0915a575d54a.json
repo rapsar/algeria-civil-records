@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "211a4877bf14ba6d400238ed4b0f3c6ac1aefbef9c8137808d12d5aa2dab03f4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "92a1bc75e7ca0915a575d54a",
+  "page_id": "84d77448813450891869ea93",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a death declaration or similar official act, likely from Algeria, dated 1838.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>De n<Emphasis type=\"underline\">o</Emphasis>. 1 le Docteur du Sargé, est déclaré en</Line>\n        <Line>présence des Sieurs Jean-couture obersteck,</Line>\n        <Line>soldat du Génie 2<Emphasis type=\"underline\">e</Emphasis> Régiment 2<Emphasis type=\"underline\">e</Emphasis> Bataillon</Line>\n        <Line>9<Emphasis type=\"underline\">e</Emphasis> compagnie, âgé de vingt-six ans demeurant</Line>\n        <Line>en cette Ville au château neuf ; et Nicolas</Line>\n        <Line>Diebolt, chasseur au 2<Emphasis type=\"underline\">e</Emphasis> Régiment, Selon</Line>\n        <Line>hors rang, demeurant à la mosquée de</Line>\n        <Line>Margheata.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont le déclarant et les dits témoins</Line>\n        <Line>signé avec nous, officier de l'état civil, le</Line>\n        <Line>présent acte de décès, après lecture faite.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Friedrich Koolh</Line>\n        <Line>de maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 166.</Line>\n        <Line>Thérèze-Astolphe</Line>\n        <Line>Courchet</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent trente-sept le vingt-</Line>\n        <Line>huit octobre, à neuf heures du matin</Line>\n        <Line>devant nous, Charles-Pascal Lefébure,</Line>\n        <Line>esquire, officier de l'état civil à oran</Line>\n        <Line>(afrigue), sont comparus les sieurs</Line>\n        <Line>Soudrillat, calexis), soldat au vingt-</Line>\n        <Line>et troisième Régiment d'infanterie de</Line>\n        <Line>ligne, premier Bataillon troisième</Line>\n        <Line>compagnie, caserné au château neuf ;</Line>\n        <Line>Et Jean-Baptiste Bel, caporal à</Line>\n        <Line>la troisième compagnie de cannoniers</Line>\n        <Line>Gardes-Côte, âgé de vingt-quatre ans,</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/84d77448813450891869ea93.png",
+    "sha256": "211a4877bf14ba6d400238ed4b0f3c6ac1aefbef9c8137808d12d5aa2dab03f4",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.15451,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b631c28e3c06000c59d7b3a2c9ceaa7867b49cba60e0565ac817d5b7c7b3e075",
+    "visual_hash": "b4c291fcffb0671d3b324ede3963c864d7c88081b98fba576fecdd346a192c5d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 37.61324341699947,
+  "load_seconds": 2.1679559589974815,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 3096199168,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 746,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ff6b6bf3896d4c5a1c8f8ca2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0684.jpg",
+    "canvas_id": "ark:/61561/68e89d63711f44adbfaf7dff633bd2ac/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-68e89d63711f44adbfaf7dff633bd2ac/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-68e89d63711f44adbfaf7dff633bd2ac",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "HENRY, ANNE, MARIE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0684.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "6eab128c55723131387b990fd237f0fea114b0d840bdbd7ff437fd59acbea5a9",
+    "bytes": 854109,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/84d77448813450891869ea93.png",
+    "page_id": "84d77448813450891869ea93",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/ff6b6bf3896d4c5a1c8f8ca2.jpg",
+    "crop_sha256": "211a4877bf14ba6d400238ed4b0f3c6ac1aefbef9c8137808d12d5aa2dab03f4"
+  }
+}

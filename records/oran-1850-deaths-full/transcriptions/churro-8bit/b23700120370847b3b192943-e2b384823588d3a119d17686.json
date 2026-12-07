@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "efe343ac1364a4b9369212bb375d46a5ee79c3eef829c2dbf8e78c7e66e03e15",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e2b384823588d3a119d17686",
+  "page_id": "b23700120370847b3b192943",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated December 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1303</Line>\n        <Line>Thomas Haas</Line>\n        <Line>Bavarois</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-03\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante et trois L'üme.</Line>\n          <Line>ne à Neuf heures du matin, Devant nous Pierre</Line>\n          <Line>Nicolas Edouard David, Adjoint délégué pour</Line>\n          <Line>remplir les fonctions de Maire d'Officier de l'Etat</Line>\n          <Line>civil de la Ville d'Oran, sont comparus les sieurs</Line>\n          <Line>Antoine Bonucci, âgé de Vingt cinq ans, Sergent</Line>\n          <Line>Indemnité Major à l'hôpital militaire d'Oran,</Line>\n          <Line>Georges Victor Bonacci, âgé de Vingt quatre ans,</Line>\n          <Line>Caporal infirmier Major au dit hôpital, tous</Line>\n          <Line>deux y demeurant ; lesquels nous ont déclaré que</Line>\n          <Line>le nommé Thomas Haas, âgé de Vingt quatre</Line>\n          <Line>ans, Natif de Obenburg (Bavière) fille de François</Line>\n          <Line>de Marguerite Weismann, subsistie au premier</Line>\n          <Line>Régiment de la Légion Etrangère, 1<Above>ere</Above> Batillon,</Line>\n          <Line>2<Above>me</Above> Compagnie, est décédé le trente Novembre dernier</Line>\n          <Line>à onze heures du soir au dit hôpital. Lecture faite,</Line>\n          <Line>les Comparants ont signé avec nous officier</Line>\n          <Line>de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>Bonucci</Line>\n          <Line>David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1304</Line>\n        <Line>Rosalie Adelaïde</Line>\n        <Line>Souday</Line>\n        <Line>née</Line>\n        <Line>Hebert</Line>\n        <Line>française</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-03\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le trois Décembre</Line>\n          <Line>à Neuf heures et demie du matin Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire d'Officier</Line>\n          <Line>des Etat civil de la Ville d'Oran, sont compa-</Line>\n          <Line>rues les Sieurs Auguste Désiré Ayazoli, âgé de</Line>\n          <Line>Quinze ans, domicilié à Oran,</Line>\n          <Line>mais Philippe, et Jacques Léopold Judimond Thierry</Line>\n          <Line>âgé de Vingt sept ans, tous deux employés à l'hô-</Line>\n          <Line>pital Civil d'Oran, le Second y demeurant lesquels</Line>\n          <Line>nous ont déclaré que la Dame Rosalie Adélaïde</Line>\n          <Line>Souday née Hebert, âgée de cinquante qua-</Line>\n          <Line>tre ans, née à Valiquerville (Seine inférieure)</Line>\n          <Line>fille de feu François et de feu Françoise Longuemard,</Line>\n          <Line>est décédée le deux Décembre courant à onze heures</Line>\n          <Line>du matin à l'hôpital civil dudit. Et lecture</Line>\n          <Line>faite du présent Acte de décès, les Comparants</Line>\n          <Line>ont signé avec nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>A Siquini</Line>\n          <Line>David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/b23700120370847b3b192943.png",
+    "sha256": "efe343ac1364a4b9369212bb375d46a5ee79c3eef829c2dbf8e78c7e66e03e15",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.178696,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "41dfe45ff729d62ed0aa26d40a90b58c40ebe8b24d9aba05c1156b7fc553f86f",
+    "visual_hash": "284a108b0b97b009923c6f4dc63476ad90b47a2a06671e366a3f3d1e85531c7b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.569284959000015,
+  "load_seconds": 2.0287799169996106,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2390867968,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1146,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "98e29c5b9482fd5c808b6ce9",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0673.jpg",
+    "canvas_id": "ark:/61561/ef0ca9fb209c29aba48bfcfd9433b52b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ef0ca9fb209c29aba48bfcfd9433b52b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ef0ca9fb209c29aba48bfcfd9433b52b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "HEBERT, ROSALIE, ADELAIDE"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0673.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/98e29c5b9482fd5c808b6ce9.jpg",
+      "sha256": "12e3a4ec6c68977ab6a59621c7f472544ab1ab6b53633db433846554e7a926e7",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.178665,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c81c8708b856e76490a245313fd29e71416f5ad544d2e38305e6a0a4379a6435",
+      "visual_hash": "c01887addf152258054630cf712b6317cf378c443c1ea03761c5e7ffcb3b3ec1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "12e3a4ec6c68977ab6a59621c7f472544ab1ab6b53633db433846554e7a926e7",
+    "bytes": 1165136,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/b23700120370847b3b192943.png",
+    "page_id": "b23700120370847b3b192943",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/98e29c5b9482fd5c808b6ce9.jpg",
+    "crop_sha256": "efe343ac1364a4b9369212bb375d46a5ee79c3eef829c2dbf8e78c7e66e03e15"
+  }
+}

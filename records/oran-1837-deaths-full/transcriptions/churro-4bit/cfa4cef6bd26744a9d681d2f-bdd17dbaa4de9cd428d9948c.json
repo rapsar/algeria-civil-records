@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c567f42937dd15f61f76fd88f88b9d7b3f09cbbaadc208def126c58c9a608050",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "bdd17dbaa4de9cd428d9948c",
+  "page_id": "cfa4cef6bd26744a9d681d2f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial deed or legal document from the 19th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>est décidée la nommée anne marie, fille de la</Line>\n        <Line>Dame annette née henry, Père inconnu, morte</Line>\n        <Line>au Domicile maternel, rue houssotte, âgée</Line>\n        <Line>De trois mois, née en cette ville le deux août</Line>\n        <Line>dernier.</Line>\n        <Line>Et ont les comparans, signé avec nous,</Line>\n        <Line>officier de l'Etat civil, le présent acte de</Line>\n        <Line>décès, après lecture faite.</Line>\n        <Line>Grassier Montanier Jean Le maire</Line>\n        <Line>P. Lefebvre</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 168.</Line>\n        <Line>Jules victor</Line>\n        <Line>Chouret</Line>\n        <Line>omn</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent trente-sept, le trente</Line>\n        <Line>octobre, à quatre heures de relevée ; devant</Line>\n        <Line>nous, Charles-Pascal Lefebvre, maire, —</Line>\n        <Line>officier de l'Etat-civil à oran (afrique), —</Line>\n        <Line>furent comparus les sieurs Joseph Vevre,</Line>\n        <Line>âgé de trente-trois ans, chasseur d'afrique au</Line>\n        <Line>deuxième Régiment 2e Escadron, caserné à</Line>\n        <Line>la mosquée De Marghenta ; Et Jean-thomas</Line>\n        <Line>comparetti, âgé de trente ans, Grenadier du</Line>\n        <Line>42e. Régiment d'infanterie de ligne, 2e. Bataillon,</Line>\n        <Line>caserné en cette ville à St. Philippe ; lesquels</Line>\n        <Line>nous ont déclaré qu'aujourd'hui, à cinq heures</Line>\n        <Line>du matin, est décédé, au domicile paternel et</Line>\n        <Line>maternel, rue d'houssotte n° 8, en cette ville, —</Line>\n        <Line>un enfant du sexe masculin, du nom de</Line>\n        <Line>Jules-victor, fils d'antoine Chouret, absent</Line>\n        <Line>d'oran, et de françoise Nargot, son épouse,</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 35.75494062499638,
+  "load_seconds": 1.8366820000010193,
+  "peak_mlx_bytes": 4558490863,
+  "process_peak_rss_bytes": 2382364672,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 727,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8dd936fd7a6295af58f486f7",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0004.jpg",
+    "canvas_id": "ark:/61561/548e77e4295a39af6c03d89d30accdd4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-548e77e4295a39af6c03d89d30accdd4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-548e77e4295a39af6c03d89d30accdd4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "TEBOUL, NISSIM"
+    },
+    "declared_width": 4343,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0004.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4343,
+    "height": 3136,
+    "format": "JPEG",
+    "sha256": "3632aaa54c4d1e359637b3dbecb607b14c7574dea8222e4ce3875be4884f887c",
+    "bytes": 969853,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/cfa4cef6bd26744a9d681d2f.png",
+    "page_id": "cfa4cef6bd26744a9d681d2f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2251,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/8dd936fd7a6295af58f486f7.jpg",
+    "crop_sha256": "c567f42937dd15f61f76fd88f88b9d7b3f09cbbaadc208def126c58c9a608050"
+  }
+}

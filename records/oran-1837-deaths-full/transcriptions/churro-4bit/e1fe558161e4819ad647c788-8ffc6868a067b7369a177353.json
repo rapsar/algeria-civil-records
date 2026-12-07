@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9630007b78035584d45102b486e8bbaed19310989be714bc53cda0d1d0eebe89",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8ffc6868a067b7369a177353",
+  "page_id": "e1fe558161e4819ad647c788",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <Language>Arabic</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial deed concerning the testimony of witnesses.</Description>\n    <Script>Latin</Script>\n    <Script>Arabic</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>496</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>le présent acte de Dieu, après qu'il leur a</Line>\n        <Line>été donné lecture.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Maimon Sabbahit</Line>\n        <Line>le maire</Line>\n        <Line>P. Lestepan</Line>\n      </Paragraph>\n      <MarginalNote placement=\"right_margin\">\n        <Line>3,0-1 &amp;</Line>\n        <Line>01=155)</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°8.</Line>\n        <Line>Ahmed</Line>\n        <Line>Ben Mohammed ben Djilali.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Lau militant au tribunal, le soixante dix-neuf, à midi,</Line>\n        <Line>devant Monsieur Charles-Paul Lestepan, Maire, Officier de l'etat</Line>\n        <Line>civil à Oran (Afrique), sont comparus les S. Mohammed ben</Line>\n        <Line>Djilali, maire notaire d'Oran ; âgé de vingt-cinq ans, soldat</Line>\n        <Line>aux spahis réguliers, et Mohammed ben Sidi, âgé de</Line>\n        <Line>trente ans, soldat au même corps, en garnison à Oran.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Lesquels nous ont déclaré qu'ils, à huit heures</Line>\n        <Line>du soir, est ducé, au domicile de son père et de</Line>\n        <Line>sa mère, Boulevard Oudinet, sous numéro.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>à l'âge d'un an, le nommé Ahmed, fille du</Line>\n        <Line>premier déclarant, et de Ghennine, sa femme,</Line>\n        <Line>âgée de trente ans, ouvrière au bercouz.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les comparant, après lecture aux faits du</Line>\n        <Line>présent acte de Dieu, déclaré ne savoir signé, ce qui</Line>\n        <Line>nous avons fait avec le Semeur Inspecteur de Palais</Line>\n        <Line>Joseph Abraham, qui nous a servi d'interprète.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lestepan</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 27.74367650000204,
+  "load_seconds": 1.747982916996989,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 3818995712,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 740,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "acceceb782ec95c3b4aa60a4",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0607.jpg",
+    "canvas_id": "ark:/61561/a4142028702377a3e4a1bda055f47598/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a4142028702377a3e4a1bda055f47598/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a4142028702377a3e4a1bda055f47598",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "TEBOUL, MESSAOUDA"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0607.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "e2d77bcc20b5495c48b183a0554778e877dd36e8dd637e874fc409bcdec6f90b",
+    "bytes": 639583,
+    "cached": true,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/e1fe558161e4819ad647c788.png",
+    "page_id": "e1fe558161e4819ad647c788",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/acceceb782ec95c3b4aa60a4.jpg",
+    "crop_sha256": "9630007b78035584d45102b486e8bbaed19310989be714bc53cda0d1d0eebe89"
+  }
+}

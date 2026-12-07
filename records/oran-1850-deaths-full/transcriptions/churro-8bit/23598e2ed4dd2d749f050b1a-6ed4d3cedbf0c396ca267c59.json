@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "538e1012789e812e8f50c3d75390a89dd5caeeddebb43d49ede1ebacb013b9ea",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6ed4d3cedbf0c396ca267c59",
+  "page_id": "23598e2ed4dd2d749f050b1a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with official stamps and signatures.</PhysicalDescription>\n    <Description>Record of legal declarations or proceedings from Oran, dated December 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>51</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1364</Line>\n        <Line>Maria</Line>\n        <Line>Almela</Line>\n        <Line>=</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-08\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante et huit</Line>\n          <Line>Décembre à sept heures du matin, devant Nous</Line>\n          <Line>Siens Nicolas Edouard David, Adjoint délégué pour</Line>\n          <Line>remplir les fonctions de maire et d'officier de l'état</Line>\n          <Line>civil de la Ville d'Oran, sont comparus les nom-</Line>\n          <Line>més Manuel Almela, âgé de trente deux ans,</Line>\n          <Line>Journalier, et Francisco Pomarès, âgé de vingt cinq</Line>\n          <Line>ans, Journalier, tous deux domiciliés et demeurant</Line>\n          <Line>à Oran, Plateau de l'Arsenal ; lesquels nous ont</Line>\n          <Line>déclaré que la nommée Maria Almela, âgée de</Line>\n          <Line>trois ans, native d'Oran, fille du premier déclarant</Line>\n          <Line>et de son épouse Maria Caravera, demeurant avec</Line>\n          <Line>lui, est décidée hier dix sept courant à huit</Line>\n          <Line>heures du soir, au domicile de ses auteurs. Et</Line>\n          <Line>l'autre faite du présent acte de désir, les com-</Line>\n          <Line>parants ayant dit ne savoir signer, nous offi-</Line>\n          <Line>cier de l'état civil avons signé avec l'interprète.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Stamp description=\"Circular stamp with text 'TIMBRE 25c' and an emblem of Justice\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1365</Line>\n        <Line>Miguel</Line>\n        <Line>Seida</Line>\n        <Line>=</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-08\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante, et dix huit</Line>\n          <Line>Décembre à huit heures du matin, devant</Line>\n          <Line>nos Siens Nicolas Edouard David, Adjoint</Line>\n          <Line>délégué pour remplir les fonctions de maire</Line>\n          <Line>et d'officier de l'état civil de la Ville d'Oran,</Line>\n          <Line>sont comparus les nommés Vicente Seida, âgé</Line>\n          <Line>de trente huit ans, Journalier, domicilié et</Line>\n          <Line>demeurant à Oran, Marin Vert, et Juan Diaz,</Line>\n          <Line>âgé de quarante huit ans, Journalier, domici-</Line>\n          <Line>lié et demeurant à Oran, rue de Moscou ; les-</Line>\n          <Line>quels nous ont déclaré que le nommé Miguel</Line>\n          <Line>Seida, fils du premier déclarant et de son épouse</Line>\n          <Line>Antonia Ors, demeurant avec lui, natif d'Oran,</Line>\n          <Line>âgé de quinze jours, est décidé hier dix sept</Line>\n          <Line>courant à huit heures du matin, au domicile</Line>\n          <Line>de ses auteurs. Et l'autre faite du présent acte</Line>\n          <Line>de désir, les comparants ayant dit ne savoir</Line>\n          <Line>signer, nous officier de l'état civil avons signé</Line>\n          <Line>avec l'interprète.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>W Valentin</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/23598e2ed4dd2d749f050b1a.png",
+    "sha256": "538e1012789e812e8f50c3d75390a89dd5caeeddebb43d49ede1ebacb013b9ea",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.184738,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9d581d3b9c96cf730ae5851abd6437ba6e520da387e43f98512a37556df6f216",
+    "visual_hash": "84e3dd7b3174c2d45afeac8d7fb6e2405b66510a850c1225ca65b1f52b9ddbe7",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.81931391699982,
+  "load_seconds": 2.0381516670004203,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2867445760,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1168,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e8df1876766374e0e7538602",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0008.jpg",
+    "canvas_id": "ark:/61561/ba35b57309aedc21c7afc34c45e0c283/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ba35b57309aedc21c7afc34c45e0c283/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ba35b57309aedc21c7afc34c45e0c283",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "SEIDA, MIGUEL"
+    },
+    "declared_width": 4315,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0008.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4315,
+    "info_height": 3168,
+    "width": 4315,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/e8df1876766374e0e7538602.jpg",
+      "sha256": "37217129926aeeff291216597608cdb9038293f188f19200d9d47a54f6d23cc1",
+      "width": 4315,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.167328,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d00efbc1aa663ecb0285246de895cccd52e16b94d83da933fac161c9b9840126",
+      "visual_hash": "ae01611204a6798b9b3114f55c0c224ac84c483e645c7e77b006416e82b5eb86",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "37217129926aeeff291216597608cdb9038293f188f19200d9d47a54f6d23cc1",
+    "bytes": 1163827,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/23598e2ed4dd2d749f050b1a.png",
+    "page_id": "23598e2ed4dd2d749f050b1a",
+    "side": "right",
+    "crop_box": [
+      2077,
+      0,
+      4315,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/e8df1876766374e0e7538602.jpg",
+    "crop_sha256": "538e1012789e812e8f50c3d75390a89dd5caeeddebb43d49ede1ebacb013b9ea"
+  }
+}

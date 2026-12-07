@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "aeb2d6195e545e7e64d83640a426cd55ffa0b50db5cd694dd91869025b2903aa",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e6e87015a1cf2dc780520eef",
+  "page_id": "55e26a9c04857ce1abb01516",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Marriage records from Orléans, dated 1843.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1823.</Line>\n        <Line>Marie Anne</Line>\n        <Line>Barés</Line>\n        <Line>française</Line>\n        <Line>Epouse de</Line>\n        <Line>Joseph Lansergne</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1843-11-30\">\n        <Paragraph>\n          <Line>L’an mil huit cent quarante neuf et le vingt</Line>\n          <Line>Novembre, à sept heures vingt minutes du matin ;</Line>\n          <Line>Devant nous Jean Jules Renard Lebon, Maire de la</Line>\n          <Line>Ville d’Orléans (Algérie) officier de l’Etat civil, sont comparus</Line>\n          <Line>les Sieurs Joseph Firman, Cantinier, âgé de quarante</Line>\n          <Line>deux ans, demeurant à Orléans, rue d’Orléans 2, et Jeanne</Line>\n          <Line>Labirés, Journalier, âgé de vingt cinq ans, demeurant</Line>\n          <Line>également à Orléans, rue de la Madeine, Lesquels</Line>\n          <Line>nous ont déclaré que la nommée Marie Anne</Line>\n          <Line>Barés originaire de St Laurent (Pyrénées Orientales)</Line>\n          <Line>âgée de trente deux ans, Epouse légitime de Joseph</Line>\n          <Line>Lansergne, est décédée hier quatre couvent à cinq</Line>\n          <Line>heures de l’après midi, au domicile de son Epoux. Et, Lecture</Line>\n          <Line>faite, les déclarants ont dit ne savoir écrire ; en conséquence,</Line>\n          <Line>Nous officier de l’Etat civil avons Seul Signé.</Line>\n          <Line>J. J. Renard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1824.</Line>\n        <Line>José</Line>\n        <Line>Bibia</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1843-11-30\">\n        <Paragraph>\n          <Line>L’an mil huit cent quarante neuf le vingt Novembre</Line>\n          <Line>à sept heures quarante minutes du matin. Devant nous</Line>\n          <Line>Jean Jules Renard Lebon, Maire de la ville d’Orléans</Line>\n          <Line>(Algérie) officier de l’Etat Civil sont comparus les Sieurs</Line>\n          <Line>José Bibia, âgé de vingt six ans, journalier, demeurant</Line>\n          <Line>et demeurant à Paris rue de Trente et José Muñoz, âgé</Line>\n          <Line>de trente ans, maçon, domicilié et demeurant en ville rue de Lodi. Lesquels nous ont déclaré que le</Line>\n          <Line>nommé José Bibia, âgé de trente ans, journalier,</Line>\n          <Line>élebatoire né a Espagne (Espagne) fils légitime de</Line>\n          <Line>François Co, et de dame Besspa Alberola, ont</Line>\n          <Line>du premier déclarant, est décédé hier à midi au domicile</Line>\n          <Line>de ses parents. Et Lecture faite au present acte de décès et les</Line>\n          <Line>comparants parlant français ont dit ne savoir écrire</Line>\n          <Line>Nous officier de l’Etat Civil avons signé et démis</Line>\n          <Line>Ex Moine</Line>\n          <Line>J. J. Renard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/55e26a9c04857ce1abb01516.png",
+    "sha256": "aeb2d6195e545e7e64d83640a426cd55ffa0b50db5cd694dd91869025b2903aa",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.203827,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a3c40e7cb2f633ba36055ae69b47ef697eb6c588ecd344365e883ffba13af33b",
+    "visual_hash": "ab90b9fa702290dbefee4fddf29384ddfaede2ad0cb46ce44bec3ba9572b22c2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.199474124994595,
+  "load_seconds": 2.132296249968931,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 985710592,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1029,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b2ffe1173c65dc9d0ca64c35",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0042.jpg",
+    "canvas_id": "ark:/61561/1191fc745c6b7f91f4447f25bb992c7e/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1191fc745c6b7f91f4447f25bb992c7e/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1191fc745c6b7f91f4447f25bb992c7e",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BARES, MARIE, ANNE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0042.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/b2ffe1173c65dc9d0ca64c35.jpg",
+      "sha256": "d9176ae6706f2c0ec0f37dc5e716e8e2dadf4e5ec5223ba262dbdc984c090f52",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.190216,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "03eed46a55879eada94cfab2500ab5d25d783054e8cb80ad869ab7467ec10279",
+      "visual_hash": "2b1b6cdd6bd354b2a2a6f2cc9eea2ad94faec489277899f6c99fdf091d2187fe",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d9176ae6706f2c0ec0f37dc5e716e8e2dadf4e5ec5223ba262dbdc984c090f52",
+    "bytes": 1145707,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/55e26a9c04857ce1abb01516.png",
+    "page_id": "55e26a9c04857ce1abb01516",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/b2ffe1173c65dc9d0ca64c35.jpg",
+    "crop_sha256": "aeb2d6195e545e7e64d83640a426cd55ffa0b50db5cd694dd91869025b2903aa"
+  }
+}

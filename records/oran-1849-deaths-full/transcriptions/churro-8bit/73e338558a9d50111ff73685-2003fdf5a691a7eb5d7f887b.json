@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8d375e7ed9e366abdd69d3404ace9f827fc98283083020d506a475e494c89697",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2003fdf5a691a7eb5d7f887b",
+  "page_id": "73e338558a9d50111ff73685",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1121</Line>\n        <Line>Jayme</Line>\n        <Line>Aranda</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Domicile a l'age de cinquante six ans. Et, lecture</Line>\n          <Line>faite du present acte de devoir les comparant ont</Line>\n          <Line>signé pour nous, officier de l'état civil.</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. <Emphasis type=\"other\">Albouy</Emphasis></Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt octobre</Line>\n          <Line>à midi trois quarts, devant nous Jean Felix Renaud</Line>\n          <Line>Libon, Maire de la ville d'Oran (Algérie) officier de l'état</Line>\n          <Line>civil sont comparus les sieurs Jean Aranda, agé de</Line>\n          <Line>Vingt trois ans, maçon, domicilié et demeurant à Oran,</Line>\n          <Line>plateau de l'arsenal; et Luis Mado, agé de quarante</Line>\n          <Line>neuf ans, journalier, domicilié et demeurant au même</Line>\n          <Line>lieu; lesquels nous ont déclaré que aujourd'hui, à dix</Line>\n          <Line>heures du matin, le nommé Jayme Aranda, frère du</Line>\n          <Line>premier déclarant, natif de <Gap reason=\"illegible\" extent=\"ca. 1 word\"/> province d'Alhancet (Espagne) fils de Jayme, et de dame</Line>\n          <Line>Catalina Cabrera, potier, époux de Catalina Pils,</Line>\n          <Line>domicilié et demeurant à Oran plateau de l'arsenal,</Line>\n          <Line>est décédé au domicile conjugal, à l'âge de Vingt huit</Line>\n          <Line>ans. Et, lecture faite du present acte de devoir, les déclarant</Line>\n          <Line>nous n'étant pas en mesure de savoir écrire, nous officier de l'état-civil</Line>\n          <Line>avons signé avec le sieur Joseph Salaz, interprète en cette</Line>\n          <Line>maison, approuvé par la lettre d'un mot.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1122</Line>\n        <Line>Lucie Carmen Hélène</Line>\n        <Line>Ledot</Line>\n        <Line>française</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. <Emphasis type=\"other\">Albouy</Emphasis></Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le Vingt</Line>\n          <Line>octobre à une heure du soir, devant nous Jean Felix</Line>\n          <Line>Renaud (Libon) Maire de la ville d'Oran (Algérie) officier</Line>\n          <Line>de l'état civil, sont comparus les sieurs Bienvenu</Line>\n          <Line>Baudouin, âgé de cinquante ans, négociant, domicilié</Line>\n          <Line>et demeurant à Oran rue d'Orléans et Dominique</Line>\n          <Line>Saboulard, agé de trente neuf ans, limonadier, domicilié</Line>\n          <Line>et demeurant à Oran même rue; lesquels nous ont</Line>\n          <Line>déclaré que aujourd'hui, à neuf heures et demie du</Line>\n          <Line>matin, la nommée Lucie Carmen Hélène Ledot</Line>\n          <Line>nativé d'Oran, fille légitime du sieur Jean François</Line>\n          <Line>Ledots agé de trente huit ans Vinturis, domicilié et</Line>\n          <Line>demeurant à Oran, dite rue d'Orléans et dame</Line>\n          <Line>Maria Carmen Teresa Bravolo y a.</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/73e338558a9d50111ff73685.png",
+    "sha256": "8d375e7ed9e366abdd69d3404ace9f827fc98283083020d506a475e494c89697",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.172974,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "aa08bb2151ed7b2da0c8dd0282bf774274e05e2864c04db7e3fd4b14839e3e58",
+    "visual_hash": "6a979277bb76161cfe72a66c7d03b5796d48eafefe286542445e15b7de01c3db",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.978168833011296,
+  "load_seconds": 2.143254375027027,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2721579008,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1161,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0983b852e554df5830786602",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0338.jpg",
+    "canvas_id": "ark:/61561/73411ece27bedcceef9c8afb2144f1f6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-73411ece27bedcceef9c8afb2144f1f6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-73411ece27bedcceef9c8afb2144f1f6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "EXPERT, MARIE"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0338.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/0983b852e554df5830786602.jpg",
+      "sha256": "52313137e278b7deca1a2dbd06fd8ebbe33c99c57d8d21a4c331ec0556806ad6",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.196381,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "847cce3faa91a9d5655bd5709c9d0b6674f906243f7ba984bee0042c45e443b4",
+      "visual_hash": "1978feab5de33482c7b4bb284a53288592a69e299e6ee48ddd5aec4940f65d7e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "52313137e278b7deca1a2dbd06fd8ebbe33c99c57d8d21a4c331ec0556806ad6",
+    "bytes": 1304642,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/73e338558a9d50111ff73685.png",
+    "page_id": "73e338558a9d50111ff73685",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/0983b852e554df5830786602.jpg",
+    "crop_sha256": "8d375e7ed9e366abdd69d3404ace9f827fc98283083020d506a475e494c89697"
+  }
+}

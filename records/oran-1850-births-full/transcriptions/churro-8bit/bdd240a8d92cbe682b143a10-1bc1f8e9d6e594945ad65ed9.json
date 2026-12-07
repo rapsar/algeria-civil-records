@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "855f37bb5d5c83c379f7749e9a004364c9a5ff3545a412b46bc08bc5ad8f43f8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1bc1f8e9d6e594945ad65ed9",
+  "page_id": "bdd240a8d92cbe682b143a10",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a notarial register, likely from the 19th century, detailing declarations made before notaries.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 649.</Line>\n        <Line>Yoroo</Line>\n        <Line>Bel Cassem</Line>\n        <Line>Morin.</Line>\n        <Line>Chausseur</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an neuf sous Cinqante le trois Juillet à neuf heures</Line>\n          <Line>dernières, devant nous François Renard-Libon, chevalier de</Line>\n          <Line>la Légion d'honneur, maire de la ville d'Oran, officier de</Line>\n          <Line>l'etat civil, est comparu le sieur Bel Cassem Morin,</Line>\n          <Line>natif de Mostaganem, agé de trente ans, sans profession,</Line>\n          <Line>domicilié &amp; demeurant extra muros, au village nègre, signé</Line>\n          <Line>nous a déclaré que le jour d'hier deux Jeunes Louvards à cinq</Line>\n          <Line>heures du soir, il est né dans son habitation un enfant du sexe</Line>\n          <Line>féminin, qu'il reçoit présenté et lui déclarant 7/8 de dame</Line>\n          <Line>Fatma ben Aouda, natif de même lieu que le suivi, âgé</Line>\n          <Line>de vingt ans, sans profession, son épouse l'infante Demoura</Line>\n          <Line>avec lui, il désire vouloir donner à l'enfant le prénom de Yoroo,</Line>\n          <Line>en présentant déclarations faites en présence de Sieurs Lahar</Line>\n          <Line>Mousshar, sans profession, agé de vingt Cinq ans, domicilié</Line>\n          <Line>&amp; demeurant même lieu que le déclarant audit, &amp; Mohamed.</Line>\n          <Line>Kaddour, agé de vingt &amp; cinq ans, sans profession, domicilié &amp;</Line>\n          <Line>demeurant même lieu que le précédent, &amp; Lucien faits du présent</Line>\n          <Line>acte de renseignement, lesquels par eux ont déclaré avoir écrasé</Line>\n          <Line>qu'ils n'ont aucun Sieur Morin ni n'ont connu Morin</Line>\n          <Line>en personne.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Alban</Line>\n          <Line>P. Renard-Libon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 651.</Line>\n        <Line>Jean Michel</Line>\n        <Line>Couture</Line>\n        <Line>Bischoff</Line>\n        <Line>François</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an neuf sous Cinqante le trois Juillet à neuf heures dernières,</Line>\n          <Line>devant nous François Renard-Libon, chevalier de la Légion d'honneur,</Line>\n          <Line>maire de la ville d'Oran, officier de l'etat civil, est comparu le sieur</Line>\n          <Line>Henri Bischoff, nègre de Nieder Michelbach, (Chauve) marchand</Line>\n          <Line>de Comestibles, agé de trente ans, domicilié &amp; demeurant à Oran rue Philippe,</Line>\n          <Line>lui a déclaré que le jour d'hier deux Jeunes Louvards à cinq heures</Line>\n          <Line>dernières, il est né dans son habitation un enfant du sexe</Line>\n          <Line>masculin, qu'il reçoit présenté et lui déclarant 7/8 de dame</Line>\n          <Line>Schmitt, natif grec, (Barbier), âgé de vingt quatre ans, sans</Line>\n          <Line>profession, son épouse légitime Demoura Barbelin, il désire vouloir</Line>\n          <Line>donner à l'enfant le prénom de Jean Michel Couture,</Line>\n          <Line>en présentant déclarations faites en présence du Sieur Jean Michel</Line>\n          <Line>Schmitt, marchand tailleur, agé de trente ans, domicilié &amp; demeurant à Oran</Line>\n          <Line>rue Philippe, &amp; Charles Crautmann, tailleur</Line>\n          <Line>d'habits, agé de trente ans, domicilié &amp; demeurant à Oran</Line>\n          <Line>rue Philippe, &amp; Lucien faits du présent acte de renseignement</Line>\n          <Line>en présence de Sieurs Schmitt, &amp; Crautmann, approuvé par nous</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. Schmitt</Line>\n          <Line>Crautmann</Line>\n          <Line>F. Renard (libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/bdd240a8d92cbe682b143a10.png",
+    "sha256": "855f37bb5d5c83c379f7749e9a004364c9a5ff3545a412b46bc08bc5ad8f43f8",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.079498,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6cd8c0871bd85bdabb4bfe597cc9dd38fcfebdca217dee6a9b2831f3e6ebef80",
+    "visual_hash": "55616403d8eef136174529c798c2f3a9c9e6ea9f160523188a97d8a6dce7d93a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.83371541700035,
+  "load_seconds": 2.145159749998129,
+  "peak_mlx_bytes": 6090294675,
+  "process_peak_rss_bytes": 2040266752,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1315,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "1a81245365f53612a59b85aa",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0018.jpg",
+    "canvas_id": "ark:/61561/6b611de9532daaec5ae4902edd9199e9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-6b611de9532daaec5ae4902edd9199e9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-6b611de9532daaec5ae4902edd9199e9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "NORIN, ZORA"
+    },
+    "declared_width": 4480,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0018.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4480,
+    "info_height": 3104,
+    "width": 4480,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/1a81245365f53612a59b85aa.jpg",
+      "sha256": "94e8e150387aaa4e7024929a14612aa89ce34c5ef761d5e32fd9865dc80696f9",
+      "width": 4480,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.074448,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "84552b460ebc6d5a892d5f07cf25959ba0461a0ede451d248debeb8959a22b63",
+      "visual_hash": "f499c8f55e206092a19b1a409635e1421ff8acf45678b35455f8dc02867d6ab4",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "94e8e150387aaa4e7024929a14612aa89ce34c5ef761d5e32fd9865dc80696f9",
+    "bytes": 862105,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/bdd240a8d92cbe682b143a10.png",
+    "page_id": "bdd240a8d92cbe682b143a10",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2320,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/1a81245365f53612a59b85aa.jpg",
+    "crop_sha256": "855f37bb5d5c83c379f7749e9a004364c9a5ff3545a412b46bc08bc5ad8f43f8"
+  }
+}

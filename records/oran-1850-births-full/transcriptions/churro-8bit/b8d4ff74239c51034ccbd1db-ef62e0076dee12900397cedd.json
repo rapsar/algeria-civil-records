@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "85503bab04224bb5cf1e91dd64764f9eae6cdfb750fc66f1760614ff87df76fa",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ef62e0076dee12900397cedd",
+  "page_id": "b8d4ff74239c51034ccbd1db",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with a fiscal stamp on the left margin.</PhysicalDescription>\n    <Description>Record of a declaration made by Zarak Jouan concerning his wife, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>144</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 360</Line>\n        <Line>Zarak</Line>\n        <Line>Jouan</Line>\n        <Line>~</Line>\n        <Line>Présente,</Line>\n        <Line>~</Line>\n        <Line>~</Line>\n        <Line>Antonia</Line>\n        <Line>Maria</Line>\n        <Line>Rouki</Line>\n        <Line>~</Line>\n        <Line>~</Line>\n        <Line>Guise</Line>\n        <Line>~</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-07-06\">\n        <Paragraph>\n          <Line>Comité huit Cent Cinquante le six Juillet à quatre heures du Soir,</Line>\n          <Line>Devant nous Jean felix Remand. Lebon, chevalier de la légion d'honneur</Line>\n          <Line>notaire de la ville d'Oran, algérie, officier de l'etat civil, et Comparu le</Line>\n          <Line>Sieur Zalomon Jouan, notaire de marrakech, province d'Oran, portefeuille</Line>\n          <Line>agé de vingt quatre ans, domicilié à Oran rue napoléon, lequel</Line>\n          <Line>nous a déclaré que ce jour d'hui six Juillet à quatre heures du matin, il est</Line>\n          <Line>reçu dans son habitation commune des services de</Line>\n          <Line>lui Eilazane <Emphasis type=\"underline\">Y</Emphasis>, de Jeanne Noua ackin, notaire d'Oran, âgé de vingt</Line>\n          <Line>et un ans, sans profession, son épouse légitime demeurant avec lui,</Line>\n          <Line>il dit ne donner à l'enfant le prenom Zarak; en prétention</Line>\n          <Line>de déclarations faites précurseur du sieurs Moise Deboul, portefeuille</Line>\n          <Line>agé de vingt cinq ans, domicilié à Oran rue napoléon,</Line>\n          <Line>et Edoult Ksad, portefeuille agé de vingt deux ans, domicilié</Line>\n          <Line>à Oran rue napoléon, Et leurs petits dépendants</Line>\n          <Line>de ce nom, les Comparons ont donné raison à</Line>\n          <Line>moi, officier de l'etat Civil avoir signé avec les sieurs</Line>\n          <Line>Mouahin Albou, intitulé ci-contre.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>D. F. Remand Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1858-07-06\">\n        <Paragraph>\n          <Line>Comité huit Cent Cinquante le huit Juillet à neuf heures du matin,</Line>\n          <Line>Devant nous François Remand. Lebon, chevalier de la légion</Line>\n          <Line>d'honneur, notaire de la ville d'Oran, algérie, officier de l'etat civil,</Line>\n          <Line>et Comparu le sieurs Théoppe Rouki, notaire de Grimaud, ~</Line>\n          <Line>jeune garçon, et son épouse, âgé de trente six ans, domicilié</Line>\n          <Line>à Oran place blanche, lequel nous a déclaré que leur</Line>\n          <Line>Enfant demeurant à huit heures du soir, était né dans son hôtel, et</Line>\n          <Line>au ménage de ses services, qu'il avait présenté à la déclaration</Line>\n          <Line>de son nom Maria Debouge, notaire de marrakech, âgé de trente</Line>\n          <Line>deux ans, sans profession, son épouse légitime demeurant</Line>\n          <Line>à Oran, et déclaré avoir donné à l'enfant le prenom de</Line>\n          <Line>Antonia Maria; en prétention de déclarations faites</Line>\n          <Line>par le sieurs Théoppe Rouki et son épouse, âgé de vingt six ans,</Line>\n          <Line>et domicilié à Oran rue napoléon, et son épouse, âgé de vingt</Line>\n          <Line>et un ans, sans profession, son épouse légitime demeurant</Line>\n          <Line>à Oran, et domicilié à Oran rue napoléon, et comparons</Line>\n          <Line>ont donné raison à mon officier de l'etat civil avoir signé</Line>\n          <Line>avec les sieurs Mouahin Albou, intitulé ci-contre.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>D. F. Remand (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/b8d4ff74239c51034ccbd1db.png",
+    "sha256": "85503bab04224bb5cf1e91dd64764f9eae6cdfb750fc66f1760614ff87df76fa",
+    "width": 2319,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.088226,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0729447d423ac1c8d20c90ccb89065fa183c007ad4313de3cb67e18a5c6f9eb0",
+    "visual_hash": "ea5b4ea837d54f87aa1835b5a7a082937d8831e837a601eb44ac04d63db3720c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 50.30102908300614,
+  "load_seconds": 2.1394349169931957,
+  "peak_mlx_bytes": 6090611950,
+  "process_peak_rss_bytes": 2072592384,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1333,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5b4dd88bbf1ecca7a26b54c7",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0020.jpg",
+    "canvas_id": "ark:/61561/630c295a9572ea4e81eed0ec69ed35dc/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-630c295a9572ea4e81eed0ec69ed35dc/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-630c295a9572ea4e81eed0ec69ed35dc",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "SKAZY, NESSIM"
+    },
+    "declared_width": 4477,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0020.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4477,
+    "info_height": 3104,
+    "width": 4477,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/5b4dd88bbf1ecca7a26b54c7.jpg",
+      "sha256": "cb7f01ed01a55d8e8ffed995da0248bf567e014823a0fb1d8c710b9cb3acd22b",
+      "width": 4477,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.083633,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4d4ebc18ed2416eef1a6bed24a323f5a9a183c8abb6534381f1bd38772748b68",
+      "visual_hash": "f4f734e18b3ae1e84b5c7380c7820079260c5cd4088bbfc061c02d7df6f51178",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "cb7f01ed01a55d8e8ffed995da0248bf567e014823a0fb1d8c710b9cb3acd22b",
+    "bytes": 890021,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/b8d4ff74239c51034ccbd1db.png",
+    "page_id": "b8d4ff74239c51034ccbd1db",
+    "side": "right",
+    "crop_box": [
+      2158,
+      0,
+      4477,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/5b4dd88bbf1ecca7a26b54c7.jpg",
+    "crop_sha256": "85503bab04224bb5cf1e91dd64764f9eae6cdfb750fc66f1760614ff87df76fa"
+  }
+}

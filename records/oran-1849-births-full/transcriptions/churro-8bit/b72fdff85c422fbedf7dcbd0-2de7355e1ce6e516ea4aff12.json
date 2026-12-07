@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "408c2b35ce1889fad74e3988ccfef47b290e02fb513eb3cf5ba135439a9232b9",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2de7355e1ce6e516ea4aff12",
+  "page_id": "b72fdff85c422fbedf7dcbd0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a notary's book.</PhysicalDescription>\n    <Description>Record of declarations made before notary Renauld (Lubon) in Oran, Algeria, on July 28, 1859, concerning the birth of children.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N. 128</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 566</Line>\n        <Line>Houdera</Line>\n        <Line>Harsenty</Line>\n        <Line>Multiple Indigène</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-07-28\">\n        <Paragraph>\n          <Line>Dans mil huit cent quarante neuf, levingt trois Juillet à</Line>\n          <Line>huit heures et demie du matin, Devant Nous, Jean Félir</Line>\n          <Line>Renauld (Lubon) Maire de la ville d'Oran (Mairie) officier de</Line>\n          <Line>l'état civil, a comparu le sieur Abraham Harsenty, boulanger</Line>\n          <Line>âgé de vingt trois ans, domicilié et demeurant à Oran, rue</Line>\n          <Line>Napoléon, lequel nous a déclaré qu'il venge un Jeudi courant</Line>\n          <Line>à quatre heures du soir, il est né en son domicile, un enfant du sexe</Line>\n          <Line>féminin, qu'il nous promtte et auquel il déclare vouloir donner le</Line>\n          <Line>prénom de Houdera, déclarant l'avoir vu de dame Soullana</Line>\n          <Line>Thennoun, sans profession, âgé de vingt huit ans son épouse</Line>\n          <Line>demeurant avec lui, les dites présentation et déclaration faite</Line>\n          <Line>en présence des sieurs Samuel (Harsenty) nous dévons Méthimo</Line>\n          <Line>âgé de trente ans, marchand de comestibles, demeurant à Oran rue Ratissonne</Line>\n          <Line>et Sadi à Zaya, âgé de quarante ans, marchand de Comestibles</Line>\n          <Line>demeurant à Oran, rue d'austerlitz, tous deux domiciliés à Oran.</Line>\n          <Line>Et, lecture faite du présent acte de naissance les comparans partant</Line>\n          <Line>français ont signé avec nous, Officier de l'état civil, à l'exception</Line>\n          <Line>du declarant qui a dû se sauoir écrire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J Renauld (Lubon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 567</Line>\n        <Line>Manuel</Line>\n        <Line>Asnar</Line>\n        <Line>Epagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-07-28\">\n        <Paragraph>\n          <Line>Dans mil huit cent quarante neuf le vingt</Line>\n          <Line>trois Juillet, à une heure et demie du soir Devant Nous</Line>\n          <Line>Jean Félir Renauld (Lubon) Maire de la ville d'Oran (Mairie) officier</Line>\n          <Line>de l'état civil, a comparu le sieur Manuel Asnar, tailleur, âgé</Line>\n          <Line>de trente six ans, domicilié et demeurant à Kerganthas faubourg d'Oran</Line>\n          <Line>lequel nous a déclaré avoir donné le prénom de</Line>\n          <Line>Manuel, déclarant l'avoir vu de dame Antonia Pastor, sans</Line>\n          <Line>profession, âgé de vingt un ans, son épouse, demeurant avec</Line>\n          <Line>lui les dites présentation et déclaration faite en présence des sieurs</Line>\n          <Line>Jose Manuel Asnar, frère du déclarant, âgé de vingt un ans</Line>\n          <Line>tailleur, demeurant au dit Kerganthas, et son Pastor non parvenu</Line>\n          <Line>âgé de vingt quatre ans, journalier, demeurant au dit lieu, tous</Line>\n          <Line>deux y domiciliés. Et, lecture faite du présent acte de naissance</Line>\n          <Line>les comparans partant français ont déclaré ne savoir écrire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J Renauld (Lubon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/b72fdff85c422fbedf7dcbd0.png",
+    "sha256": "408c2b35ce1889fad74e3988ccfef47b290e02fb513eb3cf5ba135439a9232b9",
+    "width": 2318,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.147339,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5c4ff6a0540071265050d7151213841d98589f3787213d1088ba67ba42a849f8",
+    "visual_hash": "9a70e4b8f9e05731078c778308a9ac01a5fb986782c1e1113a66a262fae38e0b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.40505891700741,
+  "load_seconds": 2.1900442499900237,
+  "peak_mlx_bytes": 6090611950,
+  "process_peak_rss_bytes": 1958821888,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1219,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "47d58ae3c10165d02a9bfdad",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0237.jpg",
+    "canvas_id": "ark:/61561/40c53422090f115dc2c69fa9f5485bf1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-40c53422090f115dc2c69fa9f5485bf1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-40c53422090f115dc2c69fa9f5485bf1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "GOMEZ, BAUTISTA"
+    },
+    "declared_width": 4475,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0237.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4475,
+    "info_height": 3104,
+    "width": 4475,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/47d58ae3c10165d02a9bfdad.jpg",
+      "sha256": "2f44f4e66e6749d9952bb0c3799c6e7c84ca175756e051697b4eac80c830e90d",
+      "width": 4475,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.136627,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0eabfdcb230315fed5915ef3535d3656922f4b7ca1874059fe00d62c5951a729",
+      "visual_hash": "1abf7eeca180829709a05d6f17b9483c832f5d8b77a5f26dfb679dfc0a82623e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2f44f4e66e6749d9952bb0c3799c6e7c84ca175756e051697b4eac80c830e90d",
+    "bytes": 1201624,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/b72fdff85c422fbedf7dcbd0.png",
+    "page_id": "b72fdff85c422fbedf7dcbd0",
+    "side": "right",
+    "crop_box": [
+      2157,
+      0,
+      4475,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/47d58ae3c10165d02a9bfdad.jpg",
+    "crop_sha256": "408c2b35ce1889fad74e3988ccfef47b290e02fb513eb3cf5ba135439a9232b9"
+  }
+}

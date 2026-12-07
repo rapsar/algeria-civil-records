@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "596c6ea684390b45225830bf67fb8100a0f655256b395f1f79491419bad51cee",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6a637a710f88e750b849e943",
+  "page_id": "ef29bad288421e3208e437ed",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, dated 1848. The first entry concerns a birth. The second entry concerns a declaration by Antonio Navarro.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>194</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 836</Line>\n        <Line>Enfant mort né</Line>\n        <Line>de</Line>\n        <Line>Jean Baptiste</Line>\n        <Line>Bellu</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c. REPUBLIQUE FRANCAISE\"/>\n      <RecordEntry date=\"1848-09-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante huit, le dix huit septembre</Line>\n          <Line>à onze heures cinquante du soir, devant nous, Jean Felix</Line>\n          <Line>Renaud Chebap, Maire de la ville d'Oran (Algérie) officier</Line>\n          <Line>de l'état civil, sont comparus, les sieurs Et Jean Baptiste</Line>\n          <Line>Bellu, âgé de trente quatre ans, Caporal de première compagnie</Line>\n          <Line>de piémontais de discipline, et Antoine Vacaluga âgé de trente</Line>\n          <Line>cinq ans, entrepreneur des Inhumations, domicilié à Oran</Line>\n          <Line>demeurant Chevre ville au Havre (Seine); lesquels nous ont</Line>\n          <Line>declari que ce jour d'hui dix huit septembre à deux heures du soir</Line>\n          <Line>la nommée Maria Porda épouse Léopold du premier declara au</Line>\n          <Line>âge de vingt deux ans, Lautiniere; et accouché dans l'habita=</Line>\n          <Line>tion conjugué d'un enfant du sexe feminin, qui nous est présenté</Line>\n          <Line>sans vie. Et le même faite du présent acte <Emphasis type=\"underline\">D</Emphasis>u dit</Line>\n          <Line>Comparant sont signé avec Nous officier de l'état civil</Line>\n          <Line>Approuvé la nature de trois mots. + fait à Sainte Giroire approuvé le mois trois</Line>\n          <Line>Belle</Line>\n          <Line>Signé</Line>\n          <Line>P. G Renaud (Chebap)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No. 837.</Line>\n        <Line>Antonio</Line>\n        <Line>Navarro</Line>\n        <Line>veuf de</Line>\n        <Line>Antonia Maria</Line>\n        <Line>Perez</Line>\n        <Line>espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-09-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le dix-neuf</Line>\n          <Line>septembre à neuf heures du matin, devant nous Jean</Line>\n          <Line>Félix Renaud, Chebap, maire de la ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état-civil, sont comparus, les sieurs Vicente</Line>\n          <Line>Navarro, âgé de trente ans, Marchand de farine, domicilié</Line>\n          <Line>et demeurant à Oran rue de Mers-el-Kebir, et Jose</Line>\n          <Line>Gil, âgé de trente ans, Menuisier, domicilié, et demeu=</Line>\n          <Line>rant à Oran rue bons coq; lesquels parlant français,</Line>\n          <Line>ont déclaré que hier dix-huit Septembre à une heure</Line>\n          <Line>du soir, le nommé Antonio Navarro, né à Novelda</Line>\n          <Line>province d'alicante (Espagne), sans profession, domicilié et</Line>\n          <Line>demeurant à Oran rue de Mers-el-Kebir, veuf de</Line>\n          <Line>Antonia Maria Perez; et Père du premier décla=</Line>\n          <Line>rant, est décedé en son domicile à l'âge de cin=</Line>\n          <Line>quante ans. Et lecture faite du présent acte de</Line>\n          <Line>décès le premier déclarant a dit ne savoir écrire</Line>\n          <Line>nous officier de l'état civil avons signé avec le</Line>\n          <Line>second. Approuvé les mots et et Père surchargés.</Line>\n          <Line>Jose Gil</Line>\n          <Line>Le Maire</Line>\n          <Line>P. G Renaud (Chebap)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/ef29bad288421e3208e437ed.png",
+    "sha256": "596c6ea684390b45225830bf67fb8100a0f655256b395f1f79491419bad51cee",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.128754,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "37b7d6dd42f8a0be7df7cd43b0ed39909dd304d565c9292b71f43fdca7b06429",
+    "visual_hash": "e2ff06ba03d56532d71cc4dc2b459cb1982c33668813e5e2fedf3c5573f3a1ab",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.307405499974266,
+  "load_seconds": 2.1339879580191337,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1183088640,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1248,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a54b72403cb13008b71cf15e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0624.jpg",
+    "canvas_id": "ark:/61561/2a382748e7ee5617ae190cfe21d61481/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2a382748e7ee5617ae190cfe21d61481/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2a382748e7ee5617ae190cfe21d61481",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BELLU, [SANS]"
+    },
+    "declared_width": 4316,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0624.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4316,
+    "info_height": 3168,
+    "width": 4316,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/a54b72403cb13008b71cf15e.jpg",
+      "sha256": "1115629aa8532ae0dbd19e7414bb4ca54e7dcc30da7a3f3ed595a8f7b3a0b8db",
+      "width": 4316,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.1315,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "b325a7ad2730fbc9b81239a273467aec1400518d4a74a0d99642262f4782a8ba",
+      "visual_hash": "9d1f0bf894525d24567a9417dd28d557e882028e70e59a7ee2f5c517bb8c49ee",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1115629aa8532ae0dbd19e7414bb4ca54e7dcc30da7a3f3ed595a8f7b3a0b8db",
+    "bytes": 1046163,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/ef29bad288421e3208e437ed.png",
+    "page_id": "ef29bad288421e3208e437ed",
+    "side": "right",
+    "crop_box": [
+      2078,
+      0,
+      4316,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/a54b72403cb13008b71cf15e.jpg",
+    "crop_sha256": "596c6ea684390b45225830bf67fb8100a0f655256b395f1f79491419bad51cee"
+  }
+}

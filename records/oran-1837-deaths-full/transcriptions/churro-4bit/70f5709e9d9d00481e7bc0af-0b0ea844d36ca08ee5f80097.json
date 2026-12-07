@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3955cb2a2b088abdea4f89e4525b956828d8e06c7a8c519ff7d7699c54fe4710",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0b0ea844d36ca08ee5f80097",
+  "page_id": "70f5709e9d9d00481e7bc0af",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Declaration of death and burial of Frédéric Schneider and his son Henry-Edouard Schneider.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>82</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>fréderic Schneider, Brasseur, demeurant au</Line>\n        <Line>passage de la Mosquée n°8, âgé de trente-cinq</Line>\n        <Line>ans; lequel nous a déclaré qu'hier, à sept</Line>\n        <Line>heures &amp; demie du soir, il est décédé, au domicile</Line>\n        <Line>paternel &amp; maternel, un enfant du sexe masculin</Line>\n        <Line>âgé de deux ans et moins dix jours, nommé</Line>\n        <Line>fréderic henry-edouard, fils dudit, &amp; de</Line>\n        <Line>dame Caroline Ziegler, âgée de vingt</Line>\n        <Line>six ans, son épouse.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Cette déclaration faite en présence</Line>\n        <Line>de Mr Duquesn (Jules-français), âgé de trente</Line>\n        <Line>six ans, Lieutenant de 1<Above>me</Above> classe d'artillerie;</Line>\n        <Line>&amp; de Edouard Wachter, âgé de trente ans,</Line>\n        <Line>Brasseur, demeurant dans la même maison</Line>\n        <Line>du déclarant.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les comparans signé le</Line>\n        <Line>présent acte de décès avec nous, officier</Line>\n        <Line>de l'etat-civil, après lecture faite.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>J Duguas</Line>\n        <Line>(Schneider)</Line>\n        <Line>Le maire.</Line>\n        <Line>D. Lessep</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 31.61031570799969,
+  "load_seconds": 1.8245120420033345,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2519449600,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 564,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d5ba772f369c187f2cbec58a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0656.jpg",
+    "canvas_id": "ark:/61561/1ee53ab960354055750d91ef8dba2b39/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1ee53ab960354055750d91ef8dba2b39/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1ee53ab960354055750d91ef8dba2b39",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "SCHNEIDER, FREDERIC, HENRY, EDOUARD"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0656.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "d12a58d7f2abd54521672e47b17beb92146cf3098edce69ceb7f6feb8652c33b",
+    "bytes": 902253,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/70f5709e9d9d00481e7bc0af.png",
+    "page_id": "70f5709e9d9d00481e7bc0af",
+    "side": "right",
+    "crop_box": [
+      2070,
+      0,
+      4301,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/d5ba772f369c187f2cbec58a.jpg",
+    "crop_sha256": "3955cb2a2b088abdea4f89e4525b956828d8e06c7a8c519ff7d7699c54fe4710"
+  }
+}

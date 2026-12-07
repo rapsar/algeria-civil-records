@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "63170de45280f49b8bdbe8bada5e2e5190a6205d966531d1458a604adef772e8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8be73754e80f6edfcfee36ee",
+  "page_id": "244c54e9efa7d05fa189e2be",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a declaration made before an official of the civil state in Algiers, concerning Aaron Darmon and his cousin Liaou Darmon, dated December 28, 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>(Algérie) officier de l'état civil délégué, sont</Line>\n        <Line>comparus les Sieurs Aaron Darmon, Israëlite</Line>\n        <Line>natif de cette Ville, âgé de Vingt huit ans,</Line>\n        <Line>Marchand d'étoffes, Domicilié et demeurant à</Line>\n        <Line>Oran, n° passe d'Alma N° 10 et Liaou Darmon</Line>\n        <Line>Israëlite, natif du dit Oran, âgé de trente quatre</Line>\n        <Line>ans, marchand de meubles, Domicilié et</Line>\n        <Line>demeurant même lieu et même maison que</Line>\n        <Line>le précédent, son cousin germain, lesquels</Line>\n        <Line>nous ont déclaré qu'hier Vingt Six Décembre,</Line>\n        <Line>à dix heures du matin, la nommée <Deletion>Yar</Deletion></Line>\n        <Line>Laschkar, leur tante, Israëlite, native d'Alger</Line>\n        <Line>venue de feu David Darmon, Domiciliée et</Line>\n        <Line>demeurant à Oran, même maison que les</Line>\n        <Line>déclarants, est décédée dans son habitation</Line>\n        <Line>à l'âge de soixante ans, Et après lecture</Line>\n        <Line>du présent acte de décès les Comparans</Line>\n        <Line>parlant français, ont signé avec nous officiel</Line>\n        <Line>de l'état civil.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Signé: Liaou Darmon, Aaron Darmon et Me Jonquier</Line>\n        <Line>adjoint délégué.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Pour Copie Conforme</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lefebvre</Line>\n      </Paragraph>\n      <DateLine>\n        <Line>L'an mil huit cent quarante Sept</Line>\n        <Line>le Vingt Sept Décembre à huit heures et</Line>\n        <Line>demi du matin, devant nous Antoine</Line>\n      </DateLine>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Enfant mort né</Line>\n        <Line>de Carmen ortega</Line>\n        <Line>épouse</Line>\n        <Line>Falls</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/244c54e9efa7d05fa189e2be.png",
+    "sha256": "63170de45280f49b8bdbe8bada5e2e5190a6205d966531d1458a604adef772e8",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.071548,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "aaf639139df77b39403d13720756bc29453a4bf0ef332a6b76b85c069e64843a",
+    "visual_hash": "f555fb242bf05cad2941a2966572a4deae7311b55d9d15ffd97ff74754988e9e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 35.63362279199646,
+  "load_seconds": 2.1574917499965522,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1754759168,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 741,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "313cf06040677ebb8cba9f94",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0538.jpg",
+    "canvas_id": "ark:/61561/2aa684943cdcb4016dc147a4c4ce4a19/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2aa684943cdcb4016dc147a4c4ce4a19/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2aa684943cdcb4016dc147a4c4ce4a19",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "KHERA BENT ABDELLAH, [SANS]"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0538.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/313cf06040677ebb8cba9f94.jpg",
+      "sha256": "3a1f7ce7cd4d44637b33be1a92367cecf3c821e6267c3a3f184144959d10798b",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.057404,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "727e94dab5d390ba22cf7bcbc31c7b4742f8ea1f157394ceffb874f989a34332",
+      "visual_hash": "10ee3f41b57818a8852d7ade91032604424684fb38f74491a9ba8bf6e196cde4",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "3a1f7ce7cd4d44637b33be1a92367cecf3c821e6267c3a3f184144959d10798b",
+    "bytes": 592042,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/244c54e9efa7d05fa189e2be.png",
+    "page_id": "244c54e9efa7d05fa189e2be",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/313cf06040677ebb8cba9f94.jpg",
+    "crop_sha256": "63170de45280f49b8bdbe8bada5e2e5190a6205d966531d1458a604adef772e8"
+  }
+}

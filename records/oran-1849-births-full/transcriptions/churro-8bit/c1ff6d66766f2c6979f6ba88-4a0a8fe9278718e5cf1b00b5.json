@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2e15ea484614af74f63152471dd7211678d899e6fb180acd2ed0b6823f857fac",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "4a0a8fe9278718e5cf1b00b5",
+  "page_id": "c1ff6d66766f2c6979f6ba88",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two birth records from Oran, Algeria, dated April 1848, recorded by Jean Félix Renaud Libon, notary.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 337</Line>\n        <Line>Mariana Antonia</Line>\n        <Line>Olmos</Line>\n        <Line>Epagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-04-08\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le dix huit Avril, à</Line>\n          <Line>Deux heures après midi, devant Nous Jean Félix Renaud Libon</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil, a comparu le</Line>\n          <Line>Sieur Miguel Olmos, journalier, âgé d'vingt six ans, domicilié</Line>\n          <Line>et demeurant à Oran, rue Ponteba, lequel nous a déclaré que</Line>\n          <Line>le jour d'hier, dix sept Avril, à dix heures du soir, il est né en son</Line>\n          <Line>domicile, un enfant du sexe féminin qu'il nous présente et</Line>\n          <Line>auquel il déclare vouloir donner les prénoms de Mariana</Line>\n          <Line>Antonia, déclarant l'avoir eu de dame Antonia Baesa</Line>\n          <Line>ménagère, âgée de vingt six ans, son épouse, demeurant avec</Line>\n          <Line>lui. les dites présentation et déclaration faite en présence des</Line>\n          <Line>Sieurs Francisco Almira, âgé de trente quatre ans, journalier</Line>\n          <Line>demeurant rue Ponteba et Bautista Gomez, âgé de trente</Line>\n          <Line>trois ans, journalier, demeurant rue de Moscou tous deux</Line>\n          <Line>domiciliés à Oran. Et, lecture faite du présent acte de naissance</Line>\n          <Line>les comparans parlant français ont déclaré ne savoir</Line>\n          <Line>écrire, nous officier de l'état civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud Chebouy</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 338</Line>\n        <Line>Lorenzo</Line>\n        <Line>Barbera</Line>\n        <Line>Epagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-04-08\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le dix huit Avril, à</Line>\n          <Line>trois heures du soir, devant Nous Jean Félix Renaud Libon</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil, a</Line>\n          <Line>Comparu le Sieur Tomas Barbera, chevru, âgé de vingt huit ans</Line>\n          <Line>domicilié et demeurant à Kerganthah faubourg d'Oran, lequel</Line>\n          <Line>nous a déclaré que a Jour d'hui dix huit Avril, à une heure après</Line>\n          <Line>midi, il est né en son domicile un enfant du sexe masculin</Line>\n          <Line>qu'il nous présente, et auquel il déclare vouloir donner le</Line>\n          <Line>prénom de Lorenzo, déclarant l'avoir eu de dame</Line>\n          <Line>Comasa Soler, ménagère, âgée d'vingt huit ans, son épouse</Line>\n          <Line>demeurant avec lui. les dites présentation et déclaration faite</Line>\n          <Line>en présence des Sieurs Jose Comas, Sanchez, âgé d'vingt sept ans</Line>\n          <Line>chevri, demeurant à Kerganthah Sud, et Jose Ruiz</Line>\n          <Line>âgé de cinquante un ans, chevri, demeurant au</Line>\n          <Line>même lieu, tous deux domiciliés à Oran. Et lecture faite</Line>\n          <Line>du présent acte de naissance, les comparans ont déclaré</Line>\n          <Line>ne savoir écrire, Nous, officier de l'état civil avons signé</Line>\n          <Line>avec les Sieurs Joseph Salas, intérprète en cette Maison.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salas</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud Chebouy</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/c1ff6d66766f2c6979f6ba88.png",
+    "sha256": "2e15ea484614af74f63152471dd7211678d899e6fb180acd2ed0b6823f857fac",
+    "width": 2317,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.199646,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5dcdb3d6b62edfe3ea2f68256c820e1f95b931d6d99aa053ca1fe83020bcb17d",
+    "visual_hash": "bd7bec2182f6dbd624401cb54f301bbf1e4421cf0ac2cb04fc7bd123baa4a304",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.280749000026844,
+  "load_seconds": 2.084652624966111,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1561886720,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1242,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2220636062482ba01d30217b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0178.jpg",
+    "canvas_id": "ark:/61561/88ba1f7656e826c5df4ccc1d4ceaa185/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-88ba1f7656e826c5df4ccc1d4ceaa185/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-88ba1f7656e826c5df4ccc1d4ceaa185",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "OLMOS, MARIANA, ANTONIA"
+    },
+    "declared_width": 4475,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0178.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4475,
+    "info_height": 3104,
+    "width": 4475,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/2220636062482ba01d30217b.jpg",
+      "sha256": "0d38387126c80f579ee587bd6fe7137703fc55d38721e1c8bb47df32a79878a0",
+      "width": 4475,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.157257,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c589efb8906bcc9bdd7be03e64ef0d480dcf4c51ececad60f7c4efe8af580f95",
+      "visual_hash": "9a29e495a3c64c8104a081888b6be27cca02329888c8b9842d389fd53336a699",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "0d38387126c80f579ee587bd6fe7137703fc55d38721e1c8bb47df32a79878a0",
+    "bytes": 1214506,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/c1ff6d66766f2c6979f6ba88.png",
+    "page_id": "c1ff6d66766f2c6979f6ba88",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2317,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/2220636062482ba01d30217b.jpg",
+    "crop_sha256": "2e15ea484614af74f63152471dd7211678d899e6fb180acd2ed0b6823f857fac"
+  }
+}

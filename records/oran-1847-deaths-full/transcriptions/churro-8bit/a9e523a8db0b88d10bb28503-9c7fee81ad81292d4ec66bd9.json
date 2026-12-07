@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e053e5ba66623ae57d990e99dc99f65ca98c4164ddd65d93b1b5b2af0939df82",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "9c7fee81ad81292d4ec66bd9",
+  "page_id": "a9e523a8db0b88d10bb28503",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, 1 page.</PhysicalDescription>\n    <Description>Notarial deed from Oran, Algeria, dated 1857, concerning the declaration of death of Florencio Lorenzo Aznar.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 578</Line>\n        <Line>Florencio Lorenzo</Line>\n        <Line>Aznar</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>nous a servi d'interprete, les dits témoins ont déclaré ne</Line>\n        <Line>savoir écrire. - approuvé cinq mots rayés nuls.</Line>\n        <Line>Signé: H Humain et Plesseyt Maire</Line>\n        <Line>Pour Copie Conforme</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lepesqy</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>En mil huit cent quarante Sept le dix</Line>\n        <Line>Septembre à trois heures du soir, devant</Line>\n        <Line>nous Charles Pascal Lescpsy Maire de la Ville d'Oran</Line>\n        <Line>(Algérie) officier de l'état civil, sont comparus les Sieurs</Line>\n        <Line>Estevan Mayanes, âgé de Vingt six ans, commis</Line>\n        <Line>domicilié et demeurant à Oran rue d'Orléans et</Line>\n        <Line>Cypriano Navarro, âgé de Vingt trois ans, Cordonnier</Line>\n        <Line>domicilié et demeurant à Oran rue Napoléon n°100</Line>\n        <Line>lesquels <Deletion>et</Deletion> nous ont déclaré qu'hier neuf Septembre</Line>\n        <Line>présente amée à onze heures et demie du soir, la</Line>\n        <Line>nommée Florencio Lorenzo, née à Oran le Vingt</Line>\n        <Line>Six Octobre mil huit cent quarante Six, fils naturel</Line>\n        <Line>reconnu Lorenzo Aznar, natif de Monovas, province</Line>\n        <Line>d'Alicante (Espagne) âgé de Vingt neuf ans Sellier,</Line>\n        <Line>domicilié et demeurant à Oran rue de l'arsenal</Line>\n        <Line>Célibataire momentanément en Espagne, et de Grégo=</Line>\n        <Line>ria Franco native de Mazaron province de</Line>\n        <Line>Carthagine (Espagne) âgée de Vingt huit ans cou=</Line>\n        <Line>turière, Veuve de Francisco Gimenez, est Décédé</Line>\n        <Line>dans l'habitation de ses auteurs à l'âge de Dix</Line>\n        <Line>mois treize jours. Et, lecture faite du présent</Line>\n        <Line>acte de Décès, le Second Comparant a déclaré</Line>\n        <Line>ne savoir écrire Nous officier de l'état civil -</Line>\n        <Line>avons Signé avec le Sieur Lyppatite Veuve, em=</Line>\n        <Line>ployé en cette mairie, lequel ayant prêté serment</Line>\n        <Line>nous a Servi d'interprete et le Sieur Estevan May=</Line>\n        <Line>anes premier Déclarant.</Line>\n        <Line>Signé: Esteban Mayanes, h Humain et Plesseyt Maire</Line>\n        <Line>Pour Copie Conforme</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lepesqy</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 579</Line>\n        <Line>Théodore Joseph</Line>\n        <Line>de Oran</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>En mil huit cent quarante Sept le onze</Line>\n        <Line>Septembre à Sept heures du matin, devant nous</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/a9e523a8db0b88d10bb28503.png",
+    "sha256": "e053e5ba66623ae57d990e99dc99f65ca98c4164ddd65d93b1b5b2af0939df82",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.078705,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0ce407256ac8a7bed0bf0020458941649555d33d21388c7ee87560a22c4855f2",
+    "visual_hash": "327945ae5929fcb372f2d4e53dab82a330813852e97a9690652843f34345b613",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.7423986250069,
+  "load_seconds": 2.2500882919994183,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2370535424,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1042,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "bd539b1af46282a48fd5a81f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0380.jpg",
+    "canvas_id": "ark:/61561/27c7998a2f9fb924153942973f5ada16/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-27c7998a2f9fb924153942973f5ada16/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-27c7998a2f9fb924153942973f5ada16",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "AZNAR, FLORENCIO, LORENZO"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0380.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/bd539b1af46282a48fd5a81f.jpg",
+      "sha256": "f616fc03f49b039f88a26ed150f8d93671cd197c3be446277682dccad3ffc3fa",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.061707,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fee28b16901ba5ab944bc02854f375871ec891d4bfb6a5aeb04cb78916144e87",
+      "visual_hash": "06b84c02f0bb9838b3bc115fe3326beb7eb317629eb837c96818f2de95eaed19",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f616fc03f49b039f88a26ed150f8d93671cd197c3be446277682dccad3ffc3fa",
+    "bytes": 715754,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/a9e523a8db0b88d10bb28503.png",
+    "page_id": "a9e523a8db0b88d10bb28503",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/bd539b1af46282a48fd5a81f.jpg",
+    "crop_sha256": "e053e5ba66623ae57d990e99dc99f65ca98c4164ddd65d93b1b5b2af0939df82"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "04951d6255d435c82aba4d2bc30e1783d3f5e59ad93d66bc33bb0269b8898c3b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e3fb74dfe1c99ba847348d61",
+  "page_id": "9627d695ae68984e8e2ed0eb",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from Oran, Algeria, dated November 28, 1849, concerning Baher ben Omar and Jean Michel Becker.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 2081.</Line>\n        <Line>Baher ben-amar</Line>\n        <Line>Keubey</Line>\n        <Line>musulman</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt neuf Novembre</Line>\n          <Line>à huit heures du matin, Devant nous Jean Felix</Line>\n          <Line>Renard (Libre) Maire de la ville d'Oran, officier de</Line>\n          <Line>l'Etat Civil : sont comparus les sieurs Kaddour Magaron</Line>\n          <Line>sans profession, âgé de trente ans, domicilié et demeurant</Line>\n          <Line>à Oran rue Napoléon, &amp; Lamoure ben Kaddour</Line>\n          <Line>journalier, âgé de trente ans, domicilié et demeurant au</Line>\n          <Line>même lieu que le président; lesquels parlant français ne</Line>\n          <Line>ont déclaré que le nommé Baher ben Omar (Musulman</Line>\n          <Line>ulbataire), sans aucun renseignement est décidé à</Line>\n          <Line>l'âge de vingt huit ans, hier vingt huit Novembre</Line>\n          <Line>courant à trois heures du soir, en son domicile, rue</Line>\n          <Line>Amshabri à Oran. Et l'heure faite au présent acte</Line>\n          <Line>de décret les comparants interpellés de le signer ont</Line>\n          <Line>déclaré ne savoir pas le faire, Nous officier de l'Etat Civil avons ecrit</Line>\n          <Line>L. Maire</Line>\n          <Line>P. F. Renard (Libre)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 2082.</Line>\n        <Line>Jean Michel</Line>\n        <Line>Becker</Line>\n        <Line>francais</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt neuf Novembre</Line>\n          <Line>à huit heures et demie du matin, Devant nous Jean, Felix</Line>\n          <Line>Renard (Libre) maire de la ville d'Oran (Algérie) officier de l'Etat</Line>\n          <Line>Civil, sont comparus les sieurs Léon, Frédéric, Gault, infirmier major, âgé</Line>\n          <Line>de vingt cinq ans, domicilié et demeurant à l'hôpital militaire d'Oran, et Emile</Line>\n          <Line>Gauché, soldat de première classe, âgé de vingt six ans, domicilié</Line>\n          <Line>et demeurant au même lieu que le président, lesquels nous avons</Line>\n          <Line>reconnu que le nommé Jean Michel Becker, chasseur au premier</Line>\n          <Line>escadron du quatrième régiment de chasseurs d'afrique né à</Line>\n          <Line>Lening (Moselle), fils légitime de feu Jean Becker et de feu Catherine</Line>\n          <Line>Ismerd, est décédé à l'âge de huit ans le quinze Octobre dernier à Oran.</Line>\n          <Line>Leur matér à l'hôpital militaire d'Oran. Et l'heure faite au présent acte de décret</Line>\n          <Line>les comparants ont signé avec nous officier de l'Etat Civil.</Line>\n          <Line>L. Maire</Line>\n          <Line>P. F. Renard (Libre)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>Groult</Line>\n        <Line>Gauché</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/9627d695ae68984e8e2ed0eb.png",
+    "sha256": "04951d6255d435c82aba4d2bc30e1783d3f5e59ad93d66bc33bb0269b8898c3b",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.171082,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "711e876bdd06fbb5fcf7a7d559cdbf87c763b83bd699b34952b5921231f2d6c7",
+    "visual_hash": "62c96a8b938d705a654aa39bdffcdbc8212059410b70a7cbe69006cc1e8db0c9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.94250883295899,
+  "load_seconds": 2.3213165840134025,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 838008832,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1097,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "9f5e2103ae7e586d45f5b6a8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0107.jpg",
+    "canvas_id": "ark:/61561/96a06709891d4f522c23ddab213c2470/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-96a06709891d4f522c23ddab213c2470/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-96a06709891d4f522c23ddab213c2470",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "TARGONET, GILBERT"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0107.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4314,
+    "info_height": 3168,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/9f5e2103ae7e586d45f5b6a8.jpg",
+      "sha256": "2e38706b2121c7823c72bca8e65760371e38a4fe856a68a656910e6a06b30c09",
+      "width": 4314,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.174866,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9eab177c2b97ba0542e0ade5aac8accd60bfe3c716ea89854f11c3032829965c",
+      "visual_hash": "d8aa68db4f653ed03fde3721c2fec7ba7ffc9089285466aceb5020bf2a84cf5f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2e38706b2121c7823c72bca8e65760371e38a4fe856a68a656910e6a06b30c09",
+    "bytes": 1146469,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/9627d695ae68984e8e2ed0eb.png",
+    "page_id": "9627d695ae68984e8e2ed0eb",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/9f5e2103ae7e586d45f5b6a8.jpg",
+    "crop_sha256": "04951d6255d435c82aba4d2bc30e1783d3f5e59ad93d66bc33bb0269b8898c3b"
+  }
+}

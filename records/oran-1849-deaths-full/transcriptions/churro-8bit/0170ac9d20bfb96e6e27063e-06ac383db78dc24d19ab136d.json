@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0ff738373b4b2b9d535e0eabfed8e831665ac4fa547884f07a55c8fef86e16e0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "06ac383db78dc24d19ab136d",
+  "page_id": "0170ac9d20bfb96e6e27063e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before the notary P. G. Roussel in Oron, concerning the death of Joaquin Escolano and the declaration of Santio Madrid.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <FolioNumber>14</FolioNumber>\n      <PageNumber>f. 39.</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"Circular stamp with a central figure (possibly a judge or official) and surrounding text 'CONSEIL DE PRUD'HOMMES'.\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2205</Line>\n        <Line>Joaquin</Line>\n        <Line>Escolano</Line>\n        <Line>=</Line>\n        <Line>Espagnol</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante neuf le dix sept Decembre à huit heures</Line>\n          <Line>quarante cinq minutes du matin, Devant nous Jean Felix Benard Lebon,</Line>\n          <Line>maire de la Ville d'Oran, Algérie, Officier de l'Etat civil, sous seyssaud les Sieurs.</Line>\n          <Line>Joaquin Escolano, journalier, âgé de vingt huit ans, domicilié et demeurant</Line>\n          <Line>à Oran, Rue de l'hôpital, et Manuel. Perez, Journalier âgé de trente ans,</Line>\n          <Line>domicilié et demeurant au même lieu que le précédent, lesquels parlant</Line>\n          <Line>français, nous ont déclaré, que le quinze du mois de Decembre courant, à</Line>\n          <Line>deux heures du soir, le nommé Joaquin Escolano,</Line>\n          <Line>né à Oran, fils légitime du premier déclarant, et</Line>\n          <Line>de Xavine Ramona Navarro, est décédé à l'âge</Line>\n          <Line>de vingt un mois, au Domicile de ses parents, -</Line>\n          <Line>Place de l'hôpital à Oran; Et lecture faite du présent acte de</Line>\n          <Line>décès, les comparants ont déclaré ne savoir écrire; nous officier de l'Etat</Line>\n          <Line>civil avons seul signé. -</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. G Roussel (Clerc)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2206.</Line>\n        <Line>Santio</Line>\n        <Line>Madrid</Line>\n        <Line>=</Line>\n        <Line>Espagnol</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante neuf le dix sept Decembre à neuf heures</Line>\n          <Line>du matin, Devant nous Jean Felix Benard Lebon, maire de la Ville</Line>\n          <Line>d'Oran / Algérie / Officier de l'Etat civil, sous seyssaud les Sieurs</Line>\n          <Line>Léon Frédéric Grocult, infirmier major, âgé de vingt cinq ans, domicilié</Line>\n          <Line>demeurant au même lieu que le précédent à l'hôpital militaire</Line>\n          <Line>d'Oran, et Louis Gauché, soldat de première classe, âgé de vingt six ans,</Line>\n          <Line>domicilié et demeurant au même lieu que le précédent, lesquels</Line>\n          <Line>nous ont déclaré que le 20 du mois d'Octobre dernier, à cinq heures du matin, le nommé</Line>\n          <Line>Santio Madrid, Colon / sans autres rensei-</Line>\n          <Line>gnements / est décédé à l'âge incalculable à l'hô-</Line>\n          <Line>pital Militaire d'Oran. -</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Et lecture faite du présent acte de décès, les</Line>\n          <Line>Comparants ont signé avec nous officier de l'Etat</Line>\n          <Line>civil; Approuvons la rature de six mots nuls.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. G Roussel (Clerc)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>Franc Gauché</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/0170ac9d20bfb96e6e27063e.png",
+    "sha256": "0ff738373b4b2b9d535e0eabfed8e831665ac4fa547884f07a55c8fef86e16e0",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.142548,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0e03cc30032392936c780cde8c7546e0b75aca8769d68eb40781bf769dcb98c7",
+    "visual_hash": "b6d9d4e000a8bf1a3b58c8f398d24fa1e875935e4eb4c622a9f8dc6634ffbb6a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.796127083012834,
+  "load_seconds": 2.3046465409570374,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 1119256576,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1197,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "761c604a8e43541b7335718f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0139.jpg",
+    "canvas_id": "ark:/61561/14955e601d1db62c6108c3673e2fca1a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-14955e601d1db62c6108c3673e2fca1a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-14955e601d1db62c6108c3673e2fca1a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "VICULLE, ISIDORE"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0139.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/761c604a8e43541b7335718f.jpg",
+      "sha256": "e7cd3b32feeb529c664f8726e313b48e6c200f61e3ca4f3d00131de092a13c69",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.145523,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "65a1a9cec298a8b56825ee0f9af32b66a32b65a1b03368d676b79c143fa6cf4f",
+      "visual_hash": "464097b73fd7905c52b53e0b4973946ab50af4814a8dbbae9502638405616fd1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e7cd3b32feeb529c664f8726e313b48e6c200f61e3ca4f3d00131de092a13c69",
+    "bytes": 947878,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/0170ac9d20bfb96e6e27063e.png",
+    "page_id": "0170ac9d20bfb96e6e27063e",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4313,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/761c604a8e43541b7335718f.jpg",
+    "crop_sha256": "0ff738373b4b2b9d535e0eabfed8e831665ac4fa547884f07a55c8fef86e16e0"
+  }
+}

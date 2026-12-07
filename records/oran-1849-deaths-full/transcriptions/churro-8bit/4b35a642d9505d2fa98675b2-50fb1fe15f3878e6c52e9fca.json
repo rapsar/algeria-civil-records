@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ec61300b2a2189f857c2e9512c1bd8ce4f88cf79c07992c7220f31a346e8ae08",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "50fb1fe15f3878e6c52e9fca",
+  "page_id": "4b35a642d9505d2fa98675b2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1016,</Line>\n        <Line>henry François</Line>\n        <Line>haakman.</Line>\n        <Line>Belge</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-09\">\n        <Paragraph>\n          <Line>L'An mil huit cent quarante neuf le dix Sept</Line>\n          <Line>Octobre, à cinq heures et demie du soir, Devant nous</Line>\n          <Line>Jean Felix Renaud (Rebon) Maire de la Ville d'Oran</Line>\n          <Line>(Algérie) Officier de l'état Civil, Sont Comparus</Line>\n          <Line>les Dames Pierre Buffetaut, âgée de trente trois ans</Line>\n          <Line>élevée d'administration, al' Hôpital militaire d'Oran,</Line>\n          <Line>et Pierre Augustin Leroux, âgé de vingt Sept</Line>\n          <Line>ans. Sergent Infirmier Major al'Hôpital</Line>\n          <Line>militaire d'Oran. Tous deux y demeurant,</Line>\n          <Line>Lesquels nous ont déclaré, que le onze octobre</Line>\n          <Line>courant, à onze heures du soir, le nommé</Line>\n          <Line>henry francois Haakman, né a Bruxelles</Line>\n          <Line>(Belgique) Suisieur a la Compagnie hongroise</Line>\n          <Line>du premier regiment de la Légion Etrangère,</Line>\n          <Line>fils de feu Jean Bernard et de Jeannette Basterils,</Line>\n          <Line>est Venu à l'hôpital militaire d'Oran, à</Line>\n          <Line>l'âge de trente deux ans. Et lesuns faite du</Line>\n          <Line>plus un acte de décès, les déclarons ont signé</Line>\n          <Line>avec nous officier de l'état Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Leroux</Line>\n          <Line>J F Renaud (Rebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1017.</Line>\n        <Line>Ramon</Line>\n        <Line>Montero.</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-11\">\n        <Paragraph>\n          <Line>L'An mil huit cent quarante neuf, le dix Sept</Line>\n          <Line>Octobre, à deux heures du soir, Devant nous Jean Felix</Line>\n          <Line>Renaud (Rebon) Maire de la Ville d'Oran (Algérie) Officier</Line>\n          <Line>de l'état Civil, Sont Comparus les Dames Pierre</Line>\n          <Line>Buffetaut, âgée de trente trois ans, élevée d'administra-</Line>\n          <Line>tion al'Hôpital militaire d'Oran; et Pierre Augustin</Line>\n          <Line>Leroux, âgé de vingt Sept ans, Sergent Infirmier</Line>\n          <Line>Major, au dit Hôpital, Tous deux y demeurant,</Line>\n          <Line>Lesquels nous ont déclaré qu'le onze octobre courant,</Line>\n          <Line>à quatre heures du soir, les nommés Ramon</Line>\n          <Line>Montero, né a Saragoza, (Espagne) Colon,</Line>\n          <Line>Tous autres renseignemens, en Venu al'Hôpi-</Line>\n          <Line>tal militaire d'Oran, à l'âge de quarante</Line>\n          <Line>trois ans. Et lesuns faite du presun acte</Line>\n          <Line>de décès, les déclarons ont signé avec nous</Line>\n          <Line>officier de l'état Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Leroux</Line>\n          <Line>J F Renaud (Rebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/4b35a642d9505d2fa98675b2.png",
+    "sha256": "ec61300b2a2189f857c2e9512c1bd8ce4f88cf79c07992c7220f31a346e8ae08",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.23381,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b4cdd632ff60e3c855a2c4f18d94a5dc0f20e3996a43127e5fa128638b0ea718",
+    "visual_hash": "2c7621115a0b6a470a0a9e62ef670cd3f3e228a0d688680f35120bd8753ce0d2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.25830354198115,
+  "load_seconds": 2.0712213340448216,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1752514560,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1104,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "534cf4e4f042f1b090dd154e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0310.jpg",
+    "canvas_id": "ark:/61561/e763c7ae3032df2e933f5257bab6164f/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e763c7ae3032df2e933f5257bab6164f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e763c7ae3032df2e933f5257bab6164f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MONTERO, RAMON"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0310.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/534cf4e4f042f1b090dd154e.jpg",
+      "sha256": "77fb461cce1965fd6945d2aa366d752d814e2e11a7da751e4fc24384ab8947fe",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.305878,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "344961030be65dacdb2e48a26338db942b328d1bc3e08efe91b0a35c963bcfa4",
+      "visual_hash": "764badc22001d3776e15344b89493f9dcc2334de83aca21648d6929838f8de74",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "77fb461cce1965fd6945d2aa366d752d814e2e11a7da751e4fc24384ab8947fe",
+    "bytes": 1489737,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/4b35a642d9505d2fa98675b2.png",
+    "page_id": "4b35a642d9505d2fa98675b2",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/534cf4e4f042f1b090dd154e.jpg",
+    "crop_sha256": "ec61300b2a2189f857c2e9512c1bd8ce4f88cf79c07992c7220f31a346e8ae08"
+  }
+}

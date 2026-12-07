@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "1cb53746bd15d35a87493cfb7fbf83e9083790706bb089d7065ed5810b011776",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b3b9735ff989b20bd799cdea",
+  "page_id": "e5f1e3fb56627c095f7d748d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration and related entries from a French notarial or administrative register, dated 1747.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>90</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 361.</Line>\n        <Line>Mouchi</Line>\n        <Line>Sayer.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>place 10<Emphasis type=\"underline\">bre</Emphasis> nous sommes transportés</Line>\n        <Line>au lieu ci-dessus indiqué et il nous a été dé-</Line>\n        <Line>claré que le dit Jean Pierre Petigere est inutile-</Line>\n        <Line>ment décédé, D'equoi nous avons dressé le</Line>\n        <Line>présent acte de Vivre que les dits temoins ont</Line>\n        <Line>signé avec nous Officier de l'etat Civil après</Line>\n        <Line>lecture faite, à l'exception du premier temoin</Line>\n        <Line>qui a déclaré ne Savoir écrire les dits Com-</Line>\n        <Line>parans parlant français, approuvé ses mots</Line>\n        <Line>rayés m<Emphasis type=\"underline\">l</Emphasis>. <Emphasis type=\"underline\">S</Emphasis>cholager</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lepey</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'An mil huit Cent quarante Sept le Vingt</Line>\n        <Line>du Juin, à une heure de relevée devant nous Charles Pas-</Line>\n        <Line>cal Despes, Maire de la Ville d'Oran, Calédonien Officier de l'etat</Line>\n        <Line>civil. Sont comparus les Suivrs Jouba Sebban inactif âgé de</Line>\n        <Line>Quinquante Cinq, marchand d'etoffes domicilié et demeu-</Line>\n        <Line>rant rue du roy N° 7, de Françoise Garcia, âgée de trente</Line>\n        <Line>huit ans journalie Domicilié et demeurant la Bazo rue Marc</Line>\n        <Line>Tabor lesquels nous ont déclaré, qu'hier Vingt Cinq Juin</Line>\n        <Line>précédent année à une heure du soir, le nommé Mouchi</Line>\n        <Line>inactif natif d'Oran, fille légitime du Sieur Mordokais</Line>\n        <Line>Sayer, inactif natif d'Oran âgé de Quinquante ans marchand</Line>\n        <Line>d'etoffes domicilié et demeurant <Gap reason=\"illegible\" extent=\"ca. 1 word\"/> au nouveau Kugan-</Line>\n        <Line>thaz, momentanément à Marara, et de Soullame Sebban</Line>\n        <Line>inactif natif d'Oran, âgé de quarante ans Sans profes-</Line>\n        <Line>sion Son épouse, est Decédé dans l'habitation de ses au-</Line>\n        <Line>teurs à l'âge de un an et Dix mois, Cet acte fait</Line>\n        <Line>du présent acte de Vivre les comparans ont déclaré</Line>\n        <Line>ne Savoir écrire, nous Officier de l'etat Civil</Line>\n        <Line>avons Signé avec le Sieur Joseph Salas, lequel a paru</Line>\n        <Line>paré Seulement nous a Dû Voir d'interprète approuvé</Line>\n        <Line>deux mots rayés en la Syllabe</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lepey</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/e5f1e3fb56627c095f7d748d.png",
+    "sha256": "1cb53746bd15d35a87493cfb7fbf83e9083790706bb089d7065ed5810b011776",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.203201,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e0e70477bb13277712bc310a9e61d300d564f63c42a96b84641629f366c94dba",
+    "visual_hash": "45a76551b5e971710a41e4bc116d067286d06a9561ce603c889676dd1814bb89",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.765450542006874,
+  "load_seconds": 2.5651413329760544,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1415135232,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 998,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0637c44841e6bfb128f73c50",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0661.jpg",
+    "canvas_id": "ark:/61561/f2fabb8971bd08e2070bae0f1cb071b6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f2fabb8971bd08e2070bae0f1cb071b6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f2fabb8971bd08e2070bae0f1cb071b6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "FETIGUE, JEAN, PIERRE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0661.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/0637c44841e6bfb128f73c50.jpg",
+      "sha256": "7faf1c7c26808422a183a8af830d9955c39d81cc976a538401333e9be96c84b2",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.208038,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "88ff5b22725187538a35312ed03e998d3630d1d646e1bc546006621e1c2e705e",
+      "visual_hash": "861155cf37caad8fdc7c1f43736b2fe2a6a0c20028eca4d42b147224aa9d108a",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7faf1c7c26808422a183a8af830d9955c39d81cc976a538401333e9be96c84b2",
+    "bytes": 1202600,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/e5f1e3fb56627c095f7d748d.png",
+    "page_id": "e5f1e3fb56627c095f7d748d",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/0637c44841e6bfb128f73c50.jpg",
+    "crop_sha256": "1cb53746bd15d35a87493cfb7fbf83e9083790706bb089d7065ed5810b011776"
+  }
+}

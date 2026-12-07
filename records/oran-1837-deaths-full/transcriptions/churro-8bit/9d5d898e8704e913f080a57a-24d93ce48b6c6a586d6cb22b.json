@@ -1,0 +1,125 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ce15519bd1e9830209e3de96618ee22443b2df9227656218c9ce5cd5ead0f829",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "24d93ce48b6c6a586d6cb22b",
+  "page_id": "9d5d898e8704e913f080a57a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of paper, handwritten text in ink. A circular stamp is present in the lower left quadrant.</PhysicalDescription>\n    <Description>Record of a birth declaration for Romeo Giacomo, dated 1838, with signatures and a stamp from the Commune d'Oran.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <FolioNumber>99 V</FolioNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Lesquels nous ont Déclaré que ce jour hui,</Line>\n        <Line>à quatre heures du soir, est né au domicile</Line>\n        <Line>paternel et maternel son désigné le nommé</Line>\n        <Line>Romeo-Giacomo, fils du premier Déclarant, et de</Line>\n        <Line>Demoiselle Angela Morante, âgée de Dix-neuf</Line>\n        <Line>ans. L'enfant déclaré avoir pris Deux mois.</Line>\n        <Line>Et ont les Déclarait, après lecture du présent</Line>\n        <Line>acte de Défaut, Signé avec Nous, Officiers</Line>\n        <Line>de l'état-civil.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>gnorato Bonifai</Line>\n        <Line>Josuel Basquez</Line>\n        <Line>P. Lefebvre</Line>\n        <Line>Le Maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Cet arrêté le présent registre,</Line>\n        <Line>par Nous, Maire, Officier de</Line>\n        <Line>l'état-civil de cette commune</Line>\n        <Line>Dans le premier jour courant huit cent</Line>\n        <Line>trente huit. —</Line>\n        <Line>Le Maire</Line>\n      </Paragraph>\n      <Stamp description=\"CIRCULATION D'AFRIQUE D'ORAN\"/>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/9d5d898e8704e913f080a57a.png",
+    "sha256": "ce15519bd1e9830209e3de96618ee22443b2df9227656218c9ce5cd5ead0f829",
+    "width": 2253,
+    "height": 3136,
+    "format": "PNG",
+    "ink_fraction": 0.068741,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "334cbfbc6ed34f25c050b425c4eb1d1d372d34f17827f37265ad7cecea1eea21",
+    "visual_hash": "e0a00fbe96e9cb99bc531c1fe311f36b998485820c338475e99715bf0e6ec1f1",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 28.859266499988735,
+  "load_seconds": 2.09379179100506,
+  "peak_mlx_bytes": 6101655774,
+  "process_peak_rss_bytes": 2301837312,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 504,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c9b34f16c2da498acc0e2ed4",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0021.jpg",
+    "canvas_id": "ark:/61561/db999d9d6af5fb8406f48d9d79b41d02/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-db999d9d6af5fb8406f48d9d79b41d02/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-db999d9d6af5fb8406f48d9d79b41d02",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BONIFAY, ROMEO, GIACOMO"
+    },
+    "declared_width": 4345,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0021.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4345,
+    "height": 3136,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1837-deaths-full/c9b34f16c2da498acc0e2ed4.jpg",
+      "sha256": "7d47a83044451a7822526b542323b9cd9660a923f51a004d5f53eb4e2bbb91dd",
+      "width": 4345,
+      "height": 3136,
+      "format": "JPEG",
+      "ink_fraction": 0.084808,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "bc835dac7d8674a2f661fc62dc5472c8d47d77de363b70cf5c0393c24ff59e22",
+      "visual_hash": "a79d8d062a9d6024a42d2fe20dffeb943c34bb9f6621ddf84da3d2d256aea720",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7d47a83044451a7822526b542323b9cd9660a923f51a004d5f53eb4e2bbb91dd",
+    "bytes": 720107,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/9d5d898e8704e913f080a57a.png",
+    "page_id": "9d5d898e8704e913f080a57a",
+    "side": "right",
+    "crop_box": [
+      2092,
+      0,
+      4345,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/c9b34f16c2da498acc0e2ed4.jpg",
+    "crop_sha256": "ce15519bd1e9830209e3de96618ee22443b2df9227656218c9ce5cd5ead0f829"
+  }
+}

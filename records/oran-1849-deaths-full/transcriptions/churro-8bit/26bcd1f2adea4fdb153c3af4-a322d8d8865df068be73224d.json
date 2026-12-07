@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a23289bdb509b20f948c05fa6e4cb0cf606a2667004506b851346670005ae5bb",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a322d8d8865df068be73224d",
+  "page_id": "26bcd1f2adea4fdb153c3af4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859, concerning legal proceedings and declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14</PageNumber>\n      <FolioNumber>68.</FolioNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c. OFFICE DE LA POSTE ET DE LA SUCRERIE D'ORAN\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 423.</Line>\n        <Line>Marie</Line>\n        <Line>Expert</Line>\n        <Line>française</Line>\n        <Line>épouse de</Line>\n        <Line>Faillheng</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-20\">\n        <Paragraph>\n          <Line>ligée de vingt neuf ans, sans profession, bon époux; et déclaré au</Line>\n          <Line>domicile de son père et mère à l'âge de huit et vingt et un ans. Les comparans ont signé avec nous</Line>\n          <Line>officiers de l'etat civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Denis Rouing Taberlart</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1124</Line>\n        <Line>Aly ben</Line>\n        <Line>hammoud</Line>\n        <Line>Musulman</Line>\n        <Line>approuvé la</Line>\n        <Line>ration d'une</Line>\n        <Line>seule</Line>\n        <Line>Moustapha</Line>\n        <Line>Le maire</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-20\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt</Line>\n          <Line>octobre à une heure du soir devant nous Jean</Line>\n          <Line>Felix Renaud, Maire de la ville d'Oran (Algérie)</Line>\n          <Line>officiers de l'état civil, sont comparus, les sieurs Jean</Line>\n          <Line>François d'Alcké, Capitaine au deuxième Régiment</Line>\n          <Line>de chasseurs d'Afrique en garnison à Oran, âgé de cinquante</Line>\n          <Line>huit ans, domicilié et demeurant à Oran, impasse Philippe</Line>\n          <Line>et, Antoine Sciacalugaz, âgé de trente cinq ans, entrepreneur</Line>\n          <Line>des inhumations, domicilié et demeurant boulev. de</Line>\n          <Line>Navin Vert, lesquels nous ont déclaré que le vingt</Line>\n          <Line>octobre, à midi, la nommée Marie Expert,</Line>\n          <Line>natale de Mouy, arrondissement de Narbonne,</Line>\n          <Line>département de l'Aude, sans profession, épouse</Line>\n          <Line>légitime du sieur Faillheng, résidant à Seringan</Line>\n          <Line>des Pyrenées Orientales, ladite, domicilié et demeurant</Line>\n          <Line>à Oran, impasse Philippe, est décédée en son domicile</Line>\n          <Line>à l'âge de cinquante un ans. Et, le tout fait à</Line>\n          <Line>quatre ans de dix, lesquels ont signé avec</Line>\n          <Line>nous officiers de l'état civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>E. G. Renaud (Liber)</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1859-10-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt octobre</Line>\n          <Line>à une heure et demie du soir, devant nous Jean</Line>\n          <Line>Felix Renaud (Liber), Maire de la ville d'Oran (Algérie)</Line>\n          <Line>officiers de l'état civil, sont comparus, les sieurs Mustapha</Line>\n          <Line>Malhiddin, âgé de vingt deux ans, Chauffeur à la préfecture</Line>\n          <Line>d'Oran, y domicilié et demeurant Impasse Sedemain,</Line>\n          <Line>et Haddous Hassan, âgé de trente ans, Casier, domicilié</Line>\n          <Line>et demeurant à Oran rue d'Austerlitz, lesquels nous ont</Line>\n          <Line>déclaré que aujourd'hui, à huit heures du matin, le</Line>\n          <Line>nommé Aly ben Hammoud Natié d'Alger, âgé de</Line>\n          <Line>quarante deux ans, Chauffeur à la préfecture d'Oran,</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/26bcd1f2adea4fdb153c3af4.png",
+    "sha256": "a23289bdb509b20f948c05fa6e4cb0cf606a2667004506b851346670005ae5bb",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.207092,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a5cf887051227b70172843b5f44c31536a24c3fd74fbfee93494e3ce7d805971",
+    "visual_hash": "5e96ae11a29947cb67dda5a66c1b25a11b5d8b0ddb28694a5cd130f5344e1c8c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.20260854199296,
+  "load_seconds": 2.143254375027027,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2721579008,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1302,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0983b852e554df5830786602",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0338.jpg",
+    "canvas_id": "ark:/61561/73411ece27bedcceef9c8afb2144f1f6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-73411ece27bedcceef9c8afb2144f1f6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-73411ece27bedcceef9c8afb2144f1f6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "EXPERT, MARIE"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0338.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/0983b852e554df5830786602.jpg",
+      "sha256": "52313137e278b7deca1a2dbd06fd8ebbe33c99c57d8d21a4c331ec0556806ad6",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.196381,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "847cce3faa91a9d5655bd5709c9d0b6674f906243f7ba984bee0042c45e443b4",
+      "visual_hash": "1978feab5de33482c7b4bb284a53288592a69e299e6ee48ddd5aec4940f65d7e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "52313137e278b7deca1a2dbd06fd8ebbe33c99c57d8d21a4c331ec0556806ad6",
+    "bytes": 1304642,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/26bcd1f2adea4fdb153c3af4.png",
+    "page_id": "26bcd1f2adea4fdb153c3af4",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/0983b852e554df5830786602.jpg",
+    "crop_sha256": "a23289bdb509b20f948c05fa6e4cb0cf606a2667004506b851346670005ae5bb"
+  }
+}

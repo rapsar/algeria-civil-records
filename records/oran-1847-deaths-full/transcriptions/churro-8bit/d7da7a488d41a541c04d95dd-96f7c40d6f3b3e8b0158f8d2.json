@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "aad69724985e70e656a0e51c0a6128c894507e485a20e57e32b94385d9f0c655",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "96f7c40d6f3b3e8b0158f8d2",
+  "page_id": "d7da7a488d41a541c04d95dd",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration from 1847, page 126.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>126</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 918.</Line>\n        <Line>Teresa</Line>\n        <Line>Puesada</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-09-08\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante Sept</Line>\n          <Line>le cinq Décembre, à huit heures du matin</Line>\n          <Line>Devant nous Charles Pascal Leroy, Maire</Line>\n          <Line>de la ville d'Oran (Algérie) Officier de</Line>\n          <Line>l'état civil, Etes comparus les Sieurs Jose</Line>\n          <Line>Puesada, nath, de Quillaste, province</Line>\n          <Line>d'Alvante (Espagne) âgé de huit ans,</Line>\n          <Line>porteur d'un Domicilie et demeurant à</Line>\n          <Line>Oran, rue Fontéba, et Rafael Rauco</Line>\n          <Line>âgé de Soixante ans, journalier, domicilié et de-</Line>\n          <Line>meurant à Oran, même rue que le précédent;</Line>\n          <Line>lesquels nous ont déclaré qu'hier quatre</Line>\n          <Line>Décembre cemant, au chef lieu de matin</Line>\n          <Line>la nommée Teresa, native d'Oran,</Line>\n          <Line>fille légitime du premier déclarant, et de</Line>\n          <Line>Dame Franica Landela, natale Coudi-</Line>\n          <Line>breitane, âgée de trente quatre ans, Sans-</Line>\n          <Line>profession, Son épouse, employée dans</Line>\n          <Line>l'habitation de ses parents, âgé de</Line>\n          <Line>Deux ans. Et après lecture du présent</Line>\n          <Line>acte de biens, les comparans ont déclaré</Line>\n          <Line>ne Savoir rien, Nous Officiers de</Line>\n          <Line>l'état civil, avons Signé avec le Sieur</Line>\n          <Line>Jose Salas, employé, lequel ayant prêté</Line>\n          <Line>Serment, nous à Servi, d'interprète</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16o 919.</Line>\n        <Line>Louis</Line>\n        <Line>Fretault</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-09-08\">\n        <Paragraph>\n          <Line>L'An mil huit cent quarante Sept, le</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d7da7a488d41a541c04d95dd.png",
+    "sha256": "aad69724985e70e656a0e51c0a6128c894507e485a20e57e32b94385d9f0c655",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.181656,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a2480d5b18f2222cf0d9810d5105b1cce61ef5a92f87d93ce8a995b4c8fb902a",
+    "visual_hash": "13cc7a2e3a4ca2eb36d7b2084b4fa768ef485629c1eef19f62af84359fbceb1b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.35933904198464,
+  "load_seconds": 2.107290792017011,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 1692581888,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 800,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a53c5c5f07ddf1f075721687",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0193.jpg",
+    "canvas_id": "ark:/61561/fec5369fee144debf980cd7f90dfad86/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-fec5369fee144debf980cd7f90dfad86/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-fec5369fee144debf980cd7f90dfad86",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "QUESADA, TERESA"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0193.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4314,
+    "info_height": 3168,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/a53c5c5f07ddf1f075721687.jpg",
+      "sha256": "c08e83c79c92aa3a02d424c2f1531aff51c6485b13d63c117edea9f0c25c6a72",
+      "width": 4314,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.192581,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "b3d5c6b6420ac32753a3985b120985e17bfbb16d9fcbb2ff776d6176857481a6",
+      "visual_hash": "a73cf918938bbe1e0be109d32c4374de66ab14386863e26796cdf1e7cd340fc8",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c08e83c79c92aa3a02d424c2f1531aff51c6485b13d63c117edea9f0c25c6a72",
+    "bytes": 1127965,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d7da7a488d41a541c04d95dd.png",
+    "page_id": "d7da7a488d41a541c04d95dd",
+    "side": "right",
+    "crop_box": [
+      2077,
+      0,
+      4314,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/a53c5c5f07ddf1f075721687.jpg",
+    "crop_sha256": "aad69724985e70e656a0e51c0a6128c894507e485a20e57e32b94385d9f0c655"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0a4ceae20fee7aac965ef9a3452c139597eb23c32c322fec74635546ba3f3ab8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1f8f482447df65cea924d5d4",
+  "page_id": "721e1f41f93271b999a65699",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book. Page 238.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated September 1846.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>238</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>12e 700.</Line>\n        <Line>Auguste</Line>\n        <Line>Oitelli</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE ROYAL 1.25\"/>\n      <Paragraph>\n        <Line>en cette Mairie, lequel ayant prêté serment</Line>\n        <Line>nos a servi d'interprète. Le Maire</Line>\n        <Line>del Castillo</Line>\n        <Line>Y Dominique</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>En mil huit cent quarante six, le</Line>\n        <Line>Vingt cinq septembre à huit heures et demie du</Line>\n        <Line>matin; devant nous Charles Pascal Lesepe, Maire de la ville</Line>\n        <Line>d'Oran (Algérie) officier de l'état civil, sont comparus les</Line>\n        <Line>suiv Bel Hassan Bou Ayad, coulougli natif</Line>\n        <Line>de Elmen, âgé dixingt un ans, garçon de magasin</Line>\n        <Line>Domicilié et demeurant à Oran commune Hedimane,</Line>\n        <Line>et Mohammed Houstapha, coulougli âgé de</Line>\n        <Line>Vingt neuf ans, porte soie, domicilié et demeurant à</Line>\n        <Line>Oran rue Napoléon; lesquels nous ont déclaré qu'ils Vingt</Line>\n        <Line>quatre Septembre présente année, à quatre heures du soir</Line>\n        <Line>la nommée Fatma, Coulouglie native d'Oran fille</Line>\n        <Line>légitime du premier déclarant et, à Zora abderahman</Line>\n        <Line>Coulouglie, native de Elmen, âgée de vingt ans;</Line>\n        <Line>Sans profession son épouse, est décédée dans l'habitation</Line>\n        <Line>de ses auteurs à l'âge de six mois. Et lecture faite</Line>\n        <Line>du présent acte de décès, les comparans parlant</Line>\n        <Line>Français ont déclaré ne savoir écrire, nous officier</Line>\n        <Line>de l'état civil avons signé. — Le Maire</Line>\n        <Line>P. Lefsepe</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>En mil huit cent quarante six, le Vingt cinq Septembre</Line>\n        <Line>à dix heures du matin; devant nous Charles Pascal Lesepe</Line>\n        <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil, sont</Line>\n        <Line>comparus les suivrs, Dominique Oitelli, natif de Aiti</Line>\n        <Line>département de la Corse, âgé de trente ans, sergent infirmier</Line>\n        <Line>major, à l'hôpital militaire d'Oran, y demeurant, en</Line>\n        <Line>garnison à Oran, et Leopold Thierry, âgé de vingt trois</Line>\n        <Line>ans, sergent infirmier major audite hospital, y demeurant</Line>\n        <Line>aussi domicilié à Oran; lesquels nous ont déclaré qu'ils</Line>\n        <Line>Vingt quatre Septembre présente année, à quatre heures</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/721e1f41f93271b999a65699.png",
+    "sha256": "0a4ceae20fee7aac965ef9a3452c139597eb23c32c322fec74635546ba3f3ab8",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.15213,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "2eefd686e208c6857ab0f03c40800525dd3869530028f9adf9eb0454447859ec",
+    "visual_hash": "824384cd62dcf7f8efbacdf5438b3345c366fb24f2106bddb269ca0c398032bb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.18454774998827,
+  "load_seconds": 3.3949863750021905,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2367029248,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 962,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c47de10bb496bcb1715dd4a0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0478.jpg",
+    "canvas_id": "ark:/61561/7d18bdb81ee4085fe8022c0d60e91a5a/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7d18bdb81ee4085fe8022c0d60e91a5a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7d18bdb81ee4085fe8022c0d60e91a5a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "DUPRAT, JEAN"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0478.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/c47de10bb496bcb1715dd4a0.jpg",
+      "sha256": "fb33b62c6859c4801e3b604dd5993f0d451178ade8bae7025f5cf1861a937771",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.15477,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "cc5f5c3399f6c3fff4a46f4fa9f0dca7d47cae77456ff31a2b22f4989f2b52c6",
+      "visual_hash": "9f452eaa23c88e6af2188cb800735f4adbeaa01732683118793f32e95df79b92",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fb33b62c6859c4801e3b604dd5993f0d451178ade8bae7025f5cf1861a937771",
+    "bytes": 1104829,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/721e1f41f93271b999a65699.png",
+    "page_id": "721e1f41f93271b999a65699",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/c47de10bb496bcb1715dd4a0.jpg",
+    "crop_sha256": "0a4ceae20fee7aac965ef9a3452c139597eb23c32c322fec74635546ba3f3ab8"
+  }
+}

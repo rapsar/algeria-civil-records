@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3e607c4d6d781ea287a47155183108fdfb395c30fae850656b57b5268238a0ca",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d408d1fba52ebe51029ed794",
+  "page_id": "26b98570ee4cf3cb4f186800",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 646</Line>\n        <Line>Gabriel</Line>\n        <Line>Berde</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>est décédé au domici-</Line>\n        <Line>le de ses père et mère</Line>\n        <Line>à l'âge de quatre</Line>\n        <Line>mois</Line>\n        <Line>Vicente Berde</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Fayme Hocasso</Line>\n        <Line>Le Maire</Line>\n        <Line>J. q. Renaud (Cahors)</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-07-24\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt quatre</Line>\n          <Line>juillet à quatre heures du soir, devant nous Jean</Line>\n          <Line>Félix Renaud, lebon, maire de la ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état-civil sont comparus,</Line>\n          <Line>les sieurs Vicente Berde, âgé de quarante ans</Line>\n          <Line>journalier, domicilié et demeurant à Kerganthah</Line>\n          <Line>Faubourg d'Oran Jayme Llorea, âgé de quarante</Line>\n          <Line>sept ans, journalier, domicilié et demeurant à Oran</Line>\n          <Line>rue de Moscou-Kebir; lesquels, parlant français,</Line>\n          <Line>nous ont déclaré que hier vingt-trois juillet à</Line>\n          <Line>sept heures du soir le nommé Gabriel Berde, né</Line>\n          <Line>à Oran fils légitime du premier déclarant et de</Line>\n          <Line>dame Antonia Bernabe sans profession son</Line>\n          <Line>épouse; est lecture faite du présent acte de décès</Line>\n          <Line>les déclarans ont signé avec nous officier</Line>\n          <Line>de l'état-civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Vicente Berde</Line>\n          <Line>Fayme Llorea</Line>\n          <Line>J. q. Renaud (Cahors)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 647</Line>\n        <Line>Manuel</Line>\n        <Line>Perez</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-07-24\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt-quatre</Line>\n          <Line>juillet à quatre heures et demie du soir, devant</Line>\n          <Line>nous Jean Félix Renaud, lebon, maire de la</Line>\n          <Line>ville d'Oran (Algérie) officier de l'état-civil sont</Line>\n          <Line>Comparus, les sieurs Francisco Segura, âgé de</Line>\n          <Line>vingt-deux ans, portefaix domicilié et demeu-</Line>\n          <Line>rant à Oran rue de Moscou; lesquels, parlant français,</Line>\n          <Line>nous ont déclaré que ce jour d'hui à huit heures</Line>\n          <Line>du matin le nommé Manuel Perez, né à Oran, fils</Line>\n          <Line>légitime de Manuel Perez, âgé de vingt-trois ans,</Line>\n          <Line>journalier, domicilié et demeurant à Oran rue de</Line>\n          <Line>Moscou et de Antonia Alonso, âgée de vingt-un</Line>\n          <Line>ans. Et lecture faite du présent acte de décès;</Line>\n          <Line>les déclarans ont dit ne savoir écrire nous officier de</Line>\n          <Line>l'état-civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. q. Renaud (Cahors)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/26b98570ee4cf3cb4f186800.png",
+    "sha256": "3e607c4d6d781ea287a47155183108fdfb395c30fae850656b57b5268238a0ca",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.149948,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a94841f29c6a981b1af9920d3c4f1133e85e14fdd981910ac98484ca0d1574bd",
+    "visual_hash": "8f321e49eff47c137bf556ca7ad39ebce8554a80d4f13ad1dd9ac9b4cff785c5",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.49127829098143,
+  "load_seconds": 2.1702132500358857,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 940081152,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1137,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "88fbde1e21a2f02f49411778",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0577.jpg",
+    "canvas_id": "ark:/61561/e6c2a9e24abda6655cc6fe8418dcf917/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e6c2a9e24abda6655cc6fe8418dcf917/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e6c2a9e24abda6655cc6fe8418dcf917",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "PELLIN, RAMON, PEDRO"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0577.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/88fbde1e21a2f02f49411778.jpg",
+      "sha256": "2ef1cc7581480fc1dbcca810fe73fdb01499265a6cd70fa08b65f5775ceba7e4",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.13475,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c09e5b0c7e92f577708a9d94bd062a80d2d9c669f7af2acce85f0d10777416ab",
+      "visual_hash": "3d53eb716ec666c900d3d1c3054215edeecf740e4690f708e5144c4717badbc8",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2ef1cc7581480fc1dbcca810fe73fdb01499265a6cd70fa08b65f5775ceba7e4",
+    "bytes": 1054516,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/26b98570ee4cf3cb4f186800.png",
+    "page_id": "26b98570ee4cf3cb4f186800",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/88fbde1e21a2f02f49411778.jpg",
+    "crop_sha256": "3e607c4d6d781ea287a47155183108fdfb395c30fae850656b57b5268238a0ca"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a27ecad694e501f6e6341189a885b5dc5574a0359f2048ddd9c0abe8c6f4b563",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b31561d036b17f80714457ba",
+  "page_id": "6f8c4b191e24f65ca1664c7b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N°188</Line>\n        <Line>Marie Eugénie</Line>\n        <Line>Ernestine Perrier</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-01-10\">\n        <Paragraph>\n          <Line>L'an mil cent quarante neuf, le dix février, à une</Line>\n          <Line>heure dixhuit, devant nous, Jean Felix Renaud (Lebon) Maire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état civil, est comparu le sieur</Line>\n          <Line>Adolphe François Perrier, âgé de trente ans, imprimeur</Line>\n          <Line>domicilié et demeurant à Oran, rue Philippe, lequel</Line>\n          <Line>nous a déclaré que le jour huit, à six heures du matin</Line>\n          <Line>la nommée Maria Louise Pernina Pastorino, âgée de</Line>\n          <Line>vingt cinq ans, sans profession, sa légitime épouse, et aucun</Line>\n          <Line>chic dans son domicile, d'un enfant du sexe féminin, qu'il</Line>\n          <Line>nous présente, et auquel il donne les prénoms de Marie</Line>\n          <Line>Eugénie Ernestine. La présentation et déclaration faite</Line>\n          <Line>en présence des sieurs Charles Auguste Dereckter, âgé de</Line>\n          <Line>vingt sept ans, lithographe, demeurant rame de Madrid</Line>\n          <Line>et Jean Adolphe Hille, âgé de vingt sept ans, imprimeur</Line>\n          <Line>demeurant à Mers-el-Kebir, y domicilié. Le premier</Line>\n          <Line>domicilié à Oran; Et, après lecture du présent acte de</Line>\n          <Line>naissance, les comparans ont signé avec nous, officier</Line>\n          <Line>de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Dereckter</Line>\n          <Line>Perrier</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N°189</Line>\n        <Line>Zara Aiach</Line>\n        <Line>Ismaïla Indigène</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-01-10\">\n        <Paragraph>\n          <Line>Par mil huit cent quarante neuf, le dix février, à une</Line>\n          <Line>heure un quart, après midi, devant nous Jean, Felix Renaud</Line>\n          <Line>Lebon, Maire de la ville d'Oran (Algérie) officier de l'état civil</Line>\n          <Line>est comparu le sieur Aaron, Aiach âgé de vingt quatre ans,</Line>\n          <Line>marchand quincaillier, domicilié et demeurant à Oran, rue</Line>\n          <Line>d'Austerlitz, lequel nous a déclaré que le jour d'hier, à dix heures</Line>\n          <Line>du soir, la nommée Djimila Veldkort, âgée de vingt ans,</Line>\n          <Line>sans profession, sa légitime épouse, est couchée dans son</Line>\n          <Line>domicile, d'un enfant du sexe féminin, qu'il nous présente, et</Line>\n          <Line>auquel il donne le prénom de Zara. La présentation et</Line>\n          <Line>déclaration faite en présence des sieurs Sadia Zhour, âgé de</Line>\n          <Line>vingt sept ans, bijoutier, demeurant, rue d'Austerlitz, et Jouhad</Line>\n          <Line>Aiach, oule paternel du déclarant, âgé de trente ans, marchand</Line>\n          <Line>ambulant, demeurant rue Magrane, tous deux domiciliés à Oran.</Line>\n          <Line>Et, après lecture du présent acte de naissance, les comparans ont</Line>\n          <Line>déclaré ne pouvoir signer, à cause du jour du sabbat, nous, officier</Line>\n          <Line>de l'état civil avons signé, tous partent français.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Lebon</Line>\n          <Line>P. F. Renaud</Line>\n          <Line>J. F. Renaud</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/6f8c4b191e24f65ca1664c7b.png",
+    "sha256": "a27ecad694e501f6e6341189a885b5dc5574a0359f2048ddd9c0abe8c6f4b563",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.203949,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c51f5ba9ddf9931aeeb87fa220243a05f338c0f78d88b7975a83f4d66137261b",
+    "visual_hash": "4bc9981c9ee9f74aba050c9fd37bf16e1eaa80ced78319ff6e67fd147b48ebb6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.642587499984074,
+  "load_seconds": 2.2179281669668853,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2120122368,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1201,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "cf61a926af7c062fba75f7ec",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0126.jpg",
+    "canvas_id": "ark:/61561/eb08e6e03f7f0ee47b89d35d4d6e85c2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-eb08e6e03f7f0ee47b89d35d4d6e85c2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-eb08e6e03f7f0ee47b89d35d4d6e85c2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "FERRIER, MARIE, EUGENIE, ERNESTINE"
+    },
+    "declared_width": 4484,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0126.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4484,
+    "info_height": 3104,
+    "width": 4484,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/cf61a926af7c062fba75f7ec.jpg",
+      "sha256": "e79941ed0b9ab1faf29eea0eb64130bae1559d9a7b0a6cd0432fd417bc81a71c",
+      "width": 4484,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.21463,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0b2398de449e8d231b7422c56971fb35a1ac8397edc1e6c3a4507d37ad6fdcfc",
+      "visual_hash": "63d2dea6f2ddd483fbb101186c73abf688da17cd8038041ca108c412e8d01de1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e79941ed0b9ab1faf29eea0eb64130bae1559d9a7b0a6cd0432fd417bc81a71c",
+    "bytes": 1271490,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/6f8c4b191e24f65ca1664c7b.png",
+    "page_id": "6f8c4b191e24f65ca1664c7b",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2322,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/cf61a926af7c062fba75f7ec.jpg",
+    "crop_sha256": "a27ecad694e501f6e6341189a885b5dc5574a0359f2048ddd9c0abe8c6f4b563"
+  }
+}

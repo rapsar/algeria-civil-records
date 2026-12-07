@@ -1,0 +1,125 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0a231d4ef1b029145204d47d381167a1dbef8c532f7e152224f82f33a830c1c3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d54bf514705644961708a0eb",
+  "page_id": "6e9e9ac078a69d6176b8236f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 181.</Line>\n        <Line>Rose - marquise-</Line>\n        <Line>françoise Artigas</Line>\n        <Line>onm.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-11-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent trente-sept, le</Line>\n          <Line>vingt-un novembre à neuf heures du matin</Line>\n          <Line>devant nous, Charles-Pascal Lefébure, maire</Line>\n          <Line>officier de l'Etat-civil à oran (algerie),</Line>\n          <Line>sont comparus, les Sieurs Raphaël</Line>\n          <Line>Suarez, âgé de trente-six ans, Barbier</Line>\n          <Line>Demeurant à oran rue Napoléon N°37,</Line>\n          <Line>Et David Pinto, âgé de vingt-neuf</Line>\n          <Line>ans, garçon de Café, demeurant rue</Line>\n          <Line>de ratisbonne N° 4 (pis) ; lesquels</Line>\n          <Line>nous ont déclaré, en nous rapportant</Line>\n          <Line>un certificat de Mr. le Docteur Blanc,</Line>\n          <Line>que hier à midi, est décédée au</Line>\n          <Line>domicile de sa mère, rue du renpart</Line>\n          <Line>N° 10, la nommée Rose-marguerite</Line>\n          <Line>françoise Artigas, fille de Jacques</Line>\n          <Line>Artigas, et de Thérèse Alsina, —</Line>\n          <Line>épouse de ce dernier, née à Barcelone</Line>\n          <Line>le Vingt trois Décembre mil huit</Line>\n          <Line>cent, âgée de trente-sept ans : —</Line>\n          <Line>les Dits témoins non parents de la</Line>\n          <Line>défunte. — Et ont les Dits comparans</Line>\n          <Line>signé avec nous, officier de l'Etat-civil,</Line>\n          <Line>le présent acte de décès, après lecture faite.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Rafael Suarez</Line>\n          <Line>1837</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 182.</Line>\n        <Line>Joseph</Line>\n        <Line>Ben Sussen</Line>\n        <Line>onm</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-11-26\">\n        <Paragraph>\n          <Line>L'an mil huit cent trente-sept, le</Line>\n          <Line>vingt-six novembre à neuf heures du matin,</Line>\n          <Line>devant nous, Charles-Pascal Lefébure, maire,</Line>\n          <Line>officier de l'Etat-civil à oran (algerie), —</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/6e9e9ac078a69d6176b8236f.png",
+    "sha256": "0a231d4ef1b029145204d47d381167a1dbef8c532f7e152224f82f33a830c1c3",
+    "width": 2253,
+    "height": 3136,
+    "format": "PNG",
+    "ink_fraction": 0.141205,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "152c5236a4727be0134bc16554a146eef1d66df7ffee72032afc2f1096a27ea7",
+    "visual_hash": "3afd45832c9aa98d84f463f155f513e2bc1dc643a23b9086f04826e4a76d93e5",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.71251716700499,
+  "load_seconds": 2.375608790986007,
+  "peak_mlx_bytes": 6101339375,
+  "process_peak_rss_bytes": 2903212032,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 876,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f655ce601177df4469f2abd0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0010.jpg",
+    "canvas_id": "ark:/61561/c1a436e111d9487550c007cd70ee8147/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-c1a436e111d9487550c007cd70ee8147/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-c1a436e111d9487550c007cd70ee8147",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BEN SUSSEN, JOSEPH"
+    },
+    "declared_width": 4347,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0010.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4347,
+    "height": 3136,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1837-deaths-full/f655ce601177df4469f2abd0.jpg",
+      "sha256": "038566186c7547182785a92bafcba8ae5436256b0207acf82b131da0fd570837",
+      "width": 4347,
+      "height": 3136,
+      "format": "JPEG",
+      "ink_fraction": 0.143951,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9f418ffc65bd3ab77d4e0b108fca9cb4be16526de96a7795295f0736f568d4dc",
+      "visual_hash": "f70181228f398bd074ae05580532b04675fe3cfe1a529ce8fcc16e22fc64312f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "038566186c7547182785a92bafcba8ae5436256b0207acf82b131da0fd570837",
+    "bytes": 1024943,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/6e9e9ac078a69d6176b8236f.png",
+    "page_id": "6e9e9ac078a69d6176b8236f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2253,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/f655ce601177df4469f2abd0.jpg",
+    "crop_sha256": "0a231d4ef1b029145204d47d381167a1dbef8c532f7e152224f82f33a830c1c3"
+  }
+}

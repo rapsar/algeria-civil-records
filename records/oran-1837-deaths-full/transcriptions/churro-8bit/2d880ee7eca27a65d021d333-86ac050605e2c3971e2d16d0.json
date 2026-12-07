@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2f948250ed059bfce1a308082619fabe77ddd7c0406232d28019ea5bc2acdd55",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "86ac050605e2c3971e2d16d0",
+  "page_id": "2d880ee7eca27a65d021d333",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or attestations from Oran, Algeria, dated April 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 54.</Line>\n        <Line>Missouda</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-04-16\">\n        <Paragraph>\n          <Line>Acte de décès, après qu'il leur en a été donné lecture.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire,</Line>\n          <Line>P. Lefsepar</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit Cent trente-sept, le seize Avril, à huit heures</Line>\n          <Line>et demie du matin, Devant nous, Charles Pascal Lesseps, Maire,</Line>\n          <Line>Officier de l'Etat-Civil à Oran (Afrique), Sont comparus:</Line>\n          <Line>Les Sieurs Salomon Ben-aim, âgé de quarante ans, Rabbin,</Line>\n          <Line>demeurant rue de la Piave, N° 11; et Jacob Seboueni, âgé de</Line>\n          <Line>trente Cinq ans, Marchand, demeurant rue de la Piave, N° 11;</Line>\n          <Line>Lesquels nous ont déclaré qu'hier, à neuf heures du matin, en</Line>\n          <Line>décédée dans son domicile, Sis rue de la Piave, N° 11, la nommée</Line>\n          <Line>Missouda, âgée de Soixante quinze ans, Comme le Certificat</Line>\n          <Line>de Mr le Docteur.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Et nous les comparons Signé avec nous le présent acte de</Line>\n          <Line>décès, après qu'il leur en a été donné lecture.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Lefsepar</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Veuve Ben haim</Line>\n        <Line>(Barr) / Le Maire /</Line>\n        <Line>P. Lefsepar</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 55.</Line>\n        <Line>Claire Belande</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-04-23\">\n        <Paragraph>\n          <Line>L'an Mil huit Cent trente-sept, le Vingt trois Avril, à</Line>\n          <Line>Neuf heures du matin, Devant nous, Charles Pascal Lesseps,</Line>\n          <Line>Maire, Officier de l'Etat-Civil à Oran (Afrique), Sont comparus.</Line>\n          <Line>Les Sieurs Chapuy, Pierre Louis, âgé de trente ans, Mousicien</Line>\n          <Line>au 23e Régiment de Ligne, en Garnison à Oran, et Alliot Jean-Baptiste</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Lefsepar</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 39.332446582993725,
+  "load_seconds": 3.3363698750035837,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 3252879360,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 859,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ee5eaf8bb1e3eb803ca24cb9",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0630.jpg",
+    "canvas_id": "ark:/61561/486034dcbf8249e1240112014e7eab0a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-486034dcbf8249e1240112014e7eab0a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-486034dcbf8249e1240112014e7eab0a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BELANDE, CLAIRE"
+    },
+    "declared_width": 4297,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0630.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4297,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "0568ae451a80cf98efe0aa70bd07f951f10c57ff9479523298faba5b20e88aed",
+    "bytes": 902585,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/2d880ee7eca27a65d021d333.png",
+    "page_id": "2d880ee7eca27a65d021d333",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2228,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/ee5eaf8bb1e3eb803ca24cb9.jpg",
+    "crop_sha256": "2f948250ed059bfce1a308082619fabe77ddd7c0406232d28019ea5bc2acdd55"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5799f3329942dd6508fb4c51363dc32eb8c0d8b2b139bfe364030ae9fff5f0a2",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b54eb80cf26d3c1c5f384523",
+  "page_id": "cc66ed55118c1dda1323d537",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from Oran, Algeria, dated September 1878, concerning Pedro Munoz and Pablo Andres Corregosa.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 736.</Line>\n        <Line>Pedro,</Line>\n        <Line>Munoz</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-09-28\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante huit Septembre à huit heures</Line>\n          <Line>dix minutes, devant nous Pierre Nicolas Edouard David, adjoint au maire</Line>\n          <Line>de la ville d'Oran (Algérie) délégué pour remplir les fonctions de l'huissier</Line>\n          <Line>par emprunture du maire, est comparu le sieur Gaïten Munoz</Line>\n          <Line>natif en Espagne, âgé de Trente ans, menuisier, domicilié</Line>\n          <Line>Demurant à Hamagne d'Oran, Capitaine de la</Line>\n          <Line>guilde Sainte Thérèse, vingt quatre Septembre courant à midi, il est né dans son</Line>\n          <Line>habitation au Mans, du sexe masculin, qu'il nous présente de lui déclarant</Line>\n          <Line>de dame Maria Almendira, notaire de Génes (Allemagne) âgé de</Line>\n          <Line>vingt quatre ans, sans profession, son épouse légitime demeurant avec lui,</Line>\n          <Line>et donne à l'enfant le prénom de Pedro, comparant avec lui</Line>\n          <Line>déclaration et faire en présence de soi un Pierre Taiez, âgé de quarante</Line>\n          <Line>ans, journalier, demeurant à la morgue de Marganlot,</Line>\n          <Line>et Miguel Garcia, âgé de vingt quatre ans, menuisier</Line>\n          <Line>demeurant à Oran rue de Kivoli, et le Parfait de présenter</Line>\n          <Line>cela, les comparans ont dit ne savoir écrire, non, affirmer de</Line>\n          <Line>l'état civil ainsi figuré avec le sieur Almendira notaire en</Line>\n          <Line>la capitale en cette manière</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 737.</Line>\n        <Line>Pablo Andres</Line>\n        <Line>Corregosa</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-09-28\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante le vingt huit Septembre à huit heures</Line>\n          <Line>dix minutes, devant nous Pierre Nicolas Edouard David, adjoint au</Line>\n          <Line>maire de la ville d'Oran (Algérie) délégué pour remplir les fonctions d'officier</Line>\n          <Line>d'Etat civil par emprunture du maire, est comparu le sieur Pablo</Line>\n          <Line>Andres Corregosa, natif d'Alcala (Espagne) âgé de vingt</Line>\n          <Line>ans, marchand de fruits, demeurant à Oran, rue des</Line>\n          <Line>Jardins, lequel nous a dit ne pas écrire, non, affirmer de</Line>\n          <Line>l'état civil ainsi figuré avec le sieur Almendira notaire en</Line>\n          <Line>la capitale en cette manière</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/cc66ed55118c1dda1323d537.png",
+    "sha256": "5799f3329942dd6508fb4c51363dc32eb8c0d8b2b139bfe364030ae9fff5f0a2",
+    "width": 2323,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.082153,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6ea1666776c05d500264406e79683ff29eff0c552c61e7ee01739a1e721f5f49",
+    "visual_hash": "b80d61a1b33348f7a7fba2c5cc3c3922f5be20a06485d505797bd16e89a53d4a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.427309917002276,
+  "load_seconds": 2.040599166000902,
+  "peak_mlx_bytes": 6090294675,
+  "process_peak_rss_bytes": 984907776,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1037,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "591bb0af4e805854c9cb4439",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0067.jpg",
+    "canvas_id": "ark:/61561/02973bd79a99e48b69d29ac55f7570a3/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-02973bd79a99e48b69d29ac55f7570a3/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-02973bd79a99e48b69d29ac55f7570a3",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "MUNOZ, PEDRO"
+    },
+    "declared_width": 4487,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0067.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4487,
+    "info_height": 3104,
+    "width": 4487,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/591bb0af4e805854c9cb4439.jpg",
+      "sha256": "53e388bae623184f4f7c79be162cb2d893d8b7089e8b885125e17602ab51d735",
+      "width": 4487,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.062485,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f853e49c1b098a1ede0ae4e48b5c71559ca84ab47e8cbef1790ad85461e519ae",
+      "visual_hash": "c734c37b7a553ba96b52c7b2a6d587c8a7e27e2a288f5723ec04295599c0ab9f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "53e388bae623184f4f7c79be162cb2d893d8b7089e8b885125e17602ab51d735",
+    "bytes": 723486,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/cc66ed55118c1dda1323d537.png",
+    "page_id": "cc66ed55118c1dda1323d537",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2323,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/591bb0af4e805854c9cb4439.jpg",
+    "crop_sha256": "5799f3329942dd6508fb4c51363dc32eb8c0d8b2b139bfe364030ae9fff5f0a2"
+  }
+}

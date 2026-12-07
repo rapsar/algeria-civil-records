@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4232e1fcab50e5b2b576c116cfb9ef9c669e910f5333cec7b64c9ddf9cc9e613",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0873608a7bc1f967f1253b38",
+  "page_id": "45a05194476e55a9d19a29e5",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, page 70.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>70</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Mo 188</Line>\n        <Line>Joach.</Line>\n        <Line>Hannoun.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Compagnie d'un enfant du sexe masculin, qui</Line>\n          <Line>nous est présenté sans visa. Et après lecture du</Line>\n          <Line>présent acte, le premier déclarant a dit ne savoir</Line>\n          <Line>rien, Nous Officier de l'état civil avons signé</Line>\n          <Line>avec le sieur Piacono Marizano, et le sieur Antoine</Line>\n          <Line>Schataluga, lequel ayant porté semeut nom à</Line>\n          <Line>servi l'interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Signé. P. Marizano, Schataluga et J. Pesyn Marie</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Tour Copie Conforme</Line>\n          <Line>Le Marc.</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Mo 189.</Line>\n        <Line>Prosime</Line>\n        <Line>Boatix.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-04-10\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quatre Sept, le Dix</Line>\n          <Line>Sept Avril à midi trois quarts devant Nous Charles</Line>\n          <Line>Tascal Espey, Maire de la ville d'Oran (Algérie)</Line>\n          <Line>Officier de l'état civil, sont comparus les sieurs Isaac</Line>\n          <Line>Hannoun, Israëlite, natif d'Oran, âgé de quarante</Line>\n          <Line>ans, marchand ambulant domicilié et demeurant</Line>\n          <Line>rue de Digo No 2, et Salomon Ariach âgé de</Line>\n          <Line>Vingt deux ans marchand ambulant, domicilié</Line>\n          <Line>et demeurant à Oran, même maison quels</Line>\n          <Line>précédent, lesquels nous ont déclaré qu'hier seize</Line>\n          <Line>Avril présente année, à onze heures trois quarts</Line>\n          <Line>de l'après midi le nommé Joseph Hannoun, Israëlite</Line>\n          <Line>natif de Montagnun, Venu de Merim Naim Israëlite,</Line>\n          <Line>et père du premier déclarant domicilié et demeu-</Line>\n          <Line>rant avec son dit fils rue de Digo No 2 est</Line>\n          <Line>décédé dans son habitation à l'âge de Cent ans;</Line>\n          <Line>Et après lecture du présent acte de décès, les com-</Line>\n          <Line>parans ont déclaré ne pouvoir signer attendu</Line>\n          <Line>la jolleméité du jour de Sebbat, Nous Officier</Line>\n          <Line>de l'état civil avons signé tous deux parlant français.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Signé: J. Pesyn Marie</Line>\n          <Line>Tour Copie Conforme</Line>\n          <Line>Le Marc.</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1847-04-10\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Sept, le Dix huit</Line>\n          <Line>Avril, à neuf heures du matin, devant Nous Charles</Line>\n          <Line>Tascal Espey, Maire de la Ville d'Oran (Algérie)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/45a05194476e55a9d19a29e5.png",
+    "sha256": "4232e1fcab50e5b2b576c116cfb9ef9c669e910f5333cec7b64c9ddf9cc9e613",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.22464,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "64ca04a72ce4acc842c02c41e80c17c731a9499f77ec3a462e358cc7619f712d",
+    "visual_hash": "a8b85be7b07e2e65edcb4723bef15c108d60a65e8d5efd98ff44d0e9dfb3fbb6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.691448124998715,
+  "load_seconds": 2.0582453749957494,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 924909568,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1058,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "9e4fc15fcc607dc9611bc905",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0242.jpg",
+    "canvas_id": "ark:/61561/a13796542a0754dede748a165d3686b6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a13796542a0754dede748a165d3686b6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a13796542a0754dede748a165d3686b6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "HANNOUN, YOUSSEF"
+    },
+    "declared_width": 4300,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0242.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4300,
+    "info_height": 3168,
+    "width": 4300,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/9e4fc15fcc607dc9611bc905.jpg",
+      "sha256": "f93141e407b1d826802720eb66cdd9c7c2f767b70d2a0c1e4af35643c5d13c65",
+      "width": 4300,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.220322,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ebc940a16145b24c4b3a3ea1a316fcd04e1305dd18c19214dba7e8d438ef6896",
+      "visual_hash": "c72f5f038e68342a853042b511c6c33b272c60c35a83b24636878193d96f1025",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f93141e407b1d826802720eb66cdd9c7c2f767b70d2a0c1e4af35643c5d13c65",
+    "bytes": 1284699,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/45a05194476e55a9d19a29e5.png",
+    "page_id": "45a05194476e55a9d19a29e5",
+    "side": "right",
+    "crop_box": [
+      2070,
+      0,
+      4300,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/9e4fc15fcc607dc9611bc905.jpg",
+    "crop_sha256": "4232e1fcab50e5b2b576c116cfb9ef9c669e910f5333cec7b64c9ddf9cc9e613"
+  }
+}

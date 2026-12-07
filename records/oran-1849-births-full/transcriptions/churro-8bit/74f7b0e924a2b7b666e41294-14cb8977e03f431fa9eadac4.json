@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "40f717f6fa10efda239b9bd529e3181dfda025e5c5bbe1dca4fa9dec9197744f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "14cb8977e03f431fa9eadac4",
+  "page_id": "74f7b0e924a2b7b666e41294",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, dated 1849, concerning declarations of birth.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>28</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 876</Line>\n        <Line>Maria Rita</Line>\n        <Line>Torres</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt-sept novembre</Line>\n          <Line>à une heure du soir, devant nous Jean Félix Renaud (Lebon)</Line>\n          <Line>maire de la ville d'Oran (Algérie) officier de l'état-civil</Line>\n          <Line>est comparu, le sieur Salvador Torres, âgé de vingt-quatre</Line>\n          <Line>ans, célibataire, journalier, domicilié et demeurant Impasse</Line>\n          <Line>Lodi maison Hesford à Oran; lequel nous a déclaré, que</Line>\n          <Line>le vingt-quatre novembre Courant à cinq heures du soir</Line>\n          <Line>la nommée Maria - Florentz âgée de vingt-six ans, sans</Line>\n          <Line>profession veuve de Agustin Navarro domiciliée et demeurant</Line>\n          <Line>avec le déclarant, est accouchée en son habitation d'un</Line>\n          <Line>enfant du sexe féminin qui nous est présenté et auquel on</Line>\n          <Line>déclare vouloir donner les prénoms de Maria Rita.</Line>\n          <Line>Le déclarant reconnaît en être le père. Ces présentation</Line>\n          <Line>et déclaration faites en présence des Sieurs Cayetano Candela,</Line>\n          <Line>âgé de vingt-quatre ans, journalier, demeurant à Oran</Line>\n          <Line>rue Bons Cool, et Juan Pares, âgé de vingt-huit ans,</Line>\n          <Line>journalier, demeurant à Oran Impasse Lodi; tous deux</Line>\n          <Line>domiciliés à Oran. Et lecture faite du présent acte de naissance</Line>\n          <Line>les Comparans ont dit ne savoir écrire nous offrirent de l'écrire</Line>\n          <Line>- civil avons signé avec le sieur Joseph Salas Interprète en cette</Line>\n          <Line>mairie. Approuvé le mot reconnait surchargé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Falcon</Line>\n          <Line>J F Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 877</Line>\n        <Line>Simha</Line>\n        <Line>Mamo</Line>\n        <Line>Israélite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt-sept novembre à deux heures</Line>\n          <Line>du soir, devant nous Jean Félix Renaud (Lebon, maire de la ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état-civil est comparu, le sieur Samuel Hamo</Line>\n          <Line>âgé de trente cinq ans, portefaix, domicilié et demeurant à Oran rue Wagram.</Line>\n          <Line>Lequel nous a déclaré que hier vingt-six à trois heures du soir il</Line>\n          <Line>est né dans son habitation un enfant du sexe féminin qu'il nous présente</Line>\n          <Line>de lui déclarant et de dame Rycha Ghemoun, âgée de vingt-cinq ans,</Line>\n          <Line>sans profession son épouse légitime, demeurant avec lui. Il déclare vouloir donner</Line>\n          <Line>à l'enfant le prénom de Simha. Ces présentation et déclaration faites en</Line>\n          <Line>présence des Sieurs Moïsim Jchou, âgé de vingt-cinq ans</Line>\n          <Line>marchand de Comestibles, demeurant à Oran rue Wagram; tous deux domiciliés à Oran. Et lecture faite du présent acte de <Deletion>naissance</Deletion> naissance les</Line>\n          <Line>Comparans parlant français, ont dit ne savoir écrire nous offrirent de</Line>\n          <Line>l'état civil avons signé. Approuvé la rature de deux mots et le mot</Line>\n          <Line>parlant surchargé. * ans.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/74f7b0e924a2b7b666e41294.png",
+    "sha256": "40f717f6fa10efda239b9bd529e3181dfda025e5c5bbe1dca4fa9dec9197744f",
+    "width": 2323,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.134064,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f7bf4f5f44458f66ac760baa016bd9eb449168cc6603dae834d01eb3cdda3ad3",
+    "visual_hash": "09e71c07ac8e6642b498f6be093e5dbdaf540b2242931207cd1417ef40646ad8",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.152958084014244,
+  "load_seconds": 2.538322416949086,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 1127104512,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1256,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "945d18abd492e7ab73de916d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0324.jpg",
+    "canvas_id": "ark:/61561/558e02775caf336ebdfc7a7c95b379b2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-558e02775caf336ebdfc7a7c95b379b2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-558e02775caf336ebdfc7a7c95b379b2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "BLASCO, MARIA, JOSEFA"
+    },
+    "declared_width": 4486,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0324.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4486,
+    "info_height": 3104,
+    "width": 4486,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/945d18abd492e7ab73de916d.jpg",
+      "sha256": "ee004e350f674de83ef8f68383cada9927b1431d71b71d5ad50b7e2c7d5a7a47",
+      "width": 4486,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.122299,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d07b4eee68063e96e3a1ccbc93b6e5ff6d0f0f8507a47d4727560a741579ecc5",
+      "visual_hash": "be57c5145ba06470b91e08e8ab08174d657fc3e2c248c4869901a5ed2a92b6c2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ee004e350f674de83ef8f68383cada9927b1431d71b71d5ad50b7e2c7d5a7a47",
+    "bytes": 1137937,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/74f7b0e924a2b7b666e41294.png",
+    "page_id": "74f7b0e924a2b7b666e41294",
+    "side": "right",
+    "crop_box": [
+      2163,
+      0,
+      4486,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/945d18abd492e7ab73de916d.jpg",
+    "crop_sha256": "40f717f6fa10efda239b9bd529e3181dfda025e5c5bbe1dca4fa9dec9197744f"
+  }
+}

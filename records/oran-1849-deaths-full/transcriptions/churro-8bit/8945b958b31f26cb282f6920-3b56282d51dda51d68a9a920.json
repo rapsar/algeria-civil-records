@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "cd1e195c710eaef39469f73a83288fd81f8a9be0d0232880ba100addc1a1f3fc",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3b56282d51dda51d68a9a920",
+  "page_id": "8945b958b31f26cb282f6920",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>82</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N=o 390</Line>\n        <Line>Dolores</Line>\n        <Line>Martinez</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-05-10\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le dix mai</Line>\n          <Line>à midi, devant nous Jean Felix Renaud (lebon) maire</Line>\n          <Line>de la ville d'oran (algérie) officier de l'état civil, sont</Line>\n          <Line>Comparus, les sieurs Jose Martinez, agé de vingt</Line>\n          <Line>-trois ans, journalier, domicilié et demeurant à Oran</Line>\n          <Line>Plateau de l'arsenal, et Jose Maria Fernandez,</Line>\n          <Line>agé de vingt-huit ans, journalier, domicilié et</Line>\n          <Line>demeurant à Oran Boulevard du ravin ; lesquels parlant,</Line>\n          <Line>français nous ont déclaré que hier neuf mai à quatre</Line>\n          <Line>heures du soir la nommée Dolores Martinez, née</Line>\n          <Line>à Novelda province d'Alicante (Espagne) fille légitime</Line>\n          <Line>de Jines Martinez, agé de trente-huit ans, journalier,</Line>\n          <Line>domicilié et demeurant à Oran Plateau de l'arsenal</Line>\n          <Line>et de Antonia Jovero, âgée de trente huit ans, sans</Line>\n          <Line>profession son épouse; est décidée au domicile de</Line>\n          <Line>ses père et mère à l'âge de six ans. Et lecture faite</Line>\n          <Line>du présent acte de décès le premier déclarant frère</Line>\n          <Line>du défunt a dit ne savoir écrire nous affirmer de</Line>\n          <Line>l'état civil avons signé avec le second.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J.F. Renaud (lebon)</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N=o 391</Line>\n        <Line>Jose Mariano</Line>\n        <Line>Botella</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-05-11\">\n        <Paragraph>\n          <Line>Jose Maria Fernandez</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le onze Mai à</Line>\n          <Line>huit heures du matin, devant nous Jean Felix Renaud</Line>\n          <Line>(lebon) maire de la ville d'Oran (algérie) officier de</Line>\n          <Line>l'état-civil, sont comparus les sieurs Ramon Botella</Line>\n          <Line>agé de trente-cinq ans, Charretier, domicilié et demeurant</Line>\n          <Line>à Oran rue de la marine, et Jose Avarigues, âgé</Line>\n          <Line>de Vingt-trois ans, Marin, domicilié et demeurant à</Line>\n          <Line>Oran rue de la marine. lesquels, parlant français nous</Line>\n          <Line>ont déclaré que hier, dix mai à quatre heures du soir,</Line>\n          <Line>le nommé Jose Mariano Botella, né à Oran, fils du</Line>\n          <Line>premier déclarant et de Maria Teresa Peral, âgée</Line>\n          <Line>de vingt quatre ans, sans profession son épouse; est décédé</Line>\n          <Line>au domicile de ses père et mère à l'âge de un an</Line>\n          <Line>sept mois. Et lecture faite du présent acte de décès</Line>\n          <Line>les déclarans ont signé avec nous officier de l'état</Line>\n          <Line>civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Ramon Botella, Joseph Avarigues</Line>\n          <Line>J.F. Renaud (lebon)</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8945b958b31f26cb282f6920.png",
+    "sha256": "cd1e195c710eaef39469f73a83288fd81f8a9be0d0232880ba100addc1a1f3fc",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.143707,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d335462e3ae1c6a32ca6b8f3e5a9887c11cd578c5f3c744f613e5639c6b1822f",
+    "visual_hash": "b52c4c7328da34360cd00f7bcdf40fa89a38bf768c147eed232b479aaf54de8b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.660590458021034,
+  "load_seconds": 2.0921756669995375,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1218035712,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1173,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "9393e095ad87436cc6d42f03",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0512.jpg",
+    "canvas_id": "ark:/61561/9a9f5463015fb3430876896793942ab6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9a9f5463015fb3430876896793942ab6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9a9f5463015fb3430876896793942ab6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "STAHL, HENRY, AUGUSTE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0512.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/9393e095ad87436cc6d42f03.jpg",
+      "sha256": "71a5a8f376b63ffad03bbce9dd33bcfceaa9c2308c1cf5725ef623be122faa25",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.137054,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "1d8e26f9e995f7b67011467e4879f4d57000cae0c8381c45f6761e7949d3bdb8",
+      "visual_hash": "fbd32046795ea920c2ac0a94d52ef2ce7088715eeb7d014ddfb547533b13928f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "71a5a8f376b63ffad03bbce9dd33bcfceaa9c2308c1cf5725ef623be122faa25",
+    "bytes": 1059403,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8945b958b31f26cb282f6920.png",
+    "page_id": "8945b958b31f26cb282f6920",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/9393e095ad87436cc6d42f03.jpg",
+    "crop_sha256": "cd1e195c710eaef39469f73a83288fd81f8a9be0d0232880ba100addc1a1f3fc"
+  }
+}

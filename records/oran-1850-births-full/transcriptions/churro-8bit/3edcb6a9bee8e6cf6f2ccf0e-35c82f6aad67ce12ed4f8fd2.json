@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b535ec1658eff8c3ef839db71636590d2c8540d60d2a53925a0e8cc32780abea",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "35c82f6aad67ce12ed4f8fd2",
+  "page_id": "3edcb6a9bee8e6cf6f2ccf0e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or testimonies from Algiers, dated September 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 712.</Line>\n        <Line>en</Line>\n        <Line>Rosalie</Line>\n        <Line>Amorte,</Line>\n        <Line>en</Line>\n        <Line>Espagne</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-09-18\">\n        <Paragraph>\n          <Line>L'autre jour, en cinquante huit septembre à sept heures</Line>\n          <Line>du matin, devant monsieur Pierre Nicolas Edouard David, adjoint au maire</Line>\n          <Line>de la ville d'Oran, algérie, pour remplir les fonctions d'huissier,</Line>\n          <Line>par testament du maire, est comparu le sieur Verner Arieste,</Line>\n          <Line>natif de San Miguel, agé de vingt cinq ans, journalier, domicilié</Line>\n          <Line>demeurant à la mosquée de Barguentok, lequel a déclaré</Line>\n          <Line>que le quinze septembre courant à sept heures du matin il entré</Line>\n          <Line>dans son habitation en enfant de sonne femme, qui est nommée</Line>\n          <Line>de la declarant et de dame Juana Bueno, née de Cra Dada,</Line>\n          <Line>clépagny âgé de vingt trois ans, sans profession, son épouse legitime</Line>\n          <Line>demeurant au logis et donne d'enfant le prenom de Rosalie</Line>\n          <Line>en presence desdits factes en presence des sieurs Joseph</Line>\n          <Line>agé de vingt cinq ans, journalier, et Joseph Cartier, agé de vingt</Line>\n          <Line>trois ans, journalier, tous les deux domiciliés et demeurant à la mosquée</Line>\n          <Line>de Barguentok, faubourg d'Oran, et le tout fait en presence desdits</Line>\n          <Line>comparans ont donné satisfaction, sous affaire de l'Etat civil avec signé</Line>\n          <Line>avec le sieur Maurice Valuins, interprete en allemagne</Line>\n          <Line>l'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 713.</Line>\n        <Line>Maria</Line>\n        <Line>Pigato,</Line>\n        <Line>en</Line>\n        <Line>France.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-09-18\">\n        <Paragraph>\n          <Line>L'autre jour en Cinquante huit septembre à huit heures</Line>\n          <Line>du matin, devant monsieur Pierre Nicolas Edouard David, adjoint au</Line>\n          <Line>mairie de la ville d'Oran, (algérie) délégué pour remplir les fonctions</Line>\n          <Line>d'officier de l'Etat civil, par testament du maire, est comparu le sieur</Line>\n          <Line>Jose Pegato, natif de Corillon (Etat ne des) agé de vingt huit</Line>\n          <Line>ans, publier, domicilié demeurant à Ogerue Enquessa, le</Line>\n          <Line>quel a déclaré que le quinze septembre courant à sept heures du</Line>\n          <Line>jour, il était dans son habitation en enfant de sonne femme, qui est</Line>\n          <Line>non presente de la declarant et de dame Magdalene Pichere,</Line>\n          <Line>notre paroisse (calabes sardes) agée de vingt quatre ans, sans profession</Line>\n          <Line>sonne presente legitime demeurant au logis, et donne d'enfant le</Line>\n          <Line>prenom de Maria en presence desdits factes en presence</Line>\n          <Line>desdits comparans et sous affaire de l'Etat civil avec signé</Line>\n          <Line>avec le sieur Maurice Valuins, interprete en allemagne</Line>\n          <Line>l'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/3edcb6a9bee8e6cf6f2ccf0e.png",
+    "sha256": "b535ec1658eff8c3ef839db71636590d2c8540d60d2a53925a0e8cc32780abea",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.079117,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "fb5bf87b05ab96ec7363250f43ba9f799a51322ed1436387fbfcbcc0ac374fe9",
+    "visual_hash": "a6b16be49786baf51d4f587ba94ceda9ed0f5f400bae3ed5fa8eca824b50d8a8",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.19483562499954,
+  "load_seconds": 2.201170667001861,
+  "peak_mlx_bytes": 6090294675,
+  "process_peak_rss_bytes": 1355153408,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1139,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e927d01b3b2de64ded21fe76",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0061.jpg",
+    "canvas_id": "ark:/61561/9602429304dfb32ce895897411245e23/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9602429304dfb32ce895897411245e23/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9602429304dfb32ce895897411245e23",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "ANIORTE, ROSALIA"
+    },
+    "declared_width": 4484,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0061.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4484,
+    "info_height": 3104,
+    "width": 4484,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/e927d01b3b2de64ded21fe76.jpg",
+      "sha256": "04b782891b64c8fd71984658b585dba74ee060e35cedadc0d24395c6eef3fced",
+      "width": 4484,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.058075,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "30ef435c3dd985e43351dd48a5a757049ddc50fc613c24dfd515e0adbe507f6f",
+      "visual_hash": "d870e395bdae0e696ac240432c6d2c4b50d5f504c77cdaa2af22e183579df274",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "04b782891b64c8fd71984658b585dba74ee060e35cedadc0d24395c6eef3fced",
+    "bytes": 755596,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/3edcb6a9bee8e6cf6f2ccf0e.png",
+    "page_id": "3edcb6a9bee8e6cf6f2ccf0e",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2322,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/e927d01b3b2de64ded21fe76.jpg",
+    "crop_sha256": "b535ec1658eff8c3ef839db71636590d2c8540d60d2a53925a0e8cc32780abea"
+  }
+}

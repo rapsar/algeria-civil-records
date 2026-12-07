@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "15267cc00c984d4dfd2aafcd8b14f6b17f847e92a95a62203ca8e7f68e6aacc3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "884ace8c1bc136b2965edb41",
+  "page_id": "e1f9adb5a7dc6e460aaae3d0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of declarations regarding the deaths of individuals and other administrative notes.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>42 V</PageNumber>\n    </Header>\n    <Body>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Le S<Emphasis type=\"underline\">r</Emphasis> Massoud Stampouli, marchand de</Line>\n          <Line>Tabac, demeurant rue de Genes, n<Emphasis type=\"underline\">o</Emphasis> 10, âgé</Line>\n          <Line>de quarante ans:</Line>\n          <Line>Lequel nous a déclaré que hier, à dix heures</Line>\n          <Line>du matin, il est décédé dans la maison du S<Emphasis type=\"underline\">r</Emphasis></Line>\n          <Line>faratgi, agent de police, rue montabar,</Line>\n          <Line>dans numéro, le nommé Gossessi, -</Line>\n          <Line>nègre, âgé de trente-cinq ans, son parent.</Line>\n          <Line>Cette déclaration faite en présence des</Line>\n          <Line>Sieurs faratgi, agent de police, âgé de</Line>\n          <Line>quarante &amp; un ans, susnommé, &amp; Tilali,</Line>\n          <Line>boutanger, âgé de cinquante ans, demeurant</Line>\n          <Line>à Sidi lehavary.</Line>\n          <Line>Le présent acte de décès signé par</Line>\n          <Line>nous, officier de l'etat-civil, &amp; le S<Emphasis type=\"underline\">r</Emphasis> Nahon</Line>\n          <Line>Interprète de la sour-Intendance civile d'Oran,</Line>\n          <Line>le Comparant &amp; les temoins ayant déclaré</Line>\n          <Line>ne le savoir.</Line>\n          <Line>approuvé le mot nègre</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lesseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 91.</Line>\n        <Line>Missaoud</Line>\n        <Line>Et bol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-07-23\">\n        <DateLine>\n          <Line>L'an mil huit cent trente-sept, le Vingt</Line>\n          <Line>trois Juillet, à huit heures &amp; demi du</Line>\n          <Line>matin, devant nous, Charles-Fascal Lesseps,</Line>\n          <Line>maire, officier de l'etat civil à orans,</Line>\n          <Line>(afrique) est comparu:</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Le Sime Echoa Etbol, marchand,</Line>\n          <Line>âgé de quarante ans, demeurant rue de</Line>\n          <Line>Zurich, n<Emphasis type=\"underline\">o</Emphasis> 6;</Line>\n          <Line>Lequel nous a déclaré que hier, à dix</Line>\n          <Line>heures du soir, il est décédé, en son domicile</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 37.14278037499753,
+  "load_seconds": 1.8831371249980293,
+  "peak_mlx_bytes": 4524351290,
+  "process_peak_rss_bytes": 2435661824,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 863,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7ca7176a2371024c18d02261",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0645.jpg",
+    "canvas_id": "ark:/61561/87e2f7b0938189f642c5c7e546881f34/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-87e2f7b0938189f642c5c7e546881f34/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-87e2f7b0938189f642c5c7e546881f34",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "GOMINI, [SANS]"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0645.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "ce4fffd8ea0ccc23ec69125567b4fa8abf0771e570265c395111b19b2413574c",
+    "bytes": 913497,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/e1f9adb5a7dc6e460aaae3d0.png",
+    "page_id": "e1f9adb5a7dc6e460aaae3d0",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/7ca7176a2371024c18d02261.jpg",
+    "crop_sha256": "15267cc00c984d4dfd2aafcd8b14f6b17f847e92a95a62203ca8e7f68e6aacc3"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9c58ae02e82c2521c3a4e665c500b81982b24c83ac1408e7b178be89e0a5e70f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "affa5889b88fce937d064a1f",
+  "page_id": "3645e98dd53386b477483cc1",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Two marriage declaration entries from a French marriage register, dated July 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 593.</Line>\n        <Line>Antonio</Line>\n        <Line>Corrés,</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-07-18\">\n        <Paragraph>\n          <Line>Le dit huit Cinq Vingt huit Juillet à neuf heures</Line>\n          <Line>dix minutes, devant nous François Léon, maire de la ville d'Oran, Algérie, officier de l'état</Line>\n          <Line>civil, et comparut la veuve Ventura Genis, épouse du</Line>\n          <Line>sieur Pasqual (Simon) Sagé femme, âgée de Cinquante dix ans,</Line>\n          <Line>domiciliée à Oran rue de Toulouse, laquelle reconnut</Line>\n          <Line>avoir déclaré qu'elle avait épousé Félicité Courant à dix heures du soir,</Line>\n          <Line>la nommé Isabella Chicano, née de mère Espagnole</Line>\n          <Line>et de père Algérien, couturière, épouse du sieur Antonio Corris, née</Line>\n          <Line>de mère Espagnole et de père Algérien, âgée de trente trois ans, domiciliée</Line>\n          <Line>à Oran rue de Genis, et au même lieu conjugal</Line>\n          <Line>d'un enfant de son premier mariage qui est en prison, et à qui on donne</Line>\n          <Line>le prénom de Antonio ; ces présentations et déclarations faites en</Line>\n          <Line>présence du sieur José Pelous, cordonnier, âgé de trente neuf</Line>\n          <Line>ans, domicilié à Oran place de l'armée ; et Francisco</Line>\n          <Line>Lepitz, âgé de quarante ans, cordonnier, domicilié à Oran rue de la mairie ; et</Line>\n          <Line>l'un et l'autre faits du présent acte de mariage les comparant ont dit ne s'en écrire</Line>\n          <Line>de l'Etat civil avons signé au bureau. Mesathieu Albouy intygrt</Line>\n          <Line>assimulé.</Line>\n          <Line>Albouy</Line>\n          <Line>F. G. Renaud (Léon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 594.</Line>\n        <Line>Mesathieu</Line>\n        <Line>Corchman</Line>\n        <Line>Israélite.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-07-18\">\n        <Paragraph>\n          <Line>Le dit huit Cinq Vingt huit Juillet à neuf heures du</Line>\n          <Line>matin, devant nous François Léon, maire de la ville d'Oran, Algérie, officier de l'état civil et comparu</Line>\n          <Line>le sieur Baruch Corchman, née de mère Israélite, âgée de trente ans,</Line>\n          <Line>domiciliée à Oran rue d'Autobitz, et qui est en prison ; et à qui on donne</Line>\n          <Line>le prénom de Israël ; ces présentations et déclarations faites en</Line>\n          <Line>présence du sieur Frati Zhabou, natalisé d'Algérie, âgé de vingt deux</Line>\n          <Line>ans, sans profession, et au même lieu conjugal d'un enfant de son premier mariage qui est en</Line>\n          <Line>prison ; ces présentations et déclarations faites en présence des</Line>\n          <Line>comparants et de l'un et l'autre faits du présent acte de mariage les comparant</Line>\n          <Line>ont dit ne s'en écrire de l'Etat civil.</Line>\n          <Line>Baruch Corchman</Line>\n          <Line>F. G. Renaud (Léon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Stamp description=\"Circular stamp with text 'J. L. B.' and a central design.\"/>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/3645e98dd53386b477483cc1.png",
+    "sha256": "9c58ae02e82c2521c3a4e665c500b81982b24c83ac1408e7b178be89e0a5e70f",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.084686,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ef55863e3a824fb41a1ecca29baef323064fa1f485c15b32cf3b011669e0e608",
+    "visual_hash": "26dc83168504c49005983374f11e7522f139ec9be85a30b3dd0cd3b39af1cbca",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.94489587499993,
+  "load_seconds": 2.302932624996174,
+  "peak_mlx_bytes": 6115919329,
+  "process_peak_rss_bytes": 2342486016,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1115,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ad5c70b0001c7a6c21e45009",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0024.jpg",
+    "canvas_id": "ark:/61561/c415cd7e79a834d64604caa9b18f0e77/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-c415cd7e79a834d64604caa9b18f0e77/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-c415cd7e79a834d64604caa9b18f0e77",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "TORRES, ANTONIO"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0024.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/ad5c70b0001c7a6c21e45009.jpg",
+      "sha256": "c95b09e5c4ce901a2512739e0e8c7dba946419190f5342353ede588d303b5850",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.077438,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f96b0a46bc7227a6cdce4075b1f9a75880c07da8934708d985508c8b8f4ff686",
+      "visual_hash": "d7391f56058a899c62099be1f4758dfed5f08d1612e06d58029b630f5e13b245",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c95b09e5c4ce901a2512739e0e8c7dba946419190f5342353ede588d303b5850",
+    "bytes": 843675,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/3645e98dd53386b477483cc1.png",
+    "page_id": "3645e98dd53386b477483cc1",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2321,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/ad5c70b0001c7a6c21e45009.jpg",
+    "crop_sha256": "9c58ae02e82c2521c3a4e665c500b81982b24c83ac1408e7b178be89e0a5e70f"
+  }
+}

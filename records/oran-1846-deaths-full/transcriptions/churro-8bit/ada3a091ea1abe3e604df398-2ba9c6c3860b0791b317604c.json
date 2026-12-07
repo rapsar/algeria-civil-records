@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f34959aebc428edae6e44327bc9b209e915cd034e6effb28475d0fb02f910768",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2ba9c6c3860b0791b317604c",
+  "page_id": "ada3a091ea1abe3e604df398",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two death records from Oran, Algeria, dated October 1918.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>10</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 809</Line>\n        <Line>Jean</Line>\n        <Line>Ericou</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>quoi nous avons dressé le présent acte de décès,</Line>\n          <Line>que des témoins ont signé avec nous, officier</Line>\n          <Line>de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le vingt trois</Line>\n          <Line>octobre, à neuf heures et demie du matin, nous</Line>\n          <Line>Charles Pascal Lefébure, Maire de la ville d'Oran</Line>\n          <Line>officier de l'état civil ; sur l'avis qui nous a été</Line>\n          <Line>donné par M. Ader, officier d'administration comptable</Line>\n          <Line>de l'hôpital militaire de cette ville, que le nommé</Line>\n          <Line>Jean Ericou, natif de Fumel, arrondissement de</Line>\n          <Line>vilheureuse sur Lot, département de Lot et Garonne,</Line>\n          <Line>veuf de dame Anne Nadau, colon, domicilié et</Line>\n          <Line>demeurant à Kergauthah, banlieue d'Oran, entre au</Line>\n          <Line>dit hôpital le vingt octobre courant à neuf heures</Line>\n          <Line>du soir, y est décédé le vingt un octobre présent</Line>\n          <Line>arrivée à neuf heures du soir à l'âge de quarante huit ans</Line>\n          <Line>accompagné du sieur Joseph Charles Mezin, âgé</Line>\n          <Line>de trente sept ans, employé, domicilié et demeurant</Line>\n          <Line>à Kergauthah, sus dit ; et Joaquin Grech, âgé</Line>\n          <Line>de vingt un ans, employé domicilié et demeurant</Line>\n          <Line>à Oran, rue Napoléon, nous avons</Line>\n          <Line>transporté au lieu ci-dessus indiqué, où il</Line>\n          <Line>nous a été déclaré que le dit Jean Ericou</Line>\n          <Line>est réellement décédé. De quoi nous avons dressé</Line>\n          <Line>le présent acte de décès que les dits témoins</Line>\n          <Line>ont signé avec nous, après lecture faite.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Mezin</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 810</Line>\n        <Line>Jean</Line>\n        <Line>Peters</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le</Line>\n          <Line>vingt trois octobre à neuf heures trois quart</Line>\n          <Line>du matin, nous Charles Pascal Lefébure, Maire</Line>\n          <Line>de la ville d'Oran (algerie) officier de l'état civil</Line>\n          <Line>sur l'avis qui nous a été donné par M. Ader,</Line>\n          <Line>officier d'administration comptable de l'hôpital militaire</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/ada3a091ea1abe3e604df398.png",
+    "sha256": "f34959aebc428edae6e44327bc9b209e915cd034e6effb28475d0fb02f910768",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.202789,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "903ddbe767d085a21972a2c67c42ed11581c261a093ed1347c4ac849a05c8a40",
+    "visual_hash": "7ae1e5b0c1447c63a10d76905dc89b6eb8c7a2ccf19e4303b2b6a12c945f83f6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.22756204198231,
+  "load_seconds": 2.3660802920057904,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2352939008,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1000,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5abc9b6c73d8615fd982a1f2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0529.jpg",
+    "canvas_id": "ark:/61561/7d20acb90517cffa54750c0e19d294ce/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7d20acb90517cffa54750c0e19d294ce/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7d20acb90517cffa54750c0e19d294ce",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "PETERS, JEAN"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0529.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/5abc9b6c73d8615fd982a1f2.jpg",
+      "sha256": "6ad931cb45e2e53a478f12cf9a91a574de80ff3e829e0d5b3b5ba56c32d64e7e",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.202179,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2f6974067b91147e70b1b386d6d5de6d9b67eb976534a02784e752e98f35ffc0",
+      "visual_hash": "6c6f839e743c500d80659dc571f324640e8214bebaaf1f322c050208c22f5cc3",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "6ad931cb45e2e53a478f12cf9a91a574de80ff3e829e0d5b3b5ba56c32d64e7e",
+    "bytes": 1314571,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/ada3a091ea1abe3e604df398.png",
+    "page_id": "ada3a091ea1abe3e604df398",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/5abc9b6c73d8615fd982a1f2.jpg",
+    "crop_sha256": "f34959aebc428edae6e44327bc9b209e915cd034e6effb28475d0fb02f910768"
+  }
+}

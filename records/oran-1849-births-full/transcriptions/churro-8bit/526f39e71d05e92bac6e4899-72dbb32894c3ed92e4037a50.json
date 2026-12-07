@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c410b1b72396ed7cd8e409ca72f1d2df95c3e30d723fe2fa43bdef6c2c3f7ee1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "72dbb32894c3ed92e4037a50",
+  "page_id": "526f39e71d05e92bac6e4899",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made in Oran, Algeria, concerning a birth and other events, dated October 1818.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>181</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c. REPUBLIQUE FRANCAISE\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 798</Line>\n        <Line>Maria Rosa</Line>\n        <Line>A rediles</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1818-10-18\">\n        <Paragraph>\n          <Line>laquelle nous à déclaré que le jour d'hier à dix heures du soir</Line>\n          <Line>la dame madelaine combi, âgée de trente ans, domicilié et</Line>\n          <Line>demeurant à Oran, place d'Orléans, épouse légitimi du sieur</Line>\n          <Line>Giovanni Bautista Delmonte, âgé de vingt sept ans, marbrier</Line>\n          <Line>actuellement en voyage, est accouché au domicile conjugal d'un</Line>\n          <Line>Enfant du sexe feminin qui nous est présenté, et auquel on veult</Line>\n          <Line>donner des preuves de Olympia Virginia, la dite présentation</Line>\n          <Line>et déclaration faite en présence des sieurs, Jacques</Line>\n          <Line>Cardieu, âgé de quarante six ans, marchand de conserves</Line>\n          <Line>demeurant à Oran, place Kolbels et David Savia, âgé de</Line>\n          <Line>vingt neuf ans, marbrier, demeurant à Oran, rue d'Orléans</Line>\n          <Line>bois deux domiciliés à Oran. Et lecture faite des preuves et</Line>\n          <Line>de la naissance des corps par l'un des notaires officiers de</Line>\n          <Line>l'état civil. approuvé la nature d'un mot</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. Bonnet</Line>\n          <Line>David Savia</Line>\n          <Line>J. Maire</Line>\n          <Line>J. Maire</Line>\n          <Line>(Libres)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1818-10-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante huit le douze Octobre, à trois</Line>\n          <Line>heures du soir, Inouï nous Jean Jules Arnaud (libre) Maire de la</Line>\n          <Line>ville d'Oran (Algérie) officier de l'état civil à comparu, le sieur</Line>\n          <Line>Pedro Perez, âgé de trente six ans, Bergeron, domicilié et demeurant</Line>\n          <Line>à la mosquée faubourg d'Oran, de qui nous à déclaré que le</Line>\n          <Line>dix octobre courant à dix heures du soir, le nommé Isabel</Line>\n          <Line>Martinez, âgé de quarante six ans, Journalier et</Line>\n          <Line>demeurant à Oran, place des carrières, épouse du sieur Francisco</Line>\n          <Line>Arediles, âgé de quarante huit ans, Cultivateur, actuellement</Line>\n          <Line>parti pour l'Espagne; est accouché au domicile conjugal d'un</Line>\n          <Line>Enfant du sexe feminin qui nous est présenté et auquel on donne</Line>\n          <Line>des preuves de Maria Rosa la dite présentation et</Line>\n          <Line>déclaration faite en présence des sieurs Francisco Galindo,</Line>\n          <Line>âgé de quarante cinq ans, Portefair, demeurant à la Mosquée</Line>\n          <Line>et Jose Richard, âgé de quarante six ans, Journalier</Line>\n          <Line>demeurant à Oran, rue d'Orléans, bois deux domiciliés à Oran. Et</Line>\n          <Line>lecture faite des preuves et de la naissance des corps par l'un des notaires</Line>\n          <Line>officiers de l'état civil approuvé la nature d'un mot</Line>\n          <Line>du sieur Salas interprète en cette Mairie et le déclarant</Line>\n          <Line>pedro perez</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. Maire</Line>\n          <Line>J. Maire</Line>\n          <Line>(Libres)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/526f39e71d05e92bac6e4899.png",
+    "sha256": "c410b1b72396ed7cd8e409ca72f1d2df95c3e30d723fe2fa43bdef6c2c3f7ee1",
+    "width": 2318,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.12912,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "73fd701bae75428077135aac3e4762ec7946ee700c52ffea37202b4ef1e4c1df",
+    "visual_hash": "cc19fc05d214c90eafb1af42b9a672f59bbfd0beaf77f9b3dd4db5aa81b93ceb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.307908040995244,
+  "load_seconds": 2.243342040979769,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 1642135552,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1202,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "415ce92e928ad43b34428e82",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0297.jpg",
+    "canvas_id": "ark:/61561/0294b72de87d0d017271970118b2f4d4/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0294b72de87d0d017271970118b2f4d4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0294b72de87d0d017271970118b2f4d4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "TORREGROSA, CAMILA, TERESA"
+    },
+    "declared_width": 4475,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0297.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4475,
+    "info_height": 3104,
+    "width": 4475,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/415ce92e928ad43b34428e82.jpg",
+      "sha256": "58fd930ff0d041bffcc848fc8f630d969e83edf56a3e866b381b2428fbddf678",
+      "width": 4475,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.130539,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a687c65754987a4e728aa32bbb3c26f1a8d285725052325bff49e247264b29ad",
+      "visual_hash": "d4c3ec63b777caaffd4706961ea70c860f7d0ff693ad87c02e043331520f7118",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "58fd930ff0d041bffcc848fc8f630d969e83edf56a3e866b381b2428fbddf678",
+    "bytes": 1121973,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/526f39e71d05e92bac6e4899.png",
+    "page_id": "526f39e71d05e92bac6e4899",
+    "side": "right",
+    "crop_box": [
+      2157,
+      0,
+      4475,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/415ce92e928ad43b34428e82.jpg",
+    "crop_sha256": "c410b1b72396ed7cd8e409ca72f1d2df95c3e30d723fe2fa43bdef6c2c3f7ee1"
+  }
+}

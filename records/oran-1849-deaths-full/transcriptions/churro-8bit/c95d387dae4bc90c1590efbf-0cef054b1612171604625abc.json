@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3469fd88030e6c398f2b1c2311d5803c9ef266b0c3d6fd1ece63e0e0deca168d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0cef054b1612171604625abc",
+  "page_id": "c95d387dae4bc90c1590efbf",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page 72 of a French notarial register from the 19th century, detailing two marriage applications.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>72</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1777</Line>\n        <Line>Salomon</Line>\n        <Line>Darmon</Line>\n        <Line>Gravité</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, à une heure de relevé, Devant nous Jean Jérôme Lebon,</Line>\n          <Line>Maire de la Ville d'Oran (Algérie) officier de l'Etat civil, ~</Line>\n          <Line>Tout comparut les Sieurs Zacharie ben Jehou, Imprimeur</Line>\n          <Line>âgé de trente ans, demeurant à Oran, rue de milan; Salomon</Line>\n          <Line>Sadia Bouker, âgé de trente cinq ans, demeurant à Oran, Place</Line>\n          <Line>blanche, lesquels ont déclaré que le nommé Salomon Darmon,</Line>\n          <Line>Mason âgé de trente ans, Epoux légitime de Mme</Line>\n          <Line>Steua, est décédé hier deux novembre. Et lecture faite,</Line>\n          <Line>les comparants ont déclaré ne savoir si</Line>\n          <Line>guer; En conséquence, nous officier de</Line>\n          <Line>l'Etat civil avons seul signé le présent acte.</Line>\n          <Line>Le Maire</Line>\n          <Line>J P Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1778</Line>\n        <Line>Maria Rosa</Line>\n        <Line>Echaiz</Line>\n        <Line>—</Line>\n        <Line>Espagnole</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf à une heure dix</Line>\n          <Line>minutes de relevé Devant nous Jean Jérôme Lebon</Line>\n          <Line>(Lebon) maire de la ville d'Oran (Algérie) officier</Line>\n          <Line>de l'Etat Civil. Tont comparut les Sieurs Ramon</Line>\n          <Line>Marsian, âgé de trente trois ans, Cordonnier, domicilié</Line>\n          <Line>et demeurant à Oran rue de Lodi; et Antonio Gomez,</Line>\n          <Line>âgé de trente ans, journalier, domicilié et demeurant à</Line>\n          <Line>Oran rue Desquesne. Lesquels nous ont déclaré que</Line>\n          <Line>la nommée Maria Rosa Echaiz, âgée de trente</Line>\n          <Line>quatre ans, couturière, célibataire, née a Vitoria</Line>\n          <Line>province d'Olava (Espagne) fille légitime de feu</Line>\n          <Line>Juan Inacio Echaiz et de Dépunte Maria</Line>\n          <Line>Quero. est décédée hier à huit heures du soir à son</Line>\n          <Line>domicile. Et lecture faite du présent acte de décès,</Line>\n          <Line>les déclarants parlant français ont dit ne savoir écrire</Line>\n          <Line>Nous officier de l'Etat civil avons signé approuvé une</Line>\n          <Line>lettre rayée.</Line>\n          <Line>Le Maire</Line>\n          <Line>J P Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c95d387dae4bc90c1590efbf.png",
+    "sha256": "3469fd88030e6c398f2b1c2311d5803c9ef266b0c3d6fd1ece63e0e0deca168d",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.180283,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b02a2f8a8693df2d64c4121710d073e3235be8ed0162985149385ea9349b2ef5",
+    "visual_hash": "1e7c1f0e7d0039449bc75fd03ebb69673685f1de117e0ac1410bdbe037c3a70f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.596395374974236,
+  "load_seconds": 2.2274404170457274,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1144782848,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 988,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f28a7e5d0ef033180b70e5bb",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0030.jpg",
+    "canvas_id": "ark:/61561/8ba02329f5617b6054ec8193ce5bf54d/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8ba02329f5617b6054ec8193ce5bf54d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8ba02329f5617b6054ec8193ce5bf54d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "PENALBA, [SANS]"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0030.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/f28a7e5d0ef033180b70e5bb.jpg",
+      "sha256": "ee0f68cb8ee880b99509a01b1612bee0ebcaa48c18644a51cf67506047c81907",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.18071,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8e8732e471804754b04f8d8714e3b957de2942a2ad87ae2a725bfdf059c6b28e",
+      "visual_hash": "c054ff603b72627ab74a14f37e87deb87aff781d142f44d2f019346e587aa652",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ee0f68cb8ee880b99509a01b1612bee0ebcaa48c18644a51cf67506047c81907",
+    "bytes": 1077021,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c95d387dae4bc90c1590efbf.png",
+    "page_id": "c95d387dae4bc90c1590efbf",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/f28a7e5d0ef033180b70e5bb.jpg",
+    "crop_sha256": "3469fd88030e6c398f2b1c2311d5803c9ef266b0c3d6fd1ece63e0e0deca168d"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b3df81dae448f877e3ab95ffed1c266ee733832d3de30148f16de3e0c1e652ab",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0db3f3f8432179a81bcb348d",
+  "page_id": "58103ff061e09343a95f5709",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated September 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 645</Line>\n        <Line>Bernard</Line>\n        <Line>David</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>natif de Dunkerque Département du Nord âgé</Line>\n          <Line>de quarante ans tailleur d'habits, Domicilié et demeu=</Line>\n          <Line>=rant à Oran faubourg De Kergunthah et henri</Line>\n          <Line>Guillaume, âgé de Vingt huit ans Infirmier</Line>\n          <Line>de première Classe à l'hôpital militaire d'Oran</Line>\n          <Line>y demeurant en garnison à Oran, Domicilié à Pernes</Line>\n          <Line>département de la Haute Saône, lesquels nous</Line>\n          <Line>ont déclaré qu'hier Vingt huit Septembre présente</Line>\n          <Line>année à quatre heures du matin le nommé</Line>\n          <Line>Edouard Constant natif de Dunkerque</Line>\n          <Line>département du Nord fils légitime du premier</Line>\n          <Line>déclarant et de Sophie Jeanne Perte, native</Line>\n          <Line>de Dunkerque sardit âgée de Vingt ans sans pro=</Line>\n          <Line>=fession son épouse est décédé dans l'habitation</Line>\n          <Line>de ses auteurs à l'âge de deux ans et six mois</Line>\n          <Line>Et, lecture faite du présent acte de décès, les</Line>\n          <Line>Comparans ont signé avec nous Officiers de</Line>\n          <Line>l'état civil. approuvé le mot neuf Surchargé</Line>\n          <Line>Signé: Guillaume, Truât et Besseps Maire</Line>\n          <Line>Pour copie conforme</Line>\n          <Line>Le maire</Line>\n          <Line>\n            <Emphasis type=\"other\">E. Lepey</Emphasis>\n          </Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Etant enfil huit cent quarante sept le Vingt</Line>\n          <Line>neuf Septembre a neuf heures du matin Nous</Line>\n          <Line>Charles Pascal Lessyrs Maire de la Ville d'Oran</Line>\n          <Line>(Algérie) Officier de l'état Civil sur l'avis</Line>\n          <Line>qui nous a été donné par M. Ceder Officier</Line>\n          <Line>d'Administration Comptable de l'hôpital</Line>\n          <Line>militaire de cette Ville que le nommé</Line>\n          <Line>Bernard David natif de Pénétrange,</Line>\n          <Line>département de la Mosurthe fils de Chrétien</Line>\n          <Line>et de Catherine Schmidt célibataire, Tonnelier</Line>\n          <Line>demeurant à Oran rue de la Mosquée entré au</Line>\n          <Line>dit hôpital le Vingt Six Septembre présente année</Line>\n          <Line>y est décédé le Vingt Six Septembre à Six</Line>\n          <Line>heures du matin à l'âge de trente huit ans accom=</Line>\n          <Line>pagné des Sieurs Antoine Schacaluga âgé de trente</Line>\n          <Line>trois ans afficheur public, domicilié et demeurant</Line>\n          <Line>à Oran rue Philippe et Joseph Salas âgé de</Line>\n          <Line>Vingt trois ans, employé domicilié et demeurant</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/58103ff061e09343a95f5709.png",
+    "sha256": "b3df81dae448f877e3ab95ffed1c266ee733832d3de30148f16de3e0c1e652ab",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.083221,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c5f115307259d87189874ea36ac3526c39b4adaf8f46ac0ced291a214fff89db",
+    "visual_hash": "efee111528123db7ecb8e6d3bf2d8afd4c3d61c6daa5aa705428e4e97e21d25a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.918121750000864,
+  "load_seconds": 2.1021705829771236,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1885519872,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 994,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "1ed24516d440ce1186f77bea",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0402.jpg",
+    "canvas_id": "ark:/61561/098cb485b73e7033502c95b6fefe9479/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-098cb485b73e7033502c95b6fefe9479/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-098cb485b73e7033502c95b6fefe9479",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "MARECHAL, VICTOIRE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0402.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/1ed24516d440ce1186f77bea.jpg",
+      "sha256": "035b95b3ca3e8b55a670ef6bd614d1b669c21e3c759e006c8b7afc6ca8b90b0d",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.064682,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "eb33cf247285347f9dcb0280e21effca26052e15e59879321f6298241769041a",
+      "visual_hash": "d2a45046e000684a5854a7c6d81fe35eeb425b7fcb6b57936eb45da5c74e068d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "035b95b3ca3e8b55a670ef6bd614d1b669c21e3c759e006c8b7afc6ca8b90b0d",
+    "bytes": 750202,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/58103ff061e09343a95f5709.png",
+    "page_id": "58103ff061e09343a95f5709",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/1ed24516d440ce1186f77bea.jpg",
+    "crop_sha256": "b3df81dae448f877e3ab95ffed1c266ee733832d3de30148f16de3e0c1e652ab"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d92726e7ded668eddaa38817f0a0ea4bf6c5b96082a0df290be503f9d27ee0ba",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ea862daa336be0510b101fc6",
+  "page_id": "1b130d88b31232cf6e7d1211",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before notary in Oran, Algeria, dated December 28, 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1394</Line>\n        <Line>Juan Lopez</Line>\n        <Line>=</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante Le Vingt</Line>\n          <Line>cinq Decembre à huit heures et demie du matin</Line>\n          <Line>Devant nous Pierre Nicolas Edouard David,</Line>\n          <Line>Adjoint délégué pour remplir les fonctions de</Line>\n          <Line>maire et d'officier de l'Etat civil de la Ville</Line>\n          <Line>d'Oran, sont comparus les nommés Antonio</Line>\n          <Line>Lopez, âgé de quarante cinq ans, sous</Line>\n          <Line>deux Journaliers, domiciliés et demeurant</Line>\n          <Line>à Barqueta, Jaubourg d'Oran ; lesquels</Line>\n          <Line>nous ont déclaré que le nommé Jean</Line>\n          <Line>Lopez, âgé de quatre ans et demi, natif de</Line>\n          <Line>Norelda / Espagne / fils du premier déclarant et de</Line>\n          <Line>seule franchise Albert, est décédé hier à neuf heures</Line>\n          <Line>du soir, au domicile paternel sus indiqué. Lecture</Line>\n          <Line>faite, les comparants ayant dit ne savoir signer,</Line>\n          <Line>nous officier de l'Etat civil avons signé avec l'inter-</Line>\n          <Line>prète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Malavine</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1395</Line>\n        <Line>Charles Durand</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante Le Vingt</Line>\n          <Line>cinq Decembre à neuf heures du matin, devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, Adjoint</Line>\n          <Line>délégué pour remplir les fonctions de</Line>\n          <Line>maire et d'officier de l'Etat civil de la</Line>\n          <Line>Ville d'Oran, sont comparus les Sieurs</Line>\n          <Line>Auguste Désiré Squiroli âgé de trente un</Line>\n          <Line>ans, domicilié et demeurant à Oran, rue</Line>\n          <Line>Philippe, Jacques Léopold Ferdinandi Thiry,</Line>\n          <Line>âgé de vingt Sept ans, tous deux employés</Line>\n          <Line>à l'hôpital civil d'Oran, le second y de-</Line>\n          <Line>meurant, lesquels nous ont déclaré que le</Line>\n          <Line>nommé Charles Durand, maçon, céliba-</Line>\n          <Line>taire, âgé de vingt Six ans, natif de Bercillat,</Line>\n          <Line>Canton de Châtelet, / Creuse / fils de Pierre, et</Line>\n          <Line>de Marie et de Marie Maillet, est décédé hier à</Line>\n          <Line>Six heures du soir, à l'hôpital susdit. Et</Line>\n          <Line>lecture faite, les déclarants ont signé avec</Line>\n          <Line>nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>A. Squiroli J. Thiery</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/1b130d88b31232cf6e7d1211.png",
+    "sha256": "d92726e7ded668eddaa38817f0a0ea4bf6c5b96082a0df290be503f9d27ee0ba",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.162201,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "680e270de51e996b7cf1dc889576922f6f5cefe52ce87cef1a4875683c0b4e0c",
+    "visual_hash": "c4ab01db5ca556c4d92192eba1f95eb1df1f2e093470d0e230ecc597cc379696",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.04345937499966,
+  "load_seconds": 2.0442952499997773,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2720202752,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1062,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "200097a5fb4a4d99134db8b4",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0016.jpg",
+    "canvas_id": "ark:/61561/4b3ce71fdc21c311be63c1281035db70/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4b3ce71fdc21c311be63c1281035db70/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4b3ce71fdc21c311be63c1281035db70",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "RICCIARTE, RAMON"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0016.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/200097a5fb4a4d99134db8b4.jpg",
+      "sha256": "d8b965a65cefef6ce6f2f8f889f2754261b384ccdef5b83150076542c3db661d",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.158829,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9ba36d22046ae181e369064a9a7868c0f4979d680a039d16735b35fe6e5db74e",
+      "visual_hash": "e2882e1e7bd05e8c02eed7f9e9645ce02fcb84cfd79974431c315edc0418e6e3",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d8b965a65cefef6ce6f2f8f889f2754261b384ccdef5b83150076542c3db661d",
+    "bytes": 1149220,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/1b130d88b31232cf6e7d1211.png",
+    "page_id": "1b130d88b31232cf6e7d1211",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/200097a5fb4a4d99134db8b4.jpg",
+    "crop_sha256": "d92726e7ded668eddaa38817f0a0ea4bf6c5b96082a0df290be503f9d27ee0ba"
+  }
+}

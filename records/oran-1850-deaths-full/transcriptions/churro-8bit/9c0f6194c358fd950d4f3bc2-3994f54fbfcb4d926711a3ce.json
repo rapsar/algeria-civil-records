@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "46dc37372e9f19423dd0bce1308e30021d8cdfb33b4de86e48495023ef0a77dc",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3994f54fbfcb4d926711a3ce",
+  "page_id": "9c0f6194c358fd950d4f3bc2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Page from a French marriage register from Oran, Algeria, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1374</Line>\n        <Line>Dolores Tomas</Line>\n        <Line>Epouse Dias</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante et vingt un</Line>\n          <Line>Decembre à huit heures du matin, Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, adjoint délégué,</Line>\n          <Line>pour remplir les fonctions de Maire et officier de</Line>\n          <Line>l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les Sieurs Thomas Planellas, âgé de Trente un</Line>\n          <Line>ans, Médecin, domicilié à Oran, rue</Line>\n          <Line>d'Orléans, et Raphaël Deloli, âgé de Vingt huit</Line>\n          <Line>ans, Maître de musique, domicilié demeurant</Line>\n          <Line>à Oran, rue de Tunis, lesquels nous ont déclaré,</Line>\n          <Line>que la nommée Dolores Tomas Epouse d'Anto-</Line>\n          <Line>nio Dias, âgée d'auquante sept ans, Natale</Line>\n          <Line>de Royales /Espagne / est décédé le Vingt Décembre</Line>\n          <Line>courant à huit heures du soir, en son domicile, Rue</Line>\n          <Line>Joubert. Lecture faite, les comparants ont signé avec</Line>\n          <Line>nous officier de l'Etat civil, à l'exception du</Line>\n          <Line>Second, qui a déclaré ne savoir signer.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>Planellas</Line>\n          <Line>David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1375</Line>\n        <Line>Djilali</Line>\n        <Line>Bou</Line>\n        <Line>Mohammed</Line>\n        <Line>Indigène</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le Vingt un Dé-</Line>\n          <Line>cembre à Dix heures du matin, Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et officier</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Auguste Désiré Squaroli, âgé de</Line>\n          <Line>Trente un ans, domicilié à Oran,</Line>\n          <Line>rue Philippe, et Jacques Léopold Ferdinand</Line>\n          <Line>Thiery, âgé de Vingt sept ans, tous deux</Line>\n          <Line>Employés à l'hôpital civil d'Oran, le Second</Line>\n          <Line>y demeurant, lesquels nous ont déclaré que</Line>\n          <Line>le nommé Djilali Bou Mohammed</Line>\n          <Line>d'âge inconnu, Nativé de Késsma /Afrique/</Line>\n          <Line>sans autres renseignements, est décédé aujour-</Line>\n          <Line>d'hui Vingt un courant à une heure du matin,</Line>\n          <Line>à l'hôpital civil d'Oran. Lecture faite, les</Line>\n          <Line>Comparants ont signé avec nous officier</Line>\n          <Line>de l'Etat civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>Squaroli</Line>\n          <Line>Thiery</Line>\n          <Line>David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/9c0f6194c358fd950d4f3bc2.png",
+    "sha256": "46dc37372e9f19423dd0bce1308e30021d8cdfb33b4de86e48495023ef0a77dc",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.150711,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b6f8965f81fe05d1f2ffe7508a74c856d762824061f35f71ce2e85f89d73d749",
+    "visual_hash": "32945869b4b035d99db7d8caedbf1b593e5574bb3b6ecebc12eabb0689624d88",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.5814166250002,
+  "load_seconds": 2.084819083000184,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2578563072,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1101,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "26cf639d248c6661a0644c21",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0011.jpg",
+    "canvas_id": "ark:/61561/7bd97972ad4d8795a3bb9bc9daee594b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7bd97972ad4d8795a3bb9bc9daee594b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7bd97972ad4d8795a3bb9bc9daee594b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "TOMAS, DOLORES"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0011.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/26cf639d248c6661a0644c21.jpg",
+      "sha256": "35b8765008c12a7b6f1042bd56f9c2eb6857e565feedf93b6369c7160ff0f6a0",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.138763,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "934f856f8d2da6ba753632c5721238fdecebc9116e52957537dc6c36b974b32c",
+      "visual_hash": "4d890c9491ee09897ec16655ae4d84ac9636f41bb31ea707c1e53fa7514ef967",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "35b8765008c12a7b6f1042bd56f9c2eb6857e565feedf93b6369c7160ff0f6a0",
+    "bytes": 1072084,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/9c0f6194c358fd950d4f3bc2.png",
+    "page_id": "9c0f6194c358fd950d4f3bc2",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/26cf639d248c6661a0644c21.jpg",
+    "crop_sha256": "46dc37372e9f19423dd0bce1308e30021d8cdfb33b4de86e48495023ef0a77dc"
+  }
+}

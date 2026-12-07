@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "bd8bd6b875e7e494f72838e141df38563118f043aa230e99ed1b3a4aa7a07ca2",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "aaf395b0c359529c063042d8",
+  "page_id": "559af9fb80387e01c6d766c1",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial deed concerning the declaration of death of Michæla Maria de Loreto Bernard and the presentation of the death certificate.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>de Chansdelles, demeurant à Oran, impasse Lisbonne</Line>\n        <Line>No. 4, &amp; Pelmo Troucodo, âgé de cinquante ans,</Line>\n        <Line>Capitaine en premier au Bataillon-Léger d'afrique,</Line>\n        <Line>en garnison en cette ville ;</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Lesquels ont déclaré qu'aujourd'hui, à six</Line>\n        <Line>heures du matin, est décédé, impasse Lisbonne</Line>\n        <Line>No. 4, à l'âge de vingt-deux ans, demoiselle</Line>\n        <Line>Michæla-maria de Loreto Bernard, ~</Line>\n        <Line>fille du sieur Nicolas Bernard, fabricant de</Line>\n        <Line>Chansdelles, âgé de soixante-et-onze ans, ~</Line>\n        <Line>demeurant au susdit, &amp; de la feue Margarita</Line>\n        <Line>Coll, native de Gibraltar, ainsi que sa</Line>\n        <Line>fille défunte, &amp; décédée à Oran le deux</Line>\n        <Line>août mil huit cent trente-six.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les déclarans signé avec nous, le</Line>\n        <Line>présent acte de décès, après lettre.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Blanchard</Line>\n        <Line>Franois Bernard</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>No. 112.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Frederic Henry-</Line>\n        <Line>Edouard</Line>\n        <Line>Schneider.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L’an mil huit cent trente-sept, le vingt-</Line>\n        <Line>deux août, à neuf heures du matin.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Devant nous, Charles Pascal Lebdeps, ~</Line>\n        <Line>maire, officier de l’etat civil à Oran</Line>\n        <Line>(afrique), est comparu le sieur Charles-</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 35.946539500000654,
+  "load_seconds": 1.8245120420033345,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2519449600,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 669,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d5ba772f369c187f2cbec58a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0656.jpg",
+    "canvas_id": "ark:/61561/1ee53ab960354055750d91ef8dba2b39/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1ee53ab960354055750d91ef8dba2b39/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1ee53ab960354055750d91ef8dba2b39",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "SCHNEIDER, FREDERIC, HENRY, EDOUARD"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0656.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "d12a58d7f2abd54521672e47b17beb92146cf3098edce69ceb7f6feb8652c33b",
+    "bytes": 902253,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/559af9fb80387e01c6d766c1.png",
+    "page_id": "559af9fb80387e01c6d766c1",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/d5ba772f369c187f2cbec58a.jpg",
+    "crop_sha256": "bd8bd6b875e7e494f72838e141df38563118f043aa230e99ed1b3a4aa7a07ca2"
+  }
+}

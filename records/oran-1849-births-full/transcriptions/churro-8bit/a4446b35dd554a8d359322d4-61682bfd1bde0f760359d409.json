@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "34564797dd91517a785ecdb196997f7daa24a672b84026fd2ae22e7e4e21bbeb",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "61682bfd1bde0f760359d409",
+  "page_id": "a4446b35dd554a8d359322d4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°420</Line>\n        <Line>Francisco</Line>\n        <Line>Segué</Line>\n        <Line>Epagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-05-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le Vingt un Mai, à</Line>\n          <Line>huit heures trois quarts du matin, devant nous Jean Felix</Line>\n          <Line>Renaud, (Libon) Maire de la ville d'Oran (Algérie) officier de l'état</Line>\n          <Line>civil a comparu le sieur Benito Botella, boulanger, âgé</Line>\n          <Line>de vingt neuf ans, domicilié et demeurant à Bergant Lah</Line>\n          <Line>faubourg d'Oran. lequel nous a déclaré que le dix neuf Mai</Line>\n          <Line>cierant, à deux heures du matin, la nommée Bénita Pons,</Line>\n          <Line>ménagère, âgée de trente ans, épouse légitime du sieur Victoriano</Line>\n          <Line>Segué, maçon, âgé de trente quatre ans, domicilié et demeurant</Line>\n          <Line>au dit Bergant Lah, en aucune de conjugal d'un</Line>\n          <Line>enfant du sexe masculin qui nous est présenté et auquel on</Line>\n          <Line>donne le prénom de Francisc, les dettes présentation et déclaration</Line>\n          <Line>faites en présence des sieurs Manuel Bastos, âgé de soixante</Line>\n          <Line>ans, marchand de tabac, demeurant au dit Bergant Lah, et</Line>\n          <Line>Ion Pascal, âgé de quarante un ans, journalier, demeurant</Line>\n          <Line>à Oran, rue de la Bonne, le premier domicilié à Bergantlah</Line>\n          <Line>le second à Oran. Et, lecture faite depuis acte de naissance</Line>\n          <Line>les comparans parlant français ont déclaré ne savoir écrire</Line>\n          <Line>à l'exception du sieur Manuel Bastos qui a signé avec</Line>\n          <Line>nos, officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Munuel S. Bastos</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°421</Line>\n        <Line>Abraham</Line>\n        <Line>Boazis</Line>\n        <Line>Indigène</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-05-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt un Mai, à midi,</Line>\n          <Line>devant nous Jean Felix Renaud (Libon), Maire de la ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état civil, a comparu le sieur Joseph Boazis,</Line>\n          <Line>marchand ambulant, âgé de trente six ans, domicilié et demeurant</Line>\n          <Line>à Oran, place Blanche; lequel nous a déclaré qu'hier Vingt Mai</Line>\n          <Line>à dix heures du matin, il est né en son domicile, un enfant du sexe</Line>\n          <Line>masculin, qu'il nous présente et auquel il déclare vouloir donner</Line>\n          <Line>le prénom d'Abraham, déclarant l'avoir eu de dame Simha</Line>\n          <Line>Hammou, ménagère, âgée de vingt six ans, son épouse, domicilié</Line>\n          <Line>avec lui; les dettes présentation et déclaration faites en présence des sieurs</Line>\n          <Line>Abraham Alibhoul, âgé de trente deux ans, maître d'école, demeurant</Line>\n          <Line>rue Nagram et Abraham Benitza, âgé de trente un ans</Line>\n          <Line>Cordonnier, demeurant place Blanche, tous deux domicilié à</Line>\n          <Line>Oran. Et lecture faite du présent acte de naissance, le dernier timbré</Line>\n          <Line>à déclaré ne savoir écrire, les autres comparans ont signé avec nous, officier</Line>\n          <Line>de l'état civil, tous parlant français. Approuvé en mot reçu quel.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/a4446b35dd554a8d359322d4.png",
+    "sha256": "34564797dd91517a785ecdb196997f7daa24a672b84026fd2ae22e7e4e21bbeb",
+    "width": 2323,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.179443,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "80a140974d47bcd153d6a1a4ceda6af55c8d458ca4a079aef71e4e244eca07f0",
+    "visual_hash": "2ddf5f8515de14a050c2b5b9cdc87bc532070d75adaa3d8768a213d09d8975c0",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.90612683299696,
+  "load_seconds": 1.9868342080153525,
+  "peak_mlx_bytes": 6090294675,
+  "process_peak_rss_bytes": 940965888,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1265,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "80b305f320c7c8bd4f2effca",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0200.jpg",
+    "canvas_id": "ark:/61561/88c935549e20a1e9224774925a2a15bd/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-88c935549e20a1e9224774925a2a15bd/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-88c935549e20a1e9224774925a2a15bd",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "SEGUI, FRANCISCO"
+    },
+    "declared_width": 4486,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0200.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4486,
+    "info_height": 3104,
+    "width": 4486,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/80b305f320c7c8bd4f2effca.jpg",
+      "sha256": "31011ef40d89f01ac920d933eefa849f62ec35399b7c08456d167f942418a73f",
+      "width": 4486,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.17955,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "b64081eee09788d5204f0c4a16f654a0dd2bc0b0bc9466b11d84ff9c7035a0a6",
+      "visual_hash": "76de292672719dcb2019c1422b94ce72d6d6c3f3ecb04ad4b91410584ea3a838",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "31011ef40d89f01ac920d933eefa849f62ec35399b7c08456d167f942418a73f",
+    "bytes": 1259217,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/a4446b35dd554a8d359322d4.png",
+    "page_id": "a4446b35dd554a8d359322d4",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2323,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/80b305f320c7c8bd4f2effca.jpg",
+    "crop_sha256": "34564797dd91517a785ecdb196997f7daa24a672b84026fd2ae22e7e4e21bbeb"
+  }
+}

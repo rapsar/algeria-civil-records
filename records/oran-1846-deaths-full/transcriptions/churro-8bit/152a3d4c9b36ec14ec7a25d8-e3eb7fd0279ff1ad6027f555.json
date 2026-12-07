@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6b7545e9b58a5864a79612644e762004f8b697120a3d0abb4cc10f0d526bf55c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e3eb7fd0279ff1ad6027f555",
+  "page_id": "152a3d4c9b36ec14ec7a25d8",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Page 153.</PhysicalDescription>\n    <Description>Page from a French marriage register, likely from the 19th century, detailing entries for the year 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>153</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 488</Line>\n        <Line>Pierre Simon</Line>\n        <Line>Lanfranchi</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Heading type=\"other\">\n          <Line>— Crémont — Gabary —</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lestephan</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le deux Juillet, à neuf heures</Line>\n          <Line>du matin, Devant nous Charles Pascal Lepers, Maire de la ville</Line>\n          <Line>d'Oran (Algérie) officier de l'état civil, sont comparus les sieurs Lanfranchi,</Line>\n          <Line>natif de Vitera, arrondissement d'Oran, département de la corse, âgé de trente</Line>\n          <Line>quatre ans, maître menuisier domicilié et demeurant à Oran, rue de Honcourt, et Charles Carlin, âgé de</Line>\n          <Line>Quarante ans, menuisier, domicilié et demeurant à Oran, même rue</Line>\n          <Line>que le précédent, lesquels nous ont déclaré qu'ils, premiers, étaient à</Line>\n          <Line>quatre heures du soir, Le nommé Pierre Simon, natif d'Alcanda</Line>\n          <Line>province d'Alcanda (Espagne) âgé de vingt neuf ans, sans</Line>\n          <Line>profession, son épouse, est décédé au domicile de, ses auteurs à</Line>\n          <Line>l'âge de deux ans. Et telles faits du présent acte de décès, les com-</Line>\n          <Line>parans ont signé avec nous, Officiers de l'état civil.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 489</Line>\n        <Line>Marie</Line>\n        <Line>Saurel</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Heading type=\"other\">\n          <Line>Lanfranchi Charles Carlin</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lestephan</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le trois Juillet, à</Line>\n          <Line>une heure de relevée Devant nous Charles Pascal Lepers</Line>\n          <Line>Maire de la ville d'Oran (Algérie) Officier de l'état</Line>\n          <Line>civil, sont comparus les sieurs, Augustin Parais, âgé</Line>\n          <Line>de quarante deux ans, tonnelier, domicilié et demeurant</Line>\n          <Line>à Oran, passage Maufrais, et Louis Wols, âgé de trente</Line>\n          <Line>deux ans, garçon boucher, domicilié et demeurant à</Line>\n          <Line>Oran rue Philippe, lesquels nous ont déclaré qu'ils</Line>\n          <Line>deux Juillet présente année, à dix heures du soir la nommée</Line>\n          <Line>Marie, native d'Oran, fille légitime de feuur Alexandre Honoré</Line>\n          <Line>Saurel, natif d'Embeun, département des hauts alpes,</Line>\n          <Line>âgé de trente sept ans, pharmacien, domicilié et demeurant</Line>\n          <Line>à Oran, rue Philippe n°109 et de Dame Marie félicité Salabert,</Line>\n          <Line>native de Cannes, arrondissement de Frasse (Var) âgée</Line>\n          <Line>de Vingt huit ans, son épouse légitime, et déclaré à l'âge de quinze</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/152a3d4c9b36ec14ec7a25d8.png",
+    "sha256": "6b7545e9b58a5864a79612644e762004f8b697120a3d0abb4cc10f0d526bf55c",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.177414,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "2bba22bece4853fb5d86e707887d7ec6ea54559646c944510a6ac6ded0491944",
+    "visual_hash": "ab656e7ff6712599ffa60eed2bf513276356b329d32b7498dfb68f9e00157d69",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.67359879199648,
+  "load_seconds": 2.1881914580008015,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1543192576,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1085,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6753db09c3c0b0aebe15edec",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0394.jpg",
+    "canvas_id": "ark:/61561/703941f05e1af7dc4d2bb0bf29e3fbf3/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-703941f05e1af7dc4d2bb0bf29e3fbf3/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-703941f05e1af7dc4d2bb0bf29e3fbf3",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "LEVRERO, EDUARDO"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0394.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/6753db09c3c0b0aebe15edec.jpg",
+      "sha256": "618aaf51f5e6936aead8cb437dfa5bf07f712ce68a838f4faaf548e38a419e6b",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.18428,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c8f99cbd9ea2fb6842eb52dc09ae6da0e3f091d6401b23c46bdbd77259bf88a3",
+      "visual_hash": "59e3d937bba66e56bb360375ab165a0c01717034c64911898b95b7fd4d385ebf",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "618aaf51f5e6936aead8cb437dfa5bf07f712ce68a838f4faaf548e38a419e6b",
+    "bytes": 1141599,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/152a3d4c9b36ec14ec7a25d8.png",
+    "page_id": "152a3d4c9b36ec14ec7a25d8",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4303,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/6753db09c3c0b0aebe15edec.jpg",
+    "crop_sha256": "6b7545e9b58a5864a79612644e762004f8b697120a3d0abb4cc10f0d526bf55c"
+  }
+}

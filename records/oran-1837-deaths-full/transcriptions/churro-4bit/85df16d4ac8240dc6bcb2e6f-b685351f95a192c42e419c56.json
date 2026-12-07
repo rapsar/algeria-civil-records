@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "46fc11de80e4d52e47ee4d32b5e88c049b7f8ba53726818fe165b22f8b3cc3c7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b685351f95a192c42e419c56",
+  "page_id": "85df16d4ac8240dc6bcb2e6f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Excerpt from a historical French document, likely a legal or administrative record from the late 19th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>antonio Pastor, âgé de quarante-sept ans,</Line>\n        <Line>Boulanger, Demeurant à oran rue de Vienne</Line>\n        <Line>11°-14; et Joseph Gilabert, âgé de vingt-quatre</Line>\n        <Line>ans, maçon, demeurant impasse quatre-Bran</Line>\n        <Line>11°-10; lesquels nous ont déclaré, conformément</Line>\n        <Line>au certificat, ci- rapporté, de Mr le Docteur</Line>\n        <Line>Blanc, que hier, à sept heures du soir, est</Line>\n        <Line>décédé au Domicile ci-dessus indiqué, de Antonis</Line>\n        <Line>Pastor, rue De Vienne 11°-14, le sieur Juan Pastor,</Line>\n        <Line>frère de ce dernier, veuf depuis huit ans de</Line>\n        <Line>Josefa Ruiz son épouse, âgé de trente-six</Line>\n        <Line>ans, garçon Boulanger, rue d'Orléans 11°-12, y demeurant,</Line>\n        <Line>natif d'Orkuela (Espagne), le 2e témoin</Line>\n        <Line>non parent du défunt.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et les dits comparans ont signé avec</Line>\n        <Line>nous, officiers de l'Etat-civil, le présent acte</Line>\n        <Line>de décès, après lecture faite, à l'exception</Line>\n        <Line>du dit sieur antonio Pastor qui a déclaré</Line>\n        <Line>ne savoir écrire.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>P. Lefseps</Line>\n        <Line>Le mairie</Line>\n        <Line>C</Line>\n        <Line>Joseph Gilabert</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Ex. 184.</Line>\n        <Line>Catherine-Victoire</Line>\n        <Line>Thomas</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cents trente-sept, le Deux-</Line>\n        <Line>Décembre, à neuf heures du matin devant</Line>\n        <Line>Charles-Pascal Lefseps, Maire, officier</Line>\n        <Line>de l'Etat-civil à oran (afrigue), sont</Line>\n        <Line>compares, les sieurs Louis Thomas, âgé de</Line>\n        <Line>quarante-sept ans, Seintre en Bâtiments</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 28.19797066699539,
+  "load_seconds": 1.5747759170044446,
+  "peak_mlx_bytes": 4558490863,
+  "process_peak_rss_bytes": 2109407232,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 760,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "daf160bd3710eeec97ade896",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0011.jpg",
+    "canvas_id": "ark:/61561/e0406de3f1d9f5512761d5603a4bb5f5/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e0406de3f1d9f5512761d5603a4bb5f5/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e0406de3f1d9f5512761d5603a4bb5f5",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "CARBONEL, ISABELLE"
+    },
+    "declared_width": 4335,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0011.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4335,
+    "height": 3136,
+    "format": "JPEG",
+    "sha256": "4ddbff57cf4373b9bfe87f3c49ba138f0de4c62343b4a9535038eccb22e7b72d",
+    "bytes": 960582,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/85df16d4ac8240dc6bcb2e6f.png",
+    "page_id": "85df16d4ac8240dc6bcb2e6f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2247,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/daf160bd3710eeec97ade896.jpg",
+    "crop_sha256": "46fc11de80e4d52e47ee4d32b5e88c049b7f8ba53726818fe165b22f8b3cc3c7"
+  }
+}

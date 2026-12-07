@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "74c61b049f3a5e08edd3e31ae00f6384e5b6bdb7ae111b67381246f86bf8a39f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c8747c0fc1cea7c36788d1bf",
+  "page_id": "bb056890f23fd4284d8b2d8d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Excerpt from a French administrative or legal record, likely from the 19th century, detailing a death declaration and a subsequent comparison.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>que hier, à cinq heures du soir, il est décédé</Line>\n        <Line>dans la maison rue de l'hôpital, habitée par</Line>\n        <Line>le nègre Barga, le nommé Abdallah ben</Line>\n        <Line>Betaïd, son fils, âgé de quatre ans ;</Line>\n        <Line>&amp; de alissa benazh hamed, sa femme légitime,</Line>\n        <Line>demeurant avec le déclarant.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Cette déclaration, faite en présence des</Line>\n        <Line>nomsés Feratchi, agent de police, âgé de</Line>\n        <Line>quarante ans, demeurant rue de l'hôpital, n°</Line>\n        <Line>&amp; de Mezaoud Stampouli, ouvrier en tabacs,</Line>\n        <Line>âgé de trente-cinq ans, demeurant rue</Line>\n        <Line>philippe, n° 12.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le présent acte de décès signé par</Line>\n        <Line>nous, officier de l'Etat-civil, le déclarant</Line>\n        <Line>&amp; les témoins ne s'abstient d'inscrire, en</Line>\n        <Line>présence de Joseph abraham, sous-inspecteur</Line>\n        <Line>de police, faisant fonction d'interprète.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>P. Lefebvre</Line>\n        <Line>Le maire</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 98.</Line>\n        <Line>un</Line>\n        <Line>Martocai</Line>\n        <Line>un</Line>\n        <Line>Reboa.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent trente-sept, le trois</Line>\n        <Line>août, à trois heures de relevée, devant</Line>\n        <Line>nous, Charles Pascal Lefebre, maire,</Line>\n        <Line>officier de l'Etat-civil à Oran (afrigue),</Line>\n        <Line>est comparu :</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>La femme Mimoun herboa, âgée</Line>\n        <Line>de Vingt-quatre ans, épouse de Mimoun</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/bb056890f23fd4284d8b2d8d.png",
+    "sha256": "74c61b049f3a5e08edd3e31ae00f6384e5b6bdb7ae111b67381246f86bf8a39f",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.126312,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "30ad1e992cacee1158101e9b0ab159e54c84e7d1b5b489a92463d0b04b679b9b",
+    "visual_hash": "dc2959e0740776a81f0b45b15e9b9c6ec64fd93012944163f47307e220c2bdbb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.29509141699236,
+  "load_seconds": 2.6232197920035105,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 2752774144,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 721,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "74a0e912953edc01ad2d95d6",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0649.jpg",
+    "canvas_id": "ark:/61561/62cdf9524ea823cab62b992f1077cdca/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-62cdf9524ea823cab62b992f1077cdca/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-62cdf9524ea823cab62b992f1077cdca",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "REBOA, MARTOCAI"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0649.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "c0a77d0a86c5232b492ab170cdbde233e1b0101e8ab800fab415be0538e74052",
+    "bytes": 875737,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/bb056890f23fd4284d8b2d8d.png",
+    "page_id": "bb056890f23fd4284d8b2d8d",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/74a0e912953edc01ad2d95d6.jpg",
+    "crop_sha256": "74c61b049f3a5e08edd3e31ae00f6384e5b6bdb7ae111b67381246f86bf8a39f"
+  }
+}

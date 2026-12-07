@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "27996c257cb41a0fe3747fcf876d91d115d30df7f75ea81ebd4f3d6ebea62e76",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "21c731fc612d9281c54e2efd",
+  "page_id": "16d6c6bc2cdffac8d61749dd",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration in Oran, Algeria, dated November 17, 1843, and a related entry from November 13, 1844.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>100</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 1F 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>n° 1943</Line>\n        <Line>Joseph</Line>\n        <Line>Olive.</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1843-11-17\">\n        <DateLine>\n          <Line>Le <Emphasis type=\"underline\">Vingt</Emphasis> Novembre, à huit heures dix minutes du matin, devant</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>vous Jean <Emphasis type=\"underline\">Elie</Emphasis> Renaud Lebon, Maire de la ville d'Oran</Line>\n          <Line>Algérie. Officier de l'état Civil, Sous Comparus, les</Line>\n          <Line>Sieurs Pascal Arcasa, Cigarrer, âgé de trente deux</Line>\n          <Line>ans, domicilié et demeurant à la Mosquée de Kergantah</Line>\n          <Line>et Augustin Marques, Mémissier, âgé de huit deux</Line>\n          <Line>ans, domicilié et demeurant à Oran, rue d'Austerlitz</Line>\n          <Line>lesquels parlant français, nous ont déclaré, que</Line>\n          <Line>le nommé Joseph Olive, ferblantier, époux légitime</Line>\n          <Line>de Maria Arcasa, est décédé en son domicile</Line>\n          <Line>rue Napoléon, le onze Novembre Courant, à</Line>\n          <Line>vingt heures du matin, à l'âge de quarante deux</Line>\n          <Line>ans. Et lecture faite du présent acte de décès les</Line>\n          <Line>comparans interrogés de le signer ont déclaré ne</Line>\n          <Line>savoir écrire, en conséquence, Vous Officier de l'état civil</Line>\n          <Line>avons Seul Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. P. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1944.</Line>\n        <Line>Français</Line>\n        <Line>Pausler</Line>\n        <Line>espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1844-11-13\">\n        <DateLine>\n          <Line>Le <Emphasis type=\"underline\">onze</Emphasis> Novembre</Line>\n          <Line>à huit heures vingt minutes du matin, devant vous Jean</Line>\n          <Line>Elie Renaud Lebon, Maire de la Ville d'Oran (Algérie)</Line>\n          <Line>Officier de l'état Civil, Sous Comparus, les Sieurs Manuel</Line>\n          <Line>Bastos, Cigarrer, âgé de soixante deux ans, domicilié et</Line>\n          <Line>demeurant à Oran, à la Mosquée faubourg de la ville; et Jaques</Line>\n          <Line>Canovas boulangers, âgé de vingt ans, demeurant au même lieu</Line>\n          <Line>que le précédent, lesquels parlant français nous ont déclaré que la</Line>\n          <Line>nommée Francisca Fauster, d'origine de Mahon (Baléares)</Line>\n          <Line>épouse légitime de Joseph Vidal, marchand de Vermicelle, est</Line>\n          <Line>décédée, hier, onze novembre Courant, à huit heures du soir,</Line>\n          <Line>au domicile de sa fille, Maria Vidal, à la mosquée de Kergantah,</Line>\n          <Line>à l'âge de cinquante deux ans, et S'ensuit faite du présent acte</Line>\n          <Line>de décès, le premier Comparant a seul signé avec nous</Line>\n          <Line>officier de l'état civil, le sieur Canova ayant déclaré</Line>\n          <Line>ne savoir écrire de ce interpellé.</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. P. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/16d6c6bc2cdffac8d61749dd.png",
+    "sha256": "27996c257cb41a0fe3747fcf876d91d115d30df7f75ea81ebd4f3d6ebea62e76",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.19841,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ae02e15c1620014e1356f188c17dfb0ccfbcb58e6ddc5b044e49c157a6ac2e50",
+    "visual_hash": "37fa59ce5b126eab3b47f00f0a115df0b18102c309453ef8d9b5ee380fc02894",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.015592833049595,
+  "load_seconds": 2.129237374989316,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2837757952,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1195,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b51f260a4a95041dce785f3b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0072.jpg",
+    "canvas_id": "ark:/61561/b52437b712bf471a3a9aaa93db93c3ef/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b52437b712bf471a3a9aaa93db93c3ef/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b52437b712bf471a3a9aaa93db93c3ef",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "FAUSTER, FRANCISCA"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0072.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/b51f260a4a95041dce785f3b.jpg",
+      "sha256": "890730009460ed002188421242e328722b88906844b8ca25d89bafcc85863068",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.187073,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "dddeb05488fbde899f34b3df8ee7017f7522acc260bc24b29e62947defef6c7c",
+      "visual_hash": "e5ea72f3c486a380c7b9df7177e0b617b673f0f391e7c53fd926b483806d02fc",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "890730009460ed002188421242e328722b88906844b8ca25d89bafcc85863068",
+    "bytes": 1148992,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/16d6c6bc2cdffac8d61749dd.png",
+    "page_id": "16d6c6bc2cdffac8d61749dd",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/b51f260a4a95041dce785f3b.jpg",
+    "crop_sha256": "27996c257cb41a0fe3747fcf876d91d115d30df7f75ea81ebd4f3d6ebea62e76"
+  }
+}

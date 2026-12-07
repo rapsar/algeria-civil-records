@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b2fdae8b6dea760b458abd41919c200fd9264eb67f3096361139e089db7fa7f9",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "009434eb642c7decd5e21872",
+  "page_id": "0fd19195368e9fc334847201",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Two testimony entries from a French police or court record book, dated May 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14</PageNumber>\n      <FolioNumber>102</FolioNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 393.</Line>\n        <Line>Joseph</Line>\n        <Line>Mansano</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-05-18\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante huit mai à trois heures de l'après midi,</Line>\n          <Line>devant nous François Bernard Lebon, chevalier de la Légion d'honneur, maire</Line>\n          <Line>de la ville d'Oran, Algérie, officier de l'Instruction publique, et comparant Jose</Line>\n          <Line>Mansano, natif d'Elbues (Espagne) journalier, âgé de trente ans, domicilié</Line>\n          <Line>à Oran rue Richelieu, lequel nous a déclaré que ayant huit</Line>\n          <Line>années lors du matin, il est né dans la petite maison du sexe</Line>\n          <Line>féminin qu'il nous présente et lui disant M. de Dame Rafaela Hernandez,</Line>\n          <Line>notaire du même pays que le suivi, âgé trente huit ans, domicilié à</Line>\n          <Line>Demeurant même maison que le dit avant son épouse, il désirait rentrer</Line>\n          <Line>demain à l'enfant le premier de Joseph, et présentation de déclarations</Line>\n          <Line>faite en présence du sieurs Fernand Seriot, journalier, âgé dix huit ans,</Line>\n          <Line>demeurant 8, boulevard Carnot, place de l'armée, et Ramon</Line>\n          <Line>Pelapied, chauffeur, âgé de vingt trois ans, domicilié à</Line>\n          <Line>la mosquée de l'Argentiere faubourg d'Oran, et le dit fidele des</Line>\n          <Line>primes attendus pour la comparant en dit négociant, nous</Line>\n          <Line>officier de l'état civil avons signé avec le sieur Joseph Salas, interprète</Line>\n          <Line>en cette mairie</Line>\n          <Line>J Salas</Line>\n          <Line>P. G. Henriet</Line>\n          <Line>Chabas</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 394</Line>\n        <Line>Juan</Line>\n        <Line>Antonio</Line>\n        <Line>Delacasa</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-05-18\">\n        <Paragraph>\n          <Line>Le mait huit Cent Cinquante le trois mai à trois heures Primit</Line>\n          <Line>ensemble de l'après midi, devant nous François Bernard Lebon,</Line>\n          <Line>chevalier de la Légion d'honneur, maire de la ville d'Oran, Algérie,</Line>\n          <Line>officier de l'Instruction publique, et comparant le sieur Juan Delacasa, natif</Line>\n          <Line>d'Almeria (Espagne) journalier, âgé de trente huit ans,</Line>\n          <Line>demeurant à la mosquée de l'Arguentiere faubourg d'Oran, lequel nous</Line>\n          <Line>a déclaré que le jour d'hier deux mois courant à sept heures du soir il</Line>\n          <Line>est venu dans son habitat avec un enfant du sexe masculin qu'il</Line>\n          <Line>a comparu devant le dit Antoin Delacasa, marié avec la</Line>\n          <Line>journalier de l'Arguentiere faubourg d'Oran, et Cristoval</Line>\n          <Line>Rodriguez, journalier, âgé de quatorze ans, domicilié</Line>\n          <Line>à la mosquée de l'Arguentiere faubourg d'Oran, et le dit fidele des</Line>\n          <Line>primes attendus pour la comparant, les comparans ont dit ne savoir</Line>\n          <Line>rien, nous, maire de la ville d'Oran, officier de l'état civil avons signé</Line>\n          <Line>avec le sieur Joseph Salas, interprète en cette mairie</Line>\n          <Line>J Salas</Line>\n          <Line>J. F. Henriet (Archiv.)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/0fd19195368e9fc334847201.png",
+    "sha256": "b2fdae8b6dea760b458abd41919c200fd9264eb67f3096361139e089db7fa7f9",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.18544,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "4111fa44ae6217a99abadec08653e9fa0d694f7e9cafb5e17a0afb60f92bf442",
+    "visual_hash": "1172eca9b1036d543c1d8dcb67aba4afd7908264e727b0ecfb907705fb6472bf",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.11413312500008,
+  "load_seconds": 2.112524874999508,
+  "peak_mlx_bytes": 6067194549,
+  "process_peak_rss_bytes": 1895137280,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1229,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "112a64595161173a6bdea2a6",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0689.jpg",
+    "canvas_id": "ark:/61561/e9a648d3119d140b0a16bbb98c2d8fe2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e9a648d3119d140b0a16bbb98c2d8fe2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e9a648d3119d140b0a16bbb98c2d8fe2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "MACCIO, THERESE"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0689.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/112a64595161173a6bdea2a6.jpg",
+      "sha256": "06f5d656e43a22290cb519a23a1f91cb610adcd00d9f35f32e96027b94254449",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.190369,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "71149866d363973e3c70a01b5118ea039b3c1545b00dd9a2961fce1e7abbfb82",
+      "visual_hash": "966f2269ecc2561afc76885fabde8e4deed9c300c2ea409185a0221870d5183c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "06f5d656e43a22290cb519a23a1f91cb610adcd00d9f35f32e96027b94254449",
+    "bytes": 1384770,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/0fd19195368e9fc334847201.png",
+    "page_id": "0fd19195368e9fc334847201",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/112a64595161173a6bdea2a6.jpg",
+    "crop_sha256": "b2fdae8b6dea760b458abd41919c200fd9264eb67f3096361139e089db7fa7f9"
+  }
+}

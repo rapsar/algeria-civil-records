@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "05a43f55b86510801cc9b132c99ab3b1996a980f30d348fa2c3768d5d4ddfcdd",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "fd62e88a587853cbb34326ed",
+  "page_id": "8574a59cef0825c90471daef",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial or legal declaration from the late 18th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>Lesquels nous ont déclaré qu'aujourd'hui, à dix heures du</Line>\n        <Line>matin, est décédée en son domicile rue d'Austerlitz, n°25,</Line>\n        <Line>à l'âge de cent ans, la nommée Mariem-bent-Salomon,</Line>\n        <Line>fille de Salomon et de Saaru, sa mère.</Line>\n        <Line>Et a le sieur Joseph Abraham Signé avec nous le</Line>\n        <Line>présent acte de Décès, comme nous ayans Servi d'Interprète, l'un</Line>\n        <Line>des Comparans, Moimoun Darmon, ayant déclaré ne pas le Savoir.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>D. Lesseps</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 36.</Line>\n        <Line>Louis</Line>\n        <Line>Paralieu</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an Mil huit Cent trente-sept, le Dix-huit Mars,</Line>\n        <Line>à huit heures du matin, Devant nous, Charles-Pascal</Line>\n        <Line>Lesseps, Maire, Officier de l'Etat-Civil à Oran, (Afrique),</Line>\n        <Line>Les Sieurs Paralieu (Jean), âgé de trente-six ans, Voiturier,</Line>\n        <Line>Demeurant rue d'Orléans, n°10. ; et Antonio Gomes, âgé de</Line>\n        <Line>de Cinquante-Cinq ans, Journalier, demeurant Rue</Line>\n        <Line>Napoléon, n°49;</Line>\n        <Line>Lesquels nous ont déclaré qu'hier, à cinq heures</Line>\n        <Line>du Soir, est Décédé au domicile paternel, à l'âge de sept</Line>\n        <Line>jours, le nommé Louis, fils du dit Paralieu (Jean), et</Line>\n        <Line>de Colasse Gomes, sa mère.</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 27.16505008400054,
+  "load_seconds": 1.4791904160010745,
+  "peak_mlx_bytes": 4524034369,
+  "process_peak_rss_bytes": 2439282688,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 633,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d5559190120ecc9f2bd834bd",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0622.jpg",
+    "canvas_id": "ark:/61561/68816bb3097647d4a815b884084480fe/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-68816bb3097647d4a815b884084480fe/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-68816bb3097647d4a815b884084480fe",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "SALOMON, MARIEM"
+    },
+    "declared_width": 4316,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0622.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4316,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "9d9180e84137bc526e0200608082454bbd777068976eee52249e89d51277c771",
+    "bytes": 787377,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/8574a59cef0825c90471daef.png",
+    "page_id": "8574a59cef0825c90471daef",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2238,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/d5559190120ecc9f2bd834bd.jpg",
+    "crop_sha256": "05a43f55b86510801cc9b132c99ab3b1996a980f30d348fa2c3768d5d4ddfcdd"
+  }
+}

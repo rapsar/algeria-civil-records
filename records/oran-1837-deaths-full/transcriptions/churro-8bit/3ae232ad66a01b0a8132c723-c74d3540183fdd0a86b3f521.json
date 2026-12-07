@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c7f18f2a4917c67aa36732a5bb66bc696313fc0e4184ece3810c241c53fc1256",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c74d3540183fdd0a86b3f521",
+  "page_id": "3ae232ad66a01b0a8132c723",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a declaration made by Giacomo Zino and Giovanni Castellino regarding the death of Domenico Supparo, dated by context to the 19th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>St 28</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>tout comparus, —</Line>\n        <Line>les sieurs Giovanni Castellino, âgé —</Line>\n        <Line>de quarante-cinq ans, marin, Demeurant</Line>\n        <Line>place d'Orléans, n°-1; et Giacomo Zino, —</Line>\n        <Line>âgé de quarante-cinq ans, marchand de —</Line>\n        <Line>vin, demeurant rue Napoléon, n°-109; —</Line>\n        <Line>lesquels nous ont Déclaré —</Line>\n        <Line>qu'aujourd'hui, à neuf heures du matin,</Line>\n        <Line>est Décédé, place Napoléon n°-1, —</Line>\n        <Line>à l'âge de vingt-huit ans, le sieur</Line>\n        <Line>Domenico Supparo, négociant, natif de</Line>\n        <Line>la Piètra (rivière de Gênes), fils de</Line>\n        <Line>Vincento Supparo, demeurant même maison,</Line>\n        <Line>et de Veuve Davota Sicello; le Défunt</Line>\n        <Line>était par alliance oncle du premier déclarant.</Line>\n        <Line>Et ont les comparus signé avec nous.</Line>\n        <Line>Le présent acte de Décès, après qu'il leur a</Line>\n        <Line>été fait lecture. Giovanni Castellino <Emphasis type=\"underline\">fu</Emphasis> Giacomo</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Giacomo Zino</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>P. <Emphasis type=\"underline\">Lapage</Emphasis></Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/3ae232ad66a01b0a8132c723.png",
+    "sha256": "c7f18f2a4917c67aa36732a5bb66bc696313fc0e4184ece3810c241c53fc1256",
+    "width": 2239,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.146744,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1c63b96783df1efc3a6fd23ba0531227c3bcc3cdd09dc4ef75809b222ededa47",
+    "visual_hash": "d1e9f33d0b0f84e5a596330fd6d1555b9b03ca2e3d7327840d54793634826788",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.33941341699392,
+  "load_seconds": 2.4861027499864576,
+  "peak_mlx_bytes": 6067199430,
+  "process_peak_rss_bytes": 3556900864,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 588,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d14ded3bbc09d44b8e30daa8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0654.jpg",
+    "canvas_id": "ark:/61561/158f51dfdcc76782e37511e902226dd5/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-158f51dfdcc76782e37511e902226dd5/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-158f51dfdcc76782e37511e902226dd5",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "SUPPARO, DOMENICO"
+    },
+    "declared_width": 4317,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0654.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4317,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "7ae87f228ba2312d6f398d30483f5fca73805dec90079a495f9cc8e4cafb7cd4",
+    "bytes": 840829,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/3ae232ad66a01b0a8132c723.png",
+    "page_id": "3ae232ad66a01b0a8132c723",
+    "side": "right",
+    "crop_box": [
+      2078,
+      0,
+      4317,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/d14ded3bbc09d44b8e30daa8.jpg",
+    "crop_sha256": "c7f18f2a4917c67aa36732a5bb66bc696313fc0e4184ece3810c241c53fc1256"
+  }
+}

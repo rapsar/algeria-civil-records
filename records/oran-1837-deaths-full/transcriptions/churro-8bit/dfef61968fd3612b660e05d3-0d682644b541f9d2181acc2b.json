@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "661ab29839d556ade6ab9d2fc15229437d926f92d395fb482f11b3cdaa522ac8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0d682644b541f9d2181acc2b",
+  "page_id": "dfef61968fd3612b660e05d3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page from a French administrative register, likely from the 19th century, detailing civil acts and official attestations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>27</PageNumber>\n      <FolioNumber>1/4</FolioNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>âgé de Vingt-sept ans, Musicien au 23e Régiment de ligne, également</Line>\n        <Line>en garnison à Oran ; Lesquels nous ont Déclaré qu'hier, à onze</Line>\n        <Line>heures du Soir, est Décédée au domicile sis rue d'Austerlitz, N°53, la</Line>\n        <Line>Nommée Claire Belandes, âgée de trente-trois ans, Native</Line>\n        <Line>de Marseille (Bouches du Rhône), Limonadière. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les Comparant, après Lecture du présent acte de</Line>\n        <Line>Décès, Signé avec nous, Officier de l'Etat-Civil.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Chapuis <Emphasis type=\"other\">Collat</Emphasis> Le Maire,</Line>\n        <Line>P. Lepeyder</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 56.</Line>\n        <Line>Reine Piaux</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an Mil huit Cent trente Sept, le trente Avril, nous,</Line>\n        <Line>Soupigné, Charles Pascal Lesseps, Maire, Officier de l'Etat-</Line>\n        <Line>Civil à Oran (Afrique), avons inscrit sur les Registres de</Line>\n        <Line>l'état-civil de cette Maison l'acte de Décès de la nommée</Line>\n        <Line>Reine Piaux, fille naturelle reconnue de Philippe Piaux,</Line>\n        <Line>et de Jeannette Renard, née à Oran le Vingt-trois Décembre</Line>\n        <Line>Mil huit Cent trente-quatre, lequel acte de Décès, inscrit</Line>\n        <Line>ci-après, nous a été remis ce jour d'huissier par M. Berlié,</Line>\n        <Line>Sous-Intendant Militaire, Résidant à Oran.</Line>\n      </Paragraph>\n      <BlockQuotation>\n        <Line>« Nous Soupigné, François-Désiré Meyer, Sous-Lieutenant</Line>\n        <Line>au 66me Régiment d'Infanterie de ligne, remplissant les fonctions</Line>\n        <Line>d'Officier de l'Etat-Civil, »</Line>\n      </BlockQuotation>\n      <Paragraph>\n        <Line>« Certificons qu'il résulte du Registre destiné à l'inscription des</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 36.84371137501148,
+  "load_seconds": 3.3363698750035837,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 3252879360,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 794,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ee5eaf8bb1e3eb803ca24cb9",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0630.jpg",
+    "canvas_id": "ark:/61561/486034dcbf8249e1240112014e7eab0a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-486034dcbf8249e1240112014e7eab0a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-486034dcbf8249e1240112014e7eab0a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BELANDE, CLAIRE"
+    },
+    "declared_width": 4297,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0630.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4297,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "0568ae451a80cf98efe0aa70bd07f951f10c57ff9479523298faba5b20e88aed",
+    "bytes": 902585,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/dfef61968fd3612b660e05d3.png",
+    "page_id": "dfef61968fd3612b660e05d3",
+    "side": "right",
+    "crop_box": [
+      2068,
+      0,
+      4297,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/ee5eaf8bb1e3eb803ca24cb9.jpg",
+    "crop_sha256": "661ab29839d556ade6ab9d2fc15229437d926f92d395fb482f11b3cdaa522ac8"
+  }
+}

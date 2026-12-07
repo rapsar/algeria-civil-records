@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "016a8c6384a01b159943b621210a9a54d92b09588bb483c6c819ac1f718284f3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "7a65f41fbfb8d8946b7e7aa7",
+  "page_id": "5a1b00a998096d6d412475ea",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings or attestations from Orléans, dated 1850.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1295</Line>\n        <Line>François Bivierre</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1850-11-09\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante le neuf Novembre</Line>\n          <Line>à neuf heures du matin, Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué pour</Line>\n          <Line>remplir les fonctions de Maire et officier de</Line>\n          <Line>l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les Sieurs Antoine Rouvier, âgé de Vingt cinq ans,</Line>\n          <Line>Sergent Infirmier Major à l'hôpital Militaire</Line>\n          <Line>d'Oran, et Georges Victor Donastre, âgé de Vingt qua-</Line>\n          <Line>tre ans, Caporal Infirmier Major à l'hôpital</Line>\n          <Line>idem, tous deux y demeurant, lesquels nous ont</Line>\n          <Line>déclaré que le nommé François Bivierre, âgé</Line>\n          <Line>de seize ans, inconnu statut de Pays non cité, Sans</Line>\n          <Line>autre renseignements, Chasseur au 11<Emphasis type=\"underline\">ème</Emphasis> Régiment</Line>\n          <Line>d'Infanterie Légère, 1<Emphasis type=\"underline\">er</Emphasis> Bataillon, 2<Emphasis type=\"underline\">ème</Emphasis> Compagnie, est</Line>\n          <Line>décédé le Vingt huit courant, à onze heures du</Line>\n          <Line>matin au dit Hôpital. Lecture faite, les Compa-</Line>\n          <Line>rants ont signé avec nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>P. Bonastre</Line>\n        <Line>Edouard David</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1296.</Line>\n        <Line>Pierre</Line>\n        <Line>Ducourticu</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1850-11-10\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante, le dix Novembre</Line>\n          <Line>à Dix heures du matin Devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, Adjoint délégué pour remplir les</Line>\n          <Line>fonctions de Maire et officier de l'Etat civil de la</Line>\n          <Line>Ville d'Oran, sont comparus les Sieurs Antoine</Line>\n          <Line>Rouvier, âgé de Vingt cinq ans Sergent Infirmier</Line>\n          <Line>Major à l'hôpital Militaire d'Oran, et</Line>\n          <Line>Georges Victor Donastre, âgé de Vingt quatre</Line>\n          <Line>ans Caporal Infirmier Major à l'hôpital mi-</Line>\n          <Line>litaire d'Oran, tous deux y demeurant, lesquels</Line>\n          <Line>nous ont déclaré que le nommé Pierre Ducour-</Line>\n          <Line>ticu, âgé de Vingt cinq ans, statut de Mil haquet</Line>\n          <Line>(Habite Vienne) fils de Jean et de Jeanne Jaquet,</Line>\n          <Line>Carabinier au 41<Emphasis type=\"underline\">ème</Emphasis> Lég<Emphasis type=\"underline\">er</Emphasis> 2<Emphasis type=\"underline\">ème</Emphasis> Bataillon, est décédé</Line>\n          <Line>hier à neuf heures du soir au dit Hôpital.</Line>\n          <Line>Et lecture faite du présent acte dedicés, les Com-</Line>\n          <Line>parants ont signé avec nous officier de l'Etat</Line>\n          <Line>civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>P. Bonastre</Line>\n        <Line>Edouard David</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/5a1b00a998096d6d412475ea.png",
+    "sha256": "016a8c6384a01b159943b621210a9a54d92b09588bb483c6c819ac1f718284f3",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.207581,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "feb7f4f19054f8a5dd107aa032f5a69e5f7db44f54ab489aa6a0f15cad661fe3",
+    "visual_hash": "2178c647a763839c2134528f24c672b62956aaaa47d615765f3fbc0161d7ff1f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.1252596249999,
+  "load_seconds": 2.1362428750001072,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2393047040,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1252,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a9559096c2cfc64f3b8b45de",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0671.jpg",
+    "canvas_id": "ark:/61561/e1d009d5d04911967427fcd81ac1a756/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e1d009d5d04911967427fcd81ac1a756/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e1d009d5d04911967427fcd81ac1a756",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "DUCOURTIEU, PIERRE"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0671.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/a9559096c2cfc64f3b8b45de.jpg",
+      "sha256": "e2cf55b3e7df95aa1d5119ab1949122cb80a7f8582ea95120670e6eff93e5dbf",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.191452,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "97cfe8b5d43318a9efdfdb01110c780e0287da9b81c5a307a8cefaff4341476d",
+      "visual_hash": "4a32d6e6b794e42c00a49992cf6358dba8fbb763227dcf92cb84d4dccff80f24",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e2cf55b3e7df95aa1d5119ab1949122cb80a7f8582ea95120670e6eff93e5dbf",
+    "bytes": 1190612,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/5a1b00a998096d6d412475ea.png",
+    "page_id": "5a1b00a998096d6d412475ea",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/a9559096c2cfc64f3b8b45de.jpg",
+    "crop_sha256": "016a8c6384a01b159943b621210a9a54d92b09588bb483c6c819ac1f718284f3"
+  }
+}

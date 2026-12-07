@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4272f17fc96f7249adef72b00560961ee64e3600a8c07fddcfe3e3f62c9567c3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "4ff2710c03222f64206f06b6",
+  "page_id": "e0e4a16705cbc3be349ec643",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a notarial or administrative register, likely from the 19th century, detailing declarations made before a notary or official.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>114</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 447</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le trente un Octobre à</Line>\n          <Line>trois heures et Demie se relevée, Devant nous Jean Felix</Line>\n          <Line>Renaud Lebon Maire de la ville D'oran, officier de l'état Civil,</Line>\n          <Line>sont comparus les nommés Antoine Renneci âgé de vingt cinq</Line>\n          <Line>ans, sergent infirmier major à l'hôpital militaire et George Victor</Line>\n          <Line>Bonastre âgé de vingt quatre ans, Caporal infirmier major au dit</Line>\n          <Line>hôpital tous deux y demeurant Lesquels nous ont Déclaré</Line>\n          <Line>que le nommé Louis navarro âgé de vingt cinq ans, Colon</Line>\n          <Line>pourri (Espagne) fils de Pedro et de Yostaina Pellegri</Line>\n          <Line>est Décédé le trente Octobre Courant à deux heures du</Line>\n          <Line>Matin à l'hôpital susdit. Et lecture faite du présent</Line>\n          <Line>acte de Décès, les Déclarants ont signé avec nous officier</Line>\n          <Line>de l'état Civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. P. Lecocq</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 11478</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le trente un Octobre</Line>\n          <Line>à trois heures et Demie se relevée, Devant nous Jean Felix</Line>\n          <Line>Renaud Lebon Maire de la ville D'oran officier de l'état</Line>\n          <Line>Civil sont comparus les nommés Antoine Renneci</Line>\n          <Line>âgé de vingt cinq ans, sergent infirmier major à l'hôpital</Line>\n          <Line>militaire d'oran, et George Victor Bonastre âgé de</Line>\n          <Line>vingt quatre ans, Caporal infirmier major au dit hôpital</Line>\n          <Line>tous deux y demeurant, Lesquels nous ont Déclaré</Line>\n          <Line>que le nommé Gabriel Guilbaut âgé de vingt quatre</Line>\n          <Line>ans, Chasseur au 1er Bataillon d'infanterie légère d'Afrique</Line>\n          <Line>fils de pierre et de marie Thiebault natalis de Roumain demeurant</Line>\n          <Line>à Siviez est Décédé le trente Octobre Courant à une heure du</Line>\n          <Line>matin à l'hôpital susdit, Et lecture faite du présent</Line>\n          <Line>acte de Décès les Déclarants ont signé avec nous officier</Line>\n          <Line>de l'état Civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. P. Lecocq</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/e0e4a16705cbc3be349ec643.png",
+    "sha256": "4272f17fc96f7249adef72b00560961ee64e3600a8c07fddcfe3e3f62c9567c3",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.165527,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "31c5bfedb903252254bb9c93833adcb947489d6a229807f937726ed6d53f61f1",
+    "visual_hash": "8e0a5a374852317daae68d907329f65832b4fadabe585c1730185613e9980a9b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.15601966698887,
+  "load_seconds": 2.087815832986962,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2184904704,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 955,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "39685909fe364cfef6219698",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0161.jpg",
+    "canvas_id": "ark:/61561/3cd988c78c5df0a2bb993f5d80dc8507/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3cd988c78c5df0a2bb993f5d80dc8507/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3cd988c78c5df0a2bb993f5d80dc8507",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "NAVARRO, LOUIS"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0161.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/39685909fe364cfef6219698.jpg",
+      "sha256": "cff9086532cd94ecde6ffb54cc1249fcb0b41866de94f6ab2b2700b91f33be78",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.172638,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "651c3733d2f0b5ad46a2c4ba9cd8ec6df4c38b51e91df5390a4d7e60fa549ede",
+      "visual_hash": "d8d435fb8e0e71e916a20e6e84df4e553a025efda8a249d34d2ef1e640f3c15c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "cff9086532cd94ecde6ffb54cc1249fcb0b41866de94f6ab2b2700b91f33be78",
+    "bytes": 1253058,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/e0e4a16705cbc3be349ec643.png",
+    "page_id": "e0e4a16705cbc3be349ec643",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/39685909fe364cfef6219698.jpg",
+    "crop_sha256": "4272f17fc96f7249adef72b00560961ee64e3600a8c07fddcfe3e3f62c9567c3"
+  }
+}

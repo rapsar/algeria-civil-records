@@ -1,0 +1,82 @@
+{
+  "model_id": "Teklia/Qwen2.5-VL-7B-DAI-CReTDHI-RecordGold-ATR",
+  "revision": "2f757566643fc6b543b2435760a68aeff29cc5be",
+  "requested_revision": "2f757566643fc6b543b2435760a68aeff29cc5be",
+  "prompt": "Extrais le texte de ce document.\nMétadonnées disponibles :\n- période : 1837\n- paroisse : inconnue\n- commune : Oran\n- type : registre civil de décès.",
+  "max_tokens": 4096,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d6831342efb7f650983662ce2e3121f03f6729f26d643850888f1325708b1f5a",
+  "system_prompt": "Tu es un assistant archiviste. Tu dois lire des actes issus de registres paroissiaux franiçais, du 16è au 18è siècle. Extrais le texte de la marge, du corps de l’acte, et éventuellement les signatures.",
+  "output_format": "text",
+  "image_preprocessing": {},
+  "conversion": {
+    "source_model": "Teklia/Qwen2.5-VL-7B-DAI-CReTDHI-RecordGold-ATR",
+    "source_revision": "2f757566643fc6b543b2435760a68aeff29cc5be",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 2,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "max_image_width": 1500,
+  "inference_image_dimensions": [
+    1500,
+    2123
+  ],
+  "inference_image_sha256": "a2e78bf9750be3567112db94d5482c49efeed51015a0fd97dc950289b704005b",
+  "run_id": "a41be9c2af806b6c79c57f70",
+  "page_id": "b4b78e9f5f31188dded49774",
+  "text": "Oran\nAnnee 1837\nI tome\ndeces\n(registre mixte)\nActes 1 à 209",
+  "elapsed_seconds": 29.758679208000103,
+  "load_seconds": 3.357198208000227,
+  "peak_mlx_bytes": 10678667362,
+  "process_peak_rss_bytes": 2259238912,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 33,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "36667036ad454b53b6abd0e0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0604.jpg",
+    "canvas_id": "ark:/61561/da340aff8d242501f36fb952a5ed2fb7/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-da340aff8d242501f36fb952a5ed2fb7/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-da340aff8d242501f36fb952a5ed2fb7",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "EL KANOUI, MORDKAI"
+    },
+    "declared_width": 4317,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0604.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4317,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "01d8dd376c67aae134b51150ec76517992ce6af398bb959fef9a5fe3f4673f36",
+    "bytes": 545508,
+    "cached": true,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-death-pilot/b4b78e9f5f31188dded49774.png",
+    "page_id": "b4b78e9f5f31188dded49774",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2238,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-death-pilot/36667036ad454b53b6abd0e0.jpg",
+    "crop_sha256": "d6831342efb7f650983662ce2e3121f03f6729f26d643850888f1325708b1f5a"
+  }
+}

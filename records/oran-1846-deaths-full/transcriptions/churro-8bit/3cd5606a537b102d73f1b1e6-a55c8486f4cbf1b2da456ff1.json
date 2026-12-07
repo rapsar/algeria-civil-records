@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "941fe280d7add57eb5af355b9a17ae1c818b0ea20d1e0e131fd0c35d4acb9911",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a55c8486f4cbf1b2da456ff1",
+  "page_id": "3cd5606a537b102d73f1b1e6",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, ink on paper.</PhysicalDescription>\n    <Description>Notarial record from Oran, Algeria, dated September 22, 1856, concerning a marriage declaration and related attestations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>Al. 233</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>propriétaire, domicilié et demeurant à Oran, rue Monts</Line>\n        <Line>Tabor, et Mohammed el Mensor, arabe, âgé de cinquante</Line>\n        <Line>cinq ans, maître d'école, domicilié et demeurant à Oran,</Line>\n        <Line>rue Philippe, lesquels nous ont déclaré, qu'hier Vingt</Line>\n        <Line>Septembre présent année, à deux heures du soir, le nommé</Line>\n        <Line>El Arby ben Abdellah, arabe natif de Mascara</Line>\n        <Line>Albataire, marchand, domicilié et demeurant à</Line>\n        <Line>Oran, marché aux grains, est décidé dans son habitation</Line>\n        <Line>à s'agréer de Soixante ans. Et lecture faite du présent</Line>\n        <Line>acte de Décès, le premier déclarant a dit ne savoir</Line>\n        <Line>ce dire, nous officier de l'état civil avons signé avec le sieur</Line>\n        <Line>Mohammed el Mensor, et le sieur Lappolita Dumain</Line>\n        <Line>employé en cette Mairie, lequel ayant prêté serment</Line>\n        <Line>entre nos mains, nous a servi d'interprète. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lefebvre</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 683.</Line>\n        <Line>Reinah</Line>\n        <Line>aim</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante six, Vingt deux Septembre</Line>\n        <Line>à huit heures du matin, devant nous Charles Louis Lassus</Line>\n        <Line>Maire de la villa d'Oran (Algérie) officier de l'état civil, sont</Line>\n        <Line>comparus les sieurs Fredj Ben Aim, invalide d'Oran,</Line>\n        <Line>âgé de trente deux ans, négociant, domicilié et demeurant</Line>\n        <Line>à Oran, impasse quatre bras, et Haïm Sedon, travaille</Line>\n        <Line>âgé de vingt neuf ans, marchand bapelier, domicilié et</Line>\n        <Line>demeurant à Oran, impasse 18 et 20, lesquels nous ont</Line>\n        <Line>déclaré qu'hier vingt un Septembre présent année, à huit heures</Line>\n        <Line>du matin, la nommée Reinah Israëli, native d'Oran, fille</Line>\n        <Line>légitime du premier de leurant, et de Jed Zeghad, Caroubi</Line>\n        <Line>israélite, native d'Oran, âgée de vingt deux ans, sans profession non</Line>\n        <Line>épouse, est décidée dans l'habitation de ses auteurs, à l'âge de huit</Line>\n        <Line>mois. Et lecture faite du présent acte de décès, les comparant</Line>\n        <Line>parlant Français, ont déclaré ne pouvoir signer, à cause de la</Line>\n        <Line>l'ennui de ce jour du fête chagwa, Nous officier de l'état civil avons signé</Line>\n        <Line>approuvé un mot rayé et le mot Reinah surchargé</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lefebvre</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/3cd5606a537b102d73f1b1e6.png",
+    "sha256": "941fe280d7add57eb5af355b9a17ae1c818b0ea20d1e0e131fd0c35d4acb9911",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.139328,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "02a7a7a9e9e60d51c7d5d8e0a83e6eb5bf07b2a92f9898e18a7ac3e014c72fa1",
+    "visual_hash": "64836f164ffa066ad31b5b86783db9f40b0b7b1aa46bd7067478f2db8d279849",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.92842091701459,
+  "load_seconds": 2.178096249990631,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1529430016,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1039,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "404bf6ecddb4e3d4d3a81b5c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0473.jpg",
+    "canvas_id": "ark:/61561/b589e59c8a5eb45db782bd0f5b3154ff/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b589e59c8a5eb45db782bd0f5b3154ff/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b589e59c8a5eb45db782bd0f5b3154ff",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "COUTURIER, LOUIS, JOSEPH"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0473.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/404bf6ecddb4e3d4d3a81b5c.jpg",
+      "sha256": "3fd669509f2edaacccab19640269bd9b46e1bf417ba0846fd60db46e96261997",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.143005,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "b2012758379fc004006ecf4a12349d566501c11c9b7c58bd5d38149fa9c2b2de",
+      "visual_hash": "114a7474852790d290bace4a8cc718c4bbce3a7fb900b56272716ab3d16f6897",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "3fd669509f2edaacccab19640269bd9b46e1bf417ba0846fd60db46e96261997",
+    "bytes": 1069607,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/3cd5606a537b102d73f1b1e6.png",
+    "page_id": "3cd5606a537b102d73f1b1e6",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4313,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/404bf6ecddb4e3d4d3a81b5c.jpg",
+    "crop_sha256": "941fe280d7add57eb5af355b9a17ae1c818b0ea20d1e0e131fd0c35d4acb9911"
+  }
+}

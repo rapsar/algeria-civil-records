@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "bd22dc12111c1e44ac4e90e83402b0ef9df95ccee93919ef884f7dc0328fd509",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6c3a161da353f510a8a53bd5",
+  "page_id": "164403f7bb53ee5cad8e7450",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated August 1849, recorded by Jean Félix Renaud, Maire de la ville d'Oran.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <Heading type=\"other\">\n        <Line>N=o 686</Line>\n      </Heading>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Francisco</Line>\n        <Line>Moirales</Line>\n        <Line>espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-08-03\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le trois aout à</Line>\n          <Line>une heure du soir, Devant nous Jean Félix Renaud</Line>\n          <Line>Lebon, maire de la ville d'Oran (algérie) officier de</Line>\n          <Line>l'état Civil sont Comparus, les Sieurs Pierre</Line>\n          <Line>Buffeteau âgé de trente trois ans, Elève d'administration</Line>\n          <Line>à l'hôpital militaire d'Oran y demeurant, et Pierre</Line>\n          <Line>Augustin Leroux, âgé de vingt sept ans, sergent infir-</Line>\n          <Line>mier Major au dit hôpital y demeurant; lesquels</Line>\n          <Line>nous ont déclaré que hier deux aout à sept heures du matin</Line>\n          <Line>le nommé Francisco Moirales, né à Mourcie (Espagne)</Line>\n          <Line>célibataire journalier, demeurant à Oran fils</Line>\n          <Line>d'Antonio Moirales et de Juana Canouxi; est décédé</Line>\n          <Line>à l'hôpital militaire d'Oran à l'âge de dix huit</Line>\n          <Line>ans. Et lecture faite du présent acte de décès</Line>\n          <Line>les déclarans ont signé avec nous officier de</Line>\n          <Line>L'état Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Buffeteau</Line>\n          <Line>Leroux</Line>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud Carbon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N=o 687</Line>\n        <Line>Auguste Bernard</Line>\n        <Line>Bretou</Line>\n        <Line>Nous disons</Line>\n        <Line>Auguste Bernard</Line>\n        <Line>Bretou</Line>\n        <Line>Le Maire</Line>\n        <Line>J F Renaud Carbon</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-08-05\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le cinq</Line>\n          <Line>aout à neuf heures et demie du matin, devant</Line>\n          <Line>nous Jean Félix Renaud, Lebon, maire de la ville</Line>\n          <Line>d'Oran (algérie) officier de l'état Civil, sont Comparus,</Line>\n          <Line>les sieurs Jean Bretou âgé de quarante-un ans, jardinier</Line>\n          <Line>domicilié et demeurant à Kerganthah faubourg d'Oran,</Line>\n          <Line>et françois Vallon, âgé de trente trois ans, tailleur de</Line>\n          <Line>pierres, domicilié et demeurant à Kerganthah surdit,</Line>\n          <Line>lesquels nous ont déclaré, que hier quatre aout à neuf</Line>\n          <Line>heures du matin le nommé Auguste Bernard Bretou,</Line>\n          <Line>né à Oran fils naturel reconnu du premier déclarant</Line>\n          <Line>et de Dolores Gilard âgé de vingt-neuf ans céliba-</Line>\n          <Line>taire blanchisseuse domiciliée et demeurant avec</Line>\n          <Line>le premier déclarant; est décédé au domicile</Line>\n          <Line>de ses père et mère à l'âge de trois ans un</Line>\n          <Line>mois et vingt-quatre jours. Et lecture faite</Line>\n          <Line>du présent acte de décès le premier décla-</Line>\n          <Line>rant a dit ne savoir écrire nous officier</Line>\n          <Line>de l'état Civil avons signé avec le second.</Line>\n          <Line>approuvé le mot Vallon surchargé</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud Carbon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n    <Footer>\n      <SignatureMark>Frater</SignatureMark>\n    </Footer>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/164403f7bb53ee5cad8e7450.png",
+    "sha256": "bd22dc12111c1e44ac4e90e83402b0ef9df95ccee93919ef884f7dc0328fd509",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.163483,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "2a3cef81b464e2ac79d0199f13b5c293a267e19537eed9de49f02b28cbd9bed2",
+    "visual_hash": "89cebe3a4372c97eee9924b948a7ba7b0e28c5a65b8b0fb17400c3d5becdb105",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.40678687498439,
+  "load_seconds": 2.0923498749616556,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2513256448,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1233,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "80d9f271063485310daa8159",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0587.jpg",
+    "canvas_id": "ark:/61561/745fcbcfc370199b6b18622b3cff3a97/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-745fcbcfc370199b6b18622b3cff3a97/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-745fcbcfc370199b6b18622b3cff3a97",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "HERNANDEZ, DOLORES"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0587.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/80d9f271063485310daa8159.jpg",
+      "sha256": "8abe3df92c455972a109a412ffe9c4e90d009b7d65f1dcbf5cd15b0a45081f8a",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.134903,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f665f03aa7ca99097c7c137afb069b96f44d1c7d4f7885d43d55a57006d7b756",
+      "visual_hash": "22993a35c02e64c32b713f3c2652f4bacb0828ce491894fb44804157001a43ef",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "8abe3df92c455972a109a412ffe9c4e90d009b7d65f1dcbf5cd15b0a45081f8a",
+    "bytes": 1061981,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/164403f7bb53ee5cad8e7450.png",
+    "page_id": "164403f7bb53ee5cad8e7450",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/80d9f271063485310daa8159.jpg",
+    "crop_sha256": "bd22dc12111c1e44ac4e90e83402b0ef9df95ccee93919ef884f7dc0328fd509"
+  }
+}

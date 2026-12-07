@@ -1,0 +1,125 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a44793b4831b01274337af47c9175102ad93426f312e3eb6688fb2c20a579247",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "96f6ed2d994965b4979d41af",
+  "page_id": "533581a09594949112d2274d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a death declaration for Jacob Pacifico, dated November 28, 1837, from the Prud'hommes Court records.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>88</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 180.</Line>\n        <Line>Salomon Pacifico</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>acte de décès, n'a déclaré ne savoir; et nous, officiers</Line>\n        <Line>de l'Etat-Civil, l'avons signé avec le sieur Joseph</Line>\n        <Line>abraham, Sous-Inspecteur de Police, faisant fonction</Line>\n        <Line>d'interprète, après lecture faite.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le <Emphasis type=\"underline\">Maire</Emphasis></Line>\n        <Line>P. Lefebvre</Line>\n      </Paragraph>\n      <RecordEntry date=\"1837-11-28\">\n        <DateLine>\n          <Line>L'an mil huit cent trente-sept, le vingt</Line>\n          <Line>novembre, à deux heures de relevée, devant</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>nous, Charles Pascal Lefebvre, officier de</Line>\n          <Line>l'Etat-civil à oran (afrique), nous comparus</Line>\n          <Line>les sieurs Jacob Pacifico, âgé de vingt-un</Line>\n          <Line>ans, employé au café du <Emphasis type=\"underline\">Jn</Emphasis> Benrino, natif</Line>\n          <Line>de Gibraltar, Domicilé à oran, y demeurant,</Line>\n          <Line>rue D'asterlitz, n° 31; et Israël Cabessa,</Line>\n          <Line>âgé de quarante-sept ans, ancien marchand,</Line>\n          <Line>originaire d'oran, y demeurant rue D'asterlitz,</Line>\n          <Line>n° 7; lesquels ont déclaré, conformément</Line>\n          <Line>au certificat de M. le Docteur Cristiani, ci-</Line>\n          <Line>rapporté, qu'aujourd'hui, à midi, est décédé</Line>\n          <Line>à son domicile rue richepause, n° 17, en</Line>\n          <Line>cette ville, le sieur Salomon Pacifico, âgé de</Line>\n          <Line>quarante-cinq ans, marié, propriétaire,</Line>\n          <Line>originaire de Gibraltar (angleterre); le premier</Line>\n          <Line>témoin Jacob Pacifico, neveu du défunt, et</Line>\n          <Line>le deuxième, Israël Cabessa, beau-frère du</Line>\n          <Line>dit défunt.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Et les Dites comparans ont signé avec</Line>\n          <Line>nous, officier de l'Etat-civil, le présent acte,</Line>\n          <Line>après lecture faite.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le <Emphasis type=\"underline\">Maire</Emphasis></Line>\n          <Line>Jacob Pacifico</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/533581a09594949112d2274d.png",
+    "sha256": "a44793b4831b01274337af47c9175102ad93426f312e3eb6688fb2c20a579247",
+    "width": 2252,
+    "height": 3136,
+    "format": "PNG",
+    "ink_fraction": 0.151276,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f298838ad551ba3613002907983d8e6a527e5ebed1a573e2f0e1a70fdad8a748",
+    "visual_hash": "21d62c890cc17c9966f44bc6169f09ec3f0d1404fe882a7d4a695df386d4c04d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 37.717711417004466,
+  "load_seconds": 2.2285744579858147,
+  "peak_mlx_bytes": 6101656356,
+  "process_peak_rss_bytes": 2714583040,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 886,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "570178db2093b8368af39280",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0009.jpg",
+    "canvas_id": "ark:/61561/749a1d9ec361f02f82e98647da732d6f/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-749a1d9ec361f02f82e98647da732d6f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-749a1d9ec361f02f82e98647da732d6f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "MICHEL, CLAIRE"
+    },
+    "declared_width": 4343,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0009.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4343,
+    "height": 3136,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1837-deaths-full/570178db2093b8368af39280.jpg",
+      "sha256": "2040eff9dabb074c55af2dfa2b7114a756eb80c657fc6e3cfd119740f4e66b28",
+      "width": 4343,
+      "height": 3136,
+      "format": "JPEG",
+      "ink_fraction": 0.116638,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0aa5128c19c36507f6067fe81d1dc86ef4bbc059f6a34feec409b8f9007c8f31",
+      "visual_hash": "3d02ca055f1ea074fa1f0e4d736e3d601147c8263571af7032fb6f4e459aaabd",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2040eff9dabb074c55af2dfa2b7114a756eb80c657fc6e3cfd119740f4e66b28",
+    "bytes": 1036558,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/533581a09594949112d2274d.png",
+    "page_id": "533581a09594949112d2274d",
+    "side": "right",
+    "crop_box": [
+      2091,
+      0,
+      4343,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/570178db2093b8368af39280.jpg",
+    "crop_sha256": "a44793b4831b01274337af47c9175102ad93426f312e3eb6688fb2c20a579247"
+  }
+}

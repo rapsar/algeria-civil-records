@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c75ea73ebe132ed6989d6f3adc286dacab16cc51f55e01e12d008c3598ab87db",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "dbf2cb5f307eecefbf306379",
+  "page_id": "15156014c8c91c8948e15925",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, dated September 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>54</PageNumber>\n      <FolioNumber>779</FolioNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 690.</Line>\n        <Line>Ceresa</Line>\n        <Line>Pujola.</Line>\n        <Line>Epagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-09-10\">\n        <Paragraph>\n          <Line>En neuf huit cent cinquante, dix-neuf septembre à huit heures du matin,</Line>\n          <Line>devant Monsieur Pierre Nicolas Edouard David, adjoint au maire de la ville d'Oran,</Line>\n          <Line>délégué pour remplir les fonctions d'officier de l'état civil, par mandement</Line>\n          <Line>du maire, en comparution de Monsieur Antoine Bouguignon,</Line>\n          <Line>veuve Bonnet, âgée de cinquante huit ans, sapeuse domiciliée</Line>\n          <Line>avenue de Champigny à Oran, et de la demoiselle Anna</Line>\n          <Line>Pujola, âgée de vingt et un ans, sans profession, domiciliée</Line>\n          <Line>avenue de Champigny à Oran, et de Mme Pujola, âgée de trente cinq ans,</Line>\n          <Line>sans profession, domiciliée demeurant à Oran place Kéliber, et comparant</Line>\n          <Line>en leur habitation d'un enfant du nom de Pierre, qui n'est point</Line>\n          <Line>inscrit à leur caserne, ajoutant qu'il est né le dix-neuf et sorti le</Line>\n          <Line>premier du mois de mars, ou désirer vouloir donner l'âge de</Line>\n          <Line>la personne de Ceresa, en présence de déclarations faites en présence du</Line>\n          <Line>lieutenant José Sarda, âgé de soixante douze ans, propriétaire, domicilié</Line>\n          <Line>avenue de Champigny à Oran, et de Mme Pujola, âgée de trente</Line>\n          <Line>et un ans, cultivateur, domiciliée à Oran place Monfort, et</Line>\n          <Line>lui faire faire la déclaration de son enfant, et de la personne de</Line>\n          <Line>Pujola.</Line>\n          <Line>Le greffier.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 691</Line>\n        <Line>Maria</Line>\n        <Line>Pujola</Line>\n        <Line>Epagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-09-10\">\n        <Paragraph>\n          <Line>En neuf huit cent cinquante, dix-neuf septembre à huit heures dix</Line>\n          <Line>du matin, devant Monsieur Pierre Nicolas Edouard David, adjoint au</Line>\n          <Line>maire de la ville d'Oran (Algérie) délégué pour remplir les fonctions d'officier de</Line>\n          <Line>l'état civil, par mandement du maire, en comparution de la demoiselle</Line>\n          <Line>Catherine Bouguignon, veuve Bonnet, âgée de cinquante huit ans,</Line>\n          <Line>sans profession, domiciliée à Oran place Kéliber, et de la demoiselle</Line>\n          <Line>Anna Pujola, âgée de vingt et un ans, sans profession, domiciliée</Line>\n          <Line>avenue de Champigny à Oran, et de Mme Pujola, âgée de trente</Line>\n          <Line>et cinq ans, sapeuse, domiciliée à Oran place Kéliber, et comparant</Line>\n          <Line>en leur habitation d'un enfant du nom de Pierre, qui n'est point</Line>\n          <Line>inscrit à leur caserne, ajoutant qu'il est né le dix-neuf et sorti le</Line>\n          <Line>premier du mois de mars, ou désirer vouloir donner l'âge de</Line>\n          <Line>la personne de Ceresa, en présence de déclarations faites en présence du</Line>\n          <Line>lieutenant José Sarda, âgé de soixante douze ans, propriétaire,</Line>\n          <Line>domicilié avenue de Champigny à Oran, et de Mme Pujola, âgée de trente</Line>\n          <Line>et un ans, cultivateur, domiciliée à Oran place Monfort, et</Line>\n          <Line>lui faire faire la déclaration de son enfant, et de la personne de</Line>\n          <Line>Pujola.</Line>\n          <Line>Le greffier.</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/15156014c8c91c8948e15925.png",
+    "sha256": "c75ea73ebe132ed6989d6f3adc286dacab16cc51f55e01e12d008c3598ab87db",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.072067,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "174bb1c3e2d54cada58a2a311fff4cd5a3c165201d2767cd9b7f8b25bdd544de",
+    "visual_hash": "b49cc43bd77e152e746c6316662a4a79e25a0af0c66b0f377f9f36759fd251fc",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.771370041999035,
+  "load_seconds": 2.262790333996236,
+  "peak_mlx_bytes": 6090606049,
+  "process_peak_rss_bytes": 1100431360,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1292,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f05eb536c3c8d6e6cee90055",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0054.jpg",
+    "canvas_id": "ark:/61561/f9b913151609652204eb75339a39136d/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f9b913151609652204eb75339a39136d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f9b913151609652204eb75339a39136d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "BEN KEMMOUN, TATA"
+    },
+    "declared_width": 4482,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0054.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4482,
+    "info_height": 3104,
+    "width": 4482,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/f05eb536c3c8d6e6cee90055.jpg",
+      "sha256": "432348d5bd180889094c51637653c6c8e1afb192cab4633bd5dc03d01f0d46dd",
+      "width": 4482,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.080612,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6f9139dca9d5be0e6c75d01cbebac480e8fa2a8cbc5ab84059ce5b91c2c90d69",
+      "visual_hash": "2c9e1f18829e2da5560455047248773a7745449f5197f2011d2f4039b8971c58",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "432348d5bd180889094c51637653c6c8e1afb192cab4633bd5dc03d01f0d46dd",
+    "bytes": 795656,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/15156014c8c91c8948e15925.png",
+    "page_id": "15156014c8c91c8948e15925",
+    "side": "right",
+    "crop_box": [
+      2161,
+      0,
+      4482,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/f05eb536c3c8d6e6cee90055.jpg",
+    "crop_sha256": "c75ea73ebe132ed6989d6f3adc286dacab16cc51f55e01e12d008c3598ab87db"
+  }
+}

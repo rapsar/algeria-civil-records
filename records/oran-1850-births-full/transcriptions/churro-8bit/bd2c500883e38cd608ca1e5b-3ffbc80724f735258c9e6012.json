@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e1c8dbdbec7b51f5b7a35234b1d7a83e1bee4ced38dd767a1a82ec14d49e13c7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3ffbc80724f735258c9e6012",
+  "page_id": "bd2c500883e38cd608ca1e5b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two birth registration entries from Oran, Algeria, dated January 1853, recorded by Jean Félix Renaud, officier de l'état-civil.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 53</Line>\n        <Line>Manuel</Line>\n        <Line>Mira</Line>\n        <Line>espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1853-01-14\">\n        <Paragraph>\n          <Line>Dans mil huit cent cinquante le quatorze Janvier à neuf</Line>\n          <Line>heures du matin, devant nous Jean Félix Renaud, le bon maire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état-civil, chevalier de la</Line>\n          <Line>Légion d'honneur; est Comparu le Sieur Manuel Mira, âgé</Line>\n          <Line>de vingt-deux ans, portefois, domicilié et demeurant à Oran rue</Line>\n          <Line>de Lisbonne, lequel nous a déclaré que hier treize Janvier à</Line>\n          <Line>quatre heures du soir, il est né dans son habitation un enfant</Line>\n          <Line>du sexe masculin qu'il nous présente de lui déclarant et</Line>\n          <Line>de dame Josefa Menguez, âgée de vingt-un ans, dans profes-</Line>\n          <Line>sion, son épouse légitime demeurant avec lui. Il déclare,</Line>\n          <Line>vouloir donner à l'enfant le prénom de Manuel. Ces pré-</Line>\n          <Line>sentations et déclarations faites en présence des Sieurs Antonio</Line>\n          <Line>Rose, âgé de vingt-un ans, portefois, demeurant à Oran rue</Line>\n          <Line>de Lisbonne, et Vicente Mira, non parven, âgé de vingt-cinq ans, jour-</Line>\n          <Line>nalier, demeurant à Oran rue de Lisbonne, tous deux domiciliés</Line>\n          <Line>à Oran. Et lecture faite du présent acte de naissance les com-</Line>\n          <Line>parans parlant français ont dit ne savoir écrire nous officier</Line>\n          <Line>de l'état-civil avons signé</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 54</Line>\n        <Line>Isaac</Line>\n        <Line>Ghennoun</Line>\n        <Line>Israélite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1853-01-14\">\n        <Paragraph>\n          <Line>Dans mil huit cent cinquante le quatorze Janvier à dix heures du</Line>\n          <Line>matin, devant nous Jean Félix Renaud, le bon, maire de la</Line>\n          <Line>ville d'Oran (Algérie) officier de l'état-civil, chevalier de la</Line>\n          <Line>Légion d'honneur; est Comparu le Sieur Barach Ghennoun, âgé</Line>\n          <Line>de vingt-huit ans, marchand de légumes, domicilié et demeurant</Line>\n          <Line>à Oran rue Mont-Thabor, lequel nous a déclaré que le douze Janvier</Line>\n          <Line>courant à trois heures du matin, il est né dans son habitation un</Line>\n          <Line>enfant du sexe masculin qu'il nous présente de lui déclarant</Line>\n          <Line>et de dame Simha Amselem, âgée de vingt-un ans, sans</Line>\n          <Line>profession son épouse légitime demeurant avec lui. Il déclare</Line>\n          <Line>vouloir donner à l'enfant le prénom d'Isaac. Ces présentations</Line>\n          <Line>et déclarations faites en présence des Sieurs, Tenna Dahon,</Line>\n          <Line>âgé de trente ans, marchand d'Etoffes, demeurant à Oran rue de fleurs,</Line>\n          <Line>et Mouchi Levy, âgé de quarante ans, marchand de légumes, demeu-</Line>\n          <Line>rant à Oran rue Napoléon; tous deux domiciliés à Oran.</Line>\n          <Line>Et lecture faite du présent acte de naissance les comparans, ont dit</Line>\n          <Line>ne savoir écrire nous officier de l'état-civil avons signé avec</Line>\n          <Line>le Sieur Joseph Salas interprète en cette maison</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/bd2c500883e38cd608ca1e5b.png",
+    "sha256": "e1c8dbdbec7b51f5b7a35234b1d7a83e1bee4ced38dd767a1a82ec14d49e13c7",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.166931,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "63b5432fa6746de2cacc6a85ec039b38f63c4fc0eecfabc9b8252d1ccd1a4cbc",
+    "visual_hash": "6971227309a5a71b155ac996ed8dd3d08fe3cbd77d3c3f655fa7c8a1111d1a17",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.14745204199971,
+  "load_seconds": 2.0519659999990836,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2530557952,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1256,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5d56c5549c33ee9d5fb5e09b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0598.jpg",
+    "canvas_id": "ark:/61561/a149ae6775b4c63ee67d71dd9926cdde/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a149ae6775b4c63ee67d71dd9926cdde/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a149ae6775b4c63ee67d71dd9926cdde",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "MIRA, MANUEL"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0598.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/5d56c5549c33ee9d5fb5e09b.jpg",
+      "sha256": "8b82d9ccbf929d26909260caccbca9fb5499fabe789f64b25171fa6db4e247e8",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.162994,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "df8458d3b984137ef81faac41187c8a33d17795a62b8958e570796beb98aefca",
+      "visual_hash": "9e9a0e7dee44e4482c9fe8fa52400f1154e334ba28fae66958395092f914d4e6",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "8b82d9ccbf929d26909260caccbca9fb5499fabe789f64b25171fa6db4e247e8",
+    "bytes": 1419402,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/bd2c500883e38cd608ca1e5b.png",
+    "page_id": "bd2c500883e38cd608ca1e5b",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/5d56c5549c33ee9d5fb5e09b.jpg",
+    "crop_sha256": "e1c8dbdbec7b51f5b7a35234b1d7a83e1bee4ced38dd767a1a82ec14d49e13c7"
+  }
+}

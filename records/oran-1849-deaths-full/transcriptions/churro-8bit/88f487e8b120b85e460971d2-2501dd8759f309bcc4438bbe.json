@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a45971d6cf773f3761c7ae207646c4c1ad879f0145fb7dc14c4c706350f3e44e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2501dd8759f309bcc4438bbe",
+  "page_id": "88f487e8b120b85e460971d2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated December 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2229.</Line>\n        <Line>David</Line>\n        <Line>Cohen</Line>\n        <Line>Israëlite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-12-29\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Neuf le Vingt Décem-</Line>\n          <Line>bre, à une heure après midi, Devant nous Jean Félix</Line>\n          <Line>Bouaud Lebon, Maire de la Ville d'Oran, Algérie, Officier</Line>\n          <Line>de l'Etat civil, sont comparus les Sieurs Salomon Ben Haim,</Line>\n          <Line>Marchand détoffes âgé de trente cinq ans, domicilié demeurant</Line>\n          <Line>à Oran, Place blanche, et Meïavud Habouab, Marchand am-</Line>\n          <Line>bulant, âgé de quarante ans, domicilié demeurant au même</Line>\n          <Line>lieu que le précédent, lesquels parlant français, nous ont</Line>\n          <Line>déclaré que le Dix huit Décembre courant, à cinq heures de</Line>\n          <Line>l'après midi, le nommé David Cohen fils légitime de Jacob</Line>\n          <Line>Cohen et d'Esther Bouhaim, né à Oran, est décédé à</Line>\n          <Line>l'âge de six ans, au domicile de ses Père et</Line>\n          <Line>Mère, rue Napoléon ; Et lecture faite du présent</Line>\n          <Line>acte de décès, les Comparants ont signé avec</Line>\n          <Line>nous officier de l'Etat civil. =</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Meurez (Chebou)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2230.</Line>\n        <Line>Valentin</Line>\n        <Line>Aitelli.</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-12-29\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Neuf, le Vingt Décembre, à une</Line>\n          <Line>heure trente minutes après midi, Devant nous Jean Félix</Line>\n          <Line>Bouaud Lebon, Maire de la Ville d'Oran, Algérie, officier de</Line>\n          <Line>l'Etat civil, sont comparus, les S<Emphasis type=\"underline\">rs</Emphasis> Léon Gault Joseph major</Line>\n          <Line>âgé de vingt cinq ans, domicilié demeurant à l'hôpital militaire d'Oran, de Louis</Line>\n          <Line>Gaultié, Soldat de première classe, âgé de vingt six ans, domicilié et demeurant au</Line>\n          <Line>même lieu que le précédent, lesquels nous ont déclaré que le Dix huit du mois</Line>\n          <Line>d'Octobre dernier à neuf heures du soir, le nommé Valentin Aitelli, et Chasson</Line>\n          <Line>au premier Bataillon d'infanterie légue d'Afrique, fils de Théodore, et de Vame-</Line>\n          <Line>Laude Marie Jattaianès, né à Aitit, Canton de Loroyo (Corse), est décédé à</Line>\n          <Line>l'hôpital militaire d'Oran ; Et lecture faite du</Line>\n          <Line>présent acte de décès, les Comparants ont signé avec nous officier</Line>\n          <Line>de l'Etat civil. =</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Meurez (Chebou)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/88f487e8b120b85e460971d2.png",
+    "sha256": "a45971d6cf773f3761c7ae207646c4c1ad879f0145fb7dc14c4c706350f3e44e",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.143967,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "eb6322b05b4820e1ac3b6e81ae5ea8dd6236422e8acbfa9d7af550f9bc331b80",
+    "visual_hash": "609d54f6fbde2431f8ea80fb7aeab7a9f64f6474a1c0f42b503f96da2d7728ab",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.254989375011064,
+  "load_seconds": 2.539174792007543,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1714388992,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1060,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b267fa9a6614b3640bdc44d2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0146.jpg",
+    "canvas_id": "ark:/61561/92fbd8f5b6d63c78b5e07fb5f44321e4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-92fbd8f5b6d63c78b5e07fb5f44321e4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-92fbd8f5b6d63c78b5e07fb5f44321e4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "QUINTO, TERESA"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0146.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/b267fa9a6614b3640bdc44d2.jpg",
+      "sha256": "750f1c169c763db5fa198292882f6654aa4e9518e49cff5f5729354ed98493d7",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.13353,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6170485584623ee82574d84c41f3c54c982989eabe306ad94c18d4be57e87515",
+      "visual_hash": "29b419b17f8b3d64b52f99cc2b2c5f013ec6afaf41f93ea79d672b4e0948ef91",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "750f1c169c763db5fa198292882f6654aa4e9518e49cff5f5729354ed98493d7",
+    "bytes": 967825,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/88f487e8b120b85e460971d2.png",
+    "page_id": "88f487e8b120b85e460971d2",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/b267fa9a6614b3640bdc44d2.jpg",
+    "crop_sha256": "a45971d6cf773f3761c7ae207646c4c1ad879f0145fb7dc14c4c706350f3e44e"
+  }
+}

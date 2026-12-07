@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ff74cd36f913185f1b14912a20a84b00b12c51d7f1a3327aadb96f93b7ec7207",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f8ccff0204ebcc45cd5d77d8",
+  "page_id": "36c5ea9f7051477ed1aa26d8",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage ceremony for Auguste Birlin and Antoinette Schaaluga, dated 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>11076-</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Auguste</Line>\n        <Line>Birlin</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-10-21\">\n        <Paragraph>\n          <Line>et le Seigneur Hippolyte Dumasin, lequel ayant</Line>\n          <Line>prêté Son nom à Servir d'interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Par procès Verbal Salas</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lefsepp</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Donnant</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Mairie</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>En mill huit Cent quatre Sept le</Line>\n          <Line>vingt un Octobre, âneuf heures et Demi Du matin,</Line>\n          <Line>Moniteur Pascal Leup, Maire Delaville d'Oran</Line>\n          <Line>(Algérie) Officier d'état civil ; Surl'avis que</Line>\n          <Line>nous a été Donné par M. Ador, Officier d'admi-</Line>\n          <Line>nistration, Comptable de l'hôpital militaire</Line>\n          <Line>Quette ville, que le nommé Auguste Birlin,</Line>\n          <Line>natif de Strasbourg, Département du Bas-Rhin,</Line>\n          <Line>Colon, entré dans l'Hôpital le vingt Deux</Line>\n          <Line>Septembre présente année ; y est Décédé le quatorze</Line>\n          <Line>Octobre courant, à Sept heures du Soir, â</Line>\n          <Line>l'âge de vingt, huit ans ; accompagné de</Line>\n          <Line>Monsieur Antoine Schaaluga, âgé de trente</Line>\n          <Line>trois ans ; Assiseur public, domicilié et Domici-</Line>\n          <Line>liser à Oran, rue Philippe, et Joseph Salas</Line>\n          <Line>âgé de vingt trois ans, employé domicilié et</Line>\n          <Line>Demeurant à Oran, rue de Tunis, nom non</Line>\n          <Line>Comme transportés au lieu ci-dessus indiqué ;</Line>\n          <Line>et il nous a été déclaré que ledit Auguste Birlin</Line>\n          <Line>nous est réellement Décédé. D'après nous avons</Line>\n          <Line>Prévenu le present acte de Décès que les dit, témoins</Line>\n          <Line>ont signé avec Nous, Officier d'état civil, après lue-</Line>\n          <Line>ture faite ;</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salas</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lefsepp</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/36c5ea9f7051477ed1aa26d8.png",
+    "sha256": "ff74cd36f913185f1b14912a20a84b00b12c51d7f1a3327aadb96f93b7ec7207",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.17012,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "38c71a31dfa2cd8a59d8b8d36d5de0710e6c773416ccaa7809894ce62571a81c",
+    "visual_hash": "f1850b155ab3429fa580e8d70f68ef708c1a06eb5994e163243f995dd4554da1",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.47743054101011,
+  "load_seconds": 2.2072751670202706,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 881983488,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 854,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3f81f5207ae880154f106f4a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0096.jpg",
+    "canvas_id": "ark:/61561/a41d359219a553875cb94d6eb1b28597/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a41d359219a553875cb94d6eb1b28597/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a41d359219a553875cb94d6eb1b28597",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "MARTINEZ, JUAN"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0096.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/3f81f5207ae880154f106f4a.jpg",
+      "sha256": "030351ce67bbda08bda2fa575639fb53cc9175409cbb5ccd8cf18a47a3b2a4fe",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.185638,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "717b1db506eba607a81386ecb62fe738c7355d5c1e22667915412c85e4e708cf",
+      "visual_hash": "2d1e5c71d138b4a8ef2078abc42dbe597a23868fcee3d73fd4db8ace1123b327",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "030351ce67bbda08bda2fa575639fb53cc9175409cbb5ccd8cf18a47a3b2a4fe",
+    "bytes": 1202262,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/36c5ea9f7051477ed1aa26d8.png",
+    "page_id": "36c5ea9f7051477ed1aa26d8",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/3f81f5207ae880154f106f4a.jpg",
+    "crop_sha256": "ff74cd36f913185f1b14912a20a84b00b12c51d7f1a3327aadb96f93b7ec7207"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8bbecda52989607a450b31bd779a647b9ac8a5c0fd39932acc279f94927dc07b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6440fa9b6006a9a3da788b98",
+  "page_id": "c9f3b359a7f0d8419d95599f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a birth or baptism, dated December 8, 1848, in Ouan (Oran).</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 926.</Line>\n        <Line>Concession - Madalena</Line>\n        <Line>Aqueda.</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>neuf ans, journalier, demeurant même lieu ;</Line>\n        <Line>l'un et l'autre domiciliés en cette ville. Et, après</Line>\n        <Line>lecture du présent acte de naissance, le sieur Juan</Line>\n        <Line>Guillon a déclaré ne pouvoir écrire. Les autres</Line>\n        <Line>comparses ont signé avec Moins, officier de</Line>\n        <Line>l'Etat civil ; et le sieur Charles Dumain, Secré-</Line>\n        <Line>taire de cette Mairie, lequel, ayant prêté serment,</Line>\n        <Line>a servi d'interprète.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Demunier</Line>\n        <Line>José Aguera</Line>\n        <Line>Le Maire</Line>\n        <Line>J. Henault Chebouy</Line>\n      </Paragraph>\n      <RecordEntry date=\"1848-12-08\">\n        <DateLine>\n          <Line>Dans Mil huit cent quarante huit, le huit</Line>\n          <Line>Décembre, à huit heures et demie du matin, devant</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Nous, Jean - Félix Minaud (Libon), Maire de la</Line>\n          <Line>ville d'Oran (Algérie), officier de l'Etat Civil est com-</Line>\n          <Line>paru le sieur Jose Aqueda, âgé de vingt huit</Line>\n          <Line>ans, maçon, domicilié à Ouan, y jouissant huit Décembre, à</Line>\n          <Line>six heures trois quarts du matin, la nommée</Line>\n          <Line>Josefa Ferrandez, sa belle sœur, native d'Elche,</Line>\n          <Line>province d'Alicante (Espagne), âgée de vingt cinq</Line>\n          <Line>ans, sans profession, épouse légitime du sieur</Line>\n          <Line>Dicente Aqueda, natif du même lieu,</Line>\n          <Line>âgé de vingt cinq ans, journalier, en ce moment</Line>\n          <Line>empêché, domicilié à Ouan, y demeurant sur dite</Line>\n          <Line>rue, est accouchée, dans l'habitation conjuguale,</Line>\n          <Line>d'un enfant du sexe féminin, qui Nous est</Line>\n          <Line>présenté, puîné de deux jumeaux, et auquel</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1848-births-full/c9f3b359a7f0d8419d95599f.png",
+    "sha256": "8bbecda52989607a450b31bd779a647b9ac8a5c0fd39932acc279f94927dc07b",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.131943,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6334294bd8d902b35c76375e7b71c8ddbf02c95c4c59884b258a1178e35910ac",
+    "visual_hash": "8cc98a60360465668acc5b8aa38b892825e1071fe612361edeff594affd8573e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.40602841600776,
+  "load_seconds": 2.194391834025737,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2723692544,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 794,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2e024cf7626f156576d3b2d0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0393.jpg",
+    "canvas_id": "ark:/61561/fc58011489404b91981a7efb2445f222/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-fc58011489404b91981a7efb2445f222/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-fc58011489404b91981a7efb2445f222",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1848",
+      "Nom principal": "AGUEDA, ANTONIO, VICENTE"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0393.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1848-births-full/2e024cf7626f156576d3b2d0.jpg",
+      "sha256": "ad9054209599e738c1550a1a81708363975fd054b0346b2453d81db5c523fb4d",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.137161,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "49db83f7d8cfa3bcbb2171730e2b293cedee43900403c295928ba60dfa1d6db7",
+      "visual_hash": "5c4e54cbfff675798c5c90e25f6218fc2c47dad61fbf272ba5bfe8aa42d83ad0",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ad9054209599e738c1550a1a81708363975fd054b0346b2453d81db5c523fb4d",
+    "bytes": 970932,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1848-births-full/c9f3b359a7f0d8419d95599f.png",
+    "page_id": "c9f3b359a7f0d8419d95599f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2321,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1848-births-full/2e024cf7626f156576d3b2d0.jpg",
+    "crop_sha256": "8bbecda52989607a450b31bd779a647b9ac8a5c0fd39932acc279f94927dc07b"
+  }
+}

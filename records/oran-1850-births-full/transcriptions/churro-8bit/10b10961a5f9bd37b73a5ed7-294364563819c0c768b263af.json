@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b293d5fe95e237d33746a7bf5b941b54aa105340a40b27aa5eb633bbe98f99f0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "294364563819c0c768b263af",
+  "page_id": "10b10961a5f9bd37b73a5ed7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of two marriage declarations from the marriage register of the civil parish of Paris, 1853.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 616.</Line>\n        <Line>Emmanuel</Line>\n        <Line>Mararro</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1853-08-21\">\n        <Paragraph>\n          <Line>Le maitre à Paris, trente et un jours</Line>\n          <Line>et huit jours, devant nous Jean</Line>\n          <Line>Simon Lebon, chevalier de la Légion d'honneur, maire de la ville d'Oran</Line>\n          <Line>(Algérie) officier de l'Etat civil et Compagnon du nommé</Line>\n          <Line>Postierne Antoinette Bourguignon, veuve de Jean</Line>\n          <Line>Baptiste Bonnet, page fermier, âgé de quarante ans,</Line>\n          <Line>sept mois, domicilié, demeurant place Valois, logeant</Line>\n          <Line>nous a déclaré que la nommée Immaculee Mararro, née</Line>\n          <Line>Antoinette Espagnol, âgée dix-neuf ans, sans profession, célibataire,</Line>\n          <Line>et au service Commissaire de la Chambre de commerce,</Line>\n          <Line>au domicile de la dernière partie, hier, huit heures du soir, devant nous</Line>\n          <Line>et présentement, par un nommé Laurent de la Tour, demeurant</Line>\n          <Line>le premier d'Emmanuel, en présence de</Line>\n          <Line>l'Etat civil, en présence de Jean Alexandre Leduc, maître</Line>\n          <Line>d'hôtel, âgé trente-sept ans, domicilié, demeurant place Valois, rue de la</Line>\n          <Line>maison n° 20, et Jean Codet, négociant, âgé de vingt ans,</Line>\n          <Line>et domicilié 24, rue de Berne, et de la culture</Line>\n          <Line>partie du premier acte, les Compagnons de la même</Line>\n          <Line>section de l'Etat civil, présents</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>Codet</Line>\n          <Line>La Tour</Line>\n          <Line>J. Alexandre Leduc</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 617.</Line>\n        <Line>Joséfa</Line>\n        <Line>Cervera</Line>\n        <Line>Ysabel</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1853-08-21\">\n        <Paragraph>\n          <Line>Le maitre à Paris, trente et un jours</Line>\n          <Line>et huit jours, devant nous Jean Simon</Line>\n          <Line>Lebon, chevalier de la Légion d'honneur, maire de la ville d'Oran</Line>\n          <Line>(Algérie) officier de l'Etat civil et Compagnon du nommé</Line>\n          <Line>Pereda natal de Naples (Italie) Chauffeur, âgé de trente trois ans,</Line>\n          <Line>domicilié et demeurant à la maison n° 20, rue de Berne, lequel en</Line>\n          <Line>a déclaré par le jour et huit heures du soir, à quatre heures</Line>\n          <Line>du matin, et a déclaré son habitation au faubourg Saint-Antoine</Line>\n          <Line>qui est son principal domicile, et demeurant avec lui, il a déclaré</Line>\n          <Line>demourer l'enfant de son premier mariage avec Joséfa, née</Line>\n          <Line>de la culture de Francisco Merino, âgée de trente-quatre ans, sans</Line>\n          <Line>profession, et au service Commissaire de la Chambre de commerce,</Line>\n          <Line>au domicile de son premier mariage, et de la culture de Francisco</Line>\n          <Line>Merino, âgé de vingt neuf ans, domicilié et demeurant</Line>\n          <Line>au faubourg Saint-Antoine, et les Compagnons ont déclaré avoir</Line>\n          <Line>consentir à ce qu'il soit signé avec lesdits noms</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Jean Simon Lebon</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/10b10961a5f9bd37b73a5ed7.png",
+    "sha256": "b293d5fe95e237d33746a7bf5b941b54aa105340a40b27aa5eb633bbe98f99f0",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.100357,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "01eb464c5c3ba9982912ee96196695f95440046a18d57b8ba53568022b98de4a",
+    "visual_hash": "381017b4d4789f3c5d5eedbd7bb274bf2e58508d4ffe040c3284205674978e92",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.42127158299991,
+  "load_seconds": 2.0781099160012673,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2997583872,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1212,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "bd04091dd0b2da3db83442b3",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0036.jpg",
+    "canvas_id": "ark:/61561/512566b23a78d11c42215d3dff64cb28/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-512566b23a78d11c42215d3dff64cb28/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-512566b23a78d11c42215d3dff64cb28",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "NAVARRO, EMMANUEL"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0036.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/bd04091dd0b2da3db83442b3.jpg",
+      "sha256": "9dc7c413bd40428d7ddc5d6a547b5237f979239bd38c11150b165f0cba076d57",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.079102,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a7d68ba201309143220c83d7bdcae793c9e2335484b1eb2533df8f4edc2b1152",
+      "visual_hash": "aac9a92944ca4864757df6052700f3dda4fa8a10970fd3b6165e971654170556",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "9dc7c413bd40428d7ddc5d6a547b5237f979239bd38c11150b165f0cba076d57",
+    "bytes": 839710,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/10b10961a5f9bd37b73a5ed7.png",
+    "page_id": "10b10961a5f9bd37b73a5ed7",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2321,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/bd04091dd0b2da3db83442b3.jpg",
+    "crop_sha256": "b293d5fe95e237d33746a7bf5b941b54aa105340a40b27aa5eb633bbe98f99f0"
+  }
+}

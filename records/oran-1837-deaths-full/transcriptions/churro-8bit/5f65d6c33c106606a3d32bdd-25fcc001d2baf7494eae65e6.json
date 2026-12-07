@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6b7783f2f5997cd797f4176999e73fdbdd563ac91306dd0d5628e9fce8b41e5e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "25fcc001d2baf7494eae65e6",
+  "page_id": "5f65d6c33c106606a3d32bdd",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a hearing or judgment dated March 16, 1837, in Oran, concerning a death declaration for René-Pierre Bérenger.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>17</PageNumber>\n      <Heading type=\"other\">\n        <Line>Le Greffier, Signé foreieli.</Line>\n      </Heading>\n      <Heading type=\"other\">\n        <Line>1re V<Emphasis type=\"underline\">e</Emphasis></Line>\n      </Heading>\n      <Heading type=\"other\">\n        <Line>Par Copie Conforme des trois Expéditions des</Line>\n        <Line>Jugemens ci-dessus. Le Maire</Line>\n        <Line>P. Lefseps</Line>\n      </Heading>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 32.</Line>\n        <Line>René Pierre</Line>\n        <Line>Bérenger.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line><Initial type=\"simple\">A</Initial>u mil huit cent trente-sept, le seize mars, à</Line>\n        <Line>huit heures du matin, Devant nous, Charles-Fascal Lefseps,</Line>\n        <Line>Maire, Officier de l'Est-Civil à Oran, (Algérie), sont</Line>\n        <Line>comparus :</Line>\n        <Line>M. M. Jean-Baptiste-désiré Couvreur, âgé de vingt-six ans,</Line>\n        <Line>receveur des Domaines, demeurant à Oran, rue Napoléon</Line>\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 68 ; et Jean-Baptiste Rêmand, âgé de trente-neuf ans,</Line>\n        <Line>huissier près le Tribunal d'Oran, y demeurant, Rue</Line>\n        <Line>Philippe, N<Emphasis type=\"underline\">o</Emphasis> 101 &amp; 103 ;</Line>\n        <Line>Lesquels nous ont déclaré qu'hier, à Six heures</Line>\n        <Line>du Soir, est décédé, en son domicile sis rue du rempart</Line>\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 5, le Sieur Bérenger (rené-Pierre), âgé de trente-trois</Line>\n        <Line>ans, notaire en cette ville, né à Valence, Département</Line>\n        <Line>de la Drôme.</Line>\n        <Line>Lesquels comparans ont signé avec nous le présent</Line>\n        <Line>acte de décès, après lecture formée.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lefseps</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 41.79440254200017,
+  "load_seconds": 2.6271552090038313,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2672558080,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 769,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "da46de9dcc96ca9f1d58c251",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0620.jpg",
+    "canvas_id": "ark:/61561/311f3214a7d9312369adcb00c7d85db6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-311f3214a7d9312369adcb00c7d85db6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-311f3214a7d9312369adcb00c7d85db6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "SERES, ANNE"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0620.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "541be2a0a474d741e8206da1d69112745661db9bd5d6fa69f168c89e2187dbd9",
+    "bytes": 719569,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/5f65d6c33c106606a3d32bdd.png",
+    "page_id": "5f65d6c33c106606a3d32bdd",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/da46de9dcc96ca9f1d58c251.jpg",
+    "crop_sha256": "6b7783f2f5997cd797f4176999e73fdbdd563ac91306dd0d5628e9fce8b41e5e"
+  }
+}

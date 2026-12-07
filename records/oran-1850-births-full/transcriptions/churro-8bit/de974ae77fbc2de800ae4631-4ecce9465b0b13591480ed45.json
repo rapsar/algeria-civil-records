@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f6a3238d83c7055d0f8f6eafc4268f47382a7409e92d7969c451d9667d7b79aa",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "4ecce9465b0b13591480ed45",
+  "page_id": "de974ae77fbc2de800ae4631",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a notary's book.</PhysicalDescription>\n    <Description>Notarial record from Oran, Algeria, dated July 18, 1857, concerning the presentation of declarations by Salvador Mas and other individuals.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>130</PageNumber>\n      <FolioNumber>3</FolioNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 3003.</Line>\n        <Line>Salvador</Line>\n        <Line>Florentino</Line>\n        <Line>Mas.</Line>\n        <Line>Epignat.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-07-18\">\n        <Paragraph>\n          <Line>Dans la nuit du dix huit au dix neuf Juillet 1857, à huit heures du matin</Line>\n          <Line>devant nous André Freire, premier adjoint au maire de la ville d'Oran</Line>\n          <Line>Algérie, délégué par le Roi pour remplir les fonctions d'officier de l'état</Line>\n          <Line>civil, et Comparant le sieur Salvador Mas, notaire en religion (Espagne) journalier</Line>\n          <Line>âgé de vingt quatre ans, domicilié et demeurant à Oran rue du Paschal, le</Line>\n          <Line>quel nous a déclaré qu'il quittait à onze heures du soir, son</Line>\n          <Line>domicile dans son habitation un enfant de son ménage, qui successe présent</Line>\n          <Line>devait déclarer à la dame Doloris Paio, née en religion et demeurant à Oran rue de Cadix (Espagne) âgé de</Line>\n          <Line>vingt huit ans, sans profession, son épouse légitime demeurant en outre</Line>\n          <Line>à Oran rue de Cadix, et Jose Ramon Serna, journalier,</Line>\n          <Line>âgé de vingt huit ans, domicilié et demeurant à Oran rue de la mairie</Line>\n          <Line>et le sieur Isidore Jaurès, secrétaire de la Compagnie d'Etat civil, nous affranchi de l'Etat civil, nous signant le sieur Menahem</Line>\n          <Line>Collane, intime de la personne de Salvador Mas, déclaré</Line>\n          <Line>Alban</Line>\n          <Line>Freire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 3011.</Line>\n        <Line>Elias</Line>\n        <Line>Lainqui</Line>\n        <Line>Joüillet</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-07-18\">\n        <Paragraph>\n          <Line>Demain lundi Cinq Cent Cinquante huit au mois de Juillet 1857, à dix heures du matin, devant nous André Freire, premier adjoint au maire</Line>\n          <Line>de la ville d'Oran, Algérie, délégué par le Roi pour remplir</Line>\n          <Line>les fonctions d'officier de l'état civil, et Comparant le sieur</Line>\n          <Line>Isaac Lainqui, notaire en religion et professeur</Line>\n          <Line>âgé de quarante sept ans, domicilié et demeurant à Oran place</Line>\n          <Line>Kéliby, lequel nous a déclaré qu'il quittait à</Line>\n          <Line>dix heures du matin, il est dans son habitation un enfant</Line>\n          <Line>du sexe masculin, qu'il nous présente déclarant le dame</Line>\n          <Line>Seimil Zouar, notaire en religion, âgé de</Line>\n          <Line>dix huit ans, sans profession, son épouse légitime demeurant</Line>\n          <Line>à Oran, et le sieur Elias, déclaré journalier demeurant à Oran rue de</Line>\n          <Line>Elias; en présence de déclarations faites en religion du sieur</Line>\n          <Line>Abraham Hasson, négociant âgé de quarante ans, domicilié et demeurant à Oran rue d'Amsterdaz, et David Alras, négociant,</Line>\n          <Line>âgé de quarante cinq ans, domicilié et demeurant à Oran rue</Line>\n          <Line>de Montesson, et le sieur Isidore Jaurès, secrétaire de la Compagnie</Line>\n          <Line>d'Etat civil, nous affranchi de l'Etat civil.</Line>\n          <Line>P. Le Maire</Line>\n          <Line>Le premier déjeuné délégué</Line>\n          <Line>Freire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>Lainqui</Line>\n        <Line>Alm Hasson</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>1857/7/18</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/de974ae77fbc2de800ae4631.png",
+    "sha256": "f6a3238d83c7055d0f8f6eafc4268f47382a7409e92d7969c451d9667d7b79aa",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.066483,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6fdb0ab917c2c7570e33152ad237e0676cfb9cb01876d9739f818909985c244b",
+    "visual_hash": "5f3b155733a2abf3ac1924ffe92ea9657786ad9f59c1183aefebb11efb3ad7db",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.3902985839959,
+  "load_seconds": 2.043510666997463,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 2748563456,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1300,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c5d0b05a51a626af13dd963b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0005.jpg",
+    "canvas_id": "ark:/61561/c855917283e81dec514f2ea8eaa70f2c/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-c855917283e81dec514f2ea8eaa70f2c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-c855917283e81dec514f2ea8eaa70f2c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "PEREZ, ANTONIO, FELIPE"
+    },
+    "declared_width": 4481,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0005.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4481,
+    "info_height": 3104,
+    "width": 4481,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/c5d0b05a51a626af13dd963b.jpg",
+      "sha256": "d518a2641c2c8b47924ce6c5b2707f4043e7cafd740647f682091703645afe6f",
+      "width": 4481,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.057693,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6404568569256422d6532e7c14171ef1450364a31545268266299e7339c12a82",
+      "visual_hash": "4833954495dc274dc36c0e12d1812fd623a75e2955c6eabea83efd6597bb5996",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d518a2641c2c8b47924ce6c5b2707f4043e7cafd740647f682091703645afe6f",
+    "bytes": 769686,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/de974ae77fbc2de800ae4631.png",
+    "page_id": "de974ae77fbc2de800ae4631",
+    "side": "right",
+    "crop_box": [
+      2160,
+      0,
+      4481,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/c5d0b05a51a626af13dd963b.jpg",
+    "crop_sha256": "f6a3238d83c7055d0f8f6eafc4268f47382a7409e92d7969c451d9667d7b79aa"
+  }
+}

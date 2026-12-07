@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "33d3f1dbe91db3ae4a695367adb2b6c7effc44c3283dca2b3ba10ca0089320f8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "cfeeb2a84b1d5f03855924e6",
+  "page_id": "1365ff3386fad4c7f21421f4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Record of birth declarations from Oran, Algeria, dated September 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 709</Line>\n        <Line>Agathe Anne</Line>\n        <Line>Chéronnet</Line>\n        <Line>—</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-09-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le douze Septembre</Line>\n          <Line>à huit heures du matin, devant nous, Jean Felix Renaud</Line>\n          <Line>(Libon, Maire de la ville d'Oran (Algérie) officier de l'état civil, a</Line>\n          <Line>Comparu le sieur Léon Chéronnet, propriétaire, architecte,</Line>\n          <Line>âgé de quarante sept ans, domicilié et demeurant à Oran</Line>\n          <Line>rue Foubert, n° 6. lequel nous a déclaré qu'au neuf Septembre</Line>\n          <Line>courant, à onze heures et demie du soir, s'est né en son domicile</Line>\n          <Line>un enfant du sexe féminin, qu'il nous présente, et auquel il</Line>\n          <Line>déclare vouloir donner les prénoms de Agathe-Anne</Line>\n          <Line>déclarant l'avoir eu de dame Joséphine Durand, sans profession,</Line>\n          <Line>âgée de trente trois ans, son épouse demeurant avec lui;</Line>\n          <Line>les dites présentation et délivrance faites en présence du sieur</Line>\n          <Line>Dominique Louis Durand, frère de l'accouchée, âgé de quarante</Line>\n          <Line>quatre ans, architecte, demeurant à Oran, rue Foubert, et</Line>\n          <Line>Florent Baudry, âgé de quarante trois ans, propriétaire</Line>\n          <Line>demeurant à Oran, rue Napoléon, tous deux domiciliés</Line>\n          <Line>en cette ville. Et, lesdits faits du présent acte de naissance</Line>\n          <Line>les comparans ont signé avec nous, officier de l'état civil.</Line>\n          <Line>Agathe Anne Durand Baudry</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 710</Line>\n        <Line>Mordhai</Line>\n        <Line>Atchoual</Line>\n        <Line>—</Line>\n        <Line>Imillia Hedéjane</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-09-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le douze Septembre, à huit</Line>\n          <Line>heures un quart du matin, devant nous Jean Felix Renaud (Libon,</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil, a comparu</Line>\n          <Line>le sieur Kalfour, Atchoual, marchand de légumes, âgé d'vingt</Line>\n          <Line>six ans, domicilié et demeurant à Oran rue d'ariste Loty, lequel nous a</Line>\n          <Line>déclaré qu'hier onze Septembre, à huit heures du matin, s'est né en</Line>\n          <Line>son domicile, un enfant du sexe masculin, qu'il nous présente et auquel il</Line>\n          <Line>déclare vouloir donner les prénoms de Mordhai, déclarant l'avoir</Line>\n          <Line>eu de dame Esther Sadia, sans profession, âgé d'vingt trois ans</Line>\n          <Line>son épouse demeurant avec lui. les dites présentation et délivrance</Line>\n          <Line>faites en présence des sieurs Salomon Sportich, âgé de vingt un ans,</Line>\n          <Line>ferblantier, demeurant à Oran, rue de la Pierre, tous deux domiciliés en cette</Line>\n          <Line>Ville. Et, lesdits faits du présent acte de naissance témoins</Line>\n          <Line>ont signé avec nous, officier de l'état civil, les autres comparans</Line>\n          <Line>ont déclaré ne savoir écrire, tous parlant français.</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/1365ff3386fad4c7f21421f4.png",
+    "sha256": "33d3f1dbe91db3ae4a695367adb2b6c7effc44c3283dca2b3ba10ca0089320f8",
+    "width": 2318,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.176483,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ddc93dd1a68baf3779c200aae1c040dfb91313023086fc3aa48ac3aacd3f6121",
+    "visual_hash": "b6512bf243a80c74a8be8db820ca964cf9688161be10055f2ddab63ec4af3b6d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.409547250019386,
+  "load_seconds": 2.181998874992132,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1795637248,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1224,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c5248481abea853a0d3f47a7",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0276.jpg",
+    "canvas_id": "ark:/61561/eeabf93a082fc7bca66e946dd3d425ef/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-eeabf93a082fc7bca66e946dd3d425ef/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-eeabf93a082fc7bca66e946dd3d425ef",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "CHERONNET, AGATHE, ANNE"
+    },
+    "declared_width": 4477,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0276.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4477,
+    "info_height": 3104,
+    "width": 4477,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/c5248481abea853a0d3f47a7.jpg",
+      "sha256": "71f5c786b13656a1b940cc02ec6175100829f94c74399d283376006897eb9a1f",
+      "width": 4477,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.191544,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "70e03bb75451f94b87bf8323bc98654b913764a4873f8c5d51d52035851149d5",
+      "visual_hash": "5cb98c0199aeb50d3444c2f595e33defaac50f54bd3969f8781e5c6190cc6658",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "71f5c786b13656a1b940cc02ec6175100829f94c74399d283376006897eb9a1f",
+    "bytes": 1218427,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/1365ff3386fad4c7f21421f4.png",
+    "page_id": "1365ff3386fad4c7f21421f4",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2318,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/c5248481abea853a0d3f47a7.jpg",
+    "crop_sha256": "33d3f1dbe91db3ae4a695367adb2b6c7effc44c3283dca2b3ba10ca0089320f8"
+  }
+}

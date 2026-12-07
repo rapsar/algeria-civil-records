@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "85b061cd30dc51aee9351b34c4933bcac94b5ec655c9d3be0272b8c3593e9604",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6853e82f85d358cae5874cf2",
+  "page_id": "c2a6658e5e12a0dc94f103cc",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Page 29 of a larger volume.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated October 1859. Includes entries for Francisco Garcia and Francisco Lopez, and Josefa Lledo.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>29</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1605</Line>\n        <Line>Antonio</Line>\n        <Line>Flores.</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <RecordEntry date=\"1859-10-31\">\n        <Paragraph>\n          <Line>Du millième Cent quarante neuf, le trente octobre</Line>\n          <Line>à cinq heures du soir, devant nous Jean Félix Renaud,</Line>\n          <Line>Libon Maire, de la ville d'Oran en Algérie, Officier de</Line>\n          <Line>l'Etat Civil, sont comparus les suivi, Francisco Garcia</Line>\n          <Line>âgé de vingt Cinq ans, domicilié et demeurant</Line>\n          <Line>a Oran, rue Trobriand; et Francisco Lopez, âgé de</Line>\n          <Line>trente six ans, portefeuille, domicilié et demeurant à</Line>\n          <Line>Oran, rue de la Mairie; lesquels nous ont déclaré</Line>\n          <Line>qu'ainsi à trois heures du soir, le nommé Antonio</Line>\n          <Line>Flores, né à Oran, fils de Salvador, et de Josefa Lopez,</Line>\n          <Line>est décédé au domicile de ses auteurs à l'âge de</Line>\n          <Line>Cinq ans. Et lecture faite, au présent acte de décès</Line>\n          <Line>les déclarons par lais français, ont dû ne savoir écrire</Line>\n          <Line>nous officier de l'Etat Civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1606</Line>\n        <Line>Joséfa</Line>\n        <Line>Lledo.</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-31\">\n        <Paragraph>\n          <Line>Désirat Miguels</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le millième Cent quarante neuf le trente Octobre courant</Line>\n          <Line>à quatre heures cinquante de lebri. Devant nous Jean</Line>\n          <Line>Felix Renaud (Libon) maire de la ville d'Oran (Algérie) -</Line>\n          <Line>Officier de l'Etat Civil, sont comparus les noms Miguel</Line>\n          <Line>Lledo, âgé de trente neuf ans, journalier, domicilié et demeurant</Line>\n          <Line>a Oran rue de la Mosquée et Rafael Roblez, âgé de</Line>\n          <Line>trente deux ans, journalier, domicilié et demeurant à Oran,</Line>\n          <Line>rue de Lodi; Lesquels nous ont déclaré que la nommé Josefa</Line>\n          <Line>Lledo, âgé de dix ans, née à Oran, fille légitime du</Line>\n          <Line>premier déclarant et de Teresa Almaz, est décédée au</Line>\n          <Line>domicile de ses père et mère. Et lecture faite du présent</Line>\n          <Line>acte de décès, les déclarants, parlant français, ont dit</Line>\n          <Line>ne savoir écrire Nous officier de l'Etat Civil avons</Line>\n          <Line>signé. 4 minutes.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c2a6658e5e12a0dc94f103cc.png",
+    "sha256": "85b061cd30dc51aee9351b34c4933bcac94b5ec655c9d3be0272b8c3593e9604",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.169037,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a4b04aa42fb016cacb4e9b3128b3a56a1f7abcbcc7ef617f5048bb96674fe287",
+    "visual_hash": "a9166565d0b97236a90aaf4f789092a9ea57c8dfa2b9c281acc5efc7350263d9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.43082058301661,
+  "load_seconds": 2.250120499986224,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1578041344,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1047,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ba05b3d81e502506140a6dd5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0673.jpg",
+    "canvas_id": "ark:/61561/30209c632c96c30d9c1498b739804c5a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-30209c632c96c30d9c1498b739804c5a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-30209c632c96c30d9c1498b739804c5a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MIRALES, FRANCISCO"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0673.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/ba05b3d81e502506140a6dd5.jpg",
+      "sha256": "cebe00bb73bbcc9e7d1a13e9c6acaf766f706df6e77ab10304ac47ae5ef346c8",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.168228,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8d98692799871d0869daf1513c312024ccd801c29a6513c89dc2278c9e3882c6",
+      "visual_hash": "588d976abb32e83600d2aa7aba9365439b8e28406b36327782308ca98794d4b2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "cebe00bb73bbcc9e7d1a13e9c6acaf766f706df6e77ab10304ac47ae5ef346c8",
+    "bytes": 1113210,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c2a6658e5e12a0dc94f103cc.png",
+    "page_id": "c2a6658e5e12a0dc94f103cc",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/ba05b3d81e502506140a6dd5.jpg",
+    "crop_sha256": "85b061cd30dc51aee9351b34c4933bcac94b5ec655c9d3be0272b8c3593e9604"
+  }
+}

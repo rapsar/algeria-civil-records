@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "eb76db372182e73d3717876466e6b8a5a44180150a552526f96a7414448eea7e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "860722c941dd9566ca95acb7",
+  "page_id": "e85d362a3aa49d59ba117176",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before the notary F. P. Henauer in Oran, Algeria, concerning the birth of a child and other matters, dated October 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>un enfant du sexe féminin qu'il nous présente et auquel il doit</Line>\n        <Line>vouloir donner le prénom de Camila Beresa, fille</Line>\n        <Line>favorite de dame Margarita Pastor, âgée de vingt sept ans à</Line>\n        <Line>l'entendre, son épouse demeurant avec lui ; La dilirprésentation</Line>\n        <Line>et déclaration faites en présence des sieurs Josef Fuerté,</Line>\n        <Line>âgé de cinquante cinq ans, journalier, demeurant rue Pouletta,</Line>\n        <Line>et Manuel Gonzales, âgé de vingt quatre ans, facteur, demeurant</Line>\n        <Line>Place honorel, tous deux domiciliés à Oran. Le dixneuf fait</Line>\n        <Line>du présent acte de naissance les comparans parlant français, ont dit</Line>\n        <Line>ne savoir écrire à l'exception du premier bonoin qui a signé avec</Line>\n        <Line>pour officier de l'état civil</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Jose Fuerté</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>F. P. Henauer (debon)</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 793</Line>\n        <Line>Soultana</Line>\n        <Line>Levy</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Par unis huit cent quarante neuf, le douze Octobre, à neuf</Line>\n        <Line>heures du matin, devant nous Jean Felix Renaud (lebon)</Line>\n        <Line>Maire de la ville d'Oran (Algérie) officier d'état civil, a comparu</Line>\n        <Line>le sieur Jacob Levy, âgé de vingt deux ans, épicier demeurant</Line>\n        <Line>et demeurant à Oran rue Haguenau, lequel nous a déclaré</Line>\n        <Line>que le neuf octobre courant à dix heures du matin, il en re</Line>\n        <Line>dain son domicile un enfant du sexe féminin qu'il nous présente</Line>\n        <Line>et auquel il déclare vouloir donner le prénom de Soultana</Line>\n        <Line>déclarant savoir en de dame Djma Thennoune, âgée de</Line>\n        <Line>dix huit ans, sa mère, son épouse, demeurant avec</Line>\n        <Line>lui ; les dites a présentation et déclaration faite en présence des</Line>\n        <Line>sieurs Aaron ben Fridj, âgé de vingt un ans, chef</Line>\n        <Line>d'huissier, domicilié et demeurant à Chaloumo Ben, et</Line>\n        <Line>Thaloumo Faik, âgé de vingt deux ans, marchand de</Line>\n        <Line>comestibles et domicilié à Oran rue de Haguenau. Le</Line>\n        <Line>huit fait du présent acte de naissance les comparans</Line>\n        <Line>parlant français ont signé avec nous officier d'état civil</Line>\n        <Line>à oran bon</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L. Maire</Line>\n        <Line>F. P. Henauer (debon)</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N° 794</Line>\n        <Line>Olympia Virginie</Line>\n        <Line>Delmonte</Line>\n        <Line>-</Line>\n        <Line>Italien</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Par unis huit cent quarante neuf, le douze Octobre, à une</Line>\n        <Line>heure et demie du soir, devant nous Jean Felix Renaud</Line>\n        <Line>(lebon) Maire de la ville d'Oran (Algérie) officier d'état</Line>\n        <Line>civil, a comparu la dame Catherine Emoison Bonnet</Line>\n        <Line>Bourguignone, âgée de cinquante ans, sage femme</Line>\n        <Line>le domicilié et demeurant à Oran rue de Sabattois</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/e85d362a3aa49d59ba117176.png",
+    "sha256": "eb76db372182e73d3717876466e6b8a5a44180150a552526f96a7414448eea7e",
+    "width": 2317,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.152283,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e2fe0b641a41ecc75aadec62acbdfb6b9a9f93665450adba9aeac4292c258891",
+    "visual_hash": "9d133f76b4a295222f27eca4b0a8a179608a641e03bbfbbea3d250728839f9f2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.3935346659855,
+  "load_seconds": 2.243342040979769,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1642135552,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1191,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "415ce92e928ad43b34428e82",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0297.jpg",
+    "canvas_id": "ark:/61561/0294b72de87d0d017271970118b2f4d4/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0294b72de87d0d017271970118b2f4d4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0294b72de87d0d017271970118b2f4d4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "TORREGROSA, CAMILA, TERESA"
+    },
+    "declared_width": 4475,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0297.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4475,
+    "info_height": 3104,
+    "width": 4475,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/415ce92e928ad43b34428e82.jpg",
+      "sha256": "58fd930ff0d041bffcc848fc8f630d969e83edf56a3e866b381b2428fbddf678",
+      "width": 4475,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.130539,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a687c65754987a4e728aa32bbb3c26f1a8d285725052325bff49e247264b29ad",
+      "visual_hash": "d4c3ec63b777caaffd4706961ea70c860f7d0ff693ad87c02e043331520f7118",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "58fd930ff0d041bffcc848fc8f630d969e83edf56a3e866b381b2428fbddf678",
+    "bytes": 1121973,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/e85d362a3aa49d59ba117176.png",
+    "page_id": "e85d362a3aa49d59ba117176",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2317,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/415ce92e928ad43b34428e82.jpg",
+    "crop_sha256": "eb76db372182e73d3717876466e6b8a5a44180150a552526f96a7414448eea7e"
+  }
+}

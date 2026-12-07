@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5f54d86ed4e1e9d3bea4f6802aa5a54638ec893a4a660676aade48636701b6f6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "7bfbf04cd243512497869e0e",
+  "page_id": "3170b3fc96c0ccc4d94b49f1",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two notarial records from Oran, Algeria, dated November 1794, concerning declarations by Joseph Guillou and Joseph Torre.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 704</Line>\n        <Line>Joseph</Line>\n        <Line>Guillou.</Line>\n        <Line>Espagnol,</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1794-11-11\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Quarante Neuf le onze Novembre à neuf heures du</Line>\n          <Line>Matin, Devant Nous Jean Felix Renard Lebon Maire de la Ville d'Oran</Line>\n          <Line>(Algérie) Officier de l'Etat Civil, Sont comparus les Sieurs</Line>\n          <Line>Auguste Desire Squirli, agé de trente un ans, employé et</Line>\n          <Line>domicilié à Oran rue Philippe, et Jacques Léopold Ferdinand Thierry</Line>\n          <Line>agé de Vingt Sept ans, employé et domicilié à l'Hôpital</Line>\n          <Line>Civil d'Oran, lesquels nous ont déclaré que le nommé Joseph</Line>\n          <Line>Guillou, agé de cinquante ans, (Espagnol) Sans autres</Line>\n          <Line>Enseignements, est décédé à l'Hôpital Civil d'Oran le Jeudi</Line>\n          <Line>d'hier dix Neuf Novembre Courant à Sept heures du Matin, Et</Line>\n          <Line>lecture faite du présent acte de décès, les Comparants ont</Line>\n          <Line>Signé avec Nous Officiers de l'Etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>A Squirli</Line>\n          <Line>J Thierry</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 705</Line>\n        <Line>Joseph</Line>\n        <Line>Torre.</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1794-11-11\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Quarante Neuf le onze Novembre</Line>\n          <Line>dix huit heures du Matin, Devant Nous Jean Felix Renard Lebon Maire</Line>\n          <Line>de la Ville d'Oran (Algérie) Officier de l'Etat Civil, Sont comparus les</Line>\n          <Line>Sieurs Auguste Desire Squirli, agé de trente un ans Employé et</Line>\n          <Line>domicilié à Oran rue Philippe et Jacques Léopold Ferdinand Thierry</Line>\n          <Line>agé de Vingt Sept ans, employé et domicilié à l'Hôpital Civil</Line>\n          <Line>d'Oran, lesquels nous ont déclaré que le nommé Joseph Torre,</Line>\n          <Line>agé de trente Cinq ans, Espagnol Sans autres Enseignements, est</Line>\n          <Line>décédé à l'Hôpital Civil d'Oran le Jeudi dix Novembre Courant</Line>\n          <Line>à Une heure du Soir. Et lecture faite du présent acte de décès les</Line>\n          <Line>Comparants ont Signé avec Nous Officiers de l'Etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>A Squirli</Line>\n          <Line>J Thierry</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/3170b3fc96c0ccc4d94b49f1.png",
+    "sha256": "5f54d86ed4e1e9d3bea4f6802aa5a54638ec893a4a660676aade48636701b6f6",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.119675,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c348a75921f83fa42dc120ccac59f96cf6b354734fed10e4d5084991e2d112c5",
+    "visual_hash": "83ab021742ad6530d6c31ff127439d88aec2613b73ce01c0c0fc81baabe31ebb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.45628708403092,
+  "load_seconds": 2.0508225000230595,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1676263424,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1021,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5cf94c43ffd84ba73195fee4",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0226.jpg",
+    "canvas_id": "ark:/61561/d6a1513bc09b6b1c317ad19c2980f5c1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d6a1513bc09b6b1c317ad19c2980f5c1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d6a1513bc09b6b1c317ad19c2980f5c1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "CABRIFON, ANTOINETTE, CAROLINE"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0226.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/5cf94c43ffd84ba73195fee4.jpg",
+      "sha256": "dad758a4e86a99aeb7a092478f664d1ad5ddc54409f595235d90c775524a9d18",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.092041,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "1fdbaede53d9a3ed83b9984c202469290a46d2999022eda61472893a794ee4ef",
+      "visual_hash": "460cee6cb8d1d6273ae7bf68dd145b8f0dbfcd286834edc00e36a500e47f0945",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "dad758a4e86a99aeb7a092478f664d1ad5ddc54409f595235d90c775524a9d18",
+    "bytes": 1048153,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/3170b3fc96c0ccc4d94b49f1.png",
+    "page_id": "3170b3fc96c0ccc4d94b49f1",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/5cf94c43ffd84ba73195fee4.jpg",
+    "crop_sha256": "5f54d86ed4e1e9d3bea4f6802aa5a54638ec893a4a660676aade48636701b6f6"
+  }
+}

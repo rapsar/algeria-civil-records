@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3444e3324f4f0fd524f6887648effcb88adfeaca734720cc58bb06cb0418bcf9",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e0c1c87a9165377ea7a61d93",
+  "page_id": "ca93550fd85b94299f452a25",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a death declaration and related official communications from Algiers.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>Alg. 11</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE ROYAL 1F25\"/>\n      <Paragraph>\n        <Line>après depôt d'un certificat de Monsieur Viton, Docteur en</Line>\n        <Line>Medicin, chirurgien au Deuxieme regiment de Spahis d'Oran,</Line>\n        <Line>nous ont déclaré que ce matin à quatre heures du matin,</Line>\n        <Line>le nommé Pascal Masse, fils de Pascal et de Antonia</Line>\n        <Line>Varedo son épouse, de Murcie, royenne de Murcie Espa</Line>\n        <Line>gne, demeurant à Miserghin, est décédé au domicile</Line>\n        <Line>de ses auteurs, à l'âge de Vingt un mois.</Line>\n        <Line>Et lecture faite du présent acte de décès, les</Line>\n        <Line>comparans ont déclaré ne savoir écrire, et nous</Line>\n        <Line>faisant fonctions d'officier de l'état civil, avons signé,</Line>\n        <Line>Cordonnier, Capitaine faisant fonctions d'officier de l'état civil.</Line>\n        <Line>Pour copie conforme</Line>\n        <Line>Le Maire</Line>\n        <Line>J. Lefseps</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 29.</Line>\n        <Line>Jose</Line>\n        <Line>Mira</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante six, le douze Janvier</Line>\n        <Line>à huit heures du matin, nous Charles Pascal Lefseps</Line>\n        <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil,</Line>\n        <Line>avons reçu de Monsieur le commandant de place ci après</Line>\n        <Line>désigné, l'extrait mortuaire dont la tenue suit : « L'an</Line>\n        <Line>mil huit cent quarante six, le dix Janvier à une heure</Line>\n        <Line>de relevée, devant nous Eugène Louis Vincent Cordonnier</Line>\n        <Line>chevalier de l'ordre de la légion d'honneur, Capitaine</Line>\n        <Line>adjutant commandant, faisant fonctions d'officier de l'état civil</Line>\n        <Line>à Miserghin, se sont présentés Messieurs Pascal Masse,</Line>\n        <Line>âgé de trente huit ans, jardinier et Vicente Garcia, âgé</Line>\n        <Line>de vingt cinq ans, jardinier, tous deux demeurant à</Line>\n        <Line>Miserghin, lesquels, après depôt d'un certificat de</Line>\n        <Line>Monsieur Viton, Docteur Medecin, chirurgien au Deuxieme</Line>\n        <Line>regiment des Spahis d'Oran, nous ont déclaré que hier</Line>\n        <Line>à onze heures du soir, le nommé Mira, Jose, fils de</Line>\n        <Line>Jose, et de Laurence Antonia, de Valence l'Espagne, dem</Line>\n        <Line>eurant à Miserghin, est décédé au domicile de ses</Line>\n        <Line>auteurs, à l'âge de dixhuit ans et six mois. Et lecture</Line>\n        <Line>faite du présent acte de décès, les dits comparans</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/ca93550fd85b94299f452a25.png",
+    "sha256": "3444e3324f4f0fd524f6887648effcb88adfeaca734720cc58bb06cb0418bcf9",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.178802,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "bac9b4686e5858d8a095bd3fdd22c52ebbf591242a2fed49ebd98f417f63d721",
+    "visual_hash": "fdf8ae252812f5499da5e9936d51b1b56c96c4c648697c75847f91bfaa79c5c9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.415931041003205,
+  "load_seconds": 2.177070250007091,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 960692224,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 976,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d6495860fc986be33dba20ff",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0252.jpg",
+    "canvas_id": "ark:/61561/809bd6f845a97d0c537708bd70824329/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-809bd6f845a97d0c537708bd70824329/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-809bd6f845a97d0c537708bd70824329",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "MIRA, JOSE"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0252.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4301,
+    "info_height": 3168,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/d6495860fc986be33dba20ff.jpg",
+      "sha256": "7b3381ff66bd7c4e56935de5b83400bcc06e64d945b400040866a0bf78081e44",
+      "width": 4301,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.162445,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9b1ad6c5d3eb279137d25071907de808235a4941fdc3f24efe9f0aa527b46ca9",
+      "visual_hash": "9452b2c643ad6ddb8031cf92333f88dc48acd5a665068a39cda2296318b24d3f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7b3381ff66bd7c4e56935de5b83400bcc06e64d945b400040866a0bf78081e44",
+    "bytes": 1151075,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/ca93550fd85b94299f452a25.png",
+    "page_id": "ca93550fd85b94299f452a25",
+    "side": "right",
+    "crop_box": [
+      2070,
+      0,
+      4301,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/d6495860fc986be33dba20ff.jpg",
+    "crop_sha256": "3444e3324f4f0fd524f6887648effcb88adfeaca734720cc58bb06cb0418bcf9"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "595125b0e7643e205190ca81ad1cfc573b48efde43b2e81c06c7c0b239fba22a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2b7e1bd781090d8678723fdf",
+  "page_id": "edb8c6afe41c8d8add9cd59b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, dated November 1849, concerning declarations made before officials.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>131</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 5276</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Juliette</Line>\n        <Line>Maja.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-09\">\n        <Paragraph>\n          <Line>Du Mil huit cent quarante Neuf en le deux du Mois de Novembre a Neuf</Line>\n          <Line>heures Trente cinq Minutes du Matin, Devant Nous Jean Felix</Line>\n          <Line>Benaud Lebon Maire dela ville d'Oran (Algérie) Officiers de l'Etat Civil</Line>\n          <Line>Sont Comparus les Sieurs Auguste Disiri Squiroli, agé de trente un</Line>\n          <Line>ans Employé domicilié &amp; demeurant a Oran Rue Philippe &amp;</Line>\n          <Line>Jacques Ferdinand Léopold Thierry, agé de Vingt Sept ans, Employé</Line>\n          <Line>domicilié a l'hôpital Civil d'Oran; Lesquels ont déclaré qu'hier</Line>\n          <Line>premier Novembre a deux heures du Matin la Nommée Juliette</Line>\n          <Line>Maja, profession de Laveuse. Sans autres renseignements</Line>\n          <Line>est décidé à l'hôpital Sur-dit, en lecture faite du présent</Line>\n          <Line>acte de dites les déclarans ont Signé avec Nous Officiers</Line>\n          <Line>de l'Etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>A. Squiroli</Line>\n          <Line>J. Biery</Line>\n          <Line>J. g. Moreau</Line>\n          <Line>Le Maire.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 528</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Georges</Line>\n        <Line>Schmitz</Line>\n        <Line>Belge.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-09\">\n        <Paragraph>\n          <Line>Du Mil huit cent-quarante Neuf en le deux du Mois de Novembre</Line>\n          <Line>a Neuf heures Quarante Minutes du Matin, Devant Nous Jean</Line>\n          <Line>Félix Benaud Lebon Maire dela Ville d'Oran (Algérie)</Line>\n          <Line>Officiers de l'Etat Civil, Sont Comparus les Sieurs Auguste Disiri</Line>\n          <Line>Squiroli, agé de trente un ans. Employé domicilié et demeurant</Line>\n          <Line>Oran Rue Philippe en Jacques Ferdinand Biery</Line>\n          <Line>agé de Vingt Sept ans. Employé domicilié &amp; demeurant</Line>\n          <Line>a Oran a l'hôpital Civil. Lesquels ont déclaré</Line>\n          <Line>Qu'ils sont demeurés Novembre a trois heures du Soir. Le Nommé</Line>\n          <Line>Schmitz Jean, Natif de Sante (Belgique) agé de</Line>\n          <Line>Cinquante trois ans, est décidé a l'hôpital Sur-dit ; Et lecture</Line>\n          <Line>faite du présent acte de dites les déclarans ont Signé avec Nous Officiers</Line>\n          <Line>de l'Etat Civil Sans autres renseignements.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>A. Squiroli</Line>\n          <Line>J. Thierry</Line>\n          <Line>J. g. Moreau</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/edb8c6afe41c8d8add9cd59b.png",
+    "sha256": "595125b0e7643e205190ca81ad1cfc573b48efde43b2e81c06c7c0b239fba22a",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.194473,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "dd2e9faad638fc1296d0229404b18bcbd4638e7699cbeb870d3c28d26534790b",
+    "visual_hash": "89d3018b535aa23ce298f161a928294d9cbdec71a0b14871ec576706c42e99c7",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.73259099997813,
+  "load_seconds": 2.0671644160174765,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2185641984,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1070,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "1b88039090535ee4c8b6d2db",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0181.jpg",
+    "canvas_id": "ark:/61561/0fec041cdd2087e83512d9817cf6686a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0fec041cdd2087e83512d9817cf6686a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0fec041cdd2087e83512d9817cf6686a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "SCHMITZ, JEAN"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0181.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/1b88039090535ee4c8b6d2db.jpg",
+      "sha256": "94b9c1f9dc36aec49738bfe7d4fb513f4114d8150552e4de86287a1dc0a2c555",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.156052,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4dc439cbde391b0531978221fa9a5982f1c8329a2db74a8090e91e431fb56d51",
+      "visual_hash": "d102b92a872d11ccb8272fd33b349ef09806129f47f21483725d8a729a1f040e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "94b9c1f9dc36aec49738bfe7d4fb513f4114d8150552e4de86287a1dc0a2c555",
+    "bytes": 1234699,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/edb8c6afe41c8d8add9cd59b.png",
+    "page_id": "edb8c6afe41c8d8add9cd59b",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/1b88039090535ee4c8b6d2db.jpg",
+    "crop_sha256": "595125b0e7643e205190ca81ad1cfc573b48efde43b2e81c06c7c0b239fba22a"
+  }
+}

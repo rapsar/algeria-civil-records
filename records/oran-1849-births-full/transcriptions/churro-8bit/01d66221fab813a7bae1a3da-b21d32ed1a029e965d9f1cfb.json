@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0a7feacd07ca38f675d6965c0a074567febb12270e51a8c16570c7ceb29c3c6d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b21d32ed1a029e965d9f1cfb",
+  "page_id": "01d66221fab813a7bae1a3da",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated September 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 715.</Line>\n        <Line>Lorenzo</Line>\n        <Line>Errat</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-09-14\">\n        <Paragraph>\n          <Line>Pour neuf et huit cents quarante neuf, le quatorze Septembre à</Line>\n          <Line>neuf heures du matin, devant nous Jean Felix Benoit le bour</Line>\n          <Line>Maire de la ville d'Oran, officier de l'état civil a comparu,</Line>\n          <Line>Dame Josefa Vidal, épouse Serra, sans profession, âgée de</Line>\n          <Line>quarante ans, domiciliée et demeurant à Kergauthah, Faubourg</Line>\n          <Line>d'Oran, laquelle nous a déclaré qu'hier, treize Septembre à cinq</Line>\n          <Line>heures du matin, la nourrice Francisa Alviso, couturière, âgée</Line>\n          <Line>de vingt un ans, épouse du sieur Lorenzo Errat, maçon, âgée</Line>\n          <Line>de vingt six ans, domicilié et demeurant à Kergauthah sus</Line>\n          <Line>dit, en ce moment en voyage, est accouchée au domicile</Line>\n          <Line>conjugal, d'un enfant du sexe masculin, qui nous est présenté,</Line>\n          <Line>et auquel on donne le prénom de Lorenzo, les dites presenta</Line>\n          <Line>tion et déclaration faites en présence des sieurs Jose Pujol,</Line>\n          <Line>âgé de vingt quatre ans, maçon, demeurant au dit Kergauthah,</Line>\n          <Line>et Louis Miralles, âgé de trente quatre ans, journalier,</Line>\n          <Line>demeurant à Oran rue Fonteta, tous deux domiciliés à Oran.</Line>\n          <Line>Et lecture faite du présent acte de naissance, les comparans</Line>\n          <Line>ont déclaré ne savoir écrire. nous officier de l'état civil nous</Line>\n          <Line>signé avec le sieur Joseph Salas, interprète en cette Mairie.</Line>\n          <Line>J. F. Benoit (Lebours)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 716</Line>\n        <Line>Rosa</Line>\n        <Line>Perez.</Line>\n        <Line>espagnole.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-09-17\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante neuf, le quinze Septembre</Line>\n          <Line>à huit heures du matin, devant nous Jean Felix Benoit le bour</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil, a</Line>\n          <Line>comparu, le sieur Joaquin Perez, âgé de trente Sept ans</Line>\n          <Line>journalier, domicilié et demeurant à Oran, Jtateau del'armal</Line>\n          <Line>lequel nous a déclaré qu'hier quatorze Septembre à midi</Line>\n          <Line>et <Deletion>midio</Deletion> demie, il est né, en son domicile, un enfant du</Line>\n          <Line>sexe féminin qu'il nous présente, et auquel il déclare vouloir</Line>\n          <Line>donner le prénom de Rosa, déclarant l'avoir eu de dame</Line>\n          <Line>Francisa Sanchez, sans profession, âgée de trente trois ans</Line>\n          <Line>son épouse, demeurant avec lui, les dites présentation et déclaration</Line>\n          <Line>faites en présence des Sieurs Jose Cascales, âgé de trente un ans</Line>\n          <Line>journalier, demeurant rue du Quenno, et Jose Gutierrez, âgé de</Line>\n          <Line>Vingt neuf ans, demeurant Jtateau del'arsenal, tous deux</Line>\n          <Line>domiciliés en cette ville. Et lecture faite du présent acte de naissance</Line>\n          <Line>les comparans ont déclaré ne savoir écrire. Nous officier de l'état</Line>\n          <Line>civil, avons signé avec le sieur Joseph Salas, interprète en cette</Line>\n          <Line>Mairie, apposé sur la signature d'un mot, et la surcharge du chiffre</Line>\n          <Line>en marge.</Line>\n          <Line>J. F. Benoit (Lebours)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/01d66221fab813a7bae1a3da.png",
+    "sha256": "0a7feacd07ca38f675d6965c0a074567febb12270e51a8c16570c7ceb29c3c6d",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.213318,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1eef784a6a153f11c34842eac3c0b92b71f7dc2edbf8bd86b7685d5ad512c02e",
+    "visual_hash": "e614a42502455122a5c22a54ced3e0a195a7b28d372280466328877bd818a1fe",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.63285404199269,
+  "load_seconds": 2.0791325000463985,
+  "peak_mlx_bytes": 6090611950,
+  "process_peak_rss_bytes": 2494480384,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1247,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f33f0c549143a34c2cd7b23b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0277.jpg",
+    "canvas_id": "ark:/61561/97655e3f9c313bce9ac7a6fdf3912600/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-97655e3f9c313bce9ac7a6fdf3912600/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-97655e3f9c313bce9ac7a6fdf3912600",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "PEREZ, ROSA"
+    },
+    "declared_width": 4484,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0277.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4484,
+    "info_height": 3104,
+    "width": 4484,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/f33f0c549143a34c2cd7b23b.jpg",
+      "sha256": "81a7fef21b72e759ab0efa03f74ad27fb21a3d48cb23a65b4fd03a0618fac006",
+      "width": 4484,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.219559,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c39d57995d2bca8d2bddb22bcd1445b1238874fbc2be4750d5e3227db40c6e73",
+      "visual_hash": "1e1dd1ebdbc38ee65b5e1af9c4866985b8d0eecc0236bf6da39e00d83aa10a20",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "81a7fef21b72e759ab0efa03f74ad27fb21a3d48cb23a65b4fd03a0618fac006",
+    "bytes": 1290178,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/01d66221fab813a7bae1a3da.png",
+    "page_id": "01d66221fab813a7bae1a3da",
+    "side": "right",
+    "crop_box": [
+      2162,
+      0,
+      4484,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/f33f0c549143a34c2cd7b23b.jpg",
+    "crop_sha256": "0a7feacd07ca38f675d6965c0a074567febb12270e51a8c16570c7ceb29c3c6d"
+  }
+}

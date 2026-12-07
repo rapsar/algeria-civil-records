@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "548e8b5d0e80919927cf17b208c4b053ca9a15cd9758f265efa7746afe6ab933",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "38dfb0a7f846290f4d99bcfd",
+  "page_id": "bb48cba62dba0458a728636e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with official stamps and signatures.</PhysicalDescription>\n    <Description>Record of two declarations made before the notary in Oran, Algeria, on January 28, 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>38</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <Stamp description=\"N: 147\"/>\n      <Stamp description=\"N: 148\"/>\n      <Stamp description=\"José Perez Signé\"/>\n      <Stamp description=\"Signé\"/>\n      <RecordEntry date=\"1858-01-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit février à huit heures trente</Line>\n          <Line>minutes du matin, devant nous Théophile Renaud, libraire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'Etat civil, et notaire de religion et homme</Line>\n          <Line>et comparut le sieur Francisco Perez, journalier, âgé de trente quatre ans,</Line>\n          <Line>domicilié à la morgue de l'Argentine, faubourg d'Oran, le</Line>\n          <Line>quel nous a déclaré qu'il enregistrait à trois heures du matin,</Line>\n          <Line>il est né dans son habitation au nom de Francisco Mac, son épouse, sa femme</Line>\n          <Line>âgée de trente huit ans, demeurant avec lui, il déclare donner en</Line>\n          <Line>ce jour le prénom de José, en parenté avec le déclarant son</Line>\n          <Line>faits en présence des sieurs Gaïtan, Munino, âgés de</Line>\n          <Line>trente ans, demeurant à la morgue de l'Argentine faubourg</Line>\n          <Line>d'Oran, et Juan (José) porto, âgé de vingt quatre ans, domicilié</Line>\n          <Line>à demeurant à Oran rue Portebo, et le sieur de la présente acte</Line>\n          <Line>de Maison, le déclarant à la personne parlant</Line>\n          <Line>français ont dit ne savoir écrire, avec officier de l'état</Line>\n          <Line>Civil comme suit signé</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud Calbres</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1858-01-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit février à une</Line>\n          <Line>heure du soir, à midi, devant nous Théophile Renaud, libraire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état civil,</Line>\n          <Line>et notaire de religion et homme et comparut le sieur Bartolome</Line>\n          <Line>Guernandez, journalier, âgé de trente huit ans, domicilié</Line>\n          <Line>demeurant à la morgue de l'Argentine faubourg d'Oran, et</Line>\n          <Line>il est né dans son habitation au nom de Juan Garcia, âgé</Line>\n          <Line>de vingt huit ans, demeurant à la morgue de l'Argentine faubourg</Line>\n          <Line>d'Oran, et Balista Botella, journalier, âgé de</Line>\n          <Line>vingt deux ans, domicilié à demeurant à la morgue de l'Argentine</Line>\n          <Line>faits en présence des sieurs Guernandez et Balista Botella, et le</Line>\n          <Line>notaire de l'état civil français ont dit ne savoir écrire</Line>\n          <Line>avec officier de l'état civil comme suit signé</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud Calbres</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/bb48cba62dba0458a728636e.png",
+    "sha256": "548e8b5d0e80919927cf17b208c4b053ca9a15cd9758f265efa7746afe6ab933",
+    "width": 2239,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.214508,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "399ff6f3505b8917e74df42f912f43ff029ea80ac4b5d96ab66600b6511a53e5",
+    "visual_hash": "0741d93d1a3efc9fc1bb0b4c4bcabe42ce5aa5157a9f37237f8a2cbfe6cde5b3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.61464312499993,
+  "load_seconds": 2.4245662499997707,
+  "peak_mlx_bytes": 6067194177,
+  "process_peak_rss_bytes": 1852293120,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1028,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e4c15e8848b813d71e2ec088",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0623.jpg",
+    "canvas_id": "ark:/61561/fd5a99ae4fb930c644d80c1d62c717e9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-fd5a99ae4fb930c644d80c1d62c717e9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-fd5a99ae4fb930c644d80c1d62c717e9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "MAS, FRANCISCO"
+    },
+    "declared_width": 4318,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0623.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4318,
+    "info_height": 3168,
+    "width": 4318,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/e4c15e8848b813d71e2ec088.jpg",
+      "sha256": "5be82a444e8848d32912879a5dbf89020cd4a59cfd0d07593068608f52b0dc43",
+      "width": 4318,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.198318,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7e53063be341ab5b755b3b2b6acf45596415aaa21e408aec550130feb84d9c85",
+      "visual_hash": "88ab09c4894b6671c0bc63a14e7eb696c62206ad501d9ab1f76b4281ff8eabde",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5be82a444e8848d32912879a5dbf89020cd4a59cfd0d07593068608f52b0dc43",
+    "bytes": 1464386,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/bb48cba62dba0458a728636e.png",
+    "page_id": "bb48cba62dba0458a728636e",
+    "side": "right",
+    "crop_box": [
+      2079,
+      0,
+      4318,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/e4c15e8848b813d71e2ec088.jpg",
+    "crop_sha256": "548e8b5d0e80919927cf17b208c4b053ca9a15cd9758f265efa7746afe6ab933"
+  }
+}

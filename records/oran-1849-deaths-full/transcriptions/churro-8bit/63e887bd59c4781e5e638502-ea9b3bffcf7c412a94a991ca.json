@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c12a7b829ec700b88abb8d3a47e8c8d7b481fe4bd7eb6332034cde690e8ef039",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ea9b3bffcf7c412a94a991ca",
+  "page_id": "63e887bd59c4781e5e638502",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries on a single page of a register.</PhysicalDescription>\n    <Description>Record of legal declarations or acts from Oran, Algeria, dated October 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>88</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 314.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-10-28\">\n        <Paragraph>\n          <Line>Le jeune</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Lau mil huit cent quarante neuf le Vingt huit octobre à huit</Line>\n          <Line>heures un quart du matin. Devant nous Jean Felix Renaud</Line>\n          <Line>lebon, maire de la Ville d'oran, Algérie) officier de létat civil, sont</Line>\n          <Line>Comparus les sieurs Antoine Renucci, agé de Vingt cinq ans</Line>\n          <Line>Sergent infirmier major a l'hopital militaire d'oran, &amp; Georges</Line>\n          <Line>Victor Bonastre, agé de Vingt quatre ans, caporal infirmier major</Line>\n          <Line>a l'hopital susdit tout deux y domiciliés et y demeurant, lesquels</Line>\n          <Line>nous ont déclaré qu'hier Vingt Sept courant à dix heures du</Line>\n          <Line>matin. Le nommé <Emphasis type=\"underline\">Lejeune</Emphasis>, chasseur au huitieme <Deletion>Paraiton</Deletion> de</Line>\n          <Line>chasseurs à pied, sans autre <Deletion>renseignement</Deletion> est décidé a</Line>\n          <Line>l'hopital militaire d'oran. Et lecture faite du present acte de</Line>\n          <Line>décès les declarants ont signé avec nous officier de létat civil.</Line>\n          <Line>Lemaize.</Line>\n          <Line>Bonastre</Line>\n          <Line>J. F. Renaud (lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 34</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Jean Camilo</Line>\n        <Line>Vanden-heuvel</Line>\n        <Line>= Vel-</Line>\n        <Line>Hollandais.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-10-28\">\n        <Paragraph>\n          <Line>Lau mil huit cent quarante neuf le Vingt huit octobre à</Line>\n          <Line>huit heures Vingt minutes du matin. Devant nous</Line>\n          <Line>Jean Felix Renaud lebon, maire de la Ville d'oran, Algérie) officier</Line>\n          <Line>de létat civil, sont comparus les sieurs Antoine Renucci</Line>\n          <Line>agé de Vingt cinq ans, Sergent infirmier major a l'hopital</Line>\n          <Line>militaire d'oran &amp; Georges Victor Bonastre agé de Vingt</Line>\n          <Line>quatre ans, caporal infirmier major a l'hopital, tout deux</Line>\n          <Line>y domiciliés &amp; y demeurant. Lesquels nous ont déclaré qu'hier Vingt</Line>\n          <Line>Sept octobre à dix heures du matin le nommé Jean camilo</Line>\n          <Line>Vanden-heuvel, né a Tilbourg (hollande) fils de Jean &amp; de</Line>\n          <Line>jean Cornélia Dekast, fusiliers au premier régiment de la</Line>\n          <Line>legion étrangère L'ivisieme Bataillon 2me Compagnie, est décidé</Line>\n          <Line>al'hopital militaire a l'age de Vingt six ans. Lecture</Line>\n          <Line>faite du present acte de décès les declarants ont signé</Line>\n          <Line>avec nous officier de létat civil Lemaire.</Line>\n          <Line>Bonastre</Line>\n          <Line>J. F. Renaud (lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/63e887bd59c4781e5e638502.png",
+    "sha256": "c12a7b829ec700b88abb8d3a47e8c8d7b481fe4bd7eb6332034cde690e8ef039",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.160736,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e1a007e8a967471f95045f753c4c5e2e993c49a4d68890de26cb0cd861934861",
+    "visual_hash": "64926433a8cd987eb374ca4ffd6b8be332f04769c673f8c79e78f9f71c37c7c6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.37134358298499,
+  "load_seconds": 1.9685789160430431,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 903921664,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1100,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8fd4bc988ba43451f5a885a1",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0135.jpg",
+    "canvas_id": "ark:/61561/84b4cb0c2fe84ab18e6d668b1ec1bd32/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-84b4cb0c2fe84ab18e6d668b1ec1bd32/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-84b4cb0c2fe84ab18e6d668b1ec1bd32",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "GUIDICELLI, BARTHELEMY"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0135.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/8fd4bc988ba43451f5a885a1.jpg",
+      "sha256": "dcad32440c895ee0233d423674d01bdf49aa8a3f27a97fe71bfd136db10c5c8a",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.13765,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d14c85a12fee20b7f62e0b0ecc6002f62e60f6730353923a274199d95bad1fc7",
+      "visual_hash": "294ec8db2c1266ad590dcff8f0603e76dd7c736e9d20d0aa9d9dbfffac4e5924",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "dcad32440c895ee0233d423674d01bdf49aa8a3f27a97fe71bfd136db10c5c8a",
+    "bytes": 1209576,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/63e887bd59c4781e5e638502.png",
+    "page_id": "63e887bd59c4781e5e638502",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/8fd4bc988ba43451f5a885a1.jpg",
+    "crop_sha256": "c12a7b829ec700b88abb8d3a47e8c8d7b481fe4bd7eb6332034cde690e8ef039"
+  }
+}

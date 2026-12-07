@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "1b4171dad600bcd5502db8c7c1bb8875b1c9ea509764fa30d88753c1ed5ef87a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "03751bd39d2ae2414671dffb",
+  "page_id": "183580736fa03c08c997008e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings or declarations from Oran, Algeria, dated July 1877.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N°39</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°392</Line>\n        <Line>-</Line>\n        <Line>Marius Jean Baptiste</Line>\n        <Line>Brunet.</Line>\n        <Line>-</Line>\n        <Line>Havua</Line>\n        <Line>Salem.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1877-07-07\">\n        <Paragraph>\n          <Line>Le sieur Joseph Salas, employé, logé chez nous, nous a versé dudit 100</Line>\n          <Line>jour. Salas</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lesepes</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante sept, le sept Juillet à onze heures et demie,</Line>\n          <Line>Nous, Charles Pascal Leneux, Maire de la ville d'Oran (Algérie) Officier</Line>\n          <Line>de l'état civil, sur l'avis qui nous a été donné par M. Eden, Officier d'administra=</Line>\n          <Line>tion Comptable de l'Hôpital militaire de cette ville que le sieur Marius Jean=</Line>\n          <Line>Baptiste Brunet, natif de Rayères, département du Var,</Line>\n          <Line>fils de Balthazar et de Marie Anne Jard, célibataire,</Line>\n          <Line>maçon, domicilié et demeurant à Oran rue Roncoot, suite</Line>\n          <Line>au dit Hôpital le vingt huit Juin dernier à sept heures du matin à l'âge de</Line>\n          <Line>vingt trois ans, accompagné de Henri Antoine Schac=</Line>\n          <Line>luga âgé de trente trois ans, officieux public domicilié et</Line>\n          <Line>demeurant à Oran Place Kléber et Joseph Salas, âgé de</Line>\n          <Line>vingt trois ans, employé, domicilié et demeurant à Oran</Line>\n          <Line>rue Philippe, nous nous sommes transportés en lieu et de=</Line>\n          <Line>mandé, et il nous a été déclaré que le dit Marius Jean=</Line>\n          <Line>Baptiste Brunet, est réellement décédé. De quoi nous</Line>\n          <Line>avons dressé le présent acte de décès que les Dits témoins ont</Line>\n          <Line>signé avec nous. Officiers de l'état civil, après lecture faite.</Line>\n          <Line>Approuvé les mots demeurant et Kléber surchargés</Line>\n          <Line>et dessus.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salas</Line>\n          <Line>P. Lesepes</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1877-07-07\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante sept, le Samedi</Line>\n          <Line>matin, devant M. Charles Pascal Leneux, Maire de la ville</Line>\n          <Line>d'Oran (Algérie) Officier de l'état civil, sont comparus les Sieurs</Line>\n          <Line>Montassar Hanem, coulougli, âgé de vingt trois ans, bou=</Line>\n          <Line>longer, domicilié et demeurant à Oran, rue de la Moscova et</Line>\n          <Line>Haminoud Schuif, coulougli, âgé de vingt quatre ans, bou=</Line>\n          <Line>longer domicilié et demeurant à Oran au Montétuillo, lesquels</Line>\n          <Line>nous ont déclaré qu'hier, Sept Juillet, puisqu'il arrive</Line>\n          <Line>à l'heure de midi, la nommée Hacua, négresse</Line>\n          <Line>notrice d'Oran, fille légitime de Louis Salem</Line>\n          <Line>negre, natif du Soudan, âgé de Soixante Cinq ans</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/183580736fa03c08c997008e.png",
+    "sha256": "1b4171dad600bcd5502db8c7c1bb8875b1c9ea509764fa30d88753c1ed5ef87a",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.188568,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d4202538019377e7f8e2129084a178aad3d1f849d06366038377592bade02144",
+    "visual_hash": "b4cf992248f2314434be0f52db0a2572fa60c9e1bc814c0c8366cc2eb24d4c19",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.75626070800354,
+  "load_seconds": 2.074445707985433,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1784922112,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1127,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2e0c92b77156cdfc8bbf5c8b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0671.jpg",
+    "canvas_id": "ark:/61561/b50ca27c45efcb9feb84b494eb677792/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b50ca27c45efcb9feb84b494eb677792/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b50ca27c45efcb9feb84b494eb677792",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "BEN HAYOUN, REBECA"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0671.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/2e0c92b77156cdfc8bbf5c8b.jpg",
+      "sha256": "2bb9071b9156c640bab2d69621fbdee5c5f4e062d818e2ab867e1d87334fb124",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.203125,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "1ffae665493e0db11ad9b8d16ad5dca6b5090ea48a7603f8c6136baae9f87ecd",
+      "visual_hash": "94adc1e79dab70eb31d7a12ed90d034ca4a78d9f658d6389dffbce31876b8bc5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2bb9071b9156c640bab2d69621fbdee5c5f4e062d818e2ab867e1d87334fb124",
+    "bytes": 1175796,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/183580736fa03c08c997008e.png",
+    "page_id": "183580736fa03c08c997008e",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4303,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/2e0c92b77156cdfc8bbf5c8b.jpg",
+    "crop_sha256": "1b4171dad600bcd5502db8c7c1bb8875b1c9ea509764fa30d88753c1ed5ef87a"
+  }
+}

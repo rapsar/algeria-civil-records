@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3b766ed1252c63528815a3db244e7bd1be33e0c7d3d0017bbbae5fb775a12c17",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "22854d4c6334d0efd260a2e0",
+  "page_id": "4627165c39d2822e51946c82",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with official stamps and signatures.</PhysicalDescription>\n    <Description>Record of legal declarations or entries from Oyonnax, dated December 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>41</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <Stamp description=\"N° 1325\"/>\n      <Stamp description=\"Henry\"/>\n      <Stamp description=\"Robert Français\"/>\n      <Stamp description=\"N° 1326\"/>\n      <Stamp description=\"Francisca Serraz\"/>\n      <Stamp description=\"Espagnole\"/>\n      <RecordEntry date=\"1858-12-08\">\n        <Paragraph>\n          <Line>L’an mil huit Cent cinquante le huit Décembre</Line>\n          <Line>à huit heures du matin, devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, adjoint délégué pour remplir les fonctions</Line>\n          <Line>de Maire et d’officier de l’Etat civil de la Ville d’Oyonnax, sont</Line>\n          <Line>comparus les Sieurs Antoine Benneu, âgé de vingt</Line>\n          <Line>cinq ans, sergent infirmier major à l’hôpital mi-</Line>\n          <Line>litaire d’Oyonnax, et Georges Victor Bonastre, âgé de vingt</Line>\n          <Line>quatre ans, Caporal infirmier major au Sirdit</Line>\n          <Line>Hôpital, tous deux y demeurant ; lesquels nous</Line>\n          <Line>ont déclaré que le nommé Henry Robert, âgé</Line>\n          <Line>de vingt deux ans, natif de St. Privé en Belin, Canton</Line>\n          <Line>d’Ecommoy / Sarthe / fils de Pierre et de Jeanne, frontiere,</Line>\n          <Line>juridic au 2me Régiment d’Infrie de ligne, troisième</Line>\n          <Line>Bataillon, Cinquième Compagnie, est décédé le cinq</Line>\n          <Line>Décembre courant à huit heures du matin, au dit</Line>\n          <Line>hôpital militaire. Lecture faite, les comparants ont</Line>\n          <Line>signé avec nous officier de l’Etat civil.</Line>\n          <Line>L’Adjoint délégué</Line>\n          <Line>P. Gennia</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1858-12-08\">\n        <Paragraph>\n          <Line>L’an mil huit Cent cinquante, le huit Décembre</Line>\n          <Line>à Dix heures du matin, devant nous Pierre</Line>\n          <Line>Nicolas Edouard David, adjoint délégué pour</Line>\n          <Line>remplir les fonctions de Maire et d’Officier de</Line>\n          <Line>l’Etat civil de la Ville d’Oyonnax, sont comparus les</Line>\n          <Line>Sieurs Auguste Désiré Sgualdi, âgé de Trente</Line>\n          <Line>un ans, domicilié à Oyonnax rue Phi-</Line>\n          <Line>lippe, et Jacques Léopold Ferdinand Thierry, âgé de</Line>\n          <Line>Vingt sept ans, tous deux employés à l’hôpital</Line>\n          <Line>civil d’Oyonnax, le Second y demeurant ; lesquels</Line>\n          <Line>nous ont déclaré que le nommé Francisca De-</Line>\n          <Line>zanne, âgée de vingt huit ans, domestique,</Line>\n          <Line>Native d’Altea / Espagne / fille de Jose et de Josefa Barber,</Line>\n          <Line>est décédée le huit Décembre courant à sept heures du</Line>\n          <Line>matin, à l’hôpital civil de St. Lazare à Oyonnax. Lecture</Line>\n          <Line>faite du présent acte de décès, les comparants ont</Line>\n          <Line>signé avec nous officier de l’Etat civil.</Line>\n          <Line>L’Adjoint délégué</Line>\n          <Line>D. Sgualdi</Line>\n          <Line>L. Thierry</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/4627165c39d2822e51946c82.png",
+    "sha256": "3b766ed1252c63528815a3db244e7bd1be33e0c7d3d0017bbbae5fb775a12c17",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.214874,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e25bbcb0446efe271baba5ed84c71558105257c94e93be0f777b2de19959daba",
+    "visual_hash": "00aac138b0f722051cd9d29058a0c5d3ef938026e0f09061c01cc18a1ac7bdcb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.98817187499981,
+  "load_seconds": 2.032192000000123,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2336735232,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1112,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6ae2e0adaa414e9651243576",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0678.jpg",
+    "canvas_id": "ark:/61561/10d6caa92f31c79d8e6abb768f58e7f3/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-10d6caa92f31c79d8e6abb768f58e7f3/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-10d6caa92f31c79d8e6abb768f58e7f3",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "SEBILLE, JEAN"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0678.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/6ae2e0adaa414e9651243576.jpg",
+      "sha256": "c1e05ab323632cb3b437d23bf25aa632189097649dd59703b204224b756f4f3c",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.211151,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fbee0fce6d81f8de810830cf526be276ce896ff25d0692b0cafee04d28edd9b0",
+      "visual_hash": "4e53c3c0c4ed118c8909982feb5079573a4bcb39bbb785fd428ea5f1c128f726",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c1e05ab323632cb3b437d23bf25aa632189097649dd59703b204224b756f4f3c",
+    "bytes": 1234915,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/4627165c39d2822e51946c82.png",
+    "page_id": "4627165c39d2822e51946c82",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/6ae2e0adaa414e9651243576.jpg",
+    "crop_sha256": "3b766ed1252c63528815a3db244e7bd1be33e0c7d3d0017bbbae5fb775a12c17"
+  }
+}

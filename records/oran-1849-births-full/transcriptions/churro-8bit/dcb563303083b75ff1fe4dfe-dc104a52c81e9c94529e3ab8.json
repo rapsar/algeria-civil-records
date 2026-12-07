@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "25198b0ffe532359047e7db1755b315b008c4bcfcc09a7467a61dea24e44d2ff",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "dc104a52c81e9c94529e3ab8",
+  "page_id": "dcb563303083b75ff1fe4dfe",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated January 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 98</Line>\n        <Line>Joaquin</Line>\n        <Line>Juan</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-01-31\">\n        <Paragraph>\n          <Line>Par mil huit cent quarante neuf, le huit un Janvier, à midi,</Line>\n          <Line>devant nous, Jean Felix Renaud Lebon, Maire de la ville d'Oran (Algérie)</Line>\n          <Line>Officier de l'état civil, est comparu le sieur Joaquin Juan, âgé de cinquante</Line>\n          <Line>ans, cultivateur, domicilié et demeurant à Oran, rue de Mors el Kebir, lequel</Line>\n          <Line>nous a déclaré que le jour d'hier, à cinq heures du soir, la nommée Teresa</Line>\n          <Line>Alcaraz, âgée de trente ans, sans profession, épouse du sieur Joaquin</Line>\n          <Line>Juan, âgé de trente trois ans, journalier, domicilié et demeurant même rue</Line>\n          <Line>que le déclarant, son père ; est accouchée dans son habitation, d'un enfant</Line>\n          <Line>du sexe (féminin) nous disons masculin, qui nous est présenté et auquel</Line>\n          <Line>nous donne le prénom de Joaquin. Les présentation et déclaration faite</Line>\n          <Line>en présence des sieurs, Francisco Quesada, âgé de vingt un ans, militier,</Line>\n          <Line>demeurant rue d'Orlans, et Antonio Cordova, âgé de trente sept ans,</Line>\n          <Line>journalier, demeurant à Kerganthah, faubourg d'Oran, tous deux domici-</Line>\n          <Line>liés à Oran. Et après lecture des preuves, acte de naissance, les</Line>\n          <Line>Comparans ont déclaré ne savoir enire, à l'exception des sieurs</Line>\n          <Line>Franco Quesada, qui a signé avec nous, Officier de l'état civil</Line>\n          <Line>et le sieur Joseph Salas, Interprète en cette Mairie.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Franc. Quesada</Line>\n          <Line>Salas</Line>\n          <Line>J. J. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 99</Line>\n        <Line>Josefa Maria</Line>\n        <Line>Serrano</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-01-31\">\n        <Paragraph>\n          <Line>Par mil huit cent quarante neuf, le huit un Janvier, à midi et demie</Line>\n          <Line>devant nous, Jean Felix Renaud Lebon, Maire de la ville d'Oran (Algérie)</Line>\n          <Line>Officier de l'état civil, est comparu le sieur Estevan Serrano, âgé de quarante</Line>\n          <Line>cinq ans, journalier, domicilié et demeurant à Oran, rue de Durede,</Line>\n          <Line>lequel nous a déclaré que le jour d'hier, à cinq heures du matin, la nommée</Line>\n          <Line>Josefa Rodriguez, âgée de trente quatre ans, sans profession, sa</Line>\n          <Line>légitime épouse, est accouchée dans son domicile, d'un enfant du sexe féminin</Line>\n          <Line>qu'il nous présente, et auquel il donne le prénom de Josefa Maria.</Line>\n          <Line>Les présentation et déclaration faite en présence des sieurs Etienne Bibi,</Line>\n          <Line>âgé de trente sept ans, marchand d'effets ameublements, demeurant rue d'Orlans,</Line>\n          <Line>et Pedro Munoz, âgé de cent cinq ans, journalier, demeurant à</Line>\n          <Line>Kerganthah, faubourg d'Oran, tous deux domiciliés à Oran. Et, après</Line>\n          <Line>lecture du présent acte de naissance, le déclarant et le témoin</Line>\n          <Line>Pedro Munoz ont déclaré ne savoir enire, nous, Officier</Line>\n          <Line>de l'état civil avons signé avec le témoin Etienne Bibi,</Line>\n          <Line>et le sieur Joseph Salas, Interprète en cette</Line>\n          <Line>Mairie.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Estevan Serrano</Line>\n          <Line>Bibi Etienne</Line>\n          <Line>Salas</Line>\n          <Line>J. J. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/dcb563303083b75ff1fe4dfe.png",
+    "sha256": "25198b0ffe532359047e7db1755b315b008c4bcfcc09a7467a61dea24e44d2ff",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.176636,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "2ba7b1b762b8b8b8ab1f75092fe68484454961ded3f9c7cd0f0a4f01ca8ca0aa",
+    "visual_hash": "99c17633b291a1a033212990df1c8f7c4e4ef664b09aabb0a82c41d7abec4dcc",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.175180084013846,
+  "load_seconds": 2.152794375026133,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2164424704,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1316,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "4dd38fd1e8d0d34ec884f885",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0115.jpg",
+    "canvas_id": "ark:/61561/7a116cbf563ce2d576c96e3b62d38ca5/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7a116cbf563ce2d576c96e3b62d38ca5/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7a116cbf563ce2d576c96e3b62d38ca5",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "JUAN, JOAQUIN"
+    },
+    "declared_width": 4485,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0115.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4485,
+    "info_height": 3104,
+    "width": 4485,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/4dd38fd1e8d0d34ec884f885.jpg",
+      "sha256": "a3231ec7b7c4154b88b1db3bb0e8bcd34042497ad605d91eb6d626faff9dcd1a",
+      "width": 4485,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.125397,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ebf7ac3b29ee167742747e4a4a34f6aef2784c5e64dab8de1ab8092a7c3a8537",
+      "visual_hash": "36cc1494d0e741252c4f6cbcbe42569549fef329c17a95f0b040d8e8c176dfe0",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "a3231ec7b7c4154b88b1db3bb0e8bcd34042497ad605d91eb6d626faff9dcd1a",
+    "bytes": 1169510,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/dcb563303083b75ff1fe4dfe.png",
+    "page_id": "dcb563303083b75ff1fe4dfe",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2322,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/4dd38fd1e8d0d34ec884f885.jpg",
+    "crop_sha256": "25198b0ffe532359047e7db1755b315b008c4bcfcc09a7467a61dea24e44d2ff"
+  }
+}

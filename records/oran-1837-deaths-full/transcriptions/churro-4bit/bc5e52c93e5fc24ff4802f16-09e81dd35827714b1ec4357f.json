@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a4bd507b75cd1059bfaf5cfc35f01f816181f57cbee387b176b5308f823e02b7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "09e81dd35827714b1ec4357f",
+  "page_id": "bc5e52c93e5fc24ff4802f16",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Excerpt from the minutes of the Court of First Instance in Oran.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <Heading type=\"other\">\n        <Line>Anne Sères.</Line>\n      </Heading>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Parait des minutes du Greffe du Tribunal de 1<Above>e</Above> instance d’Oran.</Line>\n        <Line>Le Tribunal, après avoir entendu le Ministere public dans ses conclusions,</Line>\n        <Line>Attendu que, de la déposition des témoins entendus, il résulte que la</Line>\n        <Line>dame Anne Sères est décédée à la Maeva, lors de l’expédition du</Line>\n        <Line>Général Crezel contre Abdelkader le Vingt huit juin mil huit cent trente-Cinq;</Line>\n        <Line>Attendu que le décès de cet individu n’a été constaté ni par l’autorité</Line>\n        <Line>Civile, ni par l’autorité Militaire; que dès lors il y a nécessité de</Line>\n        <Line>suppléer à cette formalité ;</Line>\n        <Line>Par ces motifs,</Line>\n        <Line>Dit que la Dame Anne Sères est décédée à la Maeva, le Vingt huit</Line>\n        <Line>juin mil huit cent trente-Cinq;</Line>\n        <Line>Ordonne à l’officier de l’Etat-Civil d’Oran d’inscrire sur ses registres</Line>\n        <Line>courans, actes de décès, le présent jugement, et d’o en faire mention sur ceux</Line>\n        <Line>de l’Epoque où le dit décès a eu lieu ;</Line>\n        <Line>Charge le ministere public de l’Exécution du présent jugement.</Line>\n        <Line>En ait et prononcé en audience publique, au palais de Justice à Oran,</Line>\n        <Line>le Vingt Sept fevrier 1887, et par Monsieur Verdun, Juge, Président M<Above>r</Above>.</Line>\n        <Line>Ecossier. Juge Suppléant F. F. DeSubtilut du Procureur Général, assistés du greffier.</Line>\n        <Line>Signé Verdun, et forcioli, Greffier.</Line>\n        <Line>Enregistré à Oran, le Deux mars 1887, f<Above>o</Above> 125, C.3, droit de Deux francs</Line>\n        <Line>en Débet etique Courant.</Line>\n        <Line>Pour expédition délivrée à Monsieur le Procureur Général.</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 28.19468983400293,
+  "load_seconds": 1.59234079199814,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2992570368,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 728,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "da46de9dcc96ca9f1d58c251",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0620.jpg",
+    "canvas_id": "ark:/61561/311f3214a7d9312369adcb00c7d85db6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-311f3214a7d9312369adcb00c7d85db6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-311f3214a7d9312369adcb00c7d85db6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "SERES, ANNE"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0620.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "541be2a0a474d741e8206da1d69112745661db9bd5d6fa69f168c89e2187dbd9",
+    "bytes": 719569,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/bc5e52c93e5fc24ff4802f16.png",
+    "page_id": "bc5e52c93e5fc24ff4802f16",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/da46de9dcc96ca9f1d58c251.jpg",
+    "crop_sha256": "a4bd507b75cd1059bfaf5cfc35f01f816181f57cbee387b176b5308f823e02b7"
+  }
+}

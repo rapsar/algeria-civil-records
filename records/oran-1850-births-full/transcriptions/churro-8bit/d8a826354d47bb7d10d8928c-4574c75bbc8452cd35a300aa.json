@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "644d411eb7535f9ce74eeece5ceb33aa05530d47bc344aafa6cdc593beb3342c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "4574c75bbc8452cd35a300aa",
+  "page_id": "d8a826354d47bb7d10d8928c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with official stamps and signatures.</PhysicalDescription>\n    <Description>Record of legal proceedings from Oran, Algeria, dated August 27, 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>24</PageNumber>\n      <FolioNumber>1/1</FolioNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <Stamp description=\"No. 666\"/>\n      <Stamp description=\"Anna Aziza\"/>\n      <Stamp description=\"Prévôté\"/>\n      <Stamp description=\"N.667\"/>\n      <Stamp description=\"Louis Fayolle\"/>\n      <Stamp description=\"Français\"/>\n      <RecordEntry date=\"1878-08-27\">\n        <Paragraph>\n          <Line>Lau mil huit cent Cinquante huit sept aout à quatre heures du soir, devant</Line>\n          <Line>nous Pierre-Nicolas Edouard David, adjoint au maire de la ville d'Oran</Line>\n          <Line>(Algérie) délégué pour remplir les fonctions de l'électeur civil par un procès-verbal</Line>\n          <Line>du maire, et en comparution desdits Mouchi Aziza, nègre demanara,</Line>\n          <Line>provenant d'Oran, âgé dix huit ans, marchand de laïmes, domicilié,</Line>\n          <Line>demeurant à Oran rue Napoléon, lequel nous a déclaré qu'il était</Line>\n          <Line>à hier à onze heures du matin, il est né dans son habitation un</Line>\n          <Line>enfant du sexe féminin, qu'il nous présente de lui déclarant être Daune</Line>\n          <Line>Trahi Dahan, natif d'Oran, âgé de vingt ans, sans profession,</Line>\n          <Line>sous prétexte légitime demeurant avec lui, il déclare donner l'enfant</Line>\n          <Line>le prénom de Anna, en présentation de déclaration faite</Line>\n          <Line>en présence du sieurs Baron Diard, âgé dix huit ans, qui</Line>\n          <Line>veiller, domicilié, demeurant à Oran rue de Vienne &amp; Judah</Line>\n          <Line>Ben Haim, âgé de vingt deux ans, marchand quincaillier,</Line>\n          <Line>domicilié, demeurant à Oran rue de Naples, &amp; l'entrée faite du</Line>\n          <Line>présent acte, les comparans par leurs seuls avocats à l'état civil.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Pierre-Nicolas Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1878-08-27\">\n        <Paragraph>\n          <Line>Le au mil huit cent Cinquante huit sept aout à une heure du soir</Line>\n          <Line>près midi, devant nous Pierre-Nicolas Edouard David, adjoint au maire de la</Line>\n          <Line>ville d'Oran (Algérie) délégué pour remplir les fonctions de l'électeur civil,</Line>\n          <Line>par comparution du maire, et en comparution desdits Joseph Fayolle, nègre</Line>\n          <Line>de Gueule (Oran) âgé de trente huit ans, peintre en batiments, domicilié</Line>\n          <Line>demeurant à Oran rue de Vienne, N° 3, lequel nous a déclaré que le</Line>\n          <Line>jour d'hier, vingt sept aout à deux heures du soir, il est né</Line>\n          <Line>dans son habitation un enfant du sexe masculin, qu'il nous présente</Line>\n          <Line>de lui déclarant être Daune Marie Angeline Negard, née de</Line>\n          <Line>Piragour (Oran) âgée de dix huit ans, sans profession, son épouse</Line>\n          <Line>désignée demeurant avec lui, il déclare vouloir donner au</Line>\n          <Line>présent acte le prénom de Louis, en présentation de déclaration</Line>\n          <Line>faite en présence des sieurs Jean Pelage, âgé de vingt ans,</Line>\n          <Line>marchand, &amp; Henry Chéus, âgé de vingt six ans, domiciliés</Line>\n          <Line>demeurant à Oran rue Philippe, en présence, &amp; l'entrée</Line>\n          <Line>faite du présent acte, les comparans ont signé avec nous</Line>\n          <Line>officieusement.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Pierre-Nicolas Edouard David</Line>\n          <Line>J. Pelage</Line>\n          <Line>Henry Chéus</Line>\n          <Line>Joseph Fayolle</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/d8a826354d47bb7d10d8928c.png",
+    "sha256": "644d411eb7535f9ce74eeece5ceb33aa05530d47bc344aafa6cdc593beb3342c",
+    "width": 2318,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.076935,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3952f9b0760b85cfb40bbf820bf97607826bc865956334dfdae54934fcd9c175",
+    "visual_hash": "67269049dbe262f8b4558f6099b2af413e048a40bc5b9667c187fdf35d531bbd",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.138186458003474,
+  "load_seconds": 2.270077624998521,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 2462449664,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1250,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "02633f692a6473a531865659",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0048.jpg",
+    "canvas_id": "ark:/61561/8f187659170f476b4f5e2c4c638c300d/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8f187659170f476b4f5e2c4c638c300d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8f187659170f476b4f5e2c4c638c300d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "BEN ASSEN, FATMA"
+    },
+    "declared_width": 4475,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0048.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4475,
+    "info_height": 3104,
+    "width": 4475,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/02633f692a6473a531865659.jpg",
+      "sha256": "db44b9bd33a4a7644610d5ae7536a6d9f08b1058ab8ea91c70c85aea084ba8f9",
+      "width": 4475,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.071167,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3f6b6adb1bf7854b34af564befe1dc1c37af0168339f2c616a9c2a0bc118695b",
+      "visual_hash": "0e31a84cbbd7d4d728ddbe1233d7a1d5f0c80a403fca3d37afbe1169bde37398",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "db44b9bd33a4a7644610d5ae7536a6d9f08b1058ab8ea91c70c85aea084ba8f9",
+    "bytes": 774995,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/d8a826354d47bb7d10d8928c.png",
+    "page_id": "d8a826354d47bb7d10d8928c",
+    "side": "right",
+    "crop_box": [
+      2157,
+      0,
+      4475,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/02633f692a6473a531865659.jpg",
+    "crop_sha256": "644d411eb7535f9ce74eeece5ceb33aa05530d47bc344aafa6cdc593beb3342c"
+  }
+}

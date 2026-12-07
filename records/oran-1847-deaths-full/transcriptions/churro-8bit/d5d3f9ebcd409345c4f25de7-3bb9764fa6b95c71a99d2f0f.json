@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "69bd278c96256d378e9bea67bbfc6e3fc6d3621275b4b904b57dc088d4b8d9aa",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3bb9764fa6b95c71a99d2f0f",
+  "page_id": "d5d3f9ebcd409345c4f25de7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Page from a French notarial register, likely from Oran, Algeria, dated around 1880-1886. Contains entries related to deaths and other administrative acts.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 599</Line>\n        <Line>Christian</Line>\n        <Line>Keller</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>présente année à quatre heures du soir, le nommé 208</Line>\n          <Line>Manuel, natal de Crevillente sur Dit fete légitime du</Line>\n          <Line>premier déclarant et de Maria Mas, native de Crevillente</Line>\n          <Line>âgée de quarante six ans, sans profession son épouse,</Line>\n          <Line>est décédé dans l'habitation de ses auteurs à l'age de</Line>\n          <Line>quatorze ans. Et, lecture faite du présent acte de décès</Line>\n          <Line>les comparans ont déclaré ne savoir écrire. Nous officiers</Line>\n          <Line>de l'état civil avons signé avec le sieur hyppolite Dumain</Line>\n          <Line>employé en cette Mairie, lequel ayant prété serment</Line>\n          <Line>nous a suivi d'interprète.</Line>\n          <Line>Signé : A Dumain et Plessep. Marie</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Par mit huit cent quinze sept le huit</Line>\n          <Line>Septembre à trois heures du Soir devant Monsieur Charles</Line>\n          <Line>Pascal Lepers-Maistre de la Ville d'Oran (Algérie)</Line>\n          <Line>Officier de l'état civil. Compagnon de la Ville</Line>\n          <Line>sur l'avis qui nous a été donné par Mr Aider</Line>\n          <Line>Officier d'Administration, Comptable de l'hôpital</Line>\n          <Line>militaire de cette Ville que le nommé Christian</Line>\n          <Line>Keller natal de Bombesduroff, Canton de Vaulquement,</Line>\n          <Line>département de la Moselle Cordonnies, époux légi-</Line>\n          <Line>tima de Suzanne Schmeider, native de Bombesduroff</Line>\n          <Line>surdit âgée de quarante huit ans sans profession,</Line>\n          <Line>domiciliée audit Bombesduroff demeurant à Oran</Line>\n          <Line>rompe de la Vieille Casbah, entré au dit hopital</Line>\n          <Line>le Vingt six aout présente année, y est décédé</Line>\n          <Line>le matin, à l'âge de quarante sept ans, accompagné</Line>\n          <Line>des sieurs Francisco Garcia âgé de trente neuf ans</Line>\n          <Line>journalier domicilié et demeurant à Oran rue Mont</Line>\n          <Line>Thabor et Jose Martinez, âgé de Vingt sept ans domici-</Line>\n          <Line>lié et demeurant à Oran plateau de l'arsenal</Line>\n          <Line>nous nous sommes transporté au lieu l'advers indiqué et</Line>\n          <Line>il nous a été déclaré que le dit Christian Keller</Line>\n          <Line>est réellement décédé, de quoi nous avons dressé</Line>\n          <Line>l'état civil. Le présent acte de décès que nous officiers de</Line>\n          <Line>l'état civil avons signé avec le sieur hyppolite</Line>\n          <Line>Dumain employé, lequel ayant prété serment</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d5d3f9ebcd409345c4f25de7.png",
+    "sha256": "69bd278c96256d378e9bea67bbfc6e3fc6d3621275b4b904b57dc088d4b8d9aa",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.064545,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ad97fa4792c58f34194d26350b6f65c67f5a599134d6bd625ce708e4b3fd31a7",
+    "visual_hash": "0ee3f420f6bd8f594ed5d21399d8daef793b2017ac33abeebf4b8db873f07bf2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.37476816700655,
+  "load_seconds": 2.068468124984065,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 958889984,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1000,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "822a7c952fb6994e775764ad",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0379.jpg",
+    "canvas_id": "ark:/61561/9ba060bcd6ced83878dd1adecc8f7a3d/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9ba060bcd6ced83878dd1adecc8f7a3d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9ba060bcd6ced83878dd1adecc8f7a3d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "BERNANER, CAROLINE, JOSEPHINE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0379.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/822a7c952fb6994e775764ad.jpg",
+      "sha256": "9fe80018454b1a936f9f39d36b1e1e5d1c13d03b1259fccd1180557da355ab76",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.057556,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8f961040a9c8cc60eb32212a431f86f062a813eba13932ecb2735de5c2d0aca2",
+      "visual_hash": "5a51132a003a369d9ea22ce3b71f5abd9f894eb5edba80a00c9a7f3afd63ab40",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "9fe80018454b1a936f9f39d36b1e1e5d1c13d03b1259fccd1180557da355ab76",
+    "bytes": 706984,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d5d3f9ebcd409345c4f25de7.png",
+    "page_id": "d5d3f9ebcd409345c4f25de7",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/822a7c952fb6994e775764ad.jpg",
+    "crop_sha256": "69bd278c96256d378e9bea67bbfc6e3fc6d3621275b4b904b57dc088d4b8d9aa"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "64de5bc3e2f3496d215f66352a59545e68563ab9205348be5f7fefa98d10b30f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "87bdf01cc29bef19b0b12795",
+  "page_id": "8679f11ae872dda5fdf0f131",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries on a single sheet of paper, likely from a register.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated October 19, 1847. The first entry is for Henri Soes and Marie Pald. The second entry is for an unnamed woman (Marie) and Charles Pascal Lepuy.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 706.</Line>\n        <Line>Henri</Line>\n        <Line>Soes.</Line>\n        <Line>~</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-10-19\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Sept, le</Line>\n          <Line>Dix neuf Octobre, a deux heures du Soir,</Line>\n          <Line>devant nous, Charles Pascal Lepuy, Maire</Line>\n          <Line>de la ville d'Oran (Algérie) Officier</Line>\n          <Line>de l'état civil, Sous-Compagnon les Sieurs</Line>\n          <Line>Henri Soes, natif de Oran, departement</Line>\n          <Line>des Pyrénées Orientales, âgé de vingt quatre</Line>\n          <Line>ans, chapelier, domicilié et demeurant à</Line>\n          <Line>Oran, rue Philippe; et Joseph Martre, âgé</Line>\n          <Line>de quarante quatre ans, orfèvre, domicilié et demeu-</Line>\n          <Line>rant à Oran, rue de Tunis; lesquels nous ont</Line>\n          <Line>déclaré qu'ils étaient Octroyés, prisuite annulé</Line>\n          <Line>à une heure et Demi du Soir, le nommé</Line>\n          <Line>Henri, natif de Oran, fils légitime de</Line>\n          <Line>premier déclarant, et de Thérèse Pald, née</Line>\n          <Line>de Oran, âgée de vingt quatre ans, Sans profession</Line>\n          <Line>et son épouse, est décédé, dans l'attentation de ses</Line>\n          <Line>autres, al'âge de deux ans, Et, l'acte du présent</Line>\n          <Line>acte de décès, les comparans ont signé avec</Line>\n          <Line>nom officier de l'état civil</Line>\n          <Line>(J. B. Martre) <Emphasis type=\"other\">Henri Soes</Emphasis> Le Maire.</Line>\n          <Line>\n            <Emphasis type=\"other\">P. Lepuy</Emphasis>\n          </Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 707.</Line>\n        <Line>Marie</Line>\n        <Line>Daxmon.</Line>\n        <Line>~</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-10-19\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Sept</Line>\n          <Line>le Dix neuf Octobre à deux heures et Demi</Line>\n          <Line>du Soir, Devant nous Charles Pascal</Line>\n          <Line>Lepuy, Maire de la ville d'Oran (Algérie)</Line>\n          <Line>Officier de l'état civil, Sous-Compagnon, les</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/8679f11ae872dda5fdf0f131.png",
+    "sha256": "64de5bc3e2f3496d215f66352a59545e68563ab9205348be5f7fefa98d10b30f",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.168961,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "18843fbdd7309fb4cb118b8f570a379ef6f0a206618e480749e249737337c17e",
+    "visual_hash": "2dfa905f1c0f38f96bc1310f395a156aa581af1a1afd9a79570c08261bd7db74",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.768312083004275,
+  "load_seconds": 2.154622041998664,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1574748160,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 891,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8b8e590fdf0ef0cab1965089",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0092.jpg",
+    "canvas_id": "ark:/61561/97c6255dfff2b4d6937d741003867052/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-97c6255dfff2b4d6937d741003867052/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-97c6255dfff2b4d6937d741003867052",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DARMON, MERIEM"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0092.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/8b8e590fdf0ef0cab1965089.jpg",
+      "sha256": "daef9a333c477348be6247d6a9aa04c7f05198d492e302b1da5b2bc50f920e7a",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.188782,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "16782e262ccf31cf110552d9ff7268744ced76b4f4e318fc509b1b8e6f2dfc71",
+      "visual_hash": "7901545e92a35add393d6aa220687a770fb8e74672b739281250b6fe0c433cac",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "daef9a333c477348be6247d6a9aa04c7f05198d492e302b1da5b2bc50f920e7a",
+    "bytes": 1202981,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/8679f11ae872dda5fdf0f131.png",
+    "page_id": "8679f11ae872dda5fdf0f131",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/8b8e590fdf0ef0cab1965089.jpg",
+    "crop_sha256": "64de5bc3e2f3496d215f66352a59545e68563ab9205348be5f7fefa98d10b30f"
+  }
+}

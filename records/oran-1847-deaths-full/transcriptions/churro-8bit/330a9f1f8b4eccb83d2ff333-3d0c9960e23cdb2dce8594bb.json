@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "94cbdade0f9d3c3de172a6a63e5cf3072adfe27bf9755026db1e2f2ee276bd60",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3d0c9960e23cdb2dce8594bb",
+  "page_id": "330a9f1f8b4eccb83d2ff333",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, page 42.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated April 1847, concerning marriage applications and other civil acts.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>42.</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"Circular stamp with a figure of a seated man holding a staff, with text 'TIMBRE ROYAL' around the perimeter.\"/>\n      <Paragraph>\n        <Line>trente-cinq ans, teinturier, domicilié et demeurant à Oran,</Line>\n        <Line>sur Richepanse, et de Djiohar Jehou, israélite, native</Line>\n        <Line>d'Oran, âgée de vingt-deux ans, sans profession, son épouse,</Line>\n        <Line>est décédée dans l'habitation de ses auteurs à l'âge de</Line>\n        <Line>dix mois; le père est en ce moment à Sidi-bel abbes.</Line>\n        <Line>Et, lecture faite du présent acte de décès,</Line>\n        <Line>le premier comparant à dit ne savoir</Line>\n        <Line>écrivre, le second ne pouvant signer à cause de la</Line>\n        <Line>Solennité du jour du Sabbat. Nous, officiers</Line>\n        <Line>de l'état-civil, avons signé, les Comparans,</Line>\n        <Line>parlent français.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lestep</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 207</Line>\n        <Line>Said a Haim</Line>\n        <Line>épouse Kessenti</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-04-24\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante Sept, le Vingt-quatre avril</Line>\n          <Line>à deux heures du soir, devant nous, Charles Pascal Lesseps</Line>\n          <Line>Maire de la Ville d'Oran, Algérie, officier de l'état-civil, sont</Line>\n          <Line>comparus les sieurs Mouchi Jehou, israélite, âgé de vingt</Line>\n          <Line>huit ans, marchand-boucher, domicilié et demeurant à Oran,</Line>\n          <Line>rue de la Paix n°6, et Liaou Haziza israélite, âgé de vingt</Line>\n          <Line>quatre ans, serrurier, domicilié et demeurant à Oran même</Line>\n          <Line>maison que le précédent, lesquels nous ont déclaré qu'hier, Vingt</Line>\n          <Line>trois Avril présente année, à onze heures du soir, la nommée</Line>\n          <Line>Saida, israélite, native de Mascara, épouse légitime de Jean</Line>\n          <Line>Kessenti, israélite, natif de Mascara, âgé de trente trois</Line>\n          <Line>ans, marchand-boucher, domicilié et demeurant à Oran même</Line>\n          <Line>maison que les déclarans, est décédée dans l'habitation conju-</Line>\n          <Line>gale à l'âge de vingt-huit ans, Et, lecture faite du présent</Line>\n          <Line>acte de décès les comparans ont déclaré ne pouvoir écrire</Line>\n          <Line>à cause de la Solennité du jour du Sabbat. Nous, officiers d'état-</Line>\n          <Line>civil, avons signé, les Comparans parlent français.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lestep</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 208</Line>\n        <Line>Jose</Line>\n        <Line>Martinez</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-04-25\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante Sept le Vingt quatre</Line>\n          <Line>Avril à deux heures et un quart du soir, devant nous,</Line>\n          <Line>Charles Pascal Lesseps, Maire de la Ville d'Oran, Algé-</Line>\n          <Line>rie, officier de l'état-civil, sont comparus les sieurs</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/330a9f1f8b4eccb83d2ff333.png",
+    "sha256": "94cbdade0f9d3c3de172a6a63e5cf3072adfe27bf9755026db1e2f2ee276bd60",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.162048,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f9d42f47405e68785b825bb41eb74a43668879eaa54b26f525c7e3ea3b6abd55",
+    "visual_hash": "a95379ee0537cfd380073088b8c19d7a66255f8d66426ddcae216e2ede626ce1",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.22673962498084,
+  "load_seconds": 2.049279499973636,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1126383616,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1157,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7cf983cc6c0641b675198f6a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0613.jpg",
+    "canvas_id": "ark:/61561/84090fdc2cfedbae4a586b0c402f7c73/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-84090fdc2cfedbae4a586b0c402f7c73/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-84090fdc2cfedbae4a586b0c402f7c73",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "ICHOU, NOUNA"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0613.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/7cf983cc6c0641b675198f6a.jpg",
+      "sha256": "2c5c0d47eebbcab11548fd6b2c322e160997b22b38db64e8efb4214d98333907",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.154999,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ea0e407dccd2840d04a69fe9490703c9ed916d2abb1f3480aa0aba0c6a1d7155",
+      "visual_hash": "0fc59d206a753e5c78899589aadda15558831a9407f96facf604e5abf86cf2aa",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2c5c0d47eebbcab11548fd6b2c322e160997b22b38db64e8efb4214d98333907",
+    "bytes": 1051412,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/330a9f1f8b4eccb83d2ff333.png",
+    "page_id": "330a9f1f8b4eccb83d2ff333",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/7cf983cc6c0641b675198f6a.jpg",
+    "crop_sha256": "94cbdade0f9d3c3de172a6a63e5cf3072adfe27bf9755026db1e2f2ee276bd60"
+  }
+}

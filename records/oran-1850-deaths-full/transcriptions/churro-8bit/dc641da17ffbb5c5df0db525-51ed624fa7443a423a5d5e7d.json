@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2ad7e2eb361cf8ce769830425de509a1c3480b305719e704a32fd673fc93affd",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "51ed624fa7443a423a5d5e7d",
+  "page_id": "dc641da17ffbb5c5df0db525",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from the Prud'hommes Court records.</PhysicalDescription>\n    <Description>Record of two labour dispute cases from the Prud'hommes Court, Paris, dated December 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>46</PageNumber>\n    </Header>\n    <Body>\n      <RecordEntry date=\"1858-12-13\">\n        <Heading type=\"other\">\n          <Line>N° 1325.</Line>\n          <Line>Antoine</Line>\n          <Line>Deshommes</Line>\n          <Line>français</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L’en mil huit cent cinquante et le douze Dé-</Line>\n          <Line>cembre à Dix heures du matin, devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, adjoint délégué pour remplir les fonctions</Line>\n          <Line>de Maire d’officier de l’Etat civil de la Ville d’Oran, sont</Line>\n          <Line>comparus les Sieurs Antoine Benoist, âgé de vingt</Line>\n          <Line>ans, Sergent infirmier major à l’hôpital militaire</Line>\n          <Line>d’Oran, et Georges Victor Bonarté, âgé de vingt quatre</Line>\n          <Line>ans, Caporal infirmier major au dit hôpital, tous</Line>\n          <Line>deux y demeurant, lesquels nous ont déclaré que le</Line>\n          <Line>nommé Antoine Deshommes, âgé de vingt huit</Line>\n          <Line>ans, Nativité de St Etienne (Loire) fide de Jacques et</Line>\n          <Line>d’Agathe Gaer, Chasseur au premier Bataillon</Line>\n          <Line>d’Infanterie légère d’Afrique, troisième Compagnie,</Line>\n          <Line>est décédé le dix huit courant à sept heures du soir à</Line>\n          <Line>l’hôpital Sardit. Et lecture faite du présent acte</Line>\n          <Line>de décès, les comparants ont signé avec nous</Line>\n          <Line>officier de l’Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1858-12-13\">\n        <Heading type=\"other\">\n          <Line>N° 1326</Line>\n          <Line>Maria</Line>\n          <Line>Morales.</Line>\n          <Line>espagnole</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L’en mil huit cent cinquante, le treize Décem-</Line>\n          <Line>bre à sept heures du matin, devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, adjoint délégué pour remplir les fonc-</Line>\n          <Line>tions de Maire et d’officier de l’Etat civil, sont compa-</Line>\n          <Line>rus les nommés Joseph Coneyrossa, âgé de trente deux</Line>\n          <Line>ans, et Francisco Bretonet, âgé de trente huit ans, tous</Line>\n          <Line>deux Journaliers, domiciliés et demeurant à Oran, Ela-</Line>\n          <Line>veau de l’arsenal, lesquels nous ont déclaré que la</Line>\n          <Line>nommée Maria Morales, âgée de dix huit mois,</Line>\n          <Line>Nativité d’Orihuela (Espagne) fille de José, Journalier</Line>\n          <Line>et de Son épouse Maria Perez, domiciliée et demeu-</Line>\n          <Line>rant avec lui, Plateau de l’arsenal, est décédée hier</Line>\n          <Line>douze décembre courant à sept heures du soir,</Line>\n          <Line>au domicile de ses auteurs. Et lecture faite du</Line>\n          <Line>présent acte de décès, les comparants ayant dit</Line>\n          <Line>ne savoir signer, nous officier de l’Etat civil avons</Line>\n          <Line>signé avec l’Interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/dc641da17ffbb5c5df0db525.png",
+    "sha256": "2ad7e2eb361cf8ce769830425de509a1c3480b305719e704a32fd673fc93affd",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.168381,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0aff789724c1591924ce9d7dcb146c0fe814f53ed7e92a48d1ab26d624b1893b",
+    "visual_hash": "60d6accd043b83ced6801d35ee1dadd448699e1fd4b8df19835773b89108f4a8",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.51840179100009,
+  "load_seconds": 2.0836980000003678,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2632728576,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1123,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a0c7fb1d0ada0957af45cc6c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0683.jpg",
+    "canvas_id": "ark:/61561/da925f936b2bd8fbbb122fcd16c59d81/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-da925f936b2bd8fbbb122fcd16c59d81/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-da925f936b2bd8fbbb122fcd16c59d81",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "DARILLE, MATHURIN"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0683.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/a0c7fb1d0ada0957af45cc6c.jpg",
+      "sha256": "621ff0ad109b9a847d803bb9aa7b7abb7ed66680bd6a6b89e049575dc3409235",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.18721,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c4ebaf88bc157f36712e79c93077384404e52f1d848f5f74d1ef5e7dee32093b",
+      "visual_hash": "f567def8cc063d4706a34fcfbc6fcbcbbf30375499046967a93ea9cf867e0313",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "621ff0ad109b9a847d803bb9aa7b7abb7ed66680bd6a6b89e049575dc3409235",
+    "bytes": 1106111,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/dc641da17ffbb5c5df0db525.png",
+    "page_id": "dc641da17ffbb5c5df0db525",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/a0c7fb1d0ada0957af45cc6c.jpg",
+    "crop_sha256": "2ad7e2eb361cf8ce769830425de509a1c3480b305719e704a32fd673fc93affd"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ebe5a9e8fefdf7543c1768c7faabdf74b13671ec6d731a1a240f75da6cd0067a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "9489a0f07e5080a9687b19d0",
+  "page_id": "3c47bfd7a8c5de4b728f33ff",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859. Includes entries for El Achemi Ould Ganaïem and Ange Traverso.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 117</Line>\n        <Line>El achemi oule</Line>\n        <Line>Ganaïem</Line>\n        <Line>maure</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>trente ans, journalier, domicilié et demeurant à Oran</Line>\n          <Line>rue Fonteba; lesquels nous ont déclaré que le vingt-huit</Line>\n          <Line>Janvier à dix heures du soir le nommé Francisq</Line>\n          <Line>Santa, né à Oran, fils du premier déclarant et de</Line>\n          <Line>Margarilla Orlis, âgée de huit cinq ans son épouse</Line>\n          <Line>est décédé dans l'habitation de ses auteurs après</Line>\n          <Line>avoir vécu vingt heures. Et lecture faite du présent</Line>\n          <Line>acte de décès, les déclarans ont dit ne savoir écrire nous</Line>\n          <Line>affirmes de l'état civil avons signé avec le sieur Joseph</Line>\n          <Line>Salas Interprète en cette mairie</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salas</Line>\n          <Line>J. P Renaud (Cdebou)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>vingt neuf Janvier</Line>\n        <Line>courant à dix heures</Line>\n        <Line>du matin le</Line>\n        <Line>Salas</Line>\n        <Line>le maire</Line>\n        <Line>J. P Renaud (Cdebou)</Line>\n        <Line>N° 118</Line>\n        <Line>Ange</Line>\n        <Line>Traverso</Line>\n        <Line>tarde</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-01-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le trente Janvier</Line>\n          <Line>à huit heures du matin, devant nous Jean Félix</Line>\n          <Line>Renaud, Le bon, maire de la ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état civil, sont comparus, les Sieurs</Line>\n          <Line>Mamouda ben Mohammed, âgé de cinquante ans,</Line>\n          <Line>Chaoua du Cadi, domicilié et demeurant à Oran rue</Line>\n          <Line>de la Moscova et Seradj ben Elouali, âgé de quarante ans</Line>\n          <Line>chaoux du Musti, domicilié et demeurant à oran au</Line>\n          <Line>village des Nègres; lesquels nous ont déclaré que le</Line>\n          <Line>nommé El achemi oule Ganaïem, maure, né</Line>\n          <Line>à Oran, maison domicilié et demeurant à Oran rue</Line>\n          <Line>montabor, est décédé dans son habitation à</Line>\n          <Line>l'âge de soixante ans, Et lecture faite du présent</Line>\n          <Line>acte de décès les déclarans ont dit ne savoir écrire</Line>\n          <Line>nous affirmes de l'état civil avons signé avec le sieur</Line>\n          <Line>Joseph Salas Interprète en cette mairie</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salas</Line>\n          <Line>J. P Renaud (Cdebou)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/3c47bfd7a8c5de4b728f33ff.png",
+    "sha256": "ebe5a9e8fefdf7543c1768c7faabdf74b13671ec6d731a1a240f75da6cd0067a",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.14447,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6fec574373b5a45bed6e605fa2d795f6ff4cf2fdb727b46c40b07f27c4810171",
+    "visual_hash": "df7b46047bf371c116b904f8896407b2d325e2c868686b2465a6fa47dcb767fe",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.42460837500403,
+  "load_seconds": 2.431433834019117,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1855799296,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1003,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "fe8edeada03fe2f3fb7dca57",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0444.jpg",
+    "canvas_id": "ark:/61561/5035c9367b747c71d126904a55838172/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5035c9367b747c71d126904a55838172/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5035c9367b747c71d126904a55838172",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "EL ACHEMI OULD GANAIEM, [SANS]"
+    },
+    "declared_width": 4300,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0444.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4300,
+    "info_height": 3168,
+    "width": 4300,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/fe8edeada03fe2f3fb7dca57.jpg",
+      "sha256": "4cff638b127462b06cc8d6f10b40ad2d855c5b69c1cc9da747815ed7d34bb7b7",
+      "width": 4300,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.13266,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c771b3fa2ea6bc625d9500d2f7ebbae68936cb3192de82d6c3ae6bdc50beb420",
+      "visual_hash": "dee57451b3b9495e633bd7ef220b23d292521dbaa4a31f27b09835c4cff2ee4d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4cff638b127462b06cc8d6f10b40ad2d855c5b69c1cc9da747815ed7d34bb7b7",
+    "bytes": 1065106,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/3c47bfd7a8c5de4b728f33ff.png",
+    "page_id": "3c47bfd7a8c5de4b728f33ff",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/fe8edeada03fe2f3fb7dca57.jpg",
+    "crop_sha256": "ebe5a9e8fefdf7543c1768c7faabdf74b13671ec6d731a1a240f75da6cd0067a"
+  }
+}

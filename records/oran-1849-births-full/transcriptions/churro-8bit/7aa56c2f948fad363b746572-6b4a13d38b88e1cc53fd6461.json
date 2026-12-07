@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8e7c536c86f6ddc868175d79337e941a0a9e359a79b99b4271da3685d39075e9",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6b4a13d38b88e1cc53fd6461",
+  "page_id": "7aa56c2f948fad363b746572",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <Language>Hebrew</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register, ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated February 1858. Entries N°130 and N°131.</Description>\n    <Script>Latin</Script>\n    <Script>Hebrew</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 130</Line>\n        <Line>Messaouda</Line>\n        <Line>Bou Mendil</Line>\n        <Line>Israëlite Inégré</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-02-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le huit Février, à trois</Line>\n          <Line>heures du soir, devant nous, Jean Felix Renaud (Libon) Maire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état civil en comparant</Line>\n          <Line>le sieur Aaron, Bou Mendil, âgé de soixante dix heures ans</Line>\n          <Line>Rabbin, domicilié et demeurant à Oran, Impasse Magram, N°</Line>\n          <Line>5, lequel nous a déclaré que le jour d'hier, à huit heures du</Line>\n          <Line>soir, la nommée Aïcha Meier, sa belle fille, âgée de vingt</Line>\n          <Line>quatre ans, sans profession, épouse du sieur Isaac Bou Mendil</Line>\n          <Line>âgé de trente deux ans, marchand ambulant, domicilié et</Line>\n          <Line>demeurant à Oran, même maison que son père, déclarant,</Line>\n          <Line>en ce moment en voyage, est accouchée dans son domicile</Line>\n          <Line>d'un enfant de sexe féminin qui nous est présenté et auquel on donne</Line>\n          <Line>le prénom de Messaouda. C'est présentation et déclaration faite en</Line>\n          <Line>présence des sires David Eeboul, âgé de trente ans, bijoutier, demeu-</Line>\n          <Line>rant place Blanche, et Léon Schkroun, âgé de trente sept ans,</Line>\n          <Line>marchand de bestiaux, demeurant rue de Vienne, tous deux domiciliés</Line>\n          <Line>à Oran. Et après lecture du présent acte de naissance, les compa-</Line>\n          <Line>rants ont signé avec nous, officier de l'état civil, et les sieurs Joseph</Line>\n          <Line>Salas, interprète en cette Maison.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salas</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 131</Line>\n        <Line>Maria Antonia</Line>\n        <Line>Serrano</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-02-19\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le neuf Février, à huit heures du</Line>\n          <Line>matin, devant nous, Jean Felix Renaud (Libon), Maire de la ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état civil, en comparant le sieur Antonio Serrano, âgé</Line>\n          <Line>de trente trois ans, journalier, domicilié et demeurant à Oran, plateau de</Line>\n          <Line>l'arsenal, lequel nous a déclaré que le jour d'hier, à sept heures du matin, la</Line>\n          <Line>nommée Salvadora Alberola, âgée de trente trois ans, sans profession</Line>\n          <Line>et légitime épouse, est accouchée dans son domicile, d'un enfant de sexe féminin</Line>\n          <Line>qui nous est présenté et auquel il donne le prénom de Maria Antonia.</Line>\n          <Line>C'est présentation et déclaration faite en présence des sires Ynes Martinez,</Line>\n          <Line>âgé de trente heures ans, journalier, domicilié et demeurant plateau San Dét</Line>\n          <Line>et Jayme Anton, âgé de vingt deux ans, journalier demeurant</Line>\n          <Line>au même lieu, tous deux domiciliés à Oran. Et, après lecture du</Line>\n          <Line>présent acte de naissance, les comparans ont déclaré ne savoir en rien, à</Line>\n          <Line>l'exception du premier témoin qui a signé avec nous, officier de l'état</Line>\n          <Line>civil, et le sieur Joseph Salas, interprète en cette Maison.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Gines Martinez</Line>\n          <Line>Salas</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/7aa56c2f948fad363b746572.png",
+    "sha256": "8e7c536c86f6ddc868175d79337e941a0a9e359a79b99b4271da3685d39075e9",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.181549,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0be19e52b2852cae634e4bcd2be664d4358a80c2bf8bdde4aa80bfc612bd1bdc",
+    "visual_hash": "767b2c844ea7b5bd786aa956e49841582e1b09b61fe92e444bd9dabf7591dc50",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.101726458000485,
+  "load_seconds": 2.117618832970038,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1089814528,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1311,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "86ce1a025d45ffed44b5da01",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0124.jpg",
+    "canvas_id": "ark:/61561/313f7f2696cf3a1d7312da3e18feca63/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-313f7f2696cf3a1d7312da3e18feca63/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-313f7f2696cf3a1d7312da3e18feca63",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "BOU MENDIL, MESSAOUDA"
+    },
+    "declared_width": 4481,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0124.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4481,
+    "info_height": 3104,
+    "width": 4481,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/86ce1a025d45ffed44b5da01.jpg",
+      "sha256": "14b7911e6ae7f4089429e9e28b9d8a7381b9edc0aa7244c09a7b2f1c7f2ed117",
+      "width": 4481,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.192795,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "263cf398a0049e347fa54874a556ead0ce6972c93285d0fa45ad1a914c5a9942",
+      "visual_hash": "38ad54477af6293de75327e382c1304ec0b5f99be48d74b3101dae0f5ca5ee67",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "14b7911e6ae7f4089429e9e28b9d8a7381b9edc0aa7244c09a7b2f1c7f2ed117",
+    "bytes": 1237705,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/7aa56c2f948fad363b746572.png",
+    "page_id": "7aa56c2f948fad363b746572",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2320,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/86ce1a025d45ffed44b5da01.jpg",
+    "crop_sha256": "8e7c536c86f6ddc868175d79337e941a0a9e359a79b99b4271da3685d39075e9"
+  }
+}

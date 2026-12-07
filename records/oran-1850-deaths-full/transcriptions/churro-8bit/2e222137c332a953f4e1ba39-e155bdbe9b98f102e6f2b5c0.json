@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f8b01371f30687b6f2bb9c593eba33cd98b6978107c8c025ec3b501451f4d6b2",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e155bdbe9b98f102e6f2b5c0",
+  "page_id": "2e222137c332a953f4e1ba39",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 1195</Line>\n        <Line>Jean Molinier</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-20\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante, le vingt Novembre</Line>\n          <Line>à huit heures du matin, devant nous Nicolas</Line>\n          <Line>Edouard David, Adjoint délégué pour remplir les</Line>\n          <Line>fonctions de Maire et d'officier de l'Etat civil de la</Line>\n          <Line>Ville d'Oran, Sont comparus les Suivrs Auguste Désiré</Line>\n          <Line>Squiroli, âgé de trente un ans, domicilié à Doumen-</Line>\n          <Line>gant à Oran, rue Philippe, et Jacques Léopold</Line>\n          <Line>Ferdinand Chiery, âgé de vingt sept ans, tous deux</Line>\n          <Line>Employés à l'hôpital civil d'Oran, le Second y</Line>\n          <Line>demeurant ; lesquels nous ont déclaré que le nommé</Line>\n          <Line>Jean Molinier, âgé de quarante huit ans,</Line>\n          <Line>Natif de Bifak / Tunis / Marie, Colon de la</Line>\n          <Line>Colonie Agricole de St Louis, fille de Pierre et</Line>\n          <Line>de Marie Mangel, est décédé hier Dix neuf</Line>\n          <Line>courant à cinq heures du soir à l'hôpital</Line>\n          <Line>civil Sardit. Lecture faite du présent Acte</Line>\n          <Line>de décès, les Comparants ont signé avec Nous</Line>\n          <Line>Officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>A. Squiroli</Line>\n          <Line>J. Chiery</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 1196</Line>\n        <Line>Eugène Jean</Line>\n        <Line>Lecomte</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-20\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante Vingt Novembre</Line>\n          <Line>à huit heures demie du matin, devant nous Nicolas Ni-</Line>\n          <Line>colas Edouard David, Adjoint délégué pour remplir les</Line>\n          <Line>fonctions de Maire et d'officier de la Ville</Line>\n          <Line>d'Oran, Sont comparus les nommés Antoine Bonucci</Line>\n          <Line>âgé de vingt cinq ans, Segond Jupinier Major à l'ho-</Line>\n          <Line>pital militaire d'Oran, Georges Victor Bonastre, âgé de</Line>\n          <Line>vingt quatre ans, Caporal Jupinier Major au dit Ho-</Line>\n          <Line>pital, tous deux y demeurant, lesquels nous ont dé-</Line>\n          <Line>claré que le nommé Eugène Jean Lecomte, âgé de</Line>\n          <Line>trente ans, Natif de Bonne table / Sarthe / fagé</Line>\n          <Line>fils de Pierre, et d'Henriette Davage, Chasseur</Line>\n          <Line>au Deuxième Régiment de Chasseurs d'Algérie,</Line>\n          <Line>Sixième Escadron, est décédé le Dix huit cou-</Line>\n          <Line>rant à Dix heures et quart du matin à l'hôpi-</Line>\n          <Line>tal militaire Sardit. Lecture faite, les compa-</Line>\n          <Line>rants ont signé avec nous officier de l'Etat</Line>\n          <Line>Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Eugène David</Line>\n          <Line>J. Lecomte</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/2e222137c332a953f4e1ba39.png",
+    "sha256": "f8b01371f30687b6f2bb9c593eba33cd98b6978107c8c025ec3b501451f4d6b2",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.150299,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f531fcec51cb0d7a8a78dc2c34addb92306a11e4e2090bff68ca7ed8a1663fb9",
+    "visual_hash": "6cb2ccd0955cc8516db80b9ffbe9977ff2e025548412f4456ebce93f4b7d0223",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.67256691597868,
+  "load_seconds": 2.205085624998901,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2117763072,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1160,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "da1ced4b4618147503df5c36",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0646.jpg",
+    "canvas_id": "ark:/61561/3218a4e586366b97eace75a174ac6d29/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3218a4e586366b97eace75a174ac6d29/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3218a4e586366b97eace75a174ac6d29",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "LECOMTE, EUGENE, JEAN"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0646.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/da1ced4b4618147503df5c36.jpg",
+      "sha256": "d91e870613dea4bd3e34f7e41c486a274c7033869e830fb9c8614c974de99766",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.155151,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2625b2df3a6f6cb8dfcac13ca00a64ed26e57d3ef54c36e1cc024f08d560bfc4",
+      "visual_hash": "1df8d4e77dbd7bd6c815d606e0852de3ecc05cf46efa93ddf224722b4ade9e9b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d91e870613dea4bd3e34f7e41c486a274c7033869e830fb9c8614c974de99766",
+    "bytes": 1140653,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/2e222137c332a953f4e1ba39.png",
+    "page_id": "2e222137c332a953f4e1ba39",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/da1ced4b4618147503df5c36.jpg",
+    "crop_sha256": "f8b01371f30687b6f2bb9c593eba33cd98b6978107c8c025ec3b501451f4d6b2"
+  }
+}

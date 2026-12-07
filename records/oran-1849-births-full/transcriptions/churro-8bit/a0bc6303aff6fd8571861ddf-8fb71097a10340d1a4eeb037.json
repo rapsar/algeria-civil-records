@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2baddd74624dae4e3817d917c8656cab8d0833249f468ab5a932142e5e6efcc8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8fb71097a10340d1a4eeb037",
+  "page_id": "a0bc6303aff6fd8571861ddf",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Page from a French marriage register, likely from the 19th century, detailing entries for two individuals.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>(1)</PageNumber>\n    </Header>\n    <Body>\n      <RecordEntry>\n        <Paragraph>\n          <Line>et de dame Nicha Lallof, âgée de vingt ans, sans profession Sa légitime</Line>\n          <Line>épouse. Il donne à l'enfant le patronyme de <Emphasis type=\"underline\">Afreia</Emphasis> La présentation et</Line>\n          <Line>déclaration faite en présence des sieurs Salomon Benaim, âgé de trente-cinq</Line>\n          <Line>ans, demeurant rue d'Antin et Joseph Colila, âgé de trente-cinq ans,</Line>\n          <Line>marchand de comestibles, demeurant même rue, tous deux domiciliés à Oran</Line>\n          <Line>Et, après lecture du présent acte de naissance, les comparans ont déclaré ne</Line>\n          <Line>pouvant signer à cause de la solennité du jour du sabbat, Nous</Line>\n          <Line>officiers de l'état civil avons signé avec le sieur Joseph Salas</Line>\n          <Line>Integrié en cette Mairie</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Galass</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Renaud (Clerc)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 41</Line>\n        <Line>Elise - Marguerite</Line>\n        <Line>de Ponti</Line>\n        <Line>Française</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, treize Janvier, à une heure après</Line>\n          <Line>midi, devant nous, Jean Felix Renaud Lebon, Maire de la Ville</Line>\n          <Line>d'Oran (Algérie) officier de l'état civil, en comparant le sieur Victor</Line>\n          <Line>Dapegré, âgé de trente-huit ans, médecin des établissements civils de cette ville,</Line>\n          <Line>domicilié et demeurant à Oran, rue Philippe, lequel nous a déclaré que le jour</Line>\n          <Line>d'avant hier à six heures du soir, la nommée Anna de Ponti, sans</Line>\n          <Line>profession, célibataire, est accouchée dans son domicile du</Line>\n          <Line>Sex feminin, auquel on donne les pénoms de Elise - Marguerite</Line>\n          <Line>lequel enfant nous a été présenté. La présentation et déclaration</Line>\n          <Line>faites en présence des sieurs Ion Pascual, âgé de quarante ans, porteur</Line>\n          <Line>demeurant rue de la Morrova, et Antonio Diaz, âgé de vingt-cinq</Line>\n          <Line>ans, journalis, demeurant même rue, tous deux domiciliés à Oran.</Line>\n          <Line>Et après lecture du présent acte de naissance les témoins ont déclaré ne pouvoir</Line>\n          <Line>signer à cause de la solennité du jour du sabbat, et le sieur Joseph</Line>\n          <Line>Salas, intégriste en cette Mairie</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Dupuy</Line>\n          <Line>Galass</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Franck (Clerc)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 42</Line>\n        <Line>Marguerite - Pascale</Line>\n        <Line>Labonne</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le quinze Janvier, à midi,</Line>\n          <Line>devant nous, Jean Felix Renaud Lebon, Maire de la Ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état civil, en comparant le sieur Jacques Labonne,</Line>\n          <Line>âgé de trente-cinq ans, garçon de bureau en cette Mairie, domicilié et</Line>\n          <Line>demeurant à Oran, rue Bassano; lequel nous a déclaré que le jour</Line>\n          <Line>d'hier, à cinq heures un quart du soir, la nommée Lisa Ligner, âgée de vingt</Line>\n          <Line>quatre ans, sans profession, Sa légitime épouse, est accouchée rue Honssoot</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/a0bc6303aff6fd8571861ddf.png",
+    "sha256": "2baddd74624dae4e3817d917c8656cab8d0833249f468ab5a932142e5e6efcc8",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.148651,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6d16f2cc96b6f3b6cdb37f99167d9a6e14468faf10357b5df7d927a88d7b427e",
+    "visual_hash": "d3e59e582dcb15585b066f08f51536d2d53ee718288bafee26908f15ddf28fed",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.85879691597074,
+  "load_seconds": 2.0309819169924594,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 1055686656,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1232,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "006dc6b39b4e8b6a9d710934",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0096.jpg",
+    "canvas_id": "ark:/61561/e61ba422d42ea17a20d89069363e1f0a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e61ba422d42ea17a20d89069363e1f0a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e61ba422d42ea17a20d89069363e1f0a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "DE PONTI, ELISE, MARGUERITE"
+    },
+    "declared_width": 4482,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0096.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4482,
+    "info_height": 3104,
+    "width": 4482,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/006dc6b39b4e8b6a9d710934.jpg",
+      "sha256": "b836acd0861f4395b02dc53ec9cde7b6812d2d9332d27753f28d5dfb9a91b6a4",
+      "width": 4482,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.13652,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "5fad5cf082485cd2bf0980b2828e7b95559baa869f892a8afa668e0ab16f64c9",
+      "visual_hash": "0c16bd40b20c566a412df2043a9f4f175086fb5b3bc2dab467996ea2272c313b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b836acd0861f4395b02dc53ec9cde7b6812d2d9332d27753f28d5dfb9a91b6a4",
+    "bytes": 1165808,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/a0bc6303aff6fd8571861ddf.png",
+    "page_id": "a0bc6303aff6fd8571861ddf",
+    "side": "right",
+    "crop_box": [
+      2161,
+      0,
+      4482,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/006dc6b39b4e8b6a9d710934.jpg",
+    "crop_sha256": "2baddd74624dae4e3817d917c8656cab8d0833249f468ab5a932142e5e6efcc8"
+  }
+}

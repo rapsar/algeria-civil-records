@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "797d01f3e150829cd4fa1ab94282d7edaeca2654618ee0df45e07041b6a4af8b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d48ac0704d581da145922943",
+  "page_id": "f133f9781df41407d8e84aea",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single page from a handwritten register, ink on paper.</PhysicalDescription>\n    <Description>Record of two legal declarations made before a notary in Oran, Algeria, dated March 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>64</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c AMBASSADE DE FRANCE A ALGER\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No. 243.</Line>\n        <Line>Amlii Paroisse</Line>\n        <Line>Ribaelet</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-14\">\n        <Paragraph>\n          <Line>L'envoi du huit cinq quinze, le quatorze mars, à deux heures de</Line>\n          <Line>l'après midi, devant M. Henri Rauand-Labon, conseiller</Line>\n          <Line>de la légion d'honneur, maire de la ville d'Oran, algérien, officier de l'état</Line>\n          <Line>civil, est comparu la dame veuve Negrié, née Eugenil Planart, loge</Line>\n          <Line>seulement, âgée de vingt neuf ans, domiciliée à Oran, rue</Line>\n          <Line>Philippe N° 49, laquelle nous a déclaré que le onze mars courant à</Line>\n          <Line>vingt heures du soir, la nommée Marguerite Françoise Sophie Capitaine</Line>\n          <Line>Elémere Ribaelet, native de Marseille, (boulevard Râôme) célibataire</Line>\n          <Line>sans profession, âgée de vingt huit ans, domiciliée à Oran, rue</Line>\n          <Line>N° 11, et au cours du même jour dix-neuf heures, par un enfant de son premier mariage,</Line>\n          <Line>le premier de ses enfants, Jean Baptiste Labeyry, né à Oran, le</Line>\n          <Line>sept mars, a donné naissance à une fillette, nommée Marie</Line>\n          <Line>Augier, commune, âgée de vingt deux ans, domiciliée à Oran, rue</Line>\n          <Line>Plau Molebit, et la tuerie faite de ce dernier enfant, la</Line>\n          <Line>déclarante et les témoins ont engagé au cours de l'état civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. P. Raauet (Labon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No. 244.</Line>\n        <Line>Jacob.</Line>\n        <Line>Bedouche.</Line>\n        <Line>Prôts.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-14\">\n        <Paragraph>\n          <Line>L'envoi du huit cinq quinze le quatorze mars, à deux</Line>\n          <Line>heures trente minutes de l'après midi, devant M. Henri Rauand</Line>\n          <Line>Labon, conseiller de la légion d'honneur, maire de la ville d'Oran,</Line>\n          <Line>algérien, officier de l'état civil, est comparu le sieur Messaoud</Line>\n          <Line>Bedouche, natif d'Oran, propriétaire, âgé dix-neuf ans,</Line>\n          <Line>domicilié à Oran rue des Tropes, lequel nous a</Line>\n          <Line>déclaré que le jour d'hier treize mars courant, à onze heures du</Line>\n          <Line>soir, il avait dans son habitation un enfant dix-neuf mois,</Line>\n          <Line>qu'il nous présente, celui-ci, déclarant être le fils de Jacob, en présence des témoins</Line>\n          <Line>faites en présence des sieurs Carbon Daemon, marchand de l'office,</Line>\n          <Line>âgé de trente quatre ans, domicilié à Oran rue des Tropes,</Line>\n          <Line>N° 10, et Messaoud Barante, marchand du commerce, âgé</Line>\n          <Line>de treize ans, domicilié à Oran, rue des Tropes</Line>\n          <Line>quatre bras, et l'entretien fait de ce premier acte de naissance, dit</Line>\n          <Line>comparons par les deux premiers officiers de</Line>\n          <Line>l'état civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. P. Raauet (Labon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>25 03 1858</Line>\n        <Line>25 03 1858</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/f133f9781df41407d8e84aea.png",
+    "sha256": "797d01f3e150829cd4fa1ab94282d7edaeca2654618ee0df45e07041b6a4af8b",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.186722,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "78b9c2ad811f2149b039851b552c7849da9e1a7abbe0572090d3c82636584d65",
+    "visual_hash": "fe63a4706941d953df1429f66beed61690a29fa3b26c2740cdf5192f9404abaf",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.22314112499953,
+  "load_seconds": 2.0399613330009743,
+  "peak_mlx_bytes": 6067194549,
+  "process_peak_rss_bytes": 2233548800,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1258,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c0a41cb69229891521495c8a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0649.jpg",
+    "canvas_id": "ark:/61561/4d94214efb33b99726122b3b785e2d26/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4d94214efb33b99726122b3b785e2d26/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4d94214efb33b99726122b3b785e2d26",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "DARMON, ROBIN"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0649.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/c0a41cb69229891521495c8a.jpg",
+      "sha256": "72e79ec86f75596dc6edd5e297a39276f33402d467e53c04cfbf25e6d584121e",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.185165,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "50ca78d86450ca4704db71bf094ad7d5dc7bbc8d3aa7271bc7d7f1314da920ed",
+      "visual_hash": "602912f19417528982a0fa6ae868a505b91bfa71dae696b1b7c962a56e38cfb1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "72e79ec86f75596dc6edd5e297a39276f33402d467e53c04cfbf25e6d584121e",
+    "bytes": 1449233,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/f133f9781df41407d8e84aea.png",
+    "page_id": "f133f9781df41407d8e84aea",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/c0a41cb69229891521495c8a.jpg",
+    "crop_sha256": "797d01f3e150829cd4fa1ab94282d7edaeca2654618ee0df45e07041b6a4af8b"
+  }
+}

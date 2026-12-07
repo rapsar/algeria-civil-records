@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "50a5f76908bc1e6b171e0129d61f77786c075087180049d19951bb6e4a381a3a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "040ab5ecd79df629481337e4",
+  "page_id": "201c4ac104d897dd1a891361",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper.</PhysicalDescription>\n    <Description>Notarial deed from Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N°. 147.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Text>Ester bent</Text>\n        <Text>athénise.</Text>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit Cent trente sept, le Vingt huit</Line>\n        <Line>Septembre, à neuf heures &amp; demie du matin,</Line>\n        <Line>Devant nous, Charles Pascal Lebbeys, maire,</Line>\n        <Line>officier de l'Etat-civil à Oran (afrigie),</Line>\n        <Line>est Comparu le sieur Raouid athénisi, condonnier,</Line>\n        <Line>âgé de cinquante ans, demeurant rue Impass.</Line>\n        <Line>fleuves, n° 2; lequel a déclaré que hier, à quatre</Line>\n        <Line>heures du soir, il est décédé, au domicile</Line>\n        <Line>paternel &amp; maternel, un enfant du sexe féminin</Line>\n        <Line>nommé Ester, âgé de trois mois, fille du</Line>\n        <Line>déclarant &amp; de Sandra bento Maklouf,</Line>\n        <Line>âgée de trente ans, sa femme légitime.</Line>\n        <Line>Cette déclaration faite en présence des</Line>\n        <Line>sieurs Judas Messaya, entrepreneur des</Line>\n        <Line>Droits de place, &amp; Mimoun athénise, âgé</Line>\n        <Line>de quarante ans, tailleur, demeurant impasse</Line>\n        <Line>fleuves, n° 2.</Line>\n        <Line>Et ont les témoins signé avec nous,</Line>\n        <Line>officier de l'Etat-civil, le présent acte de</Line>\n        <Line>Décès, le Comparant ayant déclaré ne</Line>\n        <Line>avoir signé, après lecture faite. f.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>S. Lebbeys</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 33.56390962500154,
+  "load_seconds": 1.803133584005991,
+  "peak_mlx_bytes": 4524034369,
+  "process_peak_rss_bytes": 2705932288,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 623,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3a79e218c79a4e9e7a990e80",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0675.jpg",
+    "canvas_id": "ark:/61561/ebe56f527671c7f1678b899940c089f8/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ebe56f527671c7f1678b899940c089f8/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ebe56f527671c7f1678b899940c089f8",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "MOUHAMED OULD HASSEN, [SANS]"
+    },
+    "declared_width": 4316,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0675.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4316,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "40b99b63a273a570f28a4c12388247b608a960ecd99275ca7d75536fe36375df",
+    "bytes": 877029,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/201c4ac104d897dd1a891361.png",
+    "page_id": "201c4ac104d897dd1a891361",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2238,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/3a79e218c79a4e9e7a990e80.jpg",
+    "crop_sha256": "50a5f76908bc1e6b171e0129d61f77786c075087180049d19951bb6e4a381a3a"
+  }
+}

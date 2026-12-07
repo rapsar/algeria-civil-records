@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "41187c58d1fcd217d29702952a994022320a923438438f1a8326ba87c02ca07e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d65b80bd53a8bd3a9f3a9e78",
+  "page_id": "c18f54eac4d9af16ecb0910e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or acts from Oran, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1323</Line>\n        <Line>Joseph</Line>\n        <Line>Ferbach.</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit Décem-</Line>\n          <Line>bre à huit heures et demie du matin, devant nous Pierre</Line>\n          <Line>Nicolas Edouard David, Adjoint délégué pour rem-</Line>\n          <Line>plir les fonctions de Maire et d'Officier de l'Etat</Line>\n          <Line>civil de la Ville d'Oran, sont comparus les Sieurs</Line>\n          <Line>Antoine Benouï, âgé de Vingt cinq ans, et</Line>\n          <Line>Siegert Jusfirmier Major à l'hôpital militaire d'</Line>\n          <Line>Oran, et Georges Victor Bonastre, âgé de Vingt quatre</Line>\n          <Line>ans Caporal Jusfirmier Major au dit hôpital, tous</Line>\n          <Line>deux y demeurant ; lesquels nous ont déclaré que</Line>\n          <Line>le nommé <Emphasis type=\"underline\">Ferbach</Emphasis>, âgé de trente sept ans, natif</Line>\n          <Line>de Huttendorf dans Rhin, fils de feu Joseph Lejeune</Line>\n          <Line>Catherine Werther, Brigadier au Douzième Régiment</Line>\n          <Line>de Spahis, premier Escadron, est décédé le dix Décembre</Line>\n          <Line>courant à minuit à l'hôpital militaire Susdit.</Line>\n          <Line>Et Lecture faite du présent acte de décès, les compa-</Line>\n          <Line>rents ont signé avec nous officier de l'Etat civil.</Line>\n          <Line>L'adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1324</Line>\n        <Line>Mathurin</Line>\n        <Line>Daville</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-28\">\n        <Paragraph>\n          <Line>A trente huit Cent cinquante Le douze Decem-</Line>\n          <Line>bre, à neuf heures du matin, devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, Adjoint délégué pour remplir les</Line>\n          <Line>fonctions de Maire et d'Officier de l'Etat civil de la</Line>\n          <Line>Ville d'Oran, sont comparus les Sieurs Antoine</Line>\n          <Line>Benouï, âgé de Vingt cinq ans, Siegert Jusfirmier</Line>\n          <Line>Major à l'hôpital militaire d'Oran, et Georges</Line>\n          <Line>Victor Bonastre, âgé de Vingt quatre ans, Caporal</Line>\n          <Line>Jusfirmier Major au dit hôpital, tous deux y</Line>\n          <Line>demeurant, lesquels nous ont déclaré que le</Line>\n          <Line>nommé <Emphasis type=\"underline\">Mathurin Daville</Emphasis>, âgé de trente</Line>\n          <Line>un, Natif de Larchant Seine et Marne,</Line>\n          <Line>fils de François et de Catherine Bariat, Chasseur</Line>\n          <Line>au Douzième Bataillon de Chasseurs à pied, pre-</Line>\n          <Line>mière compagnie, est décédé le dix courant, à</Line>\n          <Line>trois heures du matin au dit hôpital mili-</Line>\n          <Line>taire. Et Lecture faite, les comparants ont</Line>\n          <Line>signé avec nous officier de l'Etat civil.</Line>\n          <Line>L'adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>Edouard David</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>P. Benouï</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Mathurin Daville</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Edouard David</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/c18f54eac4d9af16ecb0910e.png",
+    "sha256": "41187c58d1fcd217d29702952a994022320a923438438f1a8326ba87c02ca07e",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.197113,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "fd9d4961400fd17da924d642d71e8a3fe02b2980d023864b7cec8f808f75d450",
+    "visual_hash": "b4e01062188776965f3d5a08965a35f0cfdec68644e77509b52b87259881ef2f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.39959141600002,
+  "load_seconds": 2.0836980000003678,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2632728576,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1205,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a0c7fb1d0ada0957af45cc6c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0683.jpg",
+    "canvas_id": "ark:/61561/da925f936b2bd8fbbb122fcd16c59d81/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-da925f936b2bd8fbbb122fcd16c59d81/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-da925f936b2bd8fbbb122fcd16c59d81",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "DARILLE, MATHURIN"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0683.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/a0c7fb1d0ada0957af45cc6c.jpg",
+      "sha256": "621ff0ad109b9a847d803bb9aa7b7abb7ed66680bd6a6b89e049575dc3409235",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.18721,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c4ebaf88bc157f36712e79c93077384404e52f1d848f5f74d1ef5e7dee32093b",
+      "visual_hash": "f567def8cc063d4706a34fcfbc6fcbcbbf30375499046967a93ea9cf867e0313",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "621ff0ad109b9a847d803bb9aa7b7abb7ed66680bd6a6b89e049575dc3409235",
+    "bytes": 1106111,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/c18f54eac4d9af16ecb0910e.png",
+    "page_id": "c18f54eac4d9af16ecb0910e",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/a0c7fb1d0ada0957af45cc6c.jpg",
+    "crop_sha256": "41187c58d1fcd217d29702952a994022320a923438438f1a8326ba87c02ca07e"
+  }
+}

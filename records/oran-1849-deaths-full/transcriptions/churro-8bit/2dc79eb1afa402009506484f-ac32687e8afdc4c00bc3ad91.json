@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "393ed458888a9392fb506dfbed97edbd7eb24f4067f0db6e1b5aa0272ebc22d5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ac32687e8afdc4c00bc3ad91",
+  "page_id": "2dc79eb1afa402009506484f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two death records from Oran, Algeria, dated November 1859, concerning Albert Joseph de Vacca and Bertrand Dupuy.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 568</Line>\n        <Line>Albert-</Line>\n        <Line>Joseph-</Line>\n        <Line>de Vacca.</Line>\n        <Line>Piémont</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an Milhuit cent quarante Neuf en le trois Novembre à huit heures dix</Line>\n          <Line>Minutes du Matin, Devant Nous Jean Felix Renaud lebon Maire dela</Line>\n          <Line>Ville d'Oran (Algérie) Officier de l'Etat Civil. Sous comparus les Sieurs</Line>\n          <Line>Georges Victor Bonastre, agé de Vingt quatre ans Caporal Infirmier Major à</Line>\n          <Line>l'hôpital Militaire d'Oran &amp; Charles Robert agé de Vingt Cinq ans Caporal</Line>\n          <Line>Infirmier Major au dit hôpital, tous deux y demeurant, lesquels nous ont</Line>\n          <Line>déclaré que le Nommé Albert Joseph de Vacca, Sergent sergents</Line>\n          <Line>au Premier Régiment dela Légion Etrangère Bataillon Cinquième</Line>\n          <Line>Compagnie Fils du Comte Dominique de Vacca et de Madeleine Ange</Line>\n          <Line>Née le Vingt Neuf décembre Mil huit cent Vingt à Final Marine</Line>\n          <Line>(Piemonte) est décédé à l'hôpital Militaire d'Oran le Jour d'hier douze</Line>\n          <Line>Novembre courant à trois heures du Matin &amp; Lecture faite du présent acte de décès</Line>\n          <Line>les Comparans ont Signé avec Nous Officier del'Etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Sébas)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 569</Line>\n        <Line>Bertrand.</Line>\n        <Line>Dupuy.</Line>\n        <Line>Procçais</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an Milhuit cent quarante Neuf en le trois Novembre à huit heures quinze</Line>\n          <Line>Minutes du Matin, Devant Nous Jean Felix Renaud lebon Maire dela Ville-</Line>\n          <Line>d'Oran (Algérie) Officier de l'Etat Civil. Sous Comparus les Sieurs Georges</Line>\n          <Line>Victor Bonastre agé de Vingt quatre ans Officier Infirmier major à l'hôpital</Line>\n          <Line>Militaire d'Oran &amp; Charles Robert agé de Vingt Cinq ans Caporal-</Line>\n          <Line>Infirmier Major au dit hôpital. Tous deux y demeurant, lesquels</Line>\n          <Line>nous ont déclaré que le Nommé Bertrand. Dupuy, Premier</Line>\n          <Line>Soldat au Bataillon d'Ouvriers d'Administration du sixième Compa-</Line>\n          <Line>gnie, Fils de Jean et de Francoise Laffite, Né le premier février</Line>\n          <Line>Mil huit cent Vingt trois à Bordeaux Canton du dit Département de</Line>\n          <Line>la Gironde, est décédé à l'hôpital Militaire d'Oran le Jour d'hier douze Novembre</Line>\n          <Line>courant à trois heures du Matin &amp; Lecture faite du présent acte de décès les</Line>\n          <Line>Comparans ont Signé avec Nous Officier del'Etat Civil (Nous disons Dupuy.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Sébas)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/2dc79eb1afa402009506484f.png",
+    "sha256": "393ed458888a9392fb506dfbed97edbd7eb24f4067f0db6e1b5aa0272ebc22d5",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.120834,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "91d3cbd15f27ea71a9c592268c64bb1eaf935dd47690dafae1e535899ada125b",
+    "visual_hash": "32f1b9f94dcfe81f477d784f348fc03f74b84db6511588af619e77dbfb4f9089",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.45848854200449,
+  "load_seconds": 2.0528805420035496,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2353430528,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1072,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b2da9e5b7aaa0755fc50db53",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0192.jpg",
+    "canvas_id": "ark:/61561/7b56fc62a9ab9f427e1ccb0f193e29c8/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7b56fc62a9ab9f427e1ccb0f193e29c8/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7b56fc62a9ab9f427e1ccb0f193e29c8",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "LION, JEAN, BAPTISTE, JOSEPH"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0192.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/b2da9e5b7aaa0755fc50db53.jpg",
+      "sha256": "68655a1c0cf7343a132cc735e81499e0fad1bacac6a801df779e2f496b78b3f0",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.110809,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8b5e437bde059025c6c241ca2c36bdad0e0e435ed1906d6acdabe2949565c8c2",
+      "visual_hash": "351dd02156f3095fe907152b6d5c29742e47a87e13fb11375d71e3663e0b7ded",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "68655a1c0cf7343a132cc735e81499e0fad1bacac6a801df779e2f496b78b3f0",
+    "bytes": 1112951,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/2dc79eb1afa402009506484f.png",
+    "page_id": "2dc79eb1afa402009506484f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/b2da9e5b7aaa0755fc50db53.jpg",
+    "crop_sha256": "393ed458888a9392fb506dfbed97edbd7eb24f4067f0db6e1b5aa0272ebc22d5"
+  }
+}

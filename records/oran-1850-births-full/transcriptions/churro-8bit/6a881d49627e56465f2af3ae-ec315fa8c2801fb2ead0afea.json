@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c083291a5a99fe05d50cac3878c96107a2e5acc51852085e3844e20c7ec62137",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ec315fa8c2801fb2ead0afea",
+  "page_id": "6a881d49627e56465f2af3ae",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of marriage applications from the Prud'hommes Court for the Textile Industry in Paris, dated June 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 470</Line>\n        <Line>Maria</Line>\n        <Line>del Carmen</Line>\n        <Line>Bessera</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-06-18\">\n        <Paragraph>\n          <Line>Parmi huit Cent Cinquante six jeunes filles</Line>\n          <Line>heureux matins, devant nous François Benoist, <Emphasis type=\"underline\">Echevin</Emphasis> de la légion d'honneur, maire de la ville d'Oran, algérie, officier</Line>\n          <Line>de l'état civil, et Comparant le sieur Diego Bessera, natif</Line>\n          <Line>d'almorra (Espagne) âgé de quarante ans, journalier, demeurant à la morgue de Marguerite Laurency d'Oran,</Line>\n          <Line>lequel nous a dit avoir vingt neuf mois à son heure</Line>\n          <Line>en soie, il est ménage sans enfant et sans femme,</Line>\n          <Line>qui il nous présente de lui déclarer veuf de dame Françoise Gelier,</Line>\n          <Line>nativé du même lieu que le nôtre, âgé de trente huit ans, son professer</Line>\n          <Line>seulement legitime demeurant à Paris, et désirerait donner</Line>\n          <Line>l'enfant à son frère nommé Maria del Carmen, ce premier</Line>\n          <Line>et déclaration faites en présence des sieurs Cristóval Rodriguez</Line>\n          <Line>journalier, âgé de quarante huit ans et Juan delavasa,</Line>\n          <Line>journalier, âgé de quatre douzaine, tous les deux domiciliés et</Line>\n          <Line>demeurant à la morgue de Marguerite Laurency, et l'autre fois</Line>\n          <Line>de trente huit ans, les Comparans ont dit ne pas avoir, mais</Line>\n          <Line>officiers de l'état civil avons rigorié avec le sieur Joseph Salas</Line>\n          <Line>interprète en cette occasion.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salas</Line>\n          <Line>J P Benoist</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 471.</Line>\n        <Line>Vicente</Line>\n        <Line>Ferrandez,</Line>\n        <Line>Espagnole.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-06-18\">\n        <Paragraph>\n          <Line>Parmi huit Cent Cinquante six jeunes filles</Line>\n          <Line>heureux matins, devant nous François Benoist, <Emphasis type=\"underline\">Echevin</Emphasis> de la légion d'honneur, maire de la ville d'Oran, algérie,</Line>\n          <Line>officier de l'état civil, et Comparant le sieur Diego Ferrandez,</Line>\n          <Line>natif de la rue Maria Garcia, natal de Corvera (Espagne) âgé</Line>\n          <Line>de quarante deux ans, tailleur, domicilié 8, demeurant à Paris</Line>\n          <Line>rue de la Paix, lequel nous a déclaré que ayant huit à sept</Line>\n          <Line>heures du matin, la veuve Vicenta Jaen, native de</Line>\n          <Line>Santa Elena (Espagne) Venu de son manuel Corregola,</Line>\n          <Line>sans profession, âgé de quarante ans, domicilié 8, demeurant</Line>\n          <Line>chez le dit, et au même endroit habitant à la rue de</Line>\n          <Line>la rue de la Paix, et la femme de son nom Vicenta, et présentant</Line>\n          <Line>des intérêts faits en présence des sieurs Vicente Alcaraz, journalier,</Line>\n          <Line>âgé de quarante deux ans, demeurant 2, Rojal</Line>\n          <Line>Guessa, journalier, âgé de soixante, demeurant même lieu</Line>\n          <Line>que le premier, et, nous le dit, domicilié à Paris, et l'autre fois</Line>\n          <Line>de trente huit ans, les Comparans ont dit ne pas avoir, mais</Line>\n          <Line>officiers de l'état civil avons rigorié avec le sieur Joseph Salas</Line>\n          <Line>interprète en cette occasion.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salas</Line>\n          <Line>J P Benoist</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/6a881d49627e56465f2af3ae.png",
+    "sha256": "c083291a5a99fe05d50cac3878c96107a2e5acc51852085e3844e20c7ec62137",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.188019,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5fe5eae361c0266acff58a1d8b94b91ce343e411fcc49e3a2a5814c611ed993a",
+    "visual_hash": "7cf2a32969cbd78f1162f9ab039e60302748d90fe7374bc5068db1f611b47666",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.88382124999771,
+  "load_seconds": 2.284227666001243,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1779679232,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1286,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c658c42d89f35c4ddb87a70a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0711.jpg",
+    "canvas_id": "ark:/61561/2e155789c7de73069a42db1d4aa7b180/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2e155789c7de73069a42db1d4aa7b180/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2e155789c7de73069a42db1d4aa7b180",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "BESSERA, MARIA DEL CARMEN"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0711.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/c658c42d89f35c4ddb87a70a.jpg",
+      "sha256": "ed2810ae309d62138ec3b4432ced149f20a11fb9d6c42c28a2392093e6f550c4",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.188614,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "cd2b689a836949bd13cf8a8a77a8436f94993cfa5def0f0d296b01f6025a58a5",
+      "visual_hash": "78df7f34fcd72f58cc7fdf0ac200ab6ea0be480c810f9f1b5d9f11dd76684663",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ed2810ae309d62138ec3b4432ced149f20a11fb9d6c42c28a2392093e6f550c4",
+    "bytes": 1309852,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/6a881d49627e56465f2af3ae.png",
+    "page_id": "6a881d49627e56465f2af3ae",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/c658c42d89f35c4ddb87a70a.jpg",
+    "crop_sha256": "c083291a5a99fe05d50cac3878c96107a2e5acc51852085e3844e20c7ec62137"
+  }
+}

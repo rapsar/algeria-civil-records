@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "848949957899071979b69ae2e976f76dbe7c24081ea9f78d0b3871de33a22118",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "7ca6306976dfbfb212117375",
+  "page_id": "fc7c51af28bd64b3e430c197",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry>\n        <Paragraph>\n          <Line>(Algérie) affaire de l'état civil sont comparus les 299</Line>\n          <Line>sieurs Manuel Galvañ, natif de Crevillente province</Line>\n          <Line>d'Alicante (Espagne) âgé de vingt six ans charcutier, —</Line>\n          <Line>domicilié et demeurant à Oran rue de Dresde et</Line>\n          <Line>Angel Jaen, âgé de vingt sept ans journalier domici-</Line>\n          <Line>lié et demeurant à Oran même maison que le</Line>\n          <Line>précédent, lesquels nous ont déclaré qu'hier cinq</Line>\n          <Line>Octobre présente année à cinq heures du soir,</Line>\n          <Line>la nommée Theresa née D'Oran âgée de</Line>\n          <Line>un an et six mois fille légitime du premier</Line>\n          <Line>déclarante et de Josefa Jaen née D'Elche pro-</Line>\n          <Line>vince d'Alicante (Espagne), âgée de vingt trois ans</Line>\n          <Line>sans profession son épouse sans du second dé-</Line>\n          <Line>clarant, est décédée dans l'habitation de ses au-</Line>\n          <Line>teurs à l'âge ci-dessus désigné. Et la cause faute</Line>\n          <Line>du présent acte de décès, les comparans parlant</Line>\n          <Line>français ont déclaré ne savoir écrire. Nous offrions</Line>\n          <Line>de l'état civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Signé: Plessys Maire</Line>\n          <Line>P. Lebepu</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 656</Line>\n        <Line>Elie.</Line>\n        <Line>Anton</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-10-06\">\n        <DateLine>\n          <Line>Du mil huit cent quarante sept le</Line>\n          <Line>six Octobre à deux heures de relevée, Devant Mons</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Charles Pascal Lassys Maire de la Ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état civil sont comparus</Line>\n          <Line>les sieurs Pedro Crespo âgé de trente quatre ans</Line>\n          <Line>journalier domicilié et demeurant</Line>\n          <Line>à Oran même maison que le précédent</Line>\n          <Line>nous ont déclaré que ce jour d'hier six octobre pré-</Line>\n          <Line>sente année, à huit heures du matin, le nommé</Line>\n          <Line>Elie, natif de Tenez, province d'Oran (Algérie)</Line>\n          <Line>fils légitime du sieur Cayetano Anton natif</Line>\n          <Line>de Crevillente province d'Alicante (Espagne) âgé de</Line>\n          <Line>trente quatre ans journalier domicilié et demeurant</Line>\n          <Line>à Oran même ville de l'arsenal momentanément</Line>\n          <Line>à Némeses ville de cette province et de Angela</Line>\n          <Line>Garcia native de Torrevieja province d'Alicante</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/fc7c51af28bd64b3e430c197.png",
+    "sha256": "848949957899071979b69ae2e976f76dbe7c24081ea9f78d0b3871de33a22118",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.059601,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "4d6ae08ab884e70d6971436ce4c2abd047be858769ac3a0636889c303592aab7",
+    "visual_hash": "57a0a86abc1b6d39f94f7dd7249ba095cfea17556c1912141bea28ca4bafe59f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.375019792001694,
+  "load_seconds": 2.194287833000999,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 2402500608,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 953,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "53f2df4367816f6f6ab4248e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0405.jpg",
+    "canvas_id": "ark:/61561/48ce7e071421705febb0f5590fa01ab6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-48ce7e071421705febb0f5590fa01ab6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-48ce7e071421705febb0f5590fa01ab6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "BEN HAMMO, YAMENA"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0405.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/53f2df4367816f6f6ab4248e.jpg",
+      "sha256": "57e89eddcc2a34efb466b6372859470e396709742b60fdf2a18e35d7900ed465",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.053894,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2e033722dd8477d94eeb0b6d317110a083a3abc97534809bf3bf67e134647485",
+      "visual_hash": "0cdc9119f3f0f0232b060112c9ae65e63f64c0d6538b7f81eb397e7fb0372e78",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "57e89eddcc2a34efb466b6372859470e396709742b60fdf2a18e35d7900ed465",
+    "bytes": 671075,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/fc7c51af28bd64b3e430c197.png",
+    "page_id": "fc7c51af28bd64b3e430c197",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/53f2df4367816f6f6ab4248e.jpg",
+    "crop_sha256": "848949957899071979b69ae2e976f76dbe7c24081ea9f78d0b3871de33a22118"
+  }
+}

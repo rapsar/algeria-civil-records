@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c94ee5a03f3d96e0715216a15eb7a1b76fdb71de04629d71279529c5510311ad",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "30764fce5f02abdf4cd7f30d",
+  "page_id": "21b6cc412738222049edfc03",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a legal decision or proceeding from Oran, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>22</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Général espagnol Guerra, doit être rectifié, ainsi</Line>\n        <Line>que le requiert le Sieur Badan, Consul ;</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Ordonne, que l'officier de l'Etat civil à Oran,</Line>\n        <Line>sera tenu déposer la rectification demandée ; En</Line>\n        <Line>conséquence, Ordonne, que la Dame Défunte sera</Line>\n        <Line>qualifiée dans l'Acte de décès, de Veuve de Don José</Line>\n        <Line>Badan, en Secondes Noms de Joachim Guerra et</Line>\n        <Line>Portero. = Autorise, en conséquence, tous officiers</Line>\n        <Line>de l'Etat civil, à délivrer extrait de l'Acte de décès de</Line>\n        <Line>la dite Dame, avec la rectification ordonnée. = Ordonne</Line>\n        <Line>l'exécution Sur Minute et avant enregistrement du</Line>\n        <Line>présent Jugement, vu l'urgence ; fait et jugé en</Line>\n        <Line>la Chambre du Conseil d'Oran, au siégeant Me</Line>\n        <Line>Gandillot premier Juge faisant fonctions de Président,</Line>\n        <Line>16. Janvier 1859. Juge, Me Jaquier, Défenseur appelé pour</Line>\n        <Line>compléter le Tribunal, en présence de Mons. Baroux,</Line>\n        <Line>Substitut du Procureur de la République, assisté du Greffier.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Signé : Gandillot et Jacoli.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Au pied de la Minute se trouve la mention suivante :</Line>\n        <Line>Enregistré à Oran, le trois Décembre mil huit cent</Line>\n        <Line>Quarante neuf, folio quarante neuf, Case cinq, reçu deux</Line>\n        <Line>francs cinquante centimes ; Signé : Greffier.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>En conséquence, la République Mande l'Ordonne à tous huissiers</Line>\n        <Line>Sur ce requis, de mettre le présent Jugement à exécution ; aux Pro-</Line>\n        <Line>curateurs Généraux, et aux Procureurs de la République, puis le</Line>\n        <Line>Tribunal de première instance, d'y tenir la main, à tous Comman-</Line>\n        <Line>dants et officiers de la force publique, d'y prêter main forte, lors-</Line>\n        <Line>qu'ils en seront légalement requis. =, rejeté un mot, rayé</Line>\n        <Line>Pour Expédition, le Greffier, Signé : Jacoli.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Suit cette Mention = Enregistré à Oran, le trois</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/21b6cc412738222049edfc03.png",
+    "sha256": "c94ee5a03f3d96e0715216a15eb7a1b76fdb71de04629d71279529c5510311ad",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.142792,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f7cfd18332a0871da0b24bb98f3ea4163623f66c4872ff699bbd00624fe104e4",
+    "visual_hash": "6a07d4d697a06441a6d2c37b88f682e3ad41db422827503b40f0fbe28b1a7ed7",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.20654766703956,
+  "load_seconds": 2.0849563750089146,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1078575104,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 876,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "93339f9427c51db9002cfaf7",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0134.jpg",
+    "canvas_id": "ark:/61561/91f13d1104aae5d8e2b0683572ef47e9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-91f13d1104aae5d8e2b0683572ef47e9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-91f13d1104aae5d8e2b0683572ef47e9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "RAMOS, JOSE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0134.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/93339f9427c51db9002cfaf7.jpg",
+      "sha256": "d4dd1b9427a003a685cbcde00bd962d743b546a4a99a9cda39488fcee8c7ef72",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.132904,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9a48626e1c2043846d96d163ee6eb0cff5fd92f8d5154ed7665f4c2a604e92f8",
+      "visual_hash": "21cb1f681d6b29e3d4f7ed8c844118e690e62b03284a81e870dc2a05d552c914",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d4dd1b9427a003a685cbcde00bd962d743b546a4a99a9cda39488fcee8c7ef72",
+    "bytes": 923197,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/21b6cc412738222049edfc03.png",
+    "page_id": "21b6cc412738222049edfc03",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/93339f9427c51db9002cfaf7.jpg",
+    "crop_sha256": "c94ee5a03f3d96e0715216a15eb7a1b76fdb71de04629d71279529c5510311ad"
+  }
+}

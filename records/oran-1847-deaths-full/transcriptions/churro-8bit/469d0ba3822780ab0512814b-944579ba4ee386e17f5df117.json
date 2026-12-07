@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "657c1b2641ccb02d934d3f149b60c71e8cadf2cbcaa6d012b28044c5b33e387f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "944579ba4ee386e17f5df117",
+  "page_id": "469d0ba3822780ab0512814b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a declaration made before Charles Pascal Lesseps, Maire of Oran, Algeria, on December 5th, concerning Jose Quesada and Teresa Candela.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>Cinq Décembre à huit heures du matin,</Line>\n        <Line>devant nous Charles Pascal Lesseps Maire</Line>\n        <Line>de la Ville d'Oran (Algérie) officier de</Line>\n        <Line>L'état Civil, sont comparus les Sieurs Jose</Line>\n        <Line>Quesada, natif de Crevillente province</Line>\n        <Line>d'Alicante (Espagne) âgé de trente ans</Line>\n        <Line>porteur d'eau, Domicilié et Demeurant à</Line>\n        <Line>Oran, rue Ponteba et Rafael Bueno,</Line>\n        <Line>âgé de soixante ans, Journalier, Domicilié</Line>\n        <Line>et Demeurant à Oran, même rue que le</Line>\n        <Line>précédent; lesquels nous ont Déclaré qu'hier</Line>\n        <Line>quatre Décembre Courant à neuf heures du</Line>\n        <Line>matin, la nommée Teresa, native d'Oran</Line>\n        <Line>fille légitime du premier Déclarant et de</Line>\n        <Line>dame Francisca Candela, native du dit</Line>\n        <Line>Crevillente, âgée de trente quatre ans, sans</Line>\n        <Line>profession, son épouse, est Décédée dans</Line>\n        <Line>l'habitation de ses auteurs à l'âge de deux</Line>\n        <Line>ans. Et, après Lecture du présent Acte de</Line>\n        <Line>Décès, les Comparans ont Déclaré ne savoir</Line>\n        <Line>écrire. Nous officier de L'état Civil, avons</Line>\n        <Line>Signé avec le Sieur José Salas, employé lequel</Line>\n        <Line>ayant prêté Serment nous a Servi d'Interprète.</Line>\n        <Line>Signé: Salas et Lesseps Maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Pour Copye Conforme</Line>\n        <Line>Lemain</Line>\n        <Line>P. Lesseps</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 919</Line>\n        <Line>Louis</Line>\n        <Line>Fretault</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante Sept de</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/469d0ba3822780ab0512814b.png",
+    "sha256": "657c1b2641ccb02d934d3f149b60c71e8cadf2cbcaa6d012b28044c5b33e387f",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.083252,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "184c567443b9db99f9af9a671e4f232a17d34b06332667e0785989f31a02a3c5",
+    "visual_hash": "5810ac45eb73d88d2235e66f91b6315875654ee3acf74dbc18df4520c2aee23a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 35.10869570801151,
+  "load_seconds": 2.685302584024612,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1067859968,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 716,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2bb423631ac10d7a34b4506d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0505.jpg",
+    "canvas_id": "ark:/61561/cabd3d20c486a067edfdc66118cde7ac/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-cabd3d20c486a067edfdc66118cde7ac/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-cabd3d20c486a067edfdc66118cde7ac",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "FRETAULT, LOUIS"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0505.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/2bb423631ac10d7a34b4506d.jpg",
+      "sha256": "6bd916cf6473546cf044061a429e71abc3b80221cc8c6ee51a728daa0d889467",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.0634,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7799501b650b770a0e0feae486812c9bbf8355d2f8dbe15e8490fbd37951da25",
+      "visual_hash": "e9581ea34f49b99f78d38270bd7abd66574af50f925f9d969efeb2cccf500f6f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "6bd916cf6473546cf044061a429e71abc3b80221cc8c6ee51a728daa0d889467",
+    "bytes": 638270,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/469d0ba3822780ab0512814b.png",
+    "page_id": "469d0ba3822780ab0512814b",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/2bb423631ac10d7a34b4506d.jpg",
+    "crop_sha256": "657c1b2641ccb02d934d3f149b60c71e8cadf2cbcaa6d012b28044c5b33e387f"
+  }
+}

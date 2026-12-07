@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e6eaca9dcea1a82840bfc45ed28628233b9df4e7cc0324d8842e65aa5cb515a3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "7dacb0e41fa7d905b2decbed",
+  "page_id": "18cb1bf2e08ba2058dd138a5",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated October 1846.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 795.</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Anne Nadau</Line>\n        <Line>épouse Jean Bricon</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-10-09\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six le dix neuf octobre</Line>\n          <Line>à neuf heures du matin ; Nous Charles Pascal Lemesp<Emphasis type=\"underline\">e</Emphasis></Line>\n          <Line>Maire de la Ville d'Oran (algérie) officier de l'état</Line>\n          <Line>civil, ayant reçu l'avis de Madame la supérieure</Line>\n          <Line>de l'hôpital civil de cette Ville, que la nommée</Line>\n          <Line>Anne Nadau, épouse du sieur Jean Bricon, colon</Line>\n          <Line>au Ség, âgée de quarante huit ans, mineure, née</Line>\n          <Line>à Villeneuve Sur Lot, département du Lot et Garonne,</Line>\n          <Line>est décédée hier dix heures du courant au dit hôpital</Line>\n          <Line>à deux heures du soir. Accompagné des sieurs</Line>\n          <Line>Joseph Charles Mézin, âgé de trente sept ans,</Line>\n          <Line>employé domicilié et demeurant à Kerganthsas</Line>\n          <Line>banlieue d'Oran, et Joaquin Grech, âgé de Vingt</Line>\n          <Line>un ans, employé domicilié et demeurant à Oran</Line>\n          <Line>rue Napoléon, nous nous sommes transporté au lieu</Line>\n          <Line>ci-dessus indiqué, où il nous a été déclaré, que la</Line>\n          <Line>dite Anne Nadau, épouse du dit Jean Bricon</Line>\n          <Line>était réellement décédée, de quoi nous avons dressé</Line>\n          <Line>le présent acte de décès, que les dits témoins ont</Line>\n          <Line>signé avec nous officier de l'état civil, après</Line>\n          <Line>lecture faite.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. Grech</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 796.</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Farhi</Line>\n        <Line>Lenon</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-10-10\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le dix neuf octobre</Line>\n          <Line>à une heure et demie, devant Nous Charles</Line>\n          <Line>Pascal Lemesp<Emphasis type=\"underline\">e</Emphasis>, Maire de la Ville d'Oran (algérie)</Line>\n          <Line>officier de l'état civil, sont comparus les sieurs</Line>\n          <Line>Marouf Zenon, israélite âgé de trente six ans, porte-faï-</Line>\n          <Line>catif d'Oran, et domicilié demeurant rue Napoléon n° 52 ;</Line>\n          <Line>et Abraham Shenhadj, israélite, âgé de cinquante ans aussi porte-</Line>\n          <Line>faïcatif, domicilié et demeurant en cette Ville, rue de vienne n° 8 ;</Line>\n          <Line>lesquels nous ont déclaré qu'hier dix huit du courant</Line>\n          <Line>à dix heures du matin, la nommée Farhi</Line>\n          <Line>fille du premier déclarant, et de Medina</Line>\n          <Line>Darmon, native d'Oran, âgée de vingt</Line>\n          <Line>six ans, sans profession, israélite, est décédée</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/18cb1bf2e08ba2058dd138a5.png",
+    "sha256": "e6eaca9dcea1a82840bfc45ed28628233b9df4e7cc0324d8842e65aa5cb515a3",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.164536,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "66a4ef5f203e9887c90ded269140e9770add00a30155206ad7a78ac5a480b33e",
+    "visual_hash": "7916924aeee316f569ff4753af43822ab86aecc9f557b30de28f95b0ee90b557",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.80008145800093,
+  "load_seconds": 2.0766968750103842,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1707802624,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1112,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0780a3172828355ef4e517f8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0525.jpg",
+    "canvas_id": "ark:/61561/0a8e34ab683c8510514dc8f3cac260e7/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0a8e34ab683c8510514dc8f3cac260e7/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0a8e34ab683c8510514dc8f3cac260e7",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "ROUX, ANTOINE"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0525.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4314,
+    "info_height": 3168,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/0780a3172828355ef4e517f8.jpg",
+      "sha256": "7741bf05087901e01076c7edfed7e3ec488cde1666867988fc833ef0f4954231",
+      "width": 4314,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.175461,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d9466da5f8b2c8009a847769013919cc9a927ff4c3c7a0709f4070ceaec4e34b",
+      "visual_hash": "60114ef8c54bd4b7a2c77cdf41f7d6186f03656b6e0527b6908982d2b5ee910a",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7741bf05087901e01076c7edfed7e3ec488cde1666867988fc833ef0f4954231",
+    "bytes": 1215370,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/18cb1bf2e08ba2058dd138a5.png",
+    "page_id": "18cb1bf2e08ba2058dd138a5",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/0780a3172828355ef4e517f8.jpg",
+    "crop_sha256": "e6eaca9dcea1a82840bfc45ed28628233b9df4e7cc0324d8842e65aa5cb515a3"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2be92bd260c56cb0ca9fb2bb7479c6c71f79d100357b2c6fcb985d5fe7543482",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3e8688b5680c0b81251cca31",
+  "page_id": "49a250cbc7f22f325a6f08fb",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, dated 1853.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry date=\"1853-12-23\">\n        <Heading type=\"other\">\n          <Line>N.º 1382</Line>\n          <Line>Semaïa ben Schou</Line>\n          <Line>=</Line>\n          <Line>Israëlite</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L’an mil huit cent cinquante, le Vingt</Line>\n          <Line>trois Décembre à huit heures du matin, devant nous</Line>\n          <Line>le sieur Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et d’officier</Line>\n          <Line>de l’Etat civil de la Ville d’Oran, sont comparus</Line>\n          <Line>les nommés Maklouf ben Schou, âgé de quarante</Line>\n          <Line>ans, Quincailler, domicilié et demeurant à Oran</Line>\n          <Line>rue Napoléon, et Abraham Suissa, âgé de vingt</Line>\n          <Line>deux ans, Bolporteur, domicilié et demeurant à</Line>\n          <Line>Oran, rue de Vienne, lesquels nous ont déclaré</Line>\n          <Line>que le nommé Semaïa ben Schou, âgé de</Line>\n          <Line>soixante ans, natif de Maraca, domicilié et de-</Line>\n          <Line>meurant à Oran, rue d’Austerlitz Epoux d’Anna</Line>\n          <Line>ben Eliaou ben Schou, rentier, est décédé hier</Line>\n          <Line>Vingt deux courant à quatre heures du soir, en son</Line>\n          <Line>domicile. Lecture faite, les comparants ayant dit</Line>\n          <Line>ne savoir signer, nous officier de l’Etat civil avons</Line>\n          <Line>signé avec l’Interprète. L’adjoint délégué</Line>\n          <Line>N Valentin</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1853-12-23\">\n        <Heading type=\"other\">\n          <Line>N.º 1383</Line>\n          <Line>Matilde Sala</Line>\n          <Line>=</Line>\n          <Line>Espagnole</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L’an mil huit cent cinquante le Vingt</Line>\n          <Line>trois Décembre à neuf heures du matin, devant</Line>\n          <Line>nous le sieur Nicolas Edouard David, adjoint délé-</Line>\n          <Line>gué pour remplir les fonctions de Maire et d’of-</Line>\n          <Line>ficiers de la Ville d’Oran, sont comparus les</Line>\n          <Line>nommés Thomas Sala, âgé de vingt neuf</Line>\n          <Line>ans, Journalier, domicilié et demeurant à</Line>\n          <Line>Oran, Rue de Lodi, et Pasqual Mohica,</Line>\n          <Line>âgé de vingt huit ans, Liquoriste, domicilié</Line>\n          <Line>et demeurant à Oran, rue d’Orléans; lesquels</Line>\n          <Line>nous ont déclaré que la nommée Matilde</Line>\n          <Line>Sala, âgée de deux mois, née à Oran, fille du pre-</Line>\n          <Line>mier déclarant et de son Epouse Rosa Saragossa,</Line>\n          <Line>demeurant avec lui, est décédée hier Vingt deux</Line>\n          <Line>courant, au domicile de ses auteurs. Lecture faite</Line>\n          <Line>les comparants ayant dit ne savoir signer, nous</Line>\n          <Line>officier de l’Etat civil avons signé avec l’In-</Line>\n          <Line>terprète.</Line>\n          <Line>L’adjoint délégué</Line>\n          <Line>N Valentin</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/49a250cbc7f22f325a6f08fb.png",
+    "sha256": "2be92bd260c56cb0ca9fb2bb7479c6c71f79d100357b2c6fcb985d5fe7543482",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.165207,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "22b7d2ddb3c89d4e31df2c3a38e36e35dc4a403750a65a2852ab854edf3e951f",
+    "visual_hash": "d801409ab38536f1d6d918aeae85bb34b0269e7fb2ebb205772196c2a4ab9d54",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.14336654099952,
+  "load_seconds": 2.1177154590004648,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2605088768,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1098,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e1e0fc5a710d955cd6741689",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0013.jpg",
+    "canvas_id": "ark:/61561/64d89e3d917ce4223a0d7a5fdf152b68/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-64d89e3d917ce4223a0d7a5fdf152b68/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-64d89e3d917ce4223a0d7a5fdf152b68",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "MERCOLLI, [SANS]"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0013.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/e1e0fc5a710d955cd6741689.jpg",
+      "sha256": "ce715cd9343c47842e3ecf16aa48d12d24992eee647f7c4c6eadadb14546a499",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.163803,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "042efbb969fb42e6bb8d32cc1b19991d0713f5eb182c4a4217f54bda2b3f3d51",
+      "visual_hash": "2ec7d84239856127435922edfb40ab26cc97619c83f4a6b7614dfd52296aa5df",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ce715cd9343c47842e3ecf16aa48d12d24992eee647f7c4c6eadadb14546a499",
+    "bytes": 1154023,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/49a250cbc7f22f325a6f08fb.png",
+    "page_id": "49a250cbc7f22f325a6f08fb",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/e1e0fc5a710d955cd6741689.jpg",
+    "crop_sha256": "2be92bd260c56cb0ca9fb2bb7479c6c71f79d100357b2c6fcb985d5fe7543482"
+  }
+}

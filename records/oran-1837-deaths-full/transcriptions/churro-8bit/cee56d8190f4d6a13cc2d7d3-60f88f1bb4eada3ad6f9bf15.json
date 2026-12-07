@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "60aac3d02635555e2498a38f36dd06e7df6bf2a6e90fe9b4995dd81375e6f1d0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "60f88f1bb4eada3ad6f9bf15",
+  "page_id": "cee56d8190f4d6a13cc2d7d3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations and births from a 19th-century French parish register.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>25</PageNumber>\n      <FolioNumber>25</FolioNumber>\n    </Header>\n    <Body>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Les Sieurs Mouchi Dermon, âgé de Quarante ans, Marchand, rue</Line>\n          <Line>d'Austerlitz, N° 2; et Jacob Levi, âgé de Trente-Cinq ans,</Line>\n          <Line>Cordonnier, demeurant rue d'Austerlitz, N° 2;</Line>\n          <Line>Lesquels nous ont Déclaré qu'aujourd'hui, à une heure</Line>\n          <Line>du matin, est décédé au Domicile Paternel et Maternel, à</Line>\n          <Line>l'âge de Dix-huit mois, le Nommé Aaron Dermon, fils de</Line>\n          <Line>Mouchi Dermon, et de Vada ben Guegui, âgée de seize</Line>\n          <Line>ans, demeurant l'un et l'autre au susdit Domicile, Rue</Line>\n          <Line>d'Austerlitz, N° 2.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Et ont les Comparant, après lecture du présent</Line>\n          <Line>acte de décès, Déclaré ne Savoir Signer; et le Sieur Joseph</Line>\n          <Line>Abraham, Sous-Inspecteur de police, faisant fonctions</Line>\n          <Line>d'Interprète, à Signé avec nous, Officier de l'Etat-Civil</Line>\n          <Line>Le Maire</Line>\n          <Line>S. Lefessept</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 31</Line>\n        <Line>on</Line>\n        <Line>Honoré-Claude</Line>\n        <Line>Cissot</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1839-04-11\">\n        <DateLine>\n          <Line>L'an mil huit Cent trente-sept, le onze Avril à une</Line>\n          <Line>heure de relevée, Devant nous, Charles Pascal Lefessept, Maire,</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Officier de l'état-civil à Oran (Afrique), est comparu:</Line>\n          <Line>Le Sieur Cissot (Jean-Baptiste), âgé de Trente-deux ans,</Line>\n          <Line>Aubergiste, demeurant Rue Philippe, N° 106;</Line>\n          <Line>Lequel nous a Déclaré qu'aujourd'hui, à dix heures du matin,</Line>\n          <Line>est décédé en son domicile Paternel et Maternel, le Nommé Honoré</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 36.532684290999896,
+  "load_seconds": 3.0586921670037555,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 3199074304,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 778,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "bb121deeb236b42692566942",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0628.jpg",
+    "canvas_id": "ark:/61561/e7de406a0f89952ace19dd4276353726/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e7de406a0f89952ace19dd4276353726/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e7de406a0f89952ace19dd4276353726",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "TISSOT, HONORE, CLAUDE"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0628.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "03b0a1e45a3277b7655da22ae7dd96fea2118636603a8fd95fae6d5ba8d3c843",
+    "bytes": 841031,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/cee56d8190f4d6a13cc2d7d3.png",
+    "page_id": "cee56d8190f4d6a13cc2d7d3",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/bb121deeb236b42692566942.jpg",
+    "crop_sha256": "60aac3d02635555e2498a38f36dd06e7df6bf2a6e90fe9b4995dd81375e6f1d0"
+  }
+}

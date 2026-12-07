@@ -1,0 +1,80 @@
+{
+  "model_id": "llamaindex/OCRia-1",
+  "revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+  "requested_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+  "prompt": "",
+  "max_tokens": 24576,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9b2ac6d2a1cdb511e994a609b220a56da4325af49ef38000b130dceffa9889da",
+  "system_prompt": "Transcribe this Page in markdown, be as accurate as possible in your transcription, do not describe/summarize.\n\nFormatting:\n- Use ** for bold text and * for italic text.\n- Use ~~ text ~~ for strikethrough text. Only use this for text that is visually stricken through.\n- Use <mark> and </mark> tags for highlighted text, aka text to wich a stabilo hilight was applied Only use to hilight sentence or words, not full block of text/tables. Use HTML color names for different colors of highlight, e.g. <mark style=\"background-color: blue\">text</mark>. Do not use mark for first cell of a table, as it is often used for the header and should not be highlighted.\n- Use <u> and </u> tags for underlined text.\n- Use \\* for bullet points and - for sub-bullets.\n- Use > for blockquotes.\n- Use ` for inline code.\n- Use ``` for code blocks.\n- Use [ ] for empty checkboxes.\n- Use [x] for checked checkboxes.\n- Use <sub> and </sub> for subscript text.\n- Use <sup> and </sup> for superscript text.\n- Use [___] for empty fields to fill, if the field is already filled, represent them as field content in markdown.\n- Use $...$ for inline equations and $$...$$ for display equations. Do NOT use \\(...\\) or \\[...\\] — the corpus uses dollar delimiters (43,604 inline occurrences against 35 in the parenthesis form).\n- Chemical formulas are NOT LaTeX: write them as plain text with <sub> and <sup>, e.g. K<sub>3</sub>Fe(CN)<sub>6</sub> and 2H<sub>2</sub>O, never $K_3Fe(CN)_6$. Reserve $...$ for real mathematics.\n\nTables:\n- Output tables in HTML when possible.\n- Table should not be use for page formatting (column or grid like layout), but only for tabular data.\n- Some table may be irregular, with merged cells, missing cells, or inconsistent formatting, or have an exotic structure (like a triangular table). Do your best to represent the table accurately with correct reading order.\n\nCharts, Graphs, and Figures:\n- IMPORTANT: Every chart or graph MUST be converted into an HTML <table>. This is non-negotiable. The table represent the chart data, not the chart layout. Focus on accurately capturing the underlying data and relationships in the table format.\n- FORBIDDEN outputs for charts: <iframe>, <embed>, <canvas>, <img>, <object>, links, URLs, or plain-text descriptions. Using any of these for a chart is an automatic FAIL.\n- MERMAID FALLBACK: For diagrams, figures and flowcharts that are better represented as a graph than as a table (architecture diagrams, flowcharts, org charts, entity relationships), use Mermaid syntax INSTEAD of an HTML table and output it between ```mermaid and ``` tags. This exception applies ONLY to diagrams; a chart or graph plotting data values is still an HTML <table>.\n\nImages:\n- Transcribe any text printed inside the image as markdown.\n- Reference the image itself as ![label: description], where label is exactly one of: logo, icon, photo, illustration, screenshot, map, signature, seal, code, drawing, image. Use the caption or wording the page itself prints for the description; do not invent one, and do not describe an image the page says nothing about.\n\nPage furniture:\n- Output the page header (if any) between <page_header> and </page_header> tags.\n- Output the page footer (if any) between <page_footer> and </page_footer> tags.\n- Output the printed page number (if any) between <page_number> and </page_number> tags, nested inside the header or footer band it sits in.\n\nWatermarks:\n- Output a watermark stamped across the page (DRAFT, OBSOLETE, CONFIDENTIAL) between <watermark> and </watermark> tags, not as body text.\n\nMulti-column Text:\n- Unroll multi-column text into a single column format.\n\nCompleteness:\n- Ensure ALL content from the page is transcribed without omissions.\n- As this is a transcription task, fidelity is of upmost importance. You should NEVER truncate or shorten tabular data. Any instance of table data that looks like \"[...table data continues in rows n - m ...]\" or omits rows or columns will result in an automatic FAIL.\n\nAccuracy:\n- Maintain text and formatting as close to the original as possible within the constraints of Markdown syntax.\n\nHandwriting / Cursive Text:\n- If the page contains handwriting or cursive text, ignore the OCR output for those sections and rely solely on the screenshot to transcribe that content.\n\nOutput result between ```markdown and ```\n",
+  "output_format": "markdown",
+  "image_preprocessing": {},
+  "conversion": {
+    "source_model": "llamaindex/OCRia-1",
+    "source_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1",
+    "conversion_dtype": "bfloat16"
+  },
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  },
+  "run_id": "8fb47adf9c1036e847a38618",
+  "page_id": "3c22877b6db53eb3381470c7",
+  "text": "```markdown\n<page_header><page_number>1</page_number></page_header>\n\n**Nº. 1.**\n**Bartolome Galvez.**\n\nL'an mil huit cent trente-sept, le quatre Janvier, à midi, devant M. <sup>l'evêque</sup> Charles-Pascal Lussieu, Mairie, Officier de l'état-civil à Oran (Afrique), sont comparues :\n\nLes Sieurs Antonio Perez, âgé de dix-neuf ans, marchand quincailler, demeurant rue D. <sup>l'Institution</sup> 24; et José Balbastro, âgé de vingt-cinq ans, ferrurier, rue Philippe <sup>II</sup>. <sup>Co</sup>;\n\nLesquels nous ont déclaré qu'ils sont à quatre heures et demie du soir, et décident en leur domicile rue d'Agier, maison <sup>numéro</sup> <sup>neuf</sup>, attendu à celui qui occupait la <sup>maison</sup> <sup>numéro</sup> <sup>neuf</sup>, signifiant le nom <sup>de</sup> Bartolome Galvez, âgé de vingt-huit ans, ferrurier espagnol, fils de Bartolome Galvez, D. <sup>l'Institution</sup> <sup>de</sup> <sup>Garrido</sup>.\n\nIls ont été comparés, signé avec nous le présent acte de <sup>procès-verbal</sup>, après qu'il leur en a été fait lecture.\n\n**Nº. 2.**\n**Mardhai El Kanoui.**\n\nAntonio Perez. José Balbastro. Le maire\n![signature] ![signature] ![signature]\n\nL'an mil huit cent trente-sept, le cinq Janvier, à huit heures du matin, devant M. <sup>l'evêque</sup> Charles-Pascal Lussieu, Mairie, Officier de l'état-civil à Oran (Afrique), sont comparues :\n```",
+  "elapsed_seconds": 51.097092292000525,
+  "load_seconds": 795.0501838330001,
+  "peak_mlx_bytes": 5542670438,
+  "process_peak_rss_bytes": 3948118016,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 450,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "36667036ad454b53b6abd0e0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0604.jpg",
+    "canvas_id": "ark:/61561/da340aff8d242501f36fb952a5ed2fb7/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-da340aff8d242501f36fb952a5ed2fb7/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-da340aff8d242501f36fb952a5ed2fb7",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "EL KANOUI, MORDKAI"
+    },
+    "declared_width": 4317,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0604.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4317,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "01d8dd376c67aae134b51150ec76517992ce6af398bb959fef9a5fe3f4673f36",
+    "bytes": 545508,
+    "cached": true,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-death-pilot/3c22877b6db53eb3381470c7.png",
+    "page_id": "3c22877b6db53eb3381470c7",
+    "side": "right",
+    "crop_box": [
+      2078,
+      0,
+      4317,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-death-pilot/36667036ad454b53b6abd0e0.jpg",
+    "crop_sha256": "9b2ac6d2a1cdb511e994a609b220a56da4325af49ef38000b130dceffa9889da"
+  }
+}

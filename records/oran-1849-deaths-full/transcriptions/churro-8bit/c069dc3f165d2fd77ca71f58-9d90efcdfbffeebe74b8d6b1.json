@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f098f1a10aed86eaf92dcb09b84168ae4d349a30ab2af74b8b1d49743d2e39f3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "9d90efcdfbffeebe74b8d6b1",
+  "page_id": "c069dc3f165d2fd77ca71f58",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations and approvals related to an act of civil status, likely a marriage or death, from Oran, Algeria, dated February 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N° 205</Line>\n        <Line>Jean</Line>\n        <Line>Massera</Line>\n        <Line>Italien</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N° 206</Line>\n        <Line>Jose</Line>\n        <Line>Martinez</Line>\n        <Line>espagnol</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>ville d'Oran (Algérie) officier de l'état civil, sont</Line>\n        <Line>Comparus les sieurs Jean Merizier, âgé de trente</Line>\n        <Line>six ans, forgeron, domicilié et demeurant à Oran</Line>\n        <Line>porte Saint André, et Francisco Garcia, âgé de</Line>\n        <Line>trente huit ans, tailleur, domicilié et demeurant à</Line>\n        <Line>Oran, rampe de Madrid; lesquels nous ont déclaré que</Line>\n        <Line>le vingt six février Courant à Dix heures du matin</Line>\n        <Line>la nommée Marie Thérèse Donda, née à Oran</Line>\n        <Line>fille de père inconnu et de Julia Donda, âgée de</Line>\n        <Line>trente cinq ans, blanchisseuse, domiciliée et demeurant à</Line>\n        <Line>Oran porte Saint André, veuve du sieur Boulong décédé</Line>\n        <Line>il y a environ six ans; est décédée <Deletion>le</Deletion> dans l'habitation</Line>\n        <Line>de sa mère à l'âge d'un mois. Et lecture faite des</Line>\n        <Line>présent acte de décès les déclarans ont signé avec</Line>\n        <Line>nous officier de l'état civil. approuvé un mot rayé nul</Line>\n        <Line>et le mot Merizier surchargé. Les déclarans parlent français</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>me J. Fran<Emphasis type=\"underline\">cois</Emphasis> Garcia <Emphasis type=\"underline\">Le Maire</Emphasis></Line>\n        <Line>\n          <Emphasis type=\"underline\">J. J. Renaud (Lecour)</Emphasis>\n        </Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante neuf le vingt et</Line>\n        <Line>février à midi, devant nous Jean Félix Renaud, lebon</Line>\n        <Line>maire de la ville d'Oran (Algérie) officier de l'état Civil</Line>\n        <Line>sont comparus les sieurs Pierre Buffeteau, âgé de</Line>\n        <Line>trente trois ans, Elève d'administration à l'hôpital</Line>\n        <Line>militaire d'Oran y demeurant et Pierre Augustin Ceroux</Line>\n        <Line>âgé de vingt sept ans, sergent infirmier Major, à l'hôpital</Line>\n        <Line>militaire d'Oran y demeurant; lesquels nous ont déclaré</Line>\n        <Line>que le vingt trois février courant à onze heures du</Line>\n        <Line>matin, le nommé Jean Massera, né à Salla</Line>\n        <Line>(Piémont) demeurant au Ség province d'Oran,</Line>\n        <Line>fils de Dominique et de Létilia Buisson; est décédé</Line>\n        <Line>à l'hôpital militaire d'Oran à l'âge de quarante</Line>\n        <Line>huit ans. Et lecture faite du présent acte de</Line>\n        <Line>décès les déclarans ont signé avec nous officier de</Line>\n        <Line>l'état civil. approuvé le mot vingt-sept surchargé.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Baffeteau Ceroux <Emphasis type=\"underline\">Le Maire</Emphasis></Line>\n        <Line>\n          <Emphasis type=\"underline\">J. J. Renaud (Lecour)</Emphasis>\n        </Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante neuf le</Line>\n        <Line>Vingt sept février, à midi et demie devant nous Jean</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c069dc3f165d2fd77ca71f58.png",
+    "sha256": "f098f1a10aed86eaf92dcb09b84168ae4d349a30ab2af74b8b1d49743d2e39f3",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.149185,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "267077fbd073eb816a9971e70facc3eb78980de5da42ca1f2d8b8045d2de657d",
+    "visual_hash": "865664d3c1b5d61acfb47803612df3a180370c5a59379d311349b639ba39b521",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.87513737502741,
+  "load_seconds": 2.18142691598041,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1515945984,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1184,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3854ff6b2785d47b4e628f96",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0466.jpg",
+    "canvas_id": "ark:/61561/74147416c0a6ad3bbeea7ee75bbe9d41/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-74147416c0a6ad3bbeea7ee75bbe9d41/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-74147416c0a6ad3bbeea7ee75bbe9d41",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MASSERA, JEAN"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0466.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/3854ff6b2785d47b4e628f96.jpg",
+      "sha256": "a531335bd241af7abe0687703988de147ad3239a2afc66bb6c0ee16ebff773f5",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.128143,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f0f1a0c385ac2fe2f6baf0a9c5fdd6db905fcda02b4a3b719c1ee8d318fe1091",
+      "visual_hash": "d26a6182dc5108f7b8b1bb6c1ec5e502c8b1faaffbb699e28d8bb15b69b9a4d8",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "a531335bd241af7abe0687703988de147ad3239a2afc66bb6c0ee16ebff773f5",
+    "bytes": 1033352,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c069dc3f165d2fd77ca71f58.png",
+    "page_id": "c069dc3f165d2fd77ca71f58",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/3854ff6b2785d47b4e628f96.jpg",
+    "crop_sha256": "f098f1a10aed86eaf92dcb09b84168ae4d349a30ab2af74b8b1d49743d2e39f3"
+  }
+}

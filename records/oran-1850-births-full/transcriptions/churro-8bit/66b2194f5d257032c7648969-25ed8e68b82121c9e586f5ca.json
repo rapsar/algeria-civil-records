@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4276c1b418bbb6bc4430064bdbe4fb1af9c977408cea6f9e6a7cd560a76ac745",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "25ed8e68b82121c9e586f5ca",
+  "page_id": "66b2194f5d257032c7648969",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book. Ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated May 1858. Entries N° 458 and N° 459.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 458.</Line>\n        <Line>Halima</Line>\n        <Line>Dhaman.</Line>\n        <Line>Justice.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-05-28\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante le vingt huit mai à neuf heures</Line>\n          <Line>dumatin, devant nous Jean Jules Bernard Libon, chevalier de</Line>\n          <Line>l'ordre d'honneur, maire de la ville d'Oran, Algérie, officier de l'état</Line>\n          <Line>civil, est comparu le sieur Mohamed Dhaman, natif d'Oran,</Line>\n          <Line>âgé de vingt un ans, portefeuille, domicilié 8 Demeurant à Oran</Line>\n          <Line>rue Joubert, lequel nous a déclaré que le vingt six ducemaines</Line>\n          <Line>à midi, il est né dans son habitation en face d'une fenêtre,</Line>\n          <Line>qu'il nous présente celui déclarant et de dame Hâïra Jaroki,</Line>\n          <Line>nativé de montpagneux province d'Oran, âgé de trente ans, sans profession,</Line>\n          <Line>son épouse légitime demeurant a mouline, et déclare vouloir donner à l'enfant</Line>\n          <Line>le prénom de Malima ; ces présentations et déclarations faites</Line>\n          <Line>en présence du sieur Osman Baissen, chanoine au Tribunal de</Line>\n          <Line>première instance, âgé de vingt et un ans, domicilié 8 Demeurant à Oran</Line>\n          <Line>rue de la merveille, et Ali Mohamed, Cordonnier, âgé de vingt</Line>\n          <Line>Cinq ans, domicilié 8 Demeurant même rue, que le déclarant, obtint</Line>\n          <Line>faite en présent acte de naissance, le comparant parant français sur</Line>\n          <Line>signé au nom officiel de l'état civil, à l'exception du dernier premier,</Line>\n          <Line>qui a dit ne savoir écrire.</Line>\n          <Line>Le greffier</Line>\n          <Line>J. J. Bernard (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 459.</Line>\n        <Line>Manuel</Line>\n        <Line>Ornitario</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-05-28\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante le vingt huit mai à neuf heures</Line>\n          <Line>Présenté au matin, devant nous Jean Jules Bernard Libon,</Line>\n          <Line>chevalier de l'ordre d'honneur, maire de la ville d'Oran, Algérie,</Line>\n          <Line>officier de l'état civil, est comparu le sieur Manuel Ornitario,</Line>\n          <Line>natif de navasda (Espagne) journalier, âgé de vingt six ans, domicilié</Line>\n          <Line>8 Demeurant à Oran rue de la marine, lequel nous a déclaré</Line>\n          <Line>qu'au jour d'hier vingt six mai courant à dix heures du soir,</Line>\n          <Line>l'arté né dans son habitation au enfant d'une mésculine,</Line>\n          <Line>qu'il nous présente celui déclarant et de dame Rosa</Line>\n          <Line>Povida, natiue de Petrel (Espagne) âgé de vingt sept ans,</Line>\n          <Line>sans profession, son épouse légitime demeurant a mouline, il</Line>\n          <Line>déclare vouloir donner à l'enfant les prénoms de Manuel</Line>\n          <Line>Ornitario ; ces présentations et déclarations faites en présence</Line>\n          <Line>du sieur Vincent Miró, cigareur, âgé de vingt deux ans, domicilié</Line>\n          <Line>8 Demeurant à Oran rue de la marine, et francois Navarro,</Line>\n          <Line>journalier, âgé de vingt quatre ans, domicilié 8 Demeurant même</Line>\n          <Line>rue, que le président, et lecture faite en présent acte de naissance</Line>\n          <Line>le comparant parant français sur signé avec le sieur Joseph Salas interprète et</Line>\n          <Line>celle suivante.</Line>\n          <Line>Le greffier</Line>\n          <Line>J. J. Bernard (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/66b2194f5d257032c7648969.png",
+    "sha256": "4276c1b418bbb6bc4430064bdbe4fb1af9c977408cea6f9e6a7cd560a76ac745",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.173889,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6706ea5a45eea01dc220f36a59175af92cf348679bb3c3dcfc96dba5ae1dd210",
+    "visual_hash": "1f2cb418344f6cfff0bb57f25ccd36471c3828621d2a636ed46f6709024ec781",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 51.30072695900162,
+  "load_seconds": 2.1231070829999226,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2591916032,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1290,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "65ab3235a86a15f8e6375bcc",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0708.jpg",
+    "canvas_id": "ark:/61561/04a3b712032a1f5d7fc2435e813f7baf/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-04a3b712032a1f5d7fc2435e813f7baf/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-04a3b712032a1f5d7fc2435e813f7baf",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "RUBIO, MANUEL, TRINITARIO"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0708.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/65ab3235a86a15f8e6375bcc.jpg",
+      "sha256": "2fe2c7aa63b8489b34b5f6695ace395c3ab269526f8e854887c35ef038eaa289",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.198853,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ad013bb734b51c3d39a302a5f847716307781133046c8b6eea1606bd061a15ae",
+      "visual_hash": "cb77ee557934bc2973be43fc54be2fc42a0e07ace05e6acb830409791c7271ad",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2fe2c7aa63b8489b34b5f6695ace395c3ab269526f8e854887c35ef038eaa289",
+    "bytes": 1417603,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/66b2194f5d257032c7648969.png",
+    "page_id": "66b2194f5d257032c7648969",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/65ab3235a86a15f8e6375bcc.jpg",
+    "crop_sha256": "4276c1b418bbb6bc4430064bdbe4fb1af9c977408cea6f9e6a7cd560a76ac745"
+  }
+}

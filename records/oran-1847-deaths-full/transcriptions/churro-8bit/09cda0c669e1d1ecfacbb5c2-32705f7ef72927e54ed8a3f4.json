@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6c18e539731f9db2f99f11c0437a1954301c2fec51bf8f363394db19e98137e4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "32705f7ef72927e54ed8a3f4",
+  "page_id": "09cda0c669e1d1ecfacbb5c2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a marriage declaration from 1797.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>transportés au lieu ci dessus indiqué, et il nous a</Line>\n        <Line>été déclaré que le dit Michel Mather est rüelle-</Line>\n        <Line>ment décédé. Par quoi nous avons reçu le précè-</Line>\n        <Line>dent dudit acte de décès que le dit timbre a été signé avec</Line>\n        <Line>nom officiel de l'état Civil après lecture faite</Line>\n        <Line>approuvé d'une mot rayé en bas.</Line>\n        <Line>Signé: P. Fontaine, G. Jules, Maire.</Line>\n        <Line>P. Lefèvre</Line>\n        <Line>Pour copie conforme</Line>\n        <Line>Le Maire</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16°-376.</Line>\n        <Line>Julie</Line>\n        <Line>Deschamps</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'An mil huit Cent quarante Sept, le</Line>\n        <Line>deux Juillet à une heure et demie du soir, Devant</Line>\n        <Line>nous Charles Pascal Lepes, Maire Rela ville</Line>\n        <Line>d'Oran (algérie) Officier de l'etat Civil, Souscompagnie</Line>\n        <Line>du lieut Jean Monte, âgé de Vingt Sept ans</Line>\n        <Line>et Carabinier au troisieme Bataillon du douzieme</Line>\n        <Line>régiment d'Infanterie légère, en garnison à</Line>\n        <Line>Oran au port Saint Philippe, domicilié à Rend-</Line>\n        <Line>due, département de la Corse d'Or, et Madone Borel</Line>\n        <Line>âgée de Vingt huit ans marchal ferrant, domiciliée</Line>\n        <Line>et demeurant à Oran, rue du Mer- el Kebir, lesquels</Line>\n        <Line>nom ont déclaré que ce jour d'hois, deux Juillet pre-</Line>\n        <Line>senté année, à cinq heures du matin, la nommée</Line>\n        <Line>Julie, natale de Mascara, fille de Jean Deschamps,</Line>\n        <Line>natif du Malopny département département de la</Line>\n        <Line>Corse d'Or, âgée de Mois Sept ans, Carabinier au</Line>\n        <Line>premier bataillon du régiment d'ci dessus désigné</Line>\n        <Line>en garnison à Néonons (algérie), et de Marie</Line>\n        <Line>Monne, natale de Rodez, département de l'Aude,</Line>\n        <Line>âgée de Mois quatre ans, leur propre son époux</Line>\n        <Line>Demeurant a Oran, rue du port Saint Philippe</Line>\n        <Line>est décédé dans l'habitation de ses auteurs à l'âge</Line>\n        <Line>de deux ans, Mois mois. Et lecture faite du premier</Line>\n        <Line>acte de décès, le premier comparant a déclaré ne</Line>\n        <Line>savoir écrire, Nous Officier de l'état civil</Line>\n        <Line>avons signé avec le lieut Hyppolyte Du-</Line>\n        <Line>manu, employé en cette Mairie, lequel</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/09cda0c669e1d1ecfacbb5c2.png",
+    "sha256": "6c18e539731f9db2f99f11c0437a1954301c2fec51bf8f363394db19e98137e4",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.189072,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6f8f87afda31eafb1a29cbb6f4e6582caa33094d36fa523e5937595354f195a1",
+    "visual_hash": "cb20f6409cd0dd3a359e456a14ec25b62defea36c1f51ac63412b1ba12c7ebd4",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.92981045899796,
+  "load_seconds": 2.0052749589958694,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 950239232,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 942,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "773aa04a1af6b03fd0965979",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0308.jpg",
+    "canvas_id": "ark:/61561/f8c5fee837ede61e85640abdf85878e9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f8c5fee837ede61e85640abdf85878e9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f8c5fee837ede61e85640abdf85878e9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DESCHAMPS, JULIE"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0308.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/773aa04a1af6b03fd0965979.jpg",
+      "sha256": "79d8d4ca3882361fd492927d77b5582b60be564a753aa41cc5f989febc59a1cc",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.188232,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "89587542ad7f1841a0d372a6b182e36728164e3c65897784afecc2eee5c29f13",
+      "visual_hash": "4e2facd3af210037daa9693a74ac1f09716cdb6793d0581fd55d5bf2e073fd51",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "79d8d4ca3882361fd492927d77b5582b60be564a753aa41cc5f989febc59a1cc",
+    "bytes": 1165191,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/09cda0c669e1d1ecfacbb5c2.png",
+    "page_id": "09cda0c669e1d1ecfacbb5c2",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/773aa04a1af6b03fd0965979.jpg",
+    "crop_sha256": "6c18e539731f9db2f99f11c0437a1954301c2fec51bf8f363394db19e98137e4"
+  }
+}

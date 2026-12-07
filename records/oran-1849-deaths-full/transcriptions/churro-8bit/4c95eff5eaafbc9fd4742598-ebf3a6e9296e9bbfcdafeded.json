@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a70027f6b2ef7cc7ed2b662578aa9b0a8f3340ab693bff216e60ec57886c78d4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ebf3a6e9296e9bbfcdafeded",
+  "page_id": "4c95eff5eaafbc9fd4742598",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or proceedings from Oran, Algeria, dated October 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14 34.</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 4F 25c BUREAU DE VAUZIERE\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 993</Line>\n        <Line>Enfant mortel</Line>\n        <Line>de Eugenie Méranes</Line>\n        <Line>et de Calamel</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>au domicile conjugal à l'âge de trente six ans. Et lecture</Line>\n        <Line>faite du présent acte de décès, le premier déclarant a dit ne</Line>\n        <Line>savoir ce dire, nous officiers de l'état civil avons signé avec</Line>\n        <Line>le second et le sieur Joseph Salas, interprète en cette Haute</Line>\n        <Line>Justice <Emphasis type=\"underline\">Betonino</Emphasis> <Emphasis type=\"underline\">Le Maire</Emphasis></Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 994</Line>\n        <Line>Meriem</Line>\n        <Line>Cohen</Line>\n        <Line>traitée Indigène</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-10-31\">\n        <DateLine>\n          <Line>L'an mil huit cent quarante neuf, treize octobre</Line>\n          <Line>à deux heures un quart du soir, devant nous Jean Felix</Line>\n          <Line>Renard (Lieutenant Maire de la ville d'Oran (Algerie) officier de</Line>\n          <Line>l'état civil, sont comparus, les suiveur Jean Baptiste</Line>\n          <Line>Calamel, âgé de trente deux ans, restaurateur, domicilié</Line>\n          <Line>et demeurant à Oran place d'Orléans, et Eugenie Rebolle,</Line>\n          <Line>âgée de trente trois ans, commis, domicilié et demeurant à Oran,</Line>\n          <Line>rue de l'arsenal, lesquels nous ont déclaré, que ce jour lui</Line>\n          <Line>à une heure après midi, le nommé Eugenie Méranes,</Line>\n          <Line>âgé de vingt neuf ans, sans profession, <Addition>en</Addition> <Deletion>en</Deletion> légitime du</Line>\n          <Line>premier déclarant, est au domicile conjugal</Line>\n          <Line>d'un enfant du sexe masculin que nous en présenté</Line>\n          <Line>sur ce visé. Et, lecture faite du présent acte, les déclarant</Line>\n          <Line>ont signé avec nous officiers de l'état civil.</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>\n            <Emphasis type=\"underline\">Renard</Emphasis>\n            <Emphasis type=\"underline\">G. Rebolle</Emphasis>\n            <Emphasis type=\"underline\">Le Maire</Emphasis>\n          </Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1878-10-31\">\n        <DateLine>\n          <Line>L'an mil huit cent quarante neuf, treize Octobre</Line>\n          <Line>à deux heures et demie du soir, devant nous Jean Felix</Line>\n          <Line>Renard (Lieutenant Maire de la ville d'Oran (Algerie) officier</Line>\n          <Line>de l'état civil, sont comparus, les suiveur Jamin Oliel,</Line>\n          <Line>âgé de vingt deux ans, ferblantier, domicilié et demeurant</Line>\n          <Line>à Oran, rue Wagram; et Joudees Abensour, âgé de vingt deux</Line>\n          <Line>ans, marchand de comestibles, domicilié et demeurant à</Line>\n          <Line>Oran place Blanche; lesquels nous ont déclaré que le seize</Line>\n          <Line>octobre à quatre heures du matin, la nommé Meriem Cohen,</Line>\n          <Line>naturelle d'Oran, fille légitime du défunt David Cohen, et de dame</Line>\n          <Line>Simha Lelime, âgée de trente ans, domicilié et demeurant à</Line>\n          <Line>Oran place Blanche, <Addition>en</Addition> <Deletion>en</Deletion> sans profession; en déclarer au domicile du</Line>\n          <Line>premier déclarant et avoir recu le second a signé avec nous</Line>\n          <Line>officiers de l'état civil, tous partent franco.</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>\n            <Emphasis type=\"underline\">Renard</Emphasis>\n            <Emphasis type=\"underline\">Le Maire</Emphasis>\n          </Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/4c95eff5eaafbc9fd4742598.png",
+    "sha256": "a70027f6b2ef7cc7ed2b662578aa9b0a8f3340ab693bff216e60ec57886c78d4",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.158127,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0d641792663644243a12128bcc75b4e2e0c79410d6bbb28882bc012942202e4c",
+    "visual_hash": "9601d98e4fba5fb2cd5a84e3d2abd813abd8c6c2f004c17d688c6e15312a931a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.74913429096341,
+  "load_seconds": 2.051854999968782,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2611838976,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1298,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "014e68a85bcb3b47e6ba11eb",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0304.jpg",
+    "canvas_id": "ark:/61561/06d335fd4eaf0260650c39415179a1b6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-06d335fd4eaf0260650c39415179a1b6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-06d335fd4eaf0260650c39415179a1b6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MIRANE, [SANS]"
+    },
+    "declared_width": 4315,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0304.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4315,
+    "info_height": 3168,
+    "width": 4315,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/014e68a85bcb3b47e6ba11eb.jpg",
+      "sha256": "1544a41e064a5495bd95a26f8288539a4046acd0a1ec74c315a17d3469fd2ec2",
+      "width": 4315,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.172073,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e91af7dac197ee11168dfd010291b1295404ca25f1616c58f572f9e548dedd30",
+      "visual_hash": "12db7fba23a49d0038266e8fc35098ef7ec7c0a2bf50bb7aa472d49200c83d34",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1544a41e064a5495bd95a26f8288539a4046acd0a1ec74c315a17d3469fd2ec2",
+    "bytes": 1221394,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/4c95eff5eaafbc9fd4742598.png",
+    "page_id": "4c95eff5eaafbc9fd4742598",
+    "side": "right",
+    "crop_box": [
+      2077,
+      0,
+      4315,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/014e68a85bcb3b47e6ba11eb.jpg",
+    "crop_sha256": "a70027f6b2ef7cc7ed2b662578aa9b0a8f3340ab693bff216e60ec57886c78d4"
+  }
+}

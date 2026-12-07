@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0a231d4ef1b029145204d47d381167a1dbef8c532f7e152224f82f33a830c1c3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1ac84f064a693bbbd7726979",
+  "page_id": "6e9e9ac078a69d6176b8236f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N° 181.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 181.</Line>\n        <Line>Rose - marquerite-</Line>\n        <Line>françoise Artigas</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-11-21\">\n        <DateLine>\n          <DateLineDate>\n            <DateLineDateLine>L'an mil huit cent trente-sept, le</DateLineDateLine>\n          </DateLineDateLine>\n          <DateLine>\n            <DateLineDate>\n              <DateLineDateLine>vingt-un novembre à neuf heures du matin</DateLineDateLine>\n            </DateLineDateLine>\n          </DateLineDateLine>\n        </DateLineEntry>\n        <Paragraph>\n          <ParagraphParagraph>\n            <ParagraphParagraphLine>devant nous, Charles-Pascal Lefesse, maire</Line>\n            <ParagraphParagraphLine>officier de l'Etat-civil à oran (algerie),</Line>\n            <ParagraphParagraphLine>sont comparus, les sieurs Raphaël</Line>\n            <ParagraphParagraphLine>Suarez, âgé de trente-six ans, Barbier</Line>\n            <ParagraphParagraphLine>Demeurant à oran rue Napoléon N°37,</Line>\n            <ParagraphParagraphLine>Et David Pinto, âgé de vingt-ans</Line>\n            <ParagraphParagraphLine>garçon de Café, demeurant rue</Line>\n            <ParagraphParagraphLine>de ratisbone N° 4 (pis) ; lesquels</Line>\n            <ParagraphParagraphLine>nous ont déclaré, en nous rapportant</Line>\n            <ParagraphParagraphLine>un certificat de Mr. le Docteur Blanc,</Line>\n            <ParagraphParagraphLine>que hier à midi, est Décédée au</Line>\n            <Line>Domicile de sa mère, rue du renpart</Line>\n            <Line>N° 10, la nommée Rose-marguerite</Line>\n            <Line>françoise Artigas, fille de Jacques</Line>\n            <Line>Artigas, et De Thérèse Alsina,</Line>\n            <Line>épouse de ce dernier, née à Barcelone</Line>\n            <Line>le Vingt trois Décembre mil huit</Line>\n            <Line>cent, âgé de trente-sept ans :</Line>\n            <Line>les Dits témoins non parents de la</Line>\n            <Line>Défunte. – Et ont les Dits comparans</Line>\n            <Line>signé avec nous, officier de l'Etat-civil,</Line>\n            <Line>le présent acte de décès, après lecture faite.</Line>\n          </Paragraph>\n        </Paragraph>\n        <Paragraph>\n          <ParagraphParagraph>\n            <ParagraphParagraphLine>Rafael Suarez</Line>\n          </Paragraph>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 182.</Line>\n        <Line>Joseph</Line>\n        <Line>Ben Sussen</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-11-26\">\n        <DateLine>\n          <DateLineDate>\n            <DateLineDateLine>L'an mil huit cent trente-sept, le</DateLineDateLine>\n          </DateLineDateLine>\n          <DateLine>\n            <DateLineDate>\n              <DateLineDateLine>vingt-six novembre à neuf heures du matin,</DateLineDateLine>\n            </DateLineDateLine>\n          </DateLineDateLine>\n        </DateLineEntry>\n        <Paragraph>\n          <ParagraphParagraph>\n            <ParagraphParagraphLine>devant nous, Charles-Pascal Lefesse, maire</Line>\n            <ParagraphParagraphLine>officier de l'Etat-civil à oran (algerie),</Line>\n          </Paragraph>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n    <Footer>\n      <PageNumber>1</PageNumber>\n    </Footer>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 32.721898625000904,
+  "load_seconds": 1.6180180840019602,
+  "peak_mlx_bytes": 4558490281,
+  "process_peak_rss_bytes": 2484142080,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1043,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f655ce601177df4469f2abd0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0010.jpg",
+    "canvas_id": "ark:/61561/c1a436e111d9487550c007cd70ee8147/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-c1a436e111d9487550c007cd70ee8147/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-c1a436e111d9487550c007cd70ee8147",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BEN SUSSEN, JOSEPH"
+    },
+    "declared_width": 4347,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0010.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4347,
+    "height": 3136,
+    "format": "JPEG",
+    "sha256": "038566186c7547182785a92bafcba8ae5436256b0207acf82b131da0fd570837",
+    "bytes": 1024943,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/6e9e9ac078a69d6176b8236f.png",
+    "page_id": "6e9e9ac078a69d6176b8236f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2253,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/f655ce601177df4469f2abd0.jpg",
+    "crop_sha256": "0a231d4ef1b029145204d47d381167a1dbef8c532f7e152224f82f33a830c1c3"
+  }
+}

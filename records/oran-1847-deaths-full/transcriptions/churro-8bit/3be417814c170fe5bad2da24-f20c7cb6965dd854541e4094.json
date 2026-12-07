@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "cf25f0bf944db059983db0978c75e5617363b9c743c483a52b4a74176261246b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f20c7cb6965dd854541e4094",
+  "page_id": "3be417814c170fe5bad2da24",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from the Prud'hommes Court, Paris, 19th century.</PhysicalDescription>\n    <Description>Record of testimony and declarations in a labor dispute concerning work conditions and wages.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Stamp description=\"TIMBRE ROYAL\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 303.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>et de Francisco Castells nantif de Bordeaux, Sus dit âgé 72</Line>\n        <Line>de trente trois ans Sans profession Son épouse est decédé</Line>\n        <Line>dans l'habitation de ses auteurs à l'âge d'un an et trois mois</Line>\n        <Line>Et lettre faite du procureur dudit Les comparans ont</Line>\n        <Line>declaré ne savoir ecrire Nous Officier de l'état civil avons</Line>\n        <Line>signé avec le sieur Mysspotte Demain, employé en cette</Line>\n        <Line>Manie, lequel ayant prouté serment nous a Serre d'inter-</Line>\n        <Line>prète, approuvé deux mots rayés nuls.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lestepan</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Eugène.</Line>\n        <Line>Helo.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit Cent quarante Sept le</Line>\n        <Line>Sept Juin à neuf heures et dix minu de relevée, devant Mons</Line>\n        <Line>Charles Pascal Lestepan, Maire de la ville d'Oran (Algérie)</Line>\n        <Line>Officier de l'état civil, sont comparus les suiveurs</Line>\n        <Line>Marie Helo, nantif de Merdrignac, departement des Côtes</Line>\n        <Line>du Nord, âgé de trente huit ans, domicilié</Line>\n        <Line>et demeurant à Oran rue Bessano No 15, et Francois</Line>\n        <Line>Marie Souday, âgé de trente cinq ans, employé, domi-</Line>\n        <Line>cilié et demeurant à Oran rue de la Moscowa No 10.</Line>\n        <Line>Lesquels nous ont declaré que aujourd'hui Sept Juin</Line>\n        <Line>present au sieur de neuf heures du matin, Le nommé</Line>\n        <Line>Eugène, nantif d'Oran, fils légitime du premier</Line>\n        <Line>declarant et de Marie Louise Guillaume, nantie de</Line>\n        <Line>Plouneviu-quinne departement Sus dit, âgé de vingt</Line>\n        <Line>neuf ans Sans profession Son épouse, est decédé</Line>\n        <Line>dans l'habitation de ses auteurs à l'âge d'un an et</Line>\n        <Line>dix mois. Et lettre faite du procureur dudit</Line>\n        <Line>Les comparans ont signé avec Nous Officier de l'état</Line>\n        <Line>civil</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lestepan</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 304.</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Felicia</Line>\n        <Line>Cano.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit Cent quarante Sept, le huit Juin à neuf</Line>\n        <Line>heures et demie de relevée, devant Mons Charles Pascal Lestepan</Line>\n        <Line>Maire de la ville d'Oran, (Algérie) Officier de l'état civil sont</Line>\n        <Line>Comparus les suiveurs Francisco Sicilna, nantif de Carthagène</Line>\n        <Line>province de Murcia (Espagne) âgé de trente sept ans, cordonnier</Line>\n        <Line>domicilié et demeurant à Oran, rue de la Marine, et Michel</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/3be417814c170fe5bad2da24.png",
+    "sha256": "cf25f0bf944db059983db0978c75e5617363b9c743c483a52b4a74176261246b",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.235764,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "52de1c78d4ed7f61ce8e0498ff8127e84fcc2e991b001f56f8b185ca56fe4e8d",
+    "visual_hash": "4204289b8717080b067a2bb413cec71a7b7c8d5b3d7f3d6cdf1438600d655c05",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.845228374993894,
+  "load_seconds": 2.2971958330017515,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2223931392,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1098,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d1382d94c3e6b1a3bca3b27c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0643.jpg",
+    "canvas_id": "ark:/61561/541cb24450e9db015fc1141f9a95d200/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-541cb24450e9db015fc1141f9a95d200/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-541cb24450e9db015fc1141f9a95d200",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "NAVARRO, ISIDRO"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0643.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/d1382d94c3e6b1a3bca3b27c.jpg",
+      "sha256": "4543a3b5b1ce421be06b5df76eca279f5af63a96da6f9e6f851fe3d22015aa0d",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.213181,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "af8f66faa86138632776e6e25af2a56a4e9bfaf4fe913861237ae64e29959f01",
+      "visual_hash": "809bd68fbf87b6b5081306218fe02fca42493f149904c88e1a05460c46725878",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4543a3b5b1ce421be06b5df76eca279f5af63a96da6f9e6f851fe3d22015aa0d",
+    "bytes": 1210697,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/3be417814c170fe5bad2da24.png",
+    "page_id": "3be417814c170fe5bad2da24",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/d1382d94c3e6b1a3bca3b27c.jpg",
+    "crop_sha256": "cf25f0bf944db059983db0978c75e5617363b9c743c483a52b4a74176261246b"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e1b1fd05ba00a50152e325fd1a74e1101b300ea8c14fae8d5682889d3d526e73",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8b26f0ba8fbce539b6a641d2",
+  "page_id": "cecf852b7d926bfa04da8bfe",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before notary P. Lefébure in Oran, Algeria, on September 3, 1846, concerning the estate of the deceased Juan-Simon Malif.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>217</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 635.</Line>\n        <Line>Louise</Line>\n        <Line>apollinaire</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>celè et demeurant à Oran, plateau de l'arsenal, lesquels</Line>\n        <Line>nous ont déclaré qu'hier deux Septembre présente année</Line>\n        <Line>à cinq heures du soir, le nommé Juan-Simon Malif</Line>\n        <Line>d'Oran, fils légitime du premier déclarant, et de Dolores</Line>\n        <Line>Sarragosa, native d'Orihuela, province d'Alicante,</Line>\n        <Line>(Espagne) âgé de vingt trois ans, mésiste, son épouse,</Line>\n        <Line>Et décédé dans l'habitation de ses auteurs, à l'âge de</Line>\n        <Line>neuf mois, Et l'utile faite du présent acte de décès, le</Line>\n        <Line>second comparant a déclaré ne savoir écrire ; Nous</Line>\n        <Line>officiers de l'état civil, avons signé avec le père du</Line>\n        <Line>défunt, et le sieur Antoine Charallega, Comierge</Line>\n        <Line>de cette Maison, lequel ayant prêté serment nous a</Line>\n        <Line>servit d'interprète</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Buader</Line>\n        <Line>P. Lefébure</Line>\n        <Line>Le Maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante six, le trois Septembre</Line>\n        <Line>à une heure et demie d'heure, devant nous Charles Pas-</Line>\n        <Line>cal, Lefébure, Maire de la ville d'Oran (Algérie) officier de</Line>\n        <Line>l'état civil ; Sont comparus les sieurs Edouard Apolli-</Line>\n        <Line>naire, natal de Bayonne département des Pyrénées,</Line>\n        <Line>âgé de trente sept ans, laboureur, domicilié et</Line>\n        <Line>demeurant à Oran, plateau de l'arsenal, et Joseph</Line>\n        <Line>Marrou, âgé de trente un ans, forgeron, domicilié et</Line>\n        <Line>demeurant à Oran, passage Maufais ; lesquels nous</Line>\n        <Line>ont déclaré qu'hier, deux Septembre présente année</Line>\n        <Line>à trois heures du soir la nommée Louise, native de</Line>\n        <Line>Saint Martin de Seignaux, département des Landes,</Line>\n        <Line>fille légitime du premier déclarant, et de Catherine</Line>\n        <Line>Gravier, native de Saint André, arrondissement de Mont</Line>\n        <Line>de Marsan, département de l'Adour, âgé de trente cinq ans,</Line>\n        <Line>leur profession son épouse, et décédée dans l'habitation</Line>\n        <Line>de ses auteurs à l'âge de quatre ans. Et l'utile faite</Line>\n        <Line>du présent acte de décès, le père du défunt a déclaré</Line>\n        <Line>ne savoir écrire, Nous officiers de l'état civil avons</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/cecf852b7d926bfa04da8bfe.png",
+    "sha256": "e1b1fd05ba00a50152e325fd1a74e1101b300ea8c14fae8d5682889d3d526e73",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.177444,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "7cba0c1819211915e0a07932e39e234a21a9128b0b03b61f09800b74d45499b1",
+    "visual_hash": "5e8cab2d58aa58a23da56621b169c247e2f0bdd452b9fff7442fa56bb73beb6b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.311472541012336,
+  "load_seconds": 2.0638717910042033,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 3140878336,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 988,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5a4e46d072041ec3cf992ce1",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0457.jpg",
+    "canvas_id": "ark:/61561/125e14b00389bdd689abf9c409e1edf0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-125e14b00389bdd689abf9c409e1edf0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-125e14b00389bdd689abf9c409e1edf0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "DARMON, RUBIN"
+    },
+    "declared_width": 4316,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0457.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4316,
+    "info_height": 3168,
+    "width": 4316,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/5a4e46d072041ec3cf992ce1.jpg",
+      "sha256": "b835b12299c70e8a00f6804d2e4a81a6cd4aa2f8986b01a14b78b27c7b80adad",
+      "width": 4316,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.170593,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6a1e8a11862bc10b8dce3ad94fce7a71458e30b9734e314d950d7e500d45dde3",
+      "visual_hash": "c940ee9bbd596c69669381297550bf9c238cce363f6298fbafe8787f893a00f4",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b835b12299c70e8a00f6804d2e4a81a6cd4aa2f8986b01a14b78b27c7b80adad",
+    "bytes": 1116279,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/cecf852b7d926bfa04da8bfe.png",
+    "page_id": "cecf852b7d926bfa04da8bfe",
+    "side": "right",
+    "crop_box": [
+      2078,
+      0,
+      4316,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/5a4e46d072041ec3cf992ce1.jpg",
+    "crop_sha256": "e1b1fd05ba00a50152e325fd1a74e1101b300ea8c14fae8d5682889d3d526e73"
+  }
+}

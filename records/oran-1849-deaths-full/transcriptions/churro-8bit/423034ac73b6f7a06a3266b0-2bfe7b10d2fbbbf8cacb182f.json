@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ffb0ac4e43d0dcd9b661b9026ffe2d104ac0d69e20e278812eb75b4661ad8312",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2bfe7b10d2fbbbf8cacb182f",
+  "page_id": "423034ac73b6f7a06a3266b0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Record of death declarations from November 1849, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>188</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N.º 742</Line>\n        <Line>Jean Georges.</Line>\n        <Line>Kieffer.</Line>\n        <Line>Français.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-16\">\n        <Paragraph>\n          <Line><Initial type=\"simple\">L</Initial>'an mil huit cent quarante neuf, le seize Novembre à huit heures</Line>\n          <Line>Vingt Cinq minutes du Matin. Devant nous Jean Felix Renaud Lebon,</Line>\n          <Line>Maire de la Ville d'Oran, Algérie, officier de l'Etat civil, sont comparus, les Sieurs</Line>\n          <Line>Georges, Victor Benastre, âgé de Vingt quatre ans, Caporal Infirmier Major à</Line>\n          <Line>l'hôpital Militaire d'Oran et Charles Robert, âgé de Vingt Cinq ans, Caporal</Line>\n          <Line>Infirmier Major audit hôpital, tous deux y demeurant, lesquels nous ont</Line>\n          <Line>déclaré que le nommé Kieffer, Jean Georges, Soldat de deuxième classe</Line>\n          <Line>aux deuxième Escadron du train des Equipages Militaires, fils de Jacques et</Line>\n          <Line>de Catherine Stall, né le quatre août, mil huit cent vingt quatre à</Line>\n          <Line>Urwiller, Canton de Niederbronn, Département du bas Rhin, est décédé</Line>\n          <Line>à l'hôpital Militaire d'Oran, le jour d'hier, quinze Novembre</Line>\n          <Line>à trois heures du Matin. Et lecture faite du présent acte de</Line>\n          <Line>décès, les comparants ont signé avec nous, officier de l'Etat</Line>\n          <Line>civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Georges Clôbert</Line>\n          <Line>J. G. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Me C. Clôbert.</Line>\n        <Line>Jean</Line>\n        <Line>Minder.</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-16\">\n        <Paragraph>\n          <Line><Initial type=\"simple\">L</Initial>'an mil huit cent quarante neuf, le seize Novembre à huit heures trente</Line>\n          <Line>minutes du Matin: Devant nous Jean Felix Renaud Lebon, Maire de la ville</Line>\n          <Line>d'Oran, Algérie, officier de l'Etat civil, sont comparus, les Sieurs Georges, Victor</Line>\n          <Line>Benastre, âgé de Vingt quatre ans, Infirmier Major à l'hôpital Militaire d'Oran</Line>\n          <Line>et Charles Robert, âgé de Vingt Cinq ans, Caporal Infirmier Major audit hôpital</Line>\n          <Line>tous deux y demeurant, lesquels nous ont déclaré que le nommé Minder,</Line>\n          <Line>Jean, Cavalier de deuxième classe au deuxième Escadron du train des Equipages</Line>\n          <Line>Militaires, fils de Jacques et de Suzanne Jacob, né le quinze Août, mil huit</Line>\n          <Line>cent vingt Cinq, à Sainte Marie aux Mines, Canton dudit, Département du haut</Line>\n          <Line>Rhin, est décédé à l'hôpital Militaire d'Oran, le jour d'hier, quinze Novembre</Line>\n          <Line>à une heure du Soir. Et lecture faite du présent acte de décès les</Line>\n          <Line>comparants ont signé avec nous, officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Georges Clôbert</Line>\n          <Line>J. G. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/423034ac73b6f7a06a3266b0.png",
+    "sha256": "ffb0ac4e43d0dcd9b661b9026ffe2d104ac0d69e20e278812eb75b4661ad8312",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.121277,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0b73ee7c85c5b0dc2d4c68764d66793ada291d7278e4b6a342d97f238ecf7a4b",
+    "visual_hash": "4f23b60b8709a4b8b4ea2907095c587dfac8d15c855c8addb3fbebaf00c8f3e3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.27302295900881,
+  "load_seconds": 2.1351039580185898,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2309865472,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1099,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "65e5e054624e7fd8bea758af",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0235.jpg",
+    "canvas_id": "ark:/61561/88d5c16771e5211eb61b818cf0f7d008/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-88d5c16771e5211eb61b818cf0f7d008/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-88d5c16771e5211eb61b818cf0f7d008",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MINDER, JEAN"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0235.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/65e5e054624e7fd8bea758af.jpg",
+      "sha256": "abeac85bf04c922300bc94196c5646e20c7c81b13df7aa521b2919f427333e73",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.093796,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ba9b1a1c2c2d732f08ad7c9ed8e0f202f1a913230b382101d1f53418e9ee021c",
+      "visual_hash": "8434787c88a09831382e06a02b2b42ff27d1a5a939a16c89551285ae15acf3b2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "abeac85bf04c922300bc94196c5646e20c7c81b13df7aa521b2919f427333e73",
+    "bytes": 1043820,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/423034ac73b6f7a06a3266b0.png",
+    "page_id": "423034ac73b6f7a06a3266b0",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/65e5e054624e7fd8bea758af.jpg",
+    "crop_sha256": "ffb0ac4e43d0dcd9b661b9026ffe2d104ac0d69e20e278812eb75b4661ad8312"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b50454a969f28fbfd227271ce7461c03d7bb002936d81d672116d21ab2f7711e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ca07aba4834efbe376e6f718",
+  "page_id": "36b81fec40a120e773c17257",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1758.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1731.</Line>\n        <Line>Joseph</Line>\n        <Line>Bouteilla.</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1758-11-02\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante neuf et le deux</Line>\n          <Line>Novembre à midi quarante minutes, Devant nous</Line>\n          <Line>Jean felix Benau Lebon, Maire de la Ville d'Oran,</Line>\n          <Line>Algérie) officier de l'Etat civil, sont comparus</Line>\n          <Line>les Sieurs Francisco Gorigos, Journalier âgé de</Line>\n          <Line>quarante ans, demeurant à la mosquée de Marquentah,</Line>\n          <Line>et Joseph Magnier, âgé de vingt quatre ans, Cocher</Line>\n          <Line>demeurant à Oran, Place d'Orléans, lesquels ont déclaré</Line>\n          <Line>que le nommé Joseph Bouteilla, originaire d'Espagne,</Line>\n          <Line>Profession de Chaletier, demeurant à la mosquée de Marquentah,</Line>\n          <Line>âgé de trente quatre ans, est décédé par suite du</Line>\n          <Line>Choléra en son domicile, le premier novembre à</Line>\n          <Line>Dix heures du matin. Et lecture faite, nous officier de</Line>\n          <Line>l'Etat civil avons seul signé, les Comparants ayant déclaré ne</Line>\n          <Line>le savoir faire, de ce interpellés. Le Maire.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1732.</Line>\n        <Line>Angeles</Line>\n        <Line>Garcia</Line>\n        <Line>Epouse de</Line>\n        <Line>Anton</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1758-11-02\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le deux Novembre</Line>\n          <Line>à midi cinquante minutes Devant Nous, Jean</Line>\n          <Line>felix Benau Lebon) maire de la ville d'Oran (Algérie)</Line>\n          <Line>sont comparus les Sieurs Gattano Anton, âgé</Line>\n          <Line>de trente six ans, journalier, domicilié et demeurant</Line>\n          <Line>à Oran rue Napoléon, et Antonio Roblez, âgé</Line>\n          <Line>de trente huit ans, journalier, domicilié et demeurant</Line>\n          <Line>à Oran rue de Lisbonne. Lesquels nous ont déclaré</Line>\n          <Line>que la nommée Angeles Garcia, âgée de trente</Line>\n          <Line>deux ans, née à Barbeija (Province d'Alicante</Line>\n          <Line>Espagne) Epouse du premier déclarant, est décédée</Line>\n          <Line>hier à cinq heures du soir au domicile conjugal.</Line>\n          <Line>Et lecture faite du présent acte de décès les</Line>\n          <Line>delormans par l'artisan, ont dit ne savoir écrire</Line>\n          <Line>Nous officier de l'Etat Civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire.</Line>\n          <Line>J. F. Lebon (Autographe)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/36b81fec40a120e773c17257.png",
+    "sha256": "b50454a969f28fbfd227271ce7461c03d7bb002936d81d672116d21ab2f7711e",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.209198,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ead446e526821d2995dfb72a5bc9df728daa321621aeb0f112f3ee81ba41c972",
+    "visual_hash": "5e13c4c6c066baf737be341e3ad22e88e5298e4a0357f9fd4f3f05e0334209f3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.04884133301675,
+  "load_seconds": 2.455495875037741,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1422540800,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 989,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "843efac75bcf0ea5602afb2a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0019.jpg",
+    "canvas_id": "ark:/61561/d9fcd5628f9638d9392f4001e98a2ba2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d9fcd5628f9638d9392f4001e98a2ba2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d9fcd5628f9638d9392f4001e98a2ba2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BOUTEILLA, JOSEPH"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0019.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/843efac75bcf0ea5602afb2a.jpg",
+      "sha256": "536e257f586ab178c7ea1c113f41988d47b14665b6dcccefe25a677179e42a89",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.202072,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e52dfdab3f1fd394de1a0df489aee5b7d5c5c57b3fbc482ffa058160b9ab106f",
+      "visual_hash": "00261c30f90a6824eeeb2b63a0c4c3d1db8bc522aa0d4e40c0c54a3111768693",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "536e257f586ab178c7ea1c113f41988d47b14665b6dcccefe25a677179e42a89",
+    "bytes": 1163978,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/36b81fec40a120e773c17257.png",
+    "page_id": "36b81fec40a120e773c17257",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/843efac75bcf0ea5602afb2a.jpg",
+    "crop_sha256": "b50454a969f28fbfd227271ce7461c03d7bb002936d81d672116d21ab2f7711e"
+  }
+}

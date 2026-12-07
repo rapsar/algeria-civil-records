@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d4fa873bf1afca190001fb4f4d78dc835a500deefa1662abafb22a9a197c0d83",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "94e38f4a5a64b394fc656fcb",
+  "page_id": "47c2808f66831d3eee1e302e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or proceedings from Oran, Algeria, dated September 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 576.</Line>\n        <Line>Mamel.</Line>\n        <Line>Ouar.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Jeunes et demie du matin, le nommé Georges, natif de Haute-Thuringie,</Line>\n          <Line>fils légitime du premier déclarant, et de Ursule Kramer, née de</Line>\n          <Line>Kelinsky, royaume de Wurtemberg, âgé de vingt Cinq ans, prisonnier</Line>\n          <Line>de guerre, introduit dans l'habituation de ses auteurs à l'âge</Line>\n          <Line>d'un an et demie, et lettré, fait du prison acte de décès, les</Line>\n          <Line>compains parlant français ont signé avec nous Officiers de</Line>\n          <Line>l'Etat Civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Christian Dirbold. Andreas J. <Illegible reason=\"blot\" extent=\"ca. 1 word\"/> La <Illegible reason=\"blot\" extent=\"ca. 1 word\"/></Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 577.</Line>\n        <Line>Christian</Line>\n        <Line>Keller</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-09-07\">\n        <DateLine>\n          <Line>7 Aout, mil huit Cent quarante Sept, le sept</Line>\n          <Line>Septembre, à deux heures du matin, devant nous Charles Pas-</Line>\n          <Line>cal Dupuy, Maire de la ville d'Oran (Algérie) Officier de l'état</Line>\n          <Line>civil, Sous comparu les Sieurs Jules Mas, natif de Oualtaoua</Line>\n          <Line>province d'Algerie (Espagne), âgé de quarante Six ans -</Line>\n          <Line>journalier, domicilié et demeurant à Oran, plantureux de l'annuel</Line>\n          <Line>et Vicente Aguda, âgé de Vingt quatre ans, journalier</Line>\n          <Line>domicilié et demeurant à Oran au dit lieu, lesquels</Line>\n          <Line>nous ont déclaré qu'hier Sept Septembre, présente</Line>\n          <Line>année à quatre heures du Soir le nommé Manuel,</Line>\n          <Line>natif de Orevillote Andri, fils légitime du premier</Line>\n          <Line>déclarant et de Maria Mas, née de Orevillote âgé</Line>\n          <Line>de quarante Six ans, dans prison acte de décès</Line>\n          <Line>les compains ont déclaré ne savoir écrire, nous</Line>\n          <Line>Officiers de l'état civil avons signé avec le Sieur Hip-</Line>\n          <Line>polyte Dumoulin, employé, en cette maison, lequel ayant</Line>\n          <Line>prête Son nom a servi d'interprète.</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lejeune</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>10 Sept.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-09-08\">\n        <DateLine>\n          <Line>8 Aout, mil huit Cent quarante Sept, le huit</Line>\n          <Line>Septembre, à trois heures du Soir, Nous Charles Pascal</Line>\n          <Line>Dupuy Maire de la ville d'Oran (Algérie) Officier</Line>\n          <Line>de l'état civil, sur l'avis qui nous a été donné par M<Emphasis type=\"underline\">r</Emphasis></Line>\n          <Line>Aden Officier de l'administration, Comptable de l'hôpital</Line>\n        </DateLine>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/47c2808f66831d3eee1e302e.png",
+    "sha256": "d4fa873bf1afca190001fb4f4d78dc835a500deefa1662abafb22a9a197c0d83",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.217117,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b9e25fc0e37f68c1031fc8236d0c8ad68e366e5eb3c1723b821df78730214517",
+    "visual_hash": "4f7710cac4ca733b79abcd3b61bdcfb8a22402332e1b8072ea4c91265e3a0e33",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.37738229200477,
+  "load_seconds": 2.181801833998179,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1817559040,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1084,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d112d08936ab715a6a8f9fa8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0033.jpg",
+    "canvas_id": "ark:/61561/1f680f41c216ee0e1608324caa772164/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1f680f41c216ee0e1608324caa772164/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1f680f41c216ee0e1608324caa772164",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "ASNAR, MANUEL"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0033.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/d112d08936ab715a6a8f9fa8.jpg",
+      "sha256": "065412b6944e8f47f5853bfcd2282f36939046eb33297ffb5437b2d76d7f21c7",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.2332,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "962bfb49c5dd260a30a14246be46e0f12c8d21ced977ebce888d5f4f90ac8620",
+      "visual_hash": "206efaf664a60377968e7e94db07c5be9857a67689e40fca8ff9d5f150238788",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "065412b6944e8f47f5853bfcd2282f36939046eb33297ffb5437b2d76d7f21c7",
+    "bytes": 1374348,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/47c2808f66831d3eee1e302e.png",
+    "page_id": "47c2808f66831d3eee1e302e",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/d112d08936ab715a6a8f9fa8.jpg",
+    "crop_sha256": "d4fa873bf1afca190001fb4f4d78dc835a500deefa1662abafb22a9a197c0d83"
+  }
+}

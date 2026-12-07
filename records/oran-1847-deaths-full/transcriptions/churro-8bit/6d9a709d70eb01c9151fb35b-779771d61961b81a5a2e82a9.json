@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "607e0593f65681cee7712598f1aac955ea3ac2cbbe6e68b45dad3865642d8370",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "779771d61961b81a5a2e82a9",
+  "page_id": "6d9a709d70eb01c9151fb35b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of marriage declarations from Oran, Algeria, dated September 11, 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 583</Line>\n        <Line>Catherine</Line>\n        <Line>Kicht</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-09-11\">\n        <Paragraph>\n          <Line>don Charles Fiscal Lisseps, Maire de la Ville d'Oran 190</Line>\n          <Line>(Algérie) officier de l'état civil sont comparus les sieurs</Line>\n          <Line>Francisco Jorge, notif de Orihuela, province d'Alicante</Line>\n          <Line>(Espagne) âgé de trente neuf ans tisserand, domicilié et demeu-</Line>\n          <Line>rant à Oran impasse Philippe et Jose Blasco, âgé</Line>\n          <Line>de quarante cinq ans journalis domicilié et demeurant</Line>\n          <Line>à Oran même maison, lesquels nous ont Déclaré qu'hier</Line>\n          <Line>onze septembre présente année à six heures du soir le</Line>\n          <Line>nommé Carlos notif d'Orihuela Sursit fils légitime</Line>\n          <Line>du premier Déclarant et de Encarnacion Stefano native</Line>\n          <Line>de Carthagène province de Murcia (Espagne) âgé de quarante</Line>\n          <Line>ans, sans profession, son épouse est décédé dans l'habitation</Line>\n          <Line>de ses auteurs à l'âge de dix mois. Et, lectrice faite</Line>\n          <Line>du présent acte de décès, les comparans ont déclaré</Line>\n          <Line>ne savoir écrire à l'exception du père du défunt qui</Line>\n          <Line>a Signé avec nous officier de l'état civil et d'une</Line>\n          <Line>hypothèque Domaine, employés en cette Mairie A quel</Line>\n          <Line>ayant prêté Servant nous a Servi D'interprète.</Line>\n          <Line>Signé : Francisco Jorge, le Kicht et P. Lisseps Maire</Line>\n          <Line>Pour Copie Conforme</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lisseps</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Dans mil huit cent quarante sept le Douze</Line>\n          <Line>Septembre a neuf heures du Matin, nous Charles</Line>\n          <Line>Fiscal Lisseps, Maire de la Ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état civil, sur l'avis qui nous a été</Line>\n          <Line>donné par Madame la Supérieure Directrice de</Line>\n          <Line>l'hôpital Civil d'Oran que la nommée Catherine</Line>\n          <Line>Kicht, native de Schtaen et née de Baïde fille</Line>\n          <Line>d'Adam, Chaustit et de Barbara Wens native de</Line>\n          <Line>Schtaen sourit âgé de Vingt huit ans, Demeurant</Line>\n          <Line>à Oran rue de la Mosquee au dépôt des ouvriers,</Line>\n          <Line>de cette Ville, entrée au dit hôpital le neuf août</Line>\n          <Line>présente année y est Décédée le Vingt huit dont</Line>\n          <Line>dite année à quatre heures du matin à l'âge de</Line>\n          <Line>un an. Acompagné des sieurs Antoine Schacaluga</Line>\n          <Line>âgé de trente trois ans officier public domicilié</Line>\n          <Line>domicilié et demeurant à Oran rue Philippe</Line>\n          <Line>et Joseph Salas âgé de Vingt trois ans, employé</Line>\n          <Line>domicilié et demeurant à Oran même rue non nom</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/6d9a709d70eb01c9151fb35b.png",
+    "sha256": "607e0593f65681cee7712598f1aac955ea3ac2cbbe6e68b45dad3865642d8370",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.053558,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b460b5768ac222d64a75ad9d2f84c5b4976586b6468a938d348e9032d7026c11",
+    "visual_hash": "452474fb485522e9b274d7b1b31dc9364ef58047dc6505f8a5397d47f685b17d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.77433108398691,
+  "load_seconds": 2.2472525410121307,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2582691840,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1051,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5f8b3808b70b8c2fd40a8164",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0381.jpg",
+    "canvas_id": "ark:/61561/85199853cdc6b2ec63debc287562536b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-85199853cdc6b2ec63debc287562536b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-85199853cdc6b2ec63debc287562536b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "JORGE, CARLOS"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0381.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/5f8b3808b70b8c2fd40a8164.jpg",
+      "sha256": "0620a287292c9ce5f64bae946b8e202e5169820cfadc241667a5ebd30ed34d84",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.051529,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "5eff2a6ee7b24e2cd22f64190be33a0f06471abb31ecdeb5bd91cbf57ba0553b",
+      "visual_hash": "8334480d1d42785b17adaaa0a7cd1cad5c50b836b5b5af85d04c0915b5175155",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "0620a287292c9ce5f64bae946b8e202e5169820cfadc241667a5ebd30ed34d84",
+    "bytes": 635179,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/6d9a709d70eb01c9151fb35b.png",
+    "page_id": "6d9a709d70eb01c9151fb35b",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/5f8b3808b70b8c2fd40a8164.jpg",
+    "crop_sha256": "607e0593f65681cee7712598f1aac955ea3ac2cbbe6e68b45dad3865642d8370"
+  }
+}

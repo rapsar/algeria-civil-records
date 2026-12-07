@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2b70cf91e43c9f8858757c429da3f5ef974c1638ee04a6304a8130af549b50f6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "97ee47d3e65a3613aadec414",
+  "page_id": "7bd74461ffe9aedc7eac7a3c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, dated September 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>131</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE IMPERIAL 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 706</Line>\n        <Line>Mouché</Line>\n        <Line>haim Loria</Line>\n        <Line>V.</Line>\n        <Line>Pratite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-09-12\">\n        <Paragraph>\n          <Line>Lundi deux cent cinquante Septembre le quatorze Septembre à huit heures du soir,</Line>\n          <Line>devant nous Pierre Nicolas Edouard David, adjoint au maire de la ville d'Oran</Line>\n          <Line>(Algérie) délégué pour remplir les fonctions d'officier de l'état civil, par enquêteur</Line>\n          <Line>du ministre et comparut pour haim Loria, notaire à Oran en nom Raphael Lévy</Line>\n          <Line>pour le déclarer que le jour d'hier, mardi vingt huit courant, quatorze personnes</Line>\n          <Line>se trouvaient dans son habitation amenant des vins napolitains, qu'ils ont</Line>\n          <Line>consommé, et que le jour d'hier, mardi vingt huit courant, il a fait faire à</Line>\n          <Line>un marin Cagé soixante quatre cents, sans profession, son épousal à Pierre</Line>\n          <Line>Davourant avoué, il donne à l'enfance de prévenu M Mouché</Line>\n          <Line>en présentation et déclarations faite en présence de ses témoins</Line>\n          <Line>le bien faire, âgé de trente deux ans, cordonnier, domicilié, demeurant</Line>\n          <Line>à Oran rue de Naples, et Salomon Gebraek, âgé soixante</Line>\n          <Line>neuf ans, ingénieur, demeurant à Oran, impasse quentel</Line>\n          <Line>beas. Et l'utile fait la comparution devant lequel nous</Line>\n          <Line>pourroit signer à cause de la séance du jour de sabbat en cours,</Line>\n          <Line>et hier avons noté signé.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 707</Line>\n        <Line>Salomon</Line>\n        <Line>Caljour</Line>\n        <Line>V.</Line>\n        <Line>Pratite.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-09-12\">\n        <Paragraph>\n          <Line>Lundi deux cent cinquante Septembre à huit heures du soir,</Line>\n          <Line>devant nous Pierre Nicolas Edouard David, adjoint au maire de la ville</Line>\n          <Line>d'Oran (Algérie) délégué pour remplir les fonctions d'officier de l'état</Line>\n          <Line>civil, par enquêteur du ministre et comparut pour Dassion</Line>\n          <Line>Caljour, notaire à Oran, âgé soixante deux ans, marchand ambulant</Line>\n          <Line>doublé, demeurant à la rue de Naples et Bourguet, âgé soixante</Line>\n          <Line>neuf ans, ingénieur, demeurant à Oran, impasse quentel</Line>\n          <Line>beas. Et l'utile fait la comparution devant lequel nous</Line>\n          <Line>pourroit signer à cause de la séance du jour de sabbat en cours,</Line>\n          <Line>et hier avons noté signé.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/7bd74461ffe9aedc7eac7a3c.png",
+    "sha256": "2b70cf91e43c9f8858757c429da3f5ef974c1638ee04a6304a8130af549b50f6",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.063553,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f8e0683eccfecf57b8c8c4d22bcc1cd7bfb5c29091f9077b1506108c5da5329d",
+    "visual_hash": "befb232502fd3f9b9c81273cd4c6e327582f19042c311552eb3b6b4b7af7760c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.95429008299834,
+  "load_seconds": 2.018029957995168,
+  "peak_mlx_bytes": 6090605971,
+  "process_peak_rss_bytes": 926531584,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1069,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "eb6e9bda9cec3b4b1a8f2a85",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0059.jpg",
+    "canvas_id": "ark:/61561/0652eea4d4083afab0c65f037a7ff854/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0652eea4d4083afab0c65f037a7ff854/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0652eea4d4083afab0c65f037a7ff854",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "GARBES, JOSE, ANTONIO"
+    },
+    "declared_width": 4479,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0059.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4479,
+    "info_height": 3104,
+    "width": 4479,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/eb6e9bda9cec3b4b1a8f2a85.jpg",
+      "sha256": "5645c8c76a294f5ff10261b28673fbea8df10ca433603818f9b524679001f63d",
+      "width": 4479,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.066376,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "54aef6e5a3e46bf872949788bad118f5fd000819d079b032244d9d093a103a72",
+      "visual_hash": "c2023fed2d21a6cd2ee5c693d823b53141177875dbfecc95ac744b3acf82253d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5645c8c76a294f5ff10261b28673fbea8df10ca433603818f9b524679001f63d",
+    "bytes": 762783,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/7bd74461ffe9aedc7eac7a3c.png",
+    "page_id": "7bd74461ffe9aedc7eac7a3c",
+    "side": "right",
+    "crop_box": [
+      2159,
+      0,
+      4479,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/eb6e9bda9cec3b4b1a8f2a85.jpg",
+    "crop_sha256": "2b70cf91e43c9f8858757c429da3f5ef974c1638ee04a6304a8130af549b50f6"
+  }
+}

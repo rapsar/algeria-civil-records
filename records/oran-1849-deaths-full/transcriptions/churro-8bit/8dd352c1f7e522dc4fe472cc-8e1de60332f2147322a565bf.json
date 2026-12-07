@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0b1f0ca03ac57c3a3dbbc43493e9b9eea142128446f36c9eec7d162c2d6305b9",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8e1de60332f2147322a565bf",
+  "page_id": "8dd352c1f7e522dc4fe472cc",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>68 f</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>n° 1761</Line>\n        <Line>Henry Joseph</Line>\n        <Line>Didier.</Line>\n        <Line>français</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-03\">\n        <Paragraph>\n          <Line>L'An mil huit Cent quarante neuf le trois</Line>\n          <Line>Novembre à huit heures quarante minutes du matin,</Line>\n          <Line>Devant nous Jean Jélix Renaud Lebon, Maire de la</Line>\n          <Line>Ville d'Oran (Algérie) officier de l'Etat civil, ont</Line>\n          <Line>comparu Mes. Jacques Paul Baumas, Adjutant</Line>\n          <Line>Major de la milice, âgé de cinquante neuf ans,</Line>\n          <Line>demeurant à Oran, Rue de l'Arsenal, et Louis Henry</Line>\n          <Line>Stanislas Chappuis, âgé de quarante sept ans, Chef</Line>\n          <Line>de Bureau à la milice, demeurant à Bourgental, les-</Line>\n          <Line>quels ont déclaré que le nommé Henry Joseph Didier</Line>\n          <Line>Major de la milice d'Oran, âgé de cinquante trois ans,</Line>\n          <Line>est décédé hier deux Novembre à quatre heures du soir.</Line>\n          <Line>Et lecture faite, les Comparants ont signé avec nous officier</Line>\n          <Line>de l'Etat Civil. + En Son Domicile Place</Line>\n          <Line>du Calysée. =</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>11° 1762</Line>\n        <Line>Agustina</Line>\n        <Line>Felipe.</Line>\n        <Line>—</Line>\n        <Line>Espagnole</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-03\">\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Jheraux (Clerc)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1849-11-03\">\n        <Paragraph>\n          <Line>Par mil huit cent quarante neuf le trois Novembre à</Line>\n          <Line>neuf heures du matin. Devant nous Jean Jélix</Line>\n          <Line>Renaud Lebon) Maire de la ville d'Oran (Algérie)</Line>\n          <Line>Officier de l'Etat civil. Sont comparus, les Sieurs</Line>\n          <Line>Juan Antonio Felipé, âgé de vingt neuf ans,</Line>\n          <Line>Cigarrero, domicilié et demeurant à Oran rue Maspolio.</Line>\n          <Line>et José Gomez, âgé de trente ans, bourrelier, domicilié</Line>\n          <Line>et demeurant en cette ville rue de Presles. Lesquels nous ont</Line>\n          <Line>déclaré que la nommée Agustina Felipé, âgée de deux</Line>\n          <Line>ans, fille légitime du premier déclarant et de dame Rosa</Line>\n          <Line>Péral décédée, née Mascaral (province d'Oran) est décédée</Line>\n          <Line>ajourd'hui à une heures du matin au domicile fraternel.</Line>\n          <Line>Et lecture faite du présent acte de décès les Comparants</Line>\n          <Line>parlant français, a dit ne savoir écrire Nous officier d'Etat</Line>\n          <Line>Civil avons signé avec le premier. + second.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>Juan Ant.o Felipe</Line>\n        <Line>J. Jheraux (Clerc)</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8dd352c1f7e522dc4fe472cc.png",
+    "sha256": "0b1f0ca03ac57c3a3dbbc43493e9b9eea142128446f36c9eec7d162c2d6305b9",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.184311,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1927c2c081a4a4b65dbb9d21f6c8d7492df1dd1c53f20cc5dec1b4f6a58e4cf1",
+    "visual_hash": "3c5a92dd252eeb0686e676cdabcce4796e8b661c69bd42e54546cbccede788ea",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.05095879099099,
+  "load_seconds": 2.1683630000334233,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 938115072,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1087,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e5d110e5d134856554f463e5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0026.jpg",
+    "canvas_id": "ark:/61561/9a6bdaca4d9959289d00b0cb51ff6f3f/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9a6bdaca4d9959289d00b0cb51ff6f3f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9a6bdaca4d9959289d00b0cb51ff6f3f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "AITELLI, JEAN, INNOCENT"
+    },
+    "declared_width": 4299,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0026.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4299,
+    "info_height": 3168,
+    "width": 4299,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/e5d110e5d134856554f463e5.jpg",
+      "sha256": "12e34ec07c505f2805718715deb14fc77bfc10d262d73b01f807b727cd41296c",
+      "width": 4299,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.193176,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f2ebf92ac9963d3e5ac0afd848cc51ad55ead0bd0ec0efa2baaa792d293056b0",
+      "visual_hash": "90974bf4a31c0472f7267efb960b32cc312fa9366af07b20816826ca29efd71c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "12e34ec07c505f2805718715deb14fc77bfc10d262d73b01f807b727cd41296c",
+    "bytes": 1134539,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8dd352c1f7e522dc4fe472cc.png",
+    "page_id": "8dd352c1f7e522dc4fe472cc",
+    "side": "right",
+    "crop_box": [
+      2069,
+      0,
+      4299,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/e5d110e5d134856554f463e5.jpg",
+    "crop_sha256": "0b1f0ca03ac57c3a3dbbc43493e9b9eea142128446f36c9eec7d162c2d6305b9"
+  }
+}

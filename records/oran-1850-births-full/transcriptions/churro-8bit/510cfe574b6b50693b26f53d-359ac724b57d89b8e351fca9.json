@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e864524ca61011b0a83181a552999ba6b4313c15379f427f908989dcda1bf2d6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "359ac724b57d89b8e351fca9",
+  "page_id": "510cfe574b6b50693b26f53d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated January 1858, detailing the presentation of declarations for Esther Nadour and Pierre Bidou.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1</Line>\n        <Line>Monichri</Line>\n        <Line>Gayo</Line>\n        <Line>Bréhite</Line>\n        <Line>+</Line>\n        <Line>a sept heures du soir</Line>\n        <Line>20 frs 00</Line>\n        <Line>Le Maire</Line>\n        <Line>P. F. Renaud (Lebou)</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-01-01\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le premier Janvier à huit</Line>\n          <Line>heures du matin, devant M. Jean Felix Renaud, Maire de</Line>\n          <Line>la ville d'Oran (Algérie) officier de l'état-civil, Chevalier de la</Line>\n          <Line>Légion d'honneur; est comparu le Sieur Monichri Gayo, agé</Line>\n          <Line>de quarante ans, ferblantier, domicilié et demeurant à Oran, impasse</Line>\n          <Line>Wagram; lequel nous a déclaré que le trente Décembre mil huit cent</Line>\n          <Line>quarante neuf la nommée Esther Nadour, âgée de trente ans,</Line>\n          <Line>sans profession, épouse légitime du Sieur Jouha Perez, âgé de trente</Line>\n          <Line>sept ans, boulanger, domicilié et demeurant à Oran, impasse Na=</Line>\n          <Line>=gram, en ce moment en voyage; est accouchée au domicile Con=</Line>\n          <Line>=jugal d'un enfant du sexe masculin qui nous est présenté</Line>\n          <Line>et auquel on donne le prénom de Nenichri. Ces présentation et</Line>\n          <Line>déclaration faite en présence des Sieurs Jacob Perez, non parint, âgé</Line>\n          <Line>de soixante-deux ans, horloger, demeurant à Oran, impasse Wagram</Line>\n          <Line>et Mouche Oazana, âgé de vingt trois, ans, bijoutier, demeu=</Line>\n          <Line>=rent à Oran rue de vienne; tous deux domiciliés à Oran. Et</Line>\n          <Line>lecture faite du présent acte de naissance nous affirme de l'état=</Line>\n          <Line>=civil avons signé avec les deux témoins, le déclarant a dit ne les savoir</Line>\n          <Line>tous partent français</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2.</Line>\n        <Line>Pierre</Line>\n        <Line>Bidou</Line>\n        <Line>François</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-01-01\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le premier Janvier à huit heures</Line>\n          <Line>et demie du matin, devant M. Jean Felix Renaud, Lebou, Maire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état civil, Chevalier de la</Line>\n          <Line>Légion d'honneur; est comparu le Sieur Pierre Bidou,</Line>\n          <Line>âgé de quarante trois ans, maçon, domicilié et demeurant à</Line>\n          <Line>Margenthal, faubourg d'Oran, lequel nous a déclaré que le</Line>\n          <Line>trente un Décembre à une heure du matin, il est né dans</Line>\n          <Line>son domicile un enfant du sexe masculin qu'il nous présente</Line>\n          <Line>de lui déclarer et de dame Francisca Candela, âgée de trente</Line>\n          <Line>sept ans, sans profession son épouse légitime, demeurant aussi</Line>\n          <Line>lieu. Il déclare vouloir donner le prénom de Pierre.</Line>\n          <Line>Ces déclaration faite en présence des Sieurs Alexandre</Line>\n          <Line>Bondoux, âgé de trente-huit ans, Cultivateur, domicilié et demeurant</Line>\n          <Line>à Margenthal faubourg d'Oran et Pierre Berger, âgé de</Line>\n          <Line>cinq ans, Blanchisseur, domicilié et demeurant hors ville en</Line>\n          <Line>Oran. Et lecture faite du présent acte de naissance les</Line>\n          <Line>Comparans ont signé avec nous officier de l'état-civil</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/510cfe574b6b50693b26f53d.png",
+    "sha256": "e864524ca61011b0a83181a552999ba6b4313c15379f427f908989dcda1bf2d6",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.25972,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c3e4bdb3bbd329bafad9ecc5692db594bd4a4b1796cdf1125b6b22dc0e83638a",
+    "visual_hash": "87d3342331fe8cfe23fcf2685d1851de81c9f4684628f447b971e66295578501",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.52087541700166,
+  "load_seconds": 2.0547962919954443,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2816016384,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1257,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6be089bdf670e568623d4241",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0585.jpg",
+    "canvas_id": "ark:/61561/ee01f30b2cc9d04bea3f311ea3f89350/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ee01f30b2cc9d04bea3f311ea3f89350/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ee01f30b2cc9d04bea3f311ea3f89350",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "GAYO, MENICHI"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0585.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/6be089bdf670e568623d4241.jpg",
+      "sha256": "df2e50e8eca1902f89cc300cc4c41fd1dae47014272aa9820636ebd428a6616e",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.307755,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "709f3d689e754704aec24ec6939376863a4683d3bde130546131fe9268b8a55d",
+      "visual_hash": "f4a10c8fa59c5bb385ce004ca014d2c710de382a8fbaca5dc569020a0ef473dd",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "df2e50e8eca1902f89cc300cc4c41fd1dae47014272aa9820636ebd428a6616e",
+    "bytes": 1535122,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/510cfe574b6b50693b26f53d.png",
+    "page_id": "510cfe574b6b50693b26f53d",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/6be089bdf670e568623d4241.jpg",
+    "crop_sha256": "e864524ca61011b0a83181a552999ba6b4313c15379f427f908989dcda1bf2d6"
+  }
+}

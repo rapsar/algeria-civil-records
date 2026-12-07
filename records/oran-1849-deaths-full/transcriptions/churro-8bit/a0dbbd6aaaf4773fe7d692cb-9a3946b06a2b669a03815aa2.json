@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c5f1559e1a4bc5b4dad4d2b40a0b42dc780ba149931492c3c47ba78aae3cdd0b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "9a3946b06a2b669a03815aa2",
+  "page_id": "a0dbbd6aaaf4773fe7d692cb",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations and decisions from a notary's office, Algeria, dated October 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 322</Line>\n        <Line>Vicente</Line>\n        <Line>Vaillies.</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-10-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf les Vingt Sept</Line>\n          <Line>octobre à huit heures Vingt cinq minutes du</Line>\n          <Line>matin. Devant nous Jean Felix Linaud, Le bon</Line>\n          <Line>maire de la Ville d'Oran, Algérie) officier de l'état civil</Line>\n          <Line>Som comparu les sieurs Antoine Renucis, agé</Line>\n          <Line>de Vingt cinq ans, sergent infirmier major à l'hôpital</Line>\n          <Line>militaire d'Oran, &amp; George Victor Bonastre, agé de</Line>\n          <Line>Vingt quatre ans, caporal infirmier major audit</Line>\n          <Line>hôpital, tous deux y domiciliés &amp; y demeurant les</Line>\n          <Line>quels se sont déclaré qu'hier Vingt six octobre courant</Line>\n          <Line>à cinq heures et demie du matin, le nommé Vicente Vaillies</Line>\n          <Line>colon, fils de Jean, et de celotte Marin (sans autre</Line>\n          <Line>renseignement) né à alter (Espagne) et décédé</Line>\n          <Line>à l'hôpital militaire d'Oran, à l'âge de quatorze ans. Et</Line>\n          <Line>lecture faite du présent acte de déclaration signé</Line>\n          <Line>avec nous officier de l'état civil. approuvé au mot rayé nul.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Bonastre</Line>\n          <Line>J. F. Linaud</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 323</Line>\n        <Line>Théchène.</Line>\n        <Line>Veuve</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-10-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf les Vingt Sept octobre</Line>\n          <Line>à huit heures et demie du matin. Devant nous Jean</Line>\n          <Line>Felix Linaud, le bon maire de la Ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état civil, Som comparu les sieurs Auguste</Line>\n          <Line>Désiré Siquroli, agé de trentun ans, employé, domicilié</Line>\n          <Line>&amp; demeurant à Oran rue philippe, et Jacques Léopold</Line>\n          <Line>Ferdinaud Thiéry, agé de Vingt sept ans, employé, domicilié</Line>\n          <Line>et demeurant à Oran à l'hôpital civil, lesquels nous</Line>\n          <Line>ont déclaré qu'hier Vingt six octobre courant, le</Line>\n          <Line>nommé Théchène, veuf, agé de quarante quatre ans.</Line>\n          <Line>et décédé à l'hôpital civil. Et lecture faite du présent</Line>\n          <Line>acte de déclaration signé avec nous officier de l'état</Line>\n          <Line>civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>A. Siquroli</Line>\n          <Line>J. F. Linaud</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Par jugement rendu le 24</Line>\n        <Line>mai 1853 par le Tribunal</Line>\n        <Line>de première instance d'Oran</Line>\n        <Line>et Oran, inculé sur les registres</Line>\n        <Line>de la Dite année à la date</Line>\n        <Line>du onze Juin, il a été ordonné</Line>\n        <Line>que dans l'acte de Vénérations</Line>\n        <Line>nommé Théchène, y aient en</Line>\n        <Line>contre il y avait fait que le</Line>\n        <Line>Véfiant se nommait</Line>\n        <Line>Jean Théchène Madonnat</Line>\n        <Line>D. C. C. Le C. <Emphasis type=\"underline\">gouverneur</Emphasis></Line>\n        <Line>\n          <Emphasis type=\"underline\">Lamy</Emphasis>\n        </Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/a0dbbd6aaaf4773fe7d692cb.png",
+    "sha256": "c5f1559e1a4bc5b4dad4d2b40a0b42dc780ba149931492c3c47ba78aae3cdd0b",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.191467,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "7baddf29a03e3fe77ce0804d0f809ee349c6cc8a98e433d2664a34315e607bd5",
+    "visual_hash": "e6d53d6676e7364784738d9790daa0580d3bba8b2bd42b7eb0880ad5635676ab",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.40776354103582,
+  "load_seconds": 2.528914333030116,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1293156352,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1285,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "bc19974ff24b17407d17c942",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0130.jpg",
+    "canvas_id": "ark:/61561/a91309a4530133ebeab4e779f41f1e22/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a91309a4530133ebeab4e779f41f1e22/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a91309a4530133ebeab4e779f41f1e22",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "VAILLIES, VICENTE"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0130.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/bc19974ff24b17407d17c942.jpg",
+      "sha256": "ee63496f2f4a4193bef86d9a8e2f683f454d02dc17f04771ef31c75ae1a7b2a7",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.189331,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "bb6fda344f04d4867a5343065d01462d5d82c4f9521edc70e1fe6bb519955234",
+      "visual_hash": "f1f114e303665a12a34ecfdaa5b087f7c34c96c66ed3ea1d7139c586dbfc73ce",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ee63496f2f4a4193bef86d9a8e2f683f454d02dc17f04771ef31c75ae1a7b2a7",
+    "bytes": 1237281,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/a0dbbd6aaaf4773fe7d692cb.png",
+    "page_id": "a0dbbd6aaaf4773fe7d692cb",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/bc19974ff24b17407d17c942.jpg",
+    "crop_sha256": "c5f1559e1a4bc5b4dad4d2b40a0b42dc780ba149931492c3c47ba78aae3cdd0b"
+  }
+}

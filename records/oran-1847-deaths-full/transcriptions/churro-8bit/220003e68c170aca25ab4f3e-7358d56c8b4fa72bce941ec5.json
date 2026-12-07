@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f4fa81ac2770eacfc1cf5186a45942ad76694b08d773307b778178b49c3a47df",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "7358d56c8b4fa72bce941ec5",
+  "page_id": "220003e68c170aca25ab4f3e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings or declarations from Oran, Algeria, dated February 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 88</Line>\n        <Line>Reuss</Line>\n        <Line>Cohen</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>d'Oran (Algérie) officier de l'état-civil, sont</Line>\n          <Line>Comparus les sieurs Jean Andreu natif de San</Line>\n          <Line>Miguel de Salinas, province d'Albany (Espagne)</Line>\n          <Line>âgé de trente cinq ans, journalier, domicilié et demeu-</Line>\n          <Line>rant à Oran, plaignant de l'assaut, et Ion Borrega</Line>\n          <Line>âgé de vingt deux ans, journalier, domicilié et demeurant</Line>\n          <Line>à Oran, plaignant de l'assaut. Lesquels nous ont déclaré</Line>\n          <Line>qu'hier, dix huit Février présent année, à</Line>\n          <Line>quatre heures du soir, le nommé Jose Antonio</Line>\n          <Line>né à Oran le deux Février présent année, âgé</Line>\n          <Line>du premier déclarant et de dame Celestina</Line>\n          <Line>Uveda, née du dit San Miguel, âgé de</Line>\n          <Line>trente six ans, son professeur, épouse, est</Line>\n          <Line>tué dans l'habitation de ses auteurs après</Line>\n          <Line>avoir vécu seize jours. Et après lecture du présent</Line>\n          <Line>acte de décès, les comparans ont déclaré ne savoir</Line>\n          <Line>enviser, Nous officier de l'état-civil avons signé</Line>\n          <Line>avec le sieur Antoine Schacaluga, concierge de</Line>\n          <Line>cette Maison, lequel ayant publié demain nous</Line>\n          <Line>a signé d'interprète. Signé Schacaluga et</Line>\n          <Line>R. Lengyel Maire.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Pour entrain Conforme</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante sept, trente Février</Line>\n          <Line>nous dînons le dix neuf Février, à une heure de relevée,</Line>\n          <Line>devant nous Charles Pascal Lepage, Maire de la Ville</Line>\n          <Line>d'Oran (Algérie) officier de l'état civil, sont comparus</Line>\n          <Line>les sieurs Isaac Haim, israélite, âgé de vingt sept ans,</Line>\n          <Line>manchand grumailleur, domicilié et demeurant à Oran,</Line>\n          <Line>rue d'antonytzig No 7. et Hettam Djian, israélite âgé</Line>\n          <Line>de vingt sept ans, condamné, domicilié et demeurant à</Line>\n          <Line>Oran, impasse Wagram No 3. lesquels nous ont déclaré</Line>\n          <Line>qu'hier dix huit Février présent année, à deux heures</Line>\n          <Line>de relevée, la nommée Reuss Cohen, israélite, née</Line>\n          <Line>de Marcara, fille de feu Aaron, et de Esther Cohen,</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/220003e68c170aca25ab4f3e.png",
+    "sha256": "f4fa81ac2770eacfc1cf5186a45942ad76694b08d773307b778178b49c3a47df",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.178741,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a16de8299a93f67f7cdc0758dc929ec01984efa4f4988c3ae91318f526744bff",
+    "visual_hash": "6d9d97281dd053269253920cdd8bbb4f6136644d74866588b147fbd8678decab",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.8783188330126,
+  "load_seconds": 2.1356185829790775,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1368424448,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 968,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "de73b55294ef0bf69842f4ad",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0206.jpg",
+    "canvas_id": "ark:/61561/532c39b6bfe9f2fbc37526d856650543/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-532c39b6bfe9f2fbc37526d856650543/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-532c39b6bfe9f2fbc37526d856650543",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "ANDREU, JOSE, ANTONIO"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0206.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/de73b55294ef0bf69842f4ad.jpg",
+      "sha256": "e25e74cc16c73592815ff31e7e267f0371446c2621b69333cb564fb1de000ab8",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.173386,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8a33a3a00be2749e670fee51d976e3616cdf1b511ce96f76fa9bc75cd1ff2a1d",
+      "visual_hash": "e92004b85b12baa6e10dda767d282fa426f35490b514fd6c6eebb4b781326bbc",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e25e74cc16c73592815ff31e7e267f0371446c2621b69333cb564fb1de000ab8",
+    "bytes": 1104226,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/220003e68c170aca25ab4f3e.png",
+    "page_id": "220003e68c170aca25ab4f3e",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/de73b55294ef0bf69842f4ad.jpg",
+    "crop_sha256": "f4fa81ac2770eacfc1cf5186a45942ad76694b08d773307b778178b49c3a47df"
+  }
+}

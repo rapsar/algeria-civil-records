@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e1a8be0b018f18bb65d944eb9184d80e06906513d86591c1f0d81422fd834d4f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6d06bef26d4d62ea3dc6bbe0",
+  "page_id": "3f0ac4447d66a774543fd8d3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from 1849.</PhysicalDescription>\n    <Description>Record of legal proceedings from Oyonnax, dated November 29, 1849, concerning Hadj Brahim and Gilbert Bargonet.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14 f. 3</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 2083.</Line>\n        <Line>Hadj Brahim</Line>\n        <Line>Indigene</Line>\n        <Line>Musulman</Line>\n        <Line>N. 2084.</Line>\n        <Line>Gilbert Bargonet</Line>\n        <Line>francais</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt neuf Novembre à</Line>\n          <Line>neuf heures du matin, Devant nous Jean Felix Renaud (Lebon)</Line>\n          <Line>Maire de la ville d'Oyon (Algérie) officier de l'Etat Civil, sont comparus</Line>\n          <Line>les sieurs Léon, Frédéric Groult, infirmier major, âgé de vingt cinq</Line>\n          <Line>ans et domicilié et demeurant à l'hôpital militaire d'Oyon; et Louis</Line>\n          <Line>Gouché, soldat de première classe, âgé de vingt six ans, domicilié et</Line>\n          <Line>demeurant à Oyon au même lieu que le précédent. Lesquels nous ont</Line>\n          <Line>déclaré qu'ils nommé Hadj Brahim (Indigène) né à didi-</Line>\n          <Line>hamid moussa (Afrique), fils légitime de Damid et de dame</Line>\n          <Line>Aïcha, est décédé à l'âge de vingt deux ans, le quinze Octobre</Line>\n          <Line>dernier à cinq heures du matin à l'hôpital militaire</Line>\n          <Line>d'Oyon. Et lecture faite du présent acte des</Line>\n          <Line>deux comparants ont signé avec nous</Line>\n          <Line>Officiers de l'Etat Civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F Renaud (Lebon)</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Groult Gaucri</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1849-11-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt neuf Novembre à</Line>\n          <Line>midi, Devant nous Jean Felix Renaud (Lebon) Maire de la</Line>\n          <Line>ville d'Oyon (Algérie) officier de l'Etat Civil, sont comparus</Line>\n          <Line>les sieurs Léon Frédéric Groult, infirmier major, âgé de</Line>\n          <Line>vingt cinq ans, domicilié et demeurant à Oyon, au même lieu</Line>\n          <Line>que le précédent, lesquels nous ont déclaré qu'il nommé Gilbert</Line>\n          <Line>Bargonet, voltigeur à la troisième compagnie de voltigeurs</Line>\n          <Line>du deuxième régiment d'infanterie légère, né à Fourneaux de</Line>\n          <Line>Beaume (Allier), fils légitime de feu Jean Bargonet et de dame Marie</Line>\n          <Line>Ruberger, est décédé à l'âge de trente trois ans le quinze Octobre dernier</Line>\n          <Line>à neuf heures du matin à l'hôpital militaire d'Oyon. Et lecture faite du présent</Line>\n          <Line>acte de décès, les comparants ont signé avec nous officier de l'Etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F Renaud (Lebon)</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Groult Gaucri</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/3f0ac4447d66a774543fd8d3.png",
+    "sha256": "e1a8be0b018f18bb65d944eb9184d80e06906513d86591c1f0d81422fd834d4f",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.192215,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "785861f9a52fb4cfdd72858474bd8c86b0edabb77265b29bb9842398d1eb73b5",
+    "visual_hash": "8490d7cc085371f5136c876531127d89f434beaaef8503a47456096962c343ea",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.41437995899469,
+  "load_seconds": 2.3213165840134025,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 838008832,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1093,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "9f5e2103ae7e586d45f5b6a8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0107.jpg",
+    "canvas_id": "ark:/61561/96a06709891d4f522c23ddab213c2470/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-96a06709891d4f522c23ddab213c2470/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-96a06709891d4f522c23ddab213c2470",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "TARGONET, GILBERT"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0107.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4314,
+    "info_height": 3168,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/9f5e2103ae7e586d45f5b6a8.jpg",
+      "sha256": "2e38706b2121c7823c72bca8e65760371e38a4fe856a68a656910e6a06b30c09",
+      "width": 4314,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.174866,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9eab177c2b97ba0542e0ade5aac8accd60bfe3c716ea89854f11c3032829965c",
+      "visual_hash": "d8aa68db4f653ed03fde3721c2fec7ba7ffc9089285466aceb5020bf2a84cf5f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2e38706b2121c7823c72bca8e65760371e38a4fe856a68a656910e6a06b30c09",
+    "bytes": 1146469,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/3f0ac4447d66a774543fd8d3.png",
+    "page_id": "3f0ac4447d66a774543fd8d3",
+    "side": "right",
+    "crop_box": [
+      2077,
+      0,
+      4314,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/9f5e2103ae7e586d45f5b6a8.jpg",
+    "crop_sha256": "e1a8be0b018f18bb65d944eb9184d80e06906513d86591c1f0d81422fd834d4f"
+  }
+}

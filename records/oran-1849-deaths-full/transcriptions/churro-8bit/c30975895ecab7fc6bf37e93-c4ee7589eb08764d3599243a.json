@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "bbb75c8bcfa0087aa476f4426b929c5f78f449bc338e83e331eb1d9caa5864a9",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c4ee7589eb08764d3599243a",
+  "page_id": "c30975895ecab7fc6bf37e93",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a register, dated November 1841, concerning military personnel and their declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2041.</Line>\n        <Line>Jean Nicolas</Line>\n        <Line>Lecere</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1841-11-01\">\n        <Paragraph>\n          <Line><Initial type=\"simple\">L</Initial>'An mil huit cent quarante neuf le Vingt trois</Line>\n          <Line>novembre à huit heures du matin, devant nous Jean</Line>\n          <Line>Felix Renaud-Lebon, maire de la Ville d'Oran, algérien</Line>\n          <Line>officier de l'Etat-civil, Sont comparus les Suivrs Léon Frédéric</Line>\n          <Line>Groult, infirmier-major, âgé de Vingt cinq ans ; et</Line>\n          <Line>Louis Ganché, Soldat de premier classe, âgé de Vingt-</Line>\n          <Line>six ans, tous les deux domiciliés et demeurant à</Line>\n          <Line>l'hôpital militaire d'Oran, lesquels nous ont déclaré que</Line>\n          <Line>le Nommé Jean Nicolas Lecere, chasseur de deuxième</Line>\n          <Line>classe, au sixième Escadron du deuxième Régiment de</Line>\n          <Line>Chasseurs d'Afrique, fils naturel de Demoiselle Anne</Line>\n          <Line>Lecere, née à Rabaisne (Allier), est décédé à l'âge de</Line>\n          <Line>Vingt trois ans le quatorze Octobre dernier, à midi et</Line>\n          <Line>demi, à l'hôpital militaire d'Oran, et l'heure faite du premier</Line>\n          <Line>acte de décès, les Comparants ont signé avec nous officier de l'Etat-</Line>\n          <Line>civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2042</Line>\n        <Line>Pierre,</Line>\n        <Line>Guerhard,</Line>\n        <Line>Enners.</Line>\n        <Line>Prussien</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1841-11-01\">\n        <Paragraph>\n          <Line><Initial type=\"simple\">L</Initial>'An mil huit cent quarante neuf, le Vingt trois</Line>\n          <Line>novembre, à huit heures du matin, devant</Line>\n          <Line>nous Jean Felix Renaud-Lebon, maire de la Ville d'Oran</Line>\n          <Line>(Algérie), officier de l'Etat-civil, Sont comparus les Suivrs</Line>\n          <Line>Léon Frédéric Groult, infirmier-major, âgé de vingt cinq</Line>\n          <Line>ans ; et Louis Ganché, Soldat de premier classe, âgé</Line>\n          <Line>de vingt six ans, tous les deux domiciliés et demeurant</Line>\n          <Line>à l'hôpital militaire d'Oran, lesquels nous ont déclaré</Line>\n          <Line>que le Nommé Pierre Guerhard Enners, fils légitime de Pierre</Line>\n          <Line>Enners et de Dame Cathrine Keller, née Dassadoff,</Line>\n          <Line>(Prusse) est décédé à l'âge de vingt-six ans, le</Line>\n          <Line>quatorze Octobre dernier, à midi, à l'hôpital</Line>\n          <Line>militaire d'Oran, et l'heure faite du premier</Line>\n          <Line>acte de décès, les Comparants ont signé avec nous</Line>\n          <Line>officier de l'Etat-civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>Groult</Line>\n          <Line>J. F. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c30975895ecab7fc6bf37e93.png",
+    "sha256": "bbb75c8bcfa0087aa476f4426b929c5f78f449bc338e83e331eb1d9caa5864a9",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.13623,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3815763ee9633681b4e559e35a45fc14a2ea1e5b5ae2aaa99237fc0790aab697",
+    "visual_hash": "6ba83f2dc25ee0d5a23c136447ec26df4d6ca485ca342ee1048d3c66bd45e2b3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.74016649997793,
+  "load_seconds": 2.2301786249736324,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1096826880,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1119,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "958f35e2f9ccf0bb5f6b472c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0097.jpg",
+    "canvas_id": "ark:/61561/f06b2b130d6907b8806a5bd145cc716b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f06b2b130d6907b8806a5bd145cc716b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f06b2b130d6907b8806a5bd145cc716b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "YAYAC, FRANCOIS"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0097.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/958f35e2f9ccf0bb5f6b472c.jpg",
+      "sha256": "08fc0b4dc3560755d44fc5641b0dfc68809ff9888ce35205e7f760602bc7602c",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.127716,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "30720dbad621e4f7ce1e149a4e877daf0e0e9176e4ba8d8d967f549ede2a8905",
+      "visual_hash": "2b8709fffe3285ea94f59ae200aec5966d39336c9364fac0d9c8a9b352f5441e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "08fc0b4dc3560755d44fc5641b0dfc68809ff9888ce35205e7f760602bc7602c",
+    "bytes": 991855,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c30975895ecab7fc6bf37e93.png",
+    "page_id": "c30975895ecab7fc6bf37e93",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/958f35e2f9ccf0bb5f6b472c.jpg",
+    "crop_sha256": "bbb75c8bcfa0087aa476f4426b929c5f78f449bc338e83e331eb1d9caa5864a9"
+  }
+}

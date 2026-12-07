@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "19e038622c8eeefc88408a5f9d850e1546017ff1818de11a6d25cffe60dba256",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "02bb3bbbfd13382277a6fe0a",
+  "page_id": "3a52e0455e2cead2257b3884",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, dated 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>188</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 734.</Line>\n        <Line>Pauline</Line>\n        <Line>Ferand</Line>\n        <Line>J. Rousseau</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-10-14\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le quinze septembre à deux heures du</Line>\n          <Line>matin, devant nous Pierre Nicolas Edouard Paris, adjoint aux mines, la ville</Line>\n          <Line>d'Oran (Algérie) délégué pour remplir les fonctions de l'officier de l'ordre, est</Line>\n          <Line>Comparu le sieur Monsieur Ferrand, natif de France, âgé de trente</Line>\n          <Line>neuf ans, cocher, domicilié, demeurant 2, rue Philippe, lequel nous a</Line>\n          <Line>déclaré que le quinze septembre dernier il était dans son habitation en</Line>\n          <Line>compagnie de son enfant et de dame Elisa Bourguignon, née de Paris,</Line>\n          <Line>(seule) âgée de vingt huit ans, sans profession, domiciliée</Line>\n          <Line>demain avec lui, 8, avenue de Paris, et le sieur Ed. Paulin.</Line>\n          <Line>Ces présentations et déclarations faite en présence du sieur E.</Line>\n          <Line>Fran Levis Galains, entrepreneur de constructions, âgé de trente</Line>\n          <Line>sept ans, domicilié, demeurant 2, rue Philippe, et Guillaume</Line>\n          <Line>Chasien, âgé de vingt neuf ans, charpentier, domicilié, demeurant</Line>\n          <Line>à Oran, rue de Paris, et l'acte fait en présence de l'un et de l'autre</Line>\n          <Line>des jours et des faits qui déterminent la cause.</Line>\n          <Line>Calais</Line>\n          <Line>Adjoint délégué</Line>\n          <Line>Ed. Lefort</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 735.</Line>\n        <Line>Joséfa</Line>\n        <Line>Amores</Line>\n        <Line>Epagnolo</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-10-14\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le vingt quatre septembre à trois</Line>\n          <Line>heures et à peu près exactement, devant nous Pierre Nicolas Edouard Paris,</Line>\n          <Line>adjoint aux mines de la ville d'Oran (Algérie) délégué pour remplir les</Line>\n          <Line>fonctions d'officier de l'ordre par enlèvement du ministre</Line>\n          <Line>de la marine, comparu le sieur Mélepiér Amores, natif du Mexique,</Line>\n          <Line>âgé de trente et un ans, journalier, demeurant au Havre, boulevard</Line>\n          <Line>Lyé, numéro 2, et celui de Joséfa Epagnolo, âgé de vingt et un ans,</Line>\n          <Line>ouvrière dans son habitation en compagnie de son enfant et de dame</Line>\n          <Line>Emmanuelle Salas, née de même pays, domiciliée à Oran, rue Bonaventure</Line>\n          <Line>de Tese Cremino, âgé de vingt neuf ans, menuisier, domicilié</Line>\n          <Line>demain 2, rue de France, et l'acte fait en présence de l'un et de l'autre</Line>\n          <Line>des jours et des faits qui déterminent la cause.</Line>\n          <Line>M. Valentin</Line>\n          <Line>Adjoint délégué</Line>\n          <Line>Edouard Lefort</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/3a52e0455e2cead2257b3884.png",
+    "sha256": "19e038622c8eeefc88408a5f9d850e1546017ff1818de11a6d25cffe60dba256",
+    "width": 2319,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.062729,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3d317465eb333c95a1487251787227f7a72938f41490c4cc27206b6e90ee9abb",
+    "visual_hash": "6ed320dd434f0759d68733562257253ccf8f023f3173076db8063dca808a8292",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.556566166000266,
+  "load_seconds": 2.038372207993234,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 955777024,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1098,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "108585e570ce4cb4cd7e34e3",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0066.jpg",
+    "canvas_id": "ark:/61561/846a1b04e0024b8dedd3d15170a34fc1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-846a1b04e0024b8dedd3d15170a34fc1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-846a1b04e0024b8dedd3d15170a34fc1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "BEN HAIM, SALOMON"
+    },
+    "declared_width": 4478,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0066.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4478,
+    "info_height": 3104,
+    "width": 4478,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/108585e570ce4cb4cd7e34e3.jpg",
+      "sha256": "132bee73f0fb4c3b55ff45341381d426ac34a006d9950aa4c967f1d65e674a29",
+      "width": 4478,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.068176,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3d121cb459c203f6a64763e9d4d75579407c33897267dfd08d1dff1b53f3904a",
+      "visual_hash": "f55ea30eb443bc91742e12297160a4d2238e2e3617e9e3988188e52bf683d652",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "132bee73f0fb4c3b55ff45341381d426ac34a006d9950aa4c967f1d65e674a29",
+    "bytes": 752981,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/3a52e0455e2cead2257b3884.png",
+    "page_id": "3a52e0455e2cead2257b3884",
+    "side": "right",
+    "crop_box": [
+      2159,
+      0,
+      4478,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/108585e570ce4cb4cd7e34e3.jpg",
+    "crop_sha256": "19e038622c8eeefc88408a5f9d850e1546017ff1818de11a6d25cffe60dba256"
+  }
+}

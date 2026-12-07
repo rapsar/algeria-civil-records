@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9557438b9767ccb19e5b6f76e4d71dce529c5921ec0ba1ba736aabde23d291da",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "7e373ca054054aa8d457ad39",
+  "page_id": "3358c2895e22d940c7d646a5",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a marriage declaration in Oran, Algeria, dated March 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 115</Line>\n        <Line>Nissa</Line>\n        <Line>Eayeb</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>d'Oran (Algérie) officier de l'état civil, sont</Line>\n        <Line>compris les sieurs Jean Servajean, natif d'An</Line>\n        <Line>lierle arrondissement de Roanne, département de</Line>\n        <Line>la Loire, âgé de cinquante ans propriétaire, domicilié</Line>\n        <Line>et demeurant hors ville, au blockhaus Sidi Chaaban,</Line>\n        <Line>et Sébastien Lavarello, âgé de trente sept ans, marin,</Line>\n        <Line>domicilié et demeurant à Oran, plastron de</Line>\n        <Line>l'arsenal, lesquels nous ont déclaré que ce jour d'hui</Line>\n        <Line>à dix heures du matin, la nommée Marie</Line>\n        <Line>Clotilde, née à Oran, le trois Mars courant</Line>\n        <Line>fille légitime du sieur Etienne Servajean</Line>\n        <Line>natif de Marigny arrondissement de Charolles</Line>\n        <Line>département de Saône et Loire, âgé de vingt six</Line>\n        <Line>ans, pintre en devoir, domicilié et demeurant</Line>\n        <Line>à Oran rue Philippe, en ce moment absent</Line>\n        <Line>pour cause d'indisposition, et de défunte Maria</Line>\n        <Line>Antonia Rolandi, son épouse, est décédée dans</Line>\n        <Line>l'habitation conjuguée non divorcée par</Line>\n        <Line>les présents actes de deuil, le second compa</Line>\n        <Line>rant, oué par alliance de la défunte, a déclaré</Line>\n        <Line>ne savoir rien, le sieur Jean Servajean, aîné</Line>\n        <Line>paternel de la dite défunte, a signé avec nous</Line>\n        <Line>officier de l'état civil, tous deux par leurs frères</Line>\n        <Line>signé Servajean et P. Lempy. Veuve.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Par copie conforme</Line>\n        <Line>Le Maire</Line>\n        <Line>D. Lefebvre</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante sept le six Mars</Line>\n        <Line>à neuf heures un quart du matin, devant Nous</Line>\n        <Line>Charles Pascal Lempy, Maire de la ville d'Oran</Line>\n        <Line>(Algérie) Officier de l'état civil, sont comparus</Line>\n        <Line>les sieurs Mustapha Bousnab, âgé de vingt</Line>\n        <Line>un ans, marchand de Semoule, domicilié et demeurant</Line>\n        <Line>à Oran, hors ville, au village des nègres, et Hadj</Line>\n        <Line>Hamid, âgé de cinquante quatre ans, marin, domi</Line>\n        <Line>cilié et demeurant à Oran, à la mosquée dite Djama</Line>\n        <Line>lesquels nous ont déclaré qu'il n'ont pas connu</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/3358c2895e22d940c7d646a5.png",
+    "sha256": "9557438b9767ccb19e5b6f76e4d71dce529c5921ec0ba1ba736aabde23d291da",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.138718,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "fb6b263f2bad18d26925012bd515564f5148791bf721fd905316d698145c7c07",
+    "visual_hash": "288902b8b458d52b64412903ecda05538bba0658c1e956a218a2a9b56f8ab3fc",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.80551720797666,
+  "load_seconds": 2.05320829100674,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 895221760,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 950,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ef390e754c71eb4349fdbd85",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0216.jpg",
+    "canvas_id": "ark:/61561/7024d1c7ff014249a316dc43fe0208b1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7024d1c7ff014249a316dc43fe0208b1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7024d1c7ff014249a316dc43fe0208b1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "TAYEB, AISSA"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0216.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/ef390e754c71eb4349fdbd85.jpg",
+      "sha256": "f42b1717f73a7f43743775ba851125f409265ed26c8f6833354ec2ddabe3a516",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.120331,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e5066f7e7a282c35c4a68b9392a22911db89682effaddcdbfa4ca03f213a3295",
+      "visual_hash": "31161fa3bd60ff8d39a9e40c272a681ef18f8d18b720f11380f583068b2750f6",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f42b1717f73a7f43743775ba851125f409265ed26c8f6833354ec2ddabe3a516",
+    "bytes": 977344,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/3358c2895e22d940c7d646a5.png",
+    "page_id": "3358c2895e22d940c7d646a5",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/ef390e754c71eb4349fdbd85.jpg",
+    "crop_sha256": "9557438b9767ccb19e5b6f76e4d71dce529c5921ec0ba1ba736aabde23d291da"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a311be0722db65ae6850d4c2a61e0ef765d19aa8750a1e333ec4f5c69a9cee67",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b1cb3116449775503764788b",
+  "page_id": "a8b538dd66b6591024156b11",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Page 148.</PhysicalDescription>\n    <Description>Marriage records from Oran, Algeria, dated 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>148</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"Circular stamp: TIMBRE with central emblem (figure with scales and sword) and text '25c'\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 652</Line>\n        <Line>Rosa Maria</Line>\n        <Line>Femenia</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Mairie ont Signé avec nous Officier de l'Etat</Line>\n          <Line>civil, approuvé la nature d'un mot nul, à Oran</Line>\n          <Line>24 8 78</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Paire</Line>\n          <Line>Salas F. Menace (delon</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante huit, à vingt et</Line>\n          <Line>quatre Août, à huit heures du matin, devant</Line>\n          <Line>Nous Jean Felix Renaud (delon) Maire</Line>\n          <Line>de la ville d'Oran (Algérie) Officier de l'état</Line>\n          <Line>civil, a comparu, le sieur Luis Femenia</Line>\n          <Line>Journalier, âgé de vingt trois ans, domicilié</Line>\n          <Line>et demeurant à Oran, plateau de l'arsenal,</Line>\n          <Line>lequel nous a déclaré, qu'il vienit trois Soirs,</Line>\n          <Line>à neuf heures du matin, il est né en son</Line>\n          <Line>domicile, un enfant du sexe féminin, qu'il</Line>\n          <Line>nous présente et auquel il déclare donner</Line>\n          <Line>les prénoms de <Emphasis type=\"bold\">Rosa Maria</Emphasis>.</Line>\n          <Line>Les dites présentation et déclaration faite</Line>\n          <Line>en présence des Sieurs, déclarants Savoir en</Line>\n          <Line>de dame Josefa Botella, sans profession,</Line>\n          <Line>âgée de vingt deux ans, Son épouse, demeurant</Line>\n          <Line>avec lui. Les dites présentation et déclaration</Line>\n          <Line>faites en présence des Sieurs Francisco Guardiola</Line>\n          <Line>âgé de vingt huit ans, Voiturier, demeurant</Line>\n          <Line>à Oran, plateau Sud, et Jose Aranguez,</Line>\n          <Line>âgé de quarante deux ans, journalier, demeurant</Line>\n          <Line>au même lieu, tous deux, domiciliés en cette Ville.</Line>\n          <Line>Et, lecture faite du présent acte de naissance</Line>\n          <Line>les comparans ont déclaré ne Savoir écrire, Nous</Line>\n          <Line>officier de l'état civil avons Signé sur le Sieur</Line>\n          <Line>Joseph Salas, Interprète en cette Mairie approuvé</Line>\n          <Line>la nature de dix mots nuls, et la surcharge du mot</Line>\n          <Line>Valeur.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 653</Line>\n        <Line>Thérèse</Line>\n        <Line>Sol</Line>\n        <Line>François</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Le Paire</Line>\n          <Line>Salas F. Menace (delon</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, à vingt et</Line>\n          <Line>quatre Août, à neuf heures du matin, devant nous Jean Felix</Line>\n          <Line>Renaud (delon) Maire de la ville d'Oran (Algérie)</Line>\n          <Line>Officier de l'état civil, a comparu, le Sieur Louis Sol,</Line>\n          <Line>maçon, âgé de vingt six ans, domicilié et demeurant ci</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/a8b538dd66b6591024156b11.png",
+    "sha256": "a311be0722db65ae6850d4c2a61e0ef765d19aa8750a1e333ec4f5c69a9cee67",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.183014,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9c6b5d58dbefda07801180b745712612b051ec363df43fb68af31cbd01cabfa4",
+    "visual_hash": "170ac19e890e4109a8fa6880c895869a9d11293b4dba636a22635ee0e6c81ece",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.422413749969564,
+  "load_seconds": 2.38182341697393,
+  "peak_mlx_bytes": 6090611950,
+  "process_peak_rss_bytes": 936689664,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1114,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "75abf82f7bc7a78da3546fd8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0260.jpg",
+    "canvas_id": "ark:/61561/75f8a760e5e8bd60fc022789c36c11ad/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-75f8a760e5e8bd60fc022789c36c11ad/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-75f8a760e5e8bd60fc022789c36c11ad",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "MILOUD, SAKINA"
+    },
+    "declared_width": 4479,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0260.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4479,
+    "info_height": 3104,
+    "width": 4479,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/75abf82f7bc7a78da3546fd8.jpg",
+      "sha256": "ee4b18ee68f3437b0f8deb31e8133e821f41a003e5b210870b690792051bd415",
+      "width": 4479,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.129074,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2e03053c0f2ffcb19ffb84fefb205f21f0cc82be2eaeb5bde6da910bb65f6e06",
+      "visual_hash": "c4d77fb1ab32bf1ad75d2be0c52f61637e17c00bf8b158ad8dd3579a5d494360",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ee4b18ee68f3437b0f8deb31e8133e821f41a003e5b210870b690792051bd415",
+    "bytes": 1145207,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/a8b538dd66b6591024156b11.png",
+    "page_id": "a8b538dd66b6591024156b11",
+    "side": "right",
+    "crop_box": [
+      2159,
+      0,
+      4479,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/75abf82f7bc7a78da3546fd8.jpg",
+    "crop_sha256": "a311be0722db65ae6850d4c2a61e0ef765d19aa8750a1e333ec4f5c69a9cee67"
+  }
+}

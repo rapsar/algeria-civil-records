@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "48177e4deb9e975bd615556a4e470d5be3f986abee18e6c11424b9c20d4045b2",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0d26087be9eca94fb3e2913a",
+  "page_id": "0011c349a005837296c6ac16",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated March 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 225</Line>\n        <Line>Virginie Prince</Line>\n        <Line>épouse de</Line>\n        <Line>nicolas manuel</Line>\n        <Line>Abramin</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>domicilié et demeurant à Oran rue de Lodi, et francis=</Line>\n          <Line>co Pajardo, âgé de vingt neuf ans, journalier, domi=</Line>\n          <Line>cilié et demeurant à Oran Impasse Sedimani; Lesquels</Line>\n          <Line>parlant français, nous ont déclaré, que le sept</Line>\n          <Line>Mars courant à trois heures du soir le nommé</Line>\n          <Line>Manuel Pomares, né à Oran fils du premier</Line>\n          <Line>déclarant et de Josefa Elado, âgée de vingt trois ans</Line>\n          <Line>sans profession son épouse; est décédé dans l'habita=</Line>\n          <Line>tion de ses auteurs à l'âge de deux mois. Et</Line>\n          <Line>lecture faite du présent acte de décès les déclarans</Line>\n          <Line>ont signé avec nous officier de l'état civil</Line>\n          <Line>Manuel Pomares Fran.co Pajardo Le Maire</Line>\n          <Line>Pomares (debon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 226</Line>\n        <Line>Cayetano Perez</Line>\n        <Line>époux de</Line>\n        <Line>Josefa Garcia</Line>\n        <Line>espagnol</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Etan mil huit cent quarante neuf le huit mars</Line>\n          <Line>à une heure du soir, devant nous Jean Felix Renaud</Line>\n          <Line>Lebon, maire de la ville d'Oran (algérie) officier</Line>\n          <Line>de l'état civil, sont comparus les sieurs Seiacalaga</Line>\n          <Line>âgé de trente quatre ans, Entrepreneur des Inhumations</Line>\n          <Line>domicilié à Oran demeurant hors ville au ravin Vert</Line>\n          <Line>et Francisco Garcia, âgé de trente huit ans, tailleur</Line>\n          <Line>d'habits, domicilié et demeurant à Oran rampe de</Line>\n          <Line>Madrid; Lesquels parlant français nous ont déclaré</Line>\n          <Line>que ce jour d'hui huit mars à deux heures du</Line>\n          <Line>matin la nommée Virginie Prince, née à Mous=</Line>\n          <Line>the département du Doubs, épouse de Nicolas Manuel</Line>\n          <Line>Abramin, Colon, est décédée à l'hospice civil d'Oran</Line>\n          <Line>à l'âge de trente six ans. Et lecture faite du présent</Line>\n          <Line>acte de décès les déclarans ont signé avec nous officier</Line>\n          <Line>de l'état civil</Line>\n          <Line>Francisco Garcia Le Maire</Line>\n          <Line>Felix Renaud (debon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Etan mil huit cent quarante neuf le neuf mars à</Line>\n          <Line>midi, devant nous Jean Felix Renaud Lebon maire de</Line>\n          <Line>la ville d'Oran (algérie) officier de l'état civil</Line>\n          <Line>sont comparus, les sieurs Felip Perez, âgé de</Line>\n          <Line>vingt huit ans, tailleur, domicilié et demeurant</Line>\n          <Line>à Oran rue de la marine, et Vicente Hernandez</Line>\n          <Line>âgé de quarante ans, journalier domicilié et</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/0011c349a005837296c6ac16.png",
+    "sha256": "48177e4deb9e975bd615556a4e470d5be3f986abee18e6c11424b9c20d4045b2",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.143814,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "fa2be3d04397e477315f22891718ecef854392a9a905003c26fc4da5f122caf5",
+    "visual_hash": "bbef084228f22b461057043e166ebea801ded6f40f076083096aababc488e889",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.72770758299157,
+  "load_seconds": 2.1536996659706347,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1427308544,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1096,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "73f4f366380df0fc1ede5260",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0471.jpg",
+    "canvas_id": "ark:/61561/2e4d79317d5c2ed2c72ac3210083ac01/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2e4d79317d5c2ed2c72ac3210083ac01/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2e4d79317d5c2ed2c72ac3210083ac01",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "PRINCE, VIRGINIE"
+    },
+    "declared_width": 4316,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0471.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4316,
+    "info_height": 3168,
+    "width": 4316,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/73f4f366380df0fc1ede5260.jpg",
+      "sha256": "d981242c3a268a548158310880fad0cd22163f7fd91f2c915210ea63925787b6",
+      "width": 4316,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.116028,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "cada55bc587ac09e00876217ca199ff4049e1e5fa044cf758e0cb61e8505ac6c",
+      "visual_hash": "ab157d0ffdf08702fe5786a6c21fdcd140349113a9b4727ed4a29d7808ff2925",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d981242c3a268a548158310880fad0cd22163f7fd91f2c915210ea63925787b6",
+    "bytes": 1039690,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/0011c349a005837296c6ac16.png",
+    "page_id": "0011c349a005837296c6ac16",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2238,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/73f4f366380df0fc1ede5260.jpg",
+    "crop_sha256": "48177e4deb9e975bd615556a4e470d5be3f986abee18e6c11424b9c20d4045b2"
+  }
+}

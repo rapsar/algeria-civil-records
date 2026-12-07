@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "cd4d08e5eb9b6be74f05f2884d28ac74b2bbbfd994ca1714ef9ff9ae8365aee1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a93cac6ebf573db4b162e66d",
+  "page_id": "5883f2c0c5ef5b9cdbd6c0c2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration and its reading at the Mairie, dated May 1841.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 292.</Line>\n        <Line>Jose</Line>\n        <Line>Perez.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>déclarant et de Vicente Gonzalez, native d'Elche</Line>\n        <Line>âgé de vingt deux ans, sans profession, son épouse,</Line>\n        <Line>est divorcée au domicile de ses auteurs à l'âge de</Line>\n        <Line>deux ans et un mois. Et lecture faite du présent</Line>\n        <Line>acte de Décès, les comparans, ont déclaré ne pas</Line>\n        <Line>en avoir écrit, nous officier de l'état civil avons signé</Line>\n        <Line>avec le sieur hyppolite Dumain, employé en</Line>\n        <Line>cette Mairie, lequel ayant prêté serment à servi d'interprète</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Par mil huit cent quarante six, le quatorze</Line>\n        <Line>mai, présente année, à une heure de relevée</Line>\n        <Line>devant nous, Charles Pascal Lefébure, Maire de</Line>\n        <Line>la ville d'Oran (Algérie) officier de l'état civil,</Line>\n        <Line>sont comparus les sieurs antonio Perez, natif</Line>\n        <Line>de Calpe, province d'alicante (Espagne) âgé de qua-</Line>\n        <Line>rante ans, journalier, domicilié et demeurant à oran, rue de</Line>\n        <Line>Verhit; et Jose Maria, âgé de vingt un ans, jour-</Line>\n        <Line>nalier, domicilié et demeurant à oran même</Line>\n        <Line>rue que le précédent, lesquels nous ont déclaré que</Line>\n        <Line>hier treize mai présente année à trois heures du</Line>\n        <Line>soir, le nommé Jose, natif de Calpe, fils</Line>\n        <Line>legitime du premier déclarant, et de Maria Gonzalez</Line>\n        <Line>native de Calpe, âgée de trente trois ans sans profession,</Line>\n        <Line>domicilié et demeurant à oran même maison que le susdit,</Line>\n        <Line>son épouse, est divorcée au domicile de ses auteurs,</Line>\n        <Line>à l'âge d'un an et deux mois. Et lecture faite du</Line>\n        <Line>présent acte de décès, les comparans nous ont dé-</Line>\n        <Line>claré ne savoir écrire. Nous officier de</Line>\n        <Line>l'état civil, maire de la ville d'Oran, avons</Line>\n        <Line>signé avec le sieur hyppolite Dumain</Line>\n        <Line>employé commissionné de cette Mairie, lequel ayant</Line>\n        <Line>prêté serment a servi d'interprète.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/5883f2c0c5ef5b9cdbd6c0c2.png",
+    "sha256": "cd4d08e5eb9b6be74f05f2884d28ac74b2bbbfd994ca1714ef9ff9ae8365aee1",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.207352,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d730b769fa96d9a95d75c21cd0901907ebffcbb49cf6df741a60caaef93da14a",
+    "visual_hash": "f7dda1347a60002c043aa80c00e46d22618d699fc47f617ec32662c9648b7e66",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.602294709009584,
+  "load_seconds": 2.911681832978502,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1141047296,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 899,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7cbb6bf27e2601d1a3bf87e2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0343.jpg",
+    "canvas_id": "ark:/61561/4aed1685fd3139354052ec85a3a11715/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4aed1685fd3139354052ec85a3a11715/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4aed1685fd3139354052ec85a3a11715",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "SELVA, JUAN, ANGEL"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0343.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/7cbb6bf27e2601d1a3bf87e2.jpg",
+      "sha256": "43c25638fea7441e9893fba4bed557663a66a9c29bffb0468ce698507e0fc375",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.19136,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2afbe87c040349c5428c1bbafb889dd60df98ea494f4f95fb32c85d10d2d545b",
+      "visual_hash": "ec71578b276ee43566b6d6fa258669862483ebc86dc11564ac6a6d13edf556bf",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "43c25638fea7441e9893fba4bed557663a66a9c29bffb0468ce698507e0fc375",
+    "bytes": 1194671,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/5883f2c0c5ef5b9cdbd6c0c2.png",
+    "page_id": "5883f2c0c5ef5b9cdbd6c0c2",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/7cbb6bf27e2601d1a3bf87e2.jpg",
+    "crop_sha256": "cd4d08e5eb9b6be74f05f2884d28ac74b2bbbfd994ca1714ef9ff9ae8365aee1"
+  }
+}

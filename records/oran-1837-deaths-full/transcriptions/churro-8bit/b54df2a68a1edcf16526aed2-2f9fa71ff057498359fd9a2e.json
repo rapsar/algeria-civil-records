@@ -1,0 +1,125 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9f51921b4c95cc47acb6200f8283bc4a8173474cd1fd2551a299b8b22093b943",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2f9fa71ff057498359fd9a2e",
+  "page_id": "b54df2a68a1edcf16526aed2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on laid paper, single page.</PhysicalDescription>\n    <Description>Excerpt from a register, likely a maritime or legal record, detailing an incident and subsequent actions.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>bateau à vapeur le Papin, domicilié</Line>\n        <Line>avant son embarquement à Lorient</Line>\n        <Line>(Morbihan) ; fils de feu Guillaume,</Line>\n        <Line>et d' Ursule - Julie Jean, domicilié</Line>\n        <Line>à Lorient ; né le onze Octobre mil sept</Line>\n        <Line>cent quatre-vingt quatorze à Lorient,</Line>\n        <Line>inscrit sur le rôle d'équipage ; f° 16,-</Line>\n        <Line>veuf, est décédé à bord le quatorze</Line>\n        <Line>Décembre mil huit cent trente-sept,</Line>\n        <Line>à cinq heures du matin. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>En foi de quoi nous avons dressé</Line>\n        <Line>à la suite du rôle d'équipage dudit</Line>\n        <Line>bâtiment, le présent acte de décès qui</Line>\n        <Line>a été signé, après lecture par Nous,</Line>\n        <Line>et par MM. Le Melot de la</Line>\n        <Line>Baichie et Dumasse, témoin. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>A bord, les jour, mois et an que</Line>\n        <Line>dessus. Signé Le Melot, A. M.</Line>\n        <Line>Dumasse, A. Lugeol. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Pour expédition conforme à l'acte</Line>\n        <Line>de décès inscrit à la suite du rôle</Line>\n        <Line>d'équipage dudit bâtiment, f° 83,</Line>\n        <Line>laquelle a été délivré par Nous,</Line>\n        <Line>Lugeol (Alexis), Lieutenant de</Line>\n        <Line>voisine, commandant le bateau à</Line>\n        <Line>vapeur le Papin, faisant fonction</Line>\n        <Line>d'officier de l'état-civil. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Signé A. Lugeol.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Pour expéditions</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/b54df2a68a1edcf16526aed2.png",
+    "sha256": "9f51921b4c95cc47acb6200f8283bc4a8173474cd1fd2551a299b8b22093b943",
+    "width": 2250,
+    "height": 3136,
+    "format": "PNG",
+    "ink_fraction": 0.116409,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1ef39d33954be20122a6a7b990dcbfc059dbf5a6869e2aa938b506730ac54ba3",
+    "visual_hash": "77b7c5be2467943a680fc3ee9c01b86fdf864d733c720a2ab0190b7046d9c683",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 34.296088250004686,
+  "load_seconds": 2.6782309589907527,
+  "peak_mlx_bytes": 6101339375,
+  "process_peak_rss_bytes": 2150989824,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 660,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "261a7477e17ec44a87cee1a2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0018.jpg",
+    "canvas_id": "ark:/61561/a36395782fb3e2d026bfbd8030f7e966/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a36395782fb3e2d026bfbd8030f7e966/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a36395782fb3e2d026bfbd8030f7e966",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "LEPRETRE, GUILLAUME, LIBERTE"
+    },
+    "declared_width": 4341,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0018.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4341,
+    "height": 3136,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1837-deaths-full/261a7477e17ec44a87cee1a2.jpg",
+      "sha256": "7be45cef6a9716cc09abe2e77a90021900fb741e6218b816f6ce7466119e936b",
+      "width": 4341,
+      "height": 3136,
+      "format": "JPEG",
+      "ink_fraction": 0.096558,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "1063414b0fcd4f9060329f3affbdfe24dc3d5635b4c70e6358272fe48ebb4751",
+      "visual_hash": "04904e321f5358024c6a28b51ba56c2b12a8187dabcb87fbd2ce077d603c0106",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7be45cef6a9716cc09abe2e77a90021900fb741e6218b816f6ce7466119e936b",
+    "bytes": 810166,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/b54df2a68a1edcf16526aed2.png",
+    "page_id": "b54df2a68a1edcf16526aed2",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2250,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/261a7477e17ec44a87cee1a2.jpg",
+    "crop_sha256": "9f51921b4c95cc47acb6200f8283bc4a8173474cd1fd2551a299b8b22093b943"
+  }
+}

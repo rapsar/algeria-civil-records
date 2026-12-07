@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "1b96594d8d760b2b44905eb67f817b544c39fe96078faecc8837b1c4b42cb92c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0461ea718ce0206bd3b10f4f",
+  "page_id": "66bda711e58ffd9e8b4125b7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of lined paper, handwritten text in ink, with two official stamps.</PhysicalDescription>\n    <Description>Official notice regarding the publication of the 1905 birth register in Oran, Algeria, dated 1909.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <Heading type=\"other\">\n        <Line>Cent quatre-vingt Dix-neuvième et dernier feuillet le 92<Emphasis type=\"underline\">e</Emphasis> vingt - 1909</Line>\n      </Heading>\n      <Heading type=\"other\">\n        <Line>Jules Jany</Line>\n      </Heading>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE ROYAL DE PRINTEMPS ALGERIE\"/>\n      <Stamp description=\"VILLE D'ORAN BUREAU DE LA MUNICIPALITE ALGERIE\"/>\n      <Paragraph>\n        <Line>Le présent Registre des naissances de l'année</Line>\n        <Line>cent cinquante Cinq ans Sept Soixante dix sept</Line>\n        <Line>Actes a été clos et arrêté par nous, Maire de la</Line>\n        <Line>Ville d'Oran, officier de l'Etat civil, ce jour à huit, Sept</Line>\n        <Line>Octobre mil huit cent Cinquante.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Pour Le Maire, Enregistré</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'adjoint Délégué,</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Edouard Doin</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/66bda711e58ffd9e8b4125b7.png",
+    "sha256": "1b96594d8d760b2b44905eb67f817b544c39fe96078faecc8837b1c4b42cb92c",
+    "width": 2318,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.053574,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "cddaaa367270129a90029d72dfe1b556713dac502b51027ac153bbc99a03198c",
+    "visual_hash": "5a13f8d5efefa520226db64fadd72628414ed9481af0bf27b6f9970a6fae78c3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 27.92247454099561,
+  "load_seconds": 2.24390458400012,
+  "peak_mlx_bytes": 6090606049,
+  "process_peak_rss_bytes": 969064448,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 439,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3a49b5c2c826f74f0c18d1c8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0077.jpg",
+    "canvas_id": "ark:/61561/9a11280821bf7b632c0d994d4c61fa5a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9a11280821bf7b632c0d994d4c61fa5a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9a11280821bf7b632c0d994d4c61fa5a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "BARBATRO, LUIZ, BERTRAND"
+    },
+    "declared_width": 4476,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0077.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4476,
+    "info_height": 3104,
+    "width": 4476,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/3a49b5c2c826f74f0c18d1c8.jpg",
+      "sha256": "f8aed8f6b1560126d282e13400d302a6d17db92bad91f46adf079838289809c8",
+      "width": 4476,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.064697,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "71bdc9f55166b3670499cc74b8b2dfff0eb52612499b7bc415f09d9a338043ff",
+      "visual_hash": "62276d4de70caf763e008fcb66527b5d2ba5ae7b23c4bb867f96359c6754f1b8",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f8aed8f6b1560126d282e13400d302a6d17db92bad91f46adf079838289809c8",
+    "bytes": 623477,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/66bda711e58ffd9e8b4125b7.png",
+    "page_id": "66bda711e58ffd9e8b4125b7",
+    "side": "right",
+    "crop_box": [
+      2158,
+      0,
+      4476,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/3a49b5c2c826f74f0c18d1c8.jpg",
+    "crop_sha256": "1b96594d8d760b2b44905eb67f817b544c39fe96078faecc8837b1c4b42cb92c"
+  }
+}

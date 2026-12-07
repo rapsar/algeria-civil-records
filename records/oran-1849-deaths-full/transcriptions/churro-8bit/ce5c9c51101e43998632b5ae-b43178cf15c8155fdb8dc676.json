@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4f8fca5115af58673e7fe98531052e44b9e6ef743d654cab140b69600ed53f6e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b43178cf15c8155fdb8dc676",
+  "page_id": "ce5c9c51101e43998632b5ae",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of marriage applications from Oran, Algeria, dated November 1867.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>1867</Line>\n        <Line>Michel</Line>\n        <Line>Petro</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1867-11-16\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Neuf le six Novembre,</Line>\n          <Line>à midi Vingt Minutes, Devant nous Jean Felix Renaud</Line>\n          <Line>Lebon, Maire de la Ville d'Oran, Algérie) officier de</Line>\n          <Line>l'Etat civil, Sont comparus: les S<Emphasis type=\"underline\">rs</Emphasis> Bernard Pougiana,</Line>\n          <Line>Commis Négociant âgé de trente ans, domicilié &amp; de-</Line>\n          <Line>meurant à Oran, rue de la Marine, et Jean Ursambal</Line>\n          <Line>domestique, âgé de trente six ans, demeurant à Oran, Bou-</Line>\n          <Line>levard Oudinot, lesquels nous ont déclaré que le nommé</Line>\n          <Line>Michel Petro, fils légitime de Michel Petro, décédé et de</Line>\n          <Line>Agda Tudury est décédé au domicile de sa mère,</Line>\n          <Line>rue de la fontaine, à l'âge de huit ans, le cinq Novem-</Line>\n          <Line>bre courant, à huit heures du soir. Et lecture faite du présent acte</Line>\n          <Line>de décés, le S<Emphasis type=\"underline\">r</Emphasis> Ursambal ayant déclaré ne pouvoir le faire.</Line>\n          <Line>J F Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 1868</Line>\n        <Line>Salvadoro</Line>\n        <Line>Estevé</Line>\n        <Line>Veuve d'Antonio</Line>\n        <Line>Dias.</Line>\n        <Line>Espagnole.</Line>\n        <Line>Approuvé d'un</Line>\n        <Line>mote rayis nuls</Line>\n        <Line>Aravena</Line>\n        <Line>Le Maire</Line>\n        <Line>J. F. Renaud (Lebon)</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1867-11-06\">\n        <Paragraph>\n          <Line>Et l'an mil huit cent quarante neuf le six Novembre</Line>\n          <Line>midi et demie. Devant nous Jean Felix Renaud</Line>\n          <Line>(Lebon) Maire de la ville d'Oran (Algérie) Officier de</Line>\n          <Line>l'Etat Civil. Sont comparus les sieurs Aravena</Line>\n          <Line>Jacques âgé de vingt six ans, Colleteur des Marches</Line>\n          <Line>domicilié et demeurant à Oran, place d'Orléans, et Pedro</Line>\n          <Line>Diaz, âgé de vingt trois ans, boucheur, domicilié et</Line>\n          <Line>demeurant à Oran rue de Presde. Lesquels parlant</Line>\n          <Line>français ont déclaré que la nommée Salvadoro</Line>\n          <Line>Esteve, âgée de vingt six ans, natié d'Albanté</Line>\n          <Line>(Espagne), Epouse la Veuve de Antonio Dias.</Line>\n          <Line>fille légitime de Nimenta Valero, âgée de vingt ans.</Line>\n          <Line>Et lecture faite du présent acte de décés les déclarans</Line>\n          <Line>ont Signé avec nous officier de l'Etat Civil.</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud Lebon</Line>\n          <Line>Pedro Diaz</Line>\n          <Line>Aravena</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/ce5c9c51101e43998632b5ae.png",
+    "sha256": "4f8fca5115af58673e7fe98531052e44b9e6ef743d654cab140b69600ed53f6e",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.172607,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5c3a317aaa7b79b4409188784030741ff1f585aa868659293ed732646a78e3ee",
+    "visual_hash": "67f0ed8095700a9dc4fb600eca0f0d3f77c0bbf11d7445f4b247432c4a0308b5",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.018074040999636,
+  "load_seconds": 2.1469854169990867,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 955383808,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1098,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "53f3adcc0f95d04409a3c00d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0053.jpg",
+    "canvas_id": "ark:/61561/7005625abf6420863299ab2c1b47df7c/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7005625abf6420863299ab2c1b47df7c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7005625abf6420863299ab2c1b47df7c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "PETRO, MICHEL"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0053.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/53f3adcc0f95d04409a3c00d.jpg",
+      "sha256": "c5e18d92b5634b8fc50f3924a8ed60c018780a69dd30e7a9d7f69849b4a96010",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.17807,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "890512a8cd56b53b3abef812aa2660a5627c24dd6bd5ea5e3ae6455dd483644b",
+      "visual_hash": "dea6bc5e557f3468e7130592a150a0d13d613c07a9afe186ef86b8fff386fa90",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c5e18d92b5634b8fc50f3924a8ed60c018780a69dd30e7a9d7f69849b4a96010",
+    "bytes": 1107901,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/ce5c9c51101e43998632b5ae.png",
+    "page_id": "ce5c9c51101e43998632b5ae",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/53f3adcc0f95d04409a3c00d.jpg",
+    "crop_sha256": "4f8fca5115af58673e7fe98531052e44b9e6ef743d654cab140b69600ed53f6e"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2a414b055b1ed427a98a8ac531f7b1e61cbb8706118fe6e0b8802344c5a361c0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "10fba42d0995e1e04dd7e609",
+  "page_id": "68ac9c2c1b2983132cd10594",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated October 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 1097.</Line>\n        <Line>Paul Emile</Line>\n        <Line>Bonnamy.</Line>\n        <Line>français.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-10-28\">\n        <Paragraph>\n          <Line>L’an mil huit cent quarante neuf, le</Line>\n          <Line>Vingt Octobre, à Six heures et demie du matin</Line>\n          <Line>Par nous Jean Felix Renaud (lebon) Maire</Line>\n          <Line>de la Ville d’Oran (Algérie) officier de l’état</Line>\n          <Line>Civil. Sont Comparus les Suivs : Auguste</Line>\n          <Line>François Bonnamy, âgé de trente Cinq ans</Line>\n          <Line>géomètre civil du Service militaire domicilié</Line>\n          <Line>et demeurant à Oran, rue de Moscou ; Pierre</Line>\n          <Line>Jean Sudre, âgé de trente neuf ans, employé</Line>\n          <Line>à la préfecture d’Oran. domicilié et demeurant</Line>\n          <Line>en cette ville, même maison que le précédent</Line>\n          <Line>Lesquels nous ont déclaré, qu’hier dix</Line>\n          <Line>neuf Octobre à huit heures du soir, le</Line>\n          <Line>nommé Paul Emile Bonnamy, né à</Line>\n          <Line>Alger, (Algérie) fils légitime du premier</Line>\n          <Line>déclarant, et de dame Louise Roublat, âgée</Line>\n          <Line>de trente ans, Sans profession et épouse, est</Line>\n          <Line>décédé au domicile de ses parents et mère à</Line>\n          <Line>l’âge de deux ans. Et lecture</Line>\n          <Line>faite au présent acte de décès, les déclarant</Line>\n          <Line>ont signé auvers nous officier de l’état civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P Bonnamy</Line>\n          <Line>J F Renaud (lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 1098.</Line>\n        <Line>José</Line>\n        <Line>Arroyo</Line>\n        <Line>Espagno</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-10-29\">\n        <Paragraph>\n          <Line>L’an mil huit cent quarante neuf le vingt Octobre à sept</Line>\n          <Line>heures du matin devant nous, Jean Felix Renaud (lebon) Maire</Line>\n          <Line>de la ville d’Oran (Algérie) officier de l’état civil, sont comparus</Line>\n          <Line>les Sieurs José Vaene, âgé de vingt deux ans, Laparier</Line>\n          <Line>domicilié et demeurant à Oran, rue de Berlin et Eugenio</Line>\n          <Line>Arroyo, âgé de vingt deux ans, Boulangero, domicilié et</Line>\n          <Line>demeurant à Oran rue de Monaco frère du défunt, les</Line>\n          <Line>quels nous ont déclaré qu’ils sont mariés depuis</Line>\n          <Line>du soir, le nommé José Arroyo, né à Carthagène</Line>\n          <Line>frondeur de Maurice Espagne épouse de Beatriz</Line>\n          <Line>Sanchez est décédé au domicile conjugal rue de Moscou</Line>\n          <Line>à Alger le vingt huit août ; Et J’ai vu faire au</Line>\n          <Line>premier acte de décès du défunt approuvé les noms Arroyo Sanchez</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>José Vaene</Line>\n          <Line>J F Renaud (lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/68ac9c2c1b2983132cd10594.png",
+    "sha256": "2a414b055b1ed427a98a8ac531f7b1e61cbb8706118fe6e0b8802344c5a361c0",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.20636,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a18828e6ff25bd94f24642c838d6cb088da4997ccb45b6f3fd6d529572a957af",
+    "visual_hash": "b168e97b1229affcb81951ab848449ae0d0abd0702d972192f9300c96e85cd4a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.06067362497561,
+  "load_seconds": 2.228387958020903,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2026848256,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1082,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e7fef90ac06d10662faa825d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0332.jpg",
+    "canvas_id": "ark:/61561/63fabb4fbb92c326c0a263dcff8cf764/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-63fabb4fbb92c326c0a263dcff8cf764/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-63fabb4fbb92c326c0a263dcff8cf764",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BOLORINO, ANTONIO"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0332.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/e7fef90ac06d10662faa825d.jpg",
+      "sha256": "abe83d34d3b997a1a13f1c202a0a76b34f8f7760f2d1182b1d0e1747fecdef95",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.200638,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "83880ae467e40083319ce9f82bcc17e75b836dfbb4ca906cc20d0815cf2948af",
+      "visual_hash": "5b3a0ba50c5bd7048c344ef6611d618ebebe5749e1f80b93b5f57dec11432b81",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "abe83d34d3b997a1a13f1c202a0a76b34f8f7760f2d1182b1d0e1747fecdef95",
+    "bytes": 1305863,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/68ac9c2c1b2983132cd10594.png",
+    "page_id": "68ac9c2c1b2983132cd10594",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/e7fef90ac06d10662faa825d.jpg",
+    "crop_sha256": "2a414b055b1ed427a98a8ac531f7b1e61cbb8706118fe6e0b8802344c5a361c0"
+  }
+}

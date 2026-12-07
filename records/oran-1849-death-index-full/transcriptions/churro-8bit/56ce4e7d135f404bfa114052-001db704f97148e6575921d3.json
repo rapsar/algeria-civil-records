@@ -1,0 +1,127 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f08a5be4e6f1b2d6cc45c3e500966641cf9d49e10ee64dc1c69ff2358d61cbea",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "001db704f97148e6575921d3",
+  "page_id": "56ce4e7d135f404bfa114052",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of pre-printed ledger paper with handwritten entries in the left margin. Page number '13' in the top right corner.</PhysicalDescription>\n    <Description>Financial ledger page, likely from the 19th century, detailing accounts or transactions. The page is headed '13'.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>13</PageNumber>\n    </Header>\n    <Body>\n      <Table>\n        <TableRow>\n          <TableCell>\n            <Line>184<Gap reason=\"illegible\" extent=\"1 character\"/></Line>\n          </TableCell>\n          <TableCell>\n            <Line>184<Gap reason=\"illegible\" extent=\"1 character\"/></Line>\n          </TableCell>\n          <TableCell>\n            <Line>184<Gap reason=\"illegible\" extent=\"1 character\"/></Line>\n          </TableCell>\n          <TableCell>\n            <Line>184<Gap reason=\"illegible\" extent=\"1 character\"/></Line>\n          </TableCell>\n          <TableCell>\n            <Line>184<Gap reason=\"illegible\" extent=\"1 character\"/></Line>\n          </TableCell>\n          <TableCell>\n            <Line>184<Gap reason=\"illegible\" extent=\"1 character\"/></Line>\n          </TableCell>\n          <TableCell>\n            <Line>184<Gap reason=\"illegible\" extent=\"1 character\"/></Line>\n          </TableCell>\n          <TableCell>\n            <Line>184<Gap reason=\"illegible\" extent=\"1 character\"/></Line>\n          </TableCell>\n          <TableCell>\n            <Line>184<Gap reason=\"illegible\" extent=\"1 character\"/></Line>\n          </TableCell>\n          <TableCell>\n            <Line>184<Gap reason=\"illegible\" extent=\"1 character\"/></Line>\n          </TableCell>\n        </TableRow>\n      </Table>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-death-index-full/56ce4e7d135f404bfa114052.png",
+    "sha256": "f08a5be4e6f1b2d6cc45c3e500966641cf9d49e10ee64dc1c69ff2358d61cbea",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.060425,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5741be94934946f964c395b0a6094c72d7819796822106df1fac72d767bee50a",
+    "visual_hash": "df2d066b43e802467dd64b4083a49258351ac5dac7e437747cc86f17179d5c54",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 33.18905045802239,
+  "load_seconds": 2.2964711249805987,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1990082560,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 474,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e1415bd116c84a6f69d78717",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0644.jpg",
+    "canvas_id": "ark:/61561/98b6c0a6fe353dc40f5b396bcbe38f8f/canvas/12/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-98b6c0a6fe353dc40f5b396bcbe38f8f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-98b6c0a6fe353dc40f5b396bcbe38f8f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Table annuelle des décès",
+      "Date du registre": "1849"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0644.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-death-index-full/e1415bd116c84a6f69d78717.jpg",
+      "sha256": "9f5f7c30943dc81b1100ada452de09c10e975c786822c1cc909a5683ab30fae8",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.091675,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "85be1bb8bc4641add92771f196b82cf6cd5cea5557f1d64e124916632a3bc1e5",
+      "visual_hash": "8ae231563b5bbcc8d35fdb69288e973fd664b6c1184af9ee45dcde46ead83a17",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "9f5f7c30943dc81b1100ada452de09c10e975c786822c1cc909a5683ab30fae8",
+    "bytes": 685341,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-death-index-full/56ce4e7d135f404bfa114052.png",
+    "page_id": "56ce4e7d135f404bfa114052",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-death-index-full/e1415bd116c84a6f69d78717.jpg",
+    "crop_sha256": "f08a5be4e6f1b2d6cc45c3e500966641cf9d49e10ee64dc1c69ff2358d61cbea"
+  }
+}

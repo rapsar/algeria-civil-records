@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "34d1844b8d144a6ab83402c5c8274383e5fabaa496e31450df2257b6b424374a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a2b9d4b214582d5f744c2249",
+  "page_id": "f080410e45a838f51ed1309a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oron, dated July 1794, detailing the parties involved and the date of the marriage ceremony.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>113</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16o 434.</Line>\n      </MarginalNote>\n      <Stamp description=\"Circular stamp with a figure holding a shield, and text 'TIMBRE ROYAL 1F.25'\"/>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Veilla présente année, y est dû Dieu le Dieu humain</Line>\n          <Line>Courant a dix heures du matin, a l'âge de treize ans, et huit</Line>\n          <Line>mois, Sans autres renseignements, accompagne des Témoins</Line>\n          <Line>Joseph Salas, âgé de vingt trois ans, employé, domicilié</Line>\n          <Line>et demeurant à Oron, rue Philippe et Antoine Scha-</Line>\n          <Line>caluga âgé de trente trois ans, officieux, public, domici-</Line>\n          <Line>lié et demeurant à Oron, place Héber, nom nous Som-</Line>\n          <Line>mes transportés en lui ci-dessus indiqué, que la dite</Line>\n          <Line>Marie Anne Becker est réellement dudit Dieu, D'equoi</Line>\n          <Line>nous avons Pris un acte de Décès, que les dis-</Line>\n          <Line>simoins ont Signé avec Nous Officiers de l'état Civil</Line>\n          <Line>après lecture approuvé en mot cagé mul, et le mot Ami sur le</Line>\n          <Line>nom de Salas.</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lepeyret</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16o 434.</Line>\n        <Line>Marie</Line>\n        <Line>LaLlemant.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1794-07-07\">\n        <DateLine>\n          <Line>L'an mil huit Cent quarante Sept le Vingt</Line>\n          <Line>Juillet à midi Nous Charles Pascal Dupin, Maire de la</Line>\n          <Line>ville d'Oron (Calvrie) Officier d'état Civil, Sur l'avis qui nous</Line>\n          <Line>a été donné par Madame la Supérieure Directrice de</Line>\n          <Line>l'hôpital Civil d'Oron, que la nommée Marie Lalle-</Line>\n          <Line>mand, fille de Charles Lallemand, manœuvre, demeu-</Line>\n          <Line>rant à Mons-le-Roi, tante de Barbe</Line>\n          <Line>Chaton, âgé de trente neuf ans, natale de Paris</Line>\n          <Line>departement de la Marne, entrée audit hôpital</Line>\n          <Line>le Vingt Cinq Juillet présente année, y est dû Dieu</Line>\n          <Line>le Dit Sept Juillet courant, à trois heures du matin</Line>\n          <Line>à l'âge de vingt ans. Sans autres renseignements. Accompagne</Line>\n          <Line>des Témoins Antoine Charaluga, âgé de trente trois ans</Line>\n          <Line>officieux et demeurant à Oron, rue Philippe et</Line>\n          <Line>Joseph Salas, âgé de vingt trois ans, employé, domicilié et</Line>\n          <Line>demeurant à Oron même rue, nom nous Sommes transportés</Line>\n          <Line>en lui ci-dessus indiqué, et il nous a été déclaré que la dite Ma-</Line>\n          <Line>rie Lallemand est réellement dudit Dieu, D'equoi nous avons dû lire</Line>\n          <Line>le premier acte de décès, que les dits témoins ont Signé avec Nous Officiers de</Line>\n          <Line>l'état Civil approuvé le mot Ami sur le nom de Salas.</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lepeyret</Line>\n        </DateLine>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/f080410e45a838f51ed1309a.png",
+    "sha256": "34d1844b8d144a6ab83402c5c8274383e5fabaa496e31450df2257b6b424374a",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.22377,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "095f31c07024905c9ec814db2434fbb7c7617558a5f528b272c188f8d03b342e",
+    "visual_hash": "9763f18fc891c4366c2d1537a4e924aa3b60a1924da14fc86f8873c27a0a1f1d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.6701869579847,
+  "load_seconds": 2.638359083997784,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1306279936,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1122,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e24de2c4c09342e872c5d9af",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0684.jpg",
+    "canvas_id": "ark:/61561/7b68f1b17e4a280aa8acc288d9eac9a9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7b68f1b17e4a280aa8acc288d9eac9a9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7b68f1b17e4a280aa8acc288d9eac9a9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "SARBE, CLARA"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0684.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/e24de2c4c09342e872c5d9af.jpg",
+      "sha256": "1d5ca4ae0a834df622b32c89f4438cf6a880d83de2e778e61bc716e40471f774",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.245285,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "af674992ac259c2c3446516392faf7248f24c1ce026deecf7d4d7b1f3c8379ab",
+      "visual_hash": "45c449e9c855fbb69bdf3bb38c7d9c56dbcb9308665b34e54d763e24b57dc92d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1d5ca4ae0a834df622b32c89f4438cf6a880d83de2e778e61bc716e40471f774",
+    "bytes": 1338846,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/f080410e45a838f51ed1309a.png",
+    "page_id": "f080410e45a838f51ed1309a",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/e24de2c4c09342e872c5d9af.jpg",
+    "crop_sha256": "34d1844b8d144a6ab83402c5c8274383e5fabaa496e31450df2257b6b424374a"
+  }
+}

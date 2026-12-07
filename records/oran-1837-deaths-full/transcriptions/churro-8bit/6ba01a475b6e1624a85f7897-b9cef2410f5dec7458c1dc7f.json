@@ -1,0 +1,125 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7c9da6ed0f0159867b80a130e0e4b852dff902140782729d55e833bea6771556",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b9cef2410f5dec7458c1dc7f",
+  "page_id": "6ba01a475b6e1624a85f7897",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Declaration by Dominique Corveille regarding his daughter Lucile-Clementine, dated November 7, 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N° 172.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Lucile-clementine.</Line>\n        <Line>Corveille.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent trente-sept, le sept</Line>\n        <Line>novembre, à neuf heures du matin, Devant nous,</Line>\n        <Line>Lucile-clementine. charles Pascal Lefseps, officier de</Line>\n        <Line>Corveille. l'Etat-civil à oran (afrigue), est comparue</Line>\n        <Line>le sieur Dominique Corveille, âgé de</Line>\n        <Line>quarante ans, menuisier, originaire de Luc,</Line>\n        <Line>département du Var, domicilié à oran,</Line>\n        <Line>y demeurant rue mouthabor N°9 ;</Line>\n        <Line>lequel nous a déclaré, que hier à</Line>\n        <Line>cinq heures du soir, est décédée, au</Line>\n        <Line>domicile Paternel et maternel, un enfant</Line>\n        <Line>du sexe féminin, nommée Lucile-clementine</Line>\n        <Line>âgée de dix mois, née le sept Janvier</Line>\n        <Line>dernier en cette ville, fille de lui, déclarant</Line>\n        <Line>et de la dame Caroline Lefre, âgée</Line>\n        <Line>de trente-sept ans son épouse légitime.</Line>\n        <Line>La décré est constaté par certificat</Line>\n        <Line>ci-annexé du n°. le docteur Blanc.</Line>\n        <Line>Cette déclaration faite en présence</Line>\n        <Line>des sieurs Joseph Raybaud, âgé</Line>\n        <Line>de vingt-neuf ans, maréchal des</Line>\n        <Line>logis à la 5e Batterie du 5e Régiment</Line>\n        <Line>d'artillerie, caserné à la mosquée de</Line>\n        <Line>Karghenta ; et Silvestre Lannes, menuisier</Line>\n        <Line>âgé de trente-un ans, demeurant rue Napoléon</Line>\n        <Line>N°. 94. Et les dits témoins ont signé</Line>\n        <Line>avec nous, officier de l'Etat-civil, le présent acte</Line>\n        <Line>de décré ; le dit sieur Corveille a</Line>\n        <Line>déclaré ne savoir écrire.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>Silvestre Lannes. (Raybaud)</Line>\n        <Line>P. Lefseps</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/6ba01a475b6e1624a85f7897.png",
+    "sha256": "7c9da6ed0f0159867b80a130e0e4b852dff902140782729d55e833bea6771556",
+    "width": 2252,
+    "height": 3136,
+    "format": "PNG",
+    "ink_fraction": 0.127518,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "47b159c93051abdd8df092eaee25cdb9acf751d22110758134ac76a08ea3ba01",
+    "visual_hash": "bdc2d2d4adc8a03d11bed551983736c0c6b0e3956375d9426ce0d938943976f6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 37.47109649999766,
+  "load_seconds": 2.1788150829961523,
+  "peak_mlx_bytes": 6101339375,
+  "process_peak_rss_bytes": 2596372480,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 810,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c5a84b1cc03c48d320263d48",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0006.jpg",
+    "canvas_id": "ark:/61561/ec3b13181aea83c45da2c4ab7ae7089e/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ec3b13181aea83c45da2c4ab7ae7089e/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ec3b13181aea83c45da2c4ab7ae7089e",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "MONTAUDRY, [SANS]"
+    },
+    "declared_width": 4345,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0006.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4345,
+    "height": 3136,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1837-deaths-full/c5a84b1cc03c48d320263d48.jpg",
+      "sha256": "0c5c895e6767eed73b683ed3d07c3d85efa5f00e92be1581bab8d5f9fdb4a191",
+      "width": 4345,
+      "height": 3136,
+      "format": "JPEG",
+      "ink_fraction": 0.134933,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4a5e4c53fcc15779580808941d52d3063da7c80e43931d42c7874665297b6452",
+      "visual_hash": "f75817cb9a084e0469a52b187d7b97f47baaf3cbae2be6ac9e4911e5d755488c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "0c5c895e6767eed73b683ed3d07c3d85efa5f00e92be1581bab8d5f9fdb4a191",
+    "bytes": 986128,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/6ba01a475b6e1624a85f7897.png",
+    "page_id": "6ba01a475b6e1624a85f7897",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2252,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/c5a84b1cc03c48d320263d48.jpg",
+    "crop_sha256": "7c9da6ed0f0159867b80a130e0e4b852dff902140782729d55e833bea6771556"
+  }
+}

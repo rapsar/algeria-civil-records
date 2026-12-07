@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "cdae60f0ef8df17473667b4e8de58d95e9307bd94b702cda86b2afbd674ca5e4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "dd981445b5a787e9fcd828a2",
+  "page_id": "1fdaa07831893fe6dff7253b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page.</PhysicalDescription>\n    <Description>Page 312 of a French notarial register, likely from the 19th century, detailing declarations and entries related to individuals and events.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>312</PageNumber>\n    </Header>\n    <Body>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Vingt Six novembre présente année à trois heures du</Line>\n          <Line>soir le nommé Diego natif de Moula sur dit</Line>\n          <Line>fils légitime du premier déclarant et de Felipa</Line>\n          <Line>de la Cruz native de Moula âgée de vingt huit</Line>\n          <Line>ans sans profession son épouse est Décédé dans</Line>\n          <Line>l'habitation de ses auteurs à l'âge d'un an.</Line>\n          <Line>Et, lecture faite du présent acte de décès le</Line>\n          <Line>Second comparant à déclaré ne savoir écrire</Line>\n          <Line>Nous officier de l'état Civil, avons signé avec</Line>\n          <Line>le père du défunt les comparant par lettres françaises</Line>\n          <Line>Signé : Navarro et P. Lepers maire</Line>\n          <Line>Pour Copie Conforme</Line>\n          <Line>P. Lepers</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 873</Line>\n        <Line>Antonio</Line>\n        <Line>Anton</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>En mil huit cent quarante sept le</Line>\n          <Line>Vingt Sept novembre à trois heures trois quarts</Line>\n          <Line>du Soir, devant nous Charles Pascal Lepers</Line>\n          <Line>maire de la Ville d'Oran (Algérie) officier de</Line>\n          <Line>l'état Civil sont comparus les nommés Feliciana</Line>\n          <Line>Antonio natifs d'Elche province d'Alicante (Espagne)</Line>\n          <Line>âgée de vingt-un ans couturière domiciliée et</Line>\n          <Line>demeurant à Oran rue de Berlin et Salvador</Line>\n          <Line>Gonzalez âgé de vingt cinq ans journalier domi=</Line>\n          <Line>cilié et demeurant à Oran rue Bassano lesquels</Line>\n          <Line>nous ont déclaré que ce jour d'hui Vingt Sept</Line>\n          <Line>novembre présente année à sept heures du</Line>\n          <Line>matin le nommé Antonio natif de Oran</Line>\n          <Line>fils légitime du sieur Vicente Anton, natif</Line>\n          <Line>d'Elche surdit âgé de quarante ans journalier domici=</Line>\n          <Line>lié et demeurant à Oran même maison que sa</Line>\n          <Line>fille déclarantes et de Ana Maria Alonso nata=</Line>\n          <Line>ve d'Elche âgée de trente huit ans sans profession</Line>\n          <Line>son épouse est Décédé dans l'habitation de</Line>\n          <Line>ses auteurs à l'âge d'un an et trois mois</Line>\n          <Line>Et, lecture faite du présent acte de décès</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/1fdaa07831893fe6dff7253b.png",
+    "sha256": "cdae60f0ef8df17473667b4e8de58d95e9307bd94b702cda86b2afbd674ca5e4",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.06868,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9c81bf47387e8115ac019ac7a319a5488de93553eb8891ea24d437b03efb88e1",
+    "visual_hash": "9488b73d712e420ce891251101760afe2fd981b7003d25aa38f31bbee6160a6b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 37.739930166018894,
+  "load_seconds": 2.1647905000136234,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2284601344,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 884,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "63efb7096f0cef2e5f0d8b35",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0484.jpg",
+    "canvas_id": "ark:/61561/b265f7756c43b06e9ba8ed283a8ad43a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b265f7756c43b06e9ba8ed283a8ad43a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b265f7756c43b06e9ba8ed283a8ad43a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "ANTON, ANTONIO"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0484.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4314,
+    "info_height": 3168,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/63efb7096f0cef2e5f0d8b35.jpg",
+      "sha256": "1094ec7e8a0f7773edd284143c40c003587f4fbbc5111e7332982ce9934c3d10",
+      "width": 4314,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.062714,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d45103edf37754dd45383fc02d833d5bda3b5216bb33a6dad8d5df3b1a1f38bc",
+      "visual_hash": "8d16c08d646f5e988a5c2d2b7025ed60a0fe5c81a3fae747912c6a9089a4ce0e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1094ec7e8a0f7773edd284143c40c003587f4fbbc5111e7332982ce9934c3d10",
+    "bytes": 676883,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/1fdaa07831893fe6dff7253b.png",
+    "page_id": "1fdaa07831893fe6dff7253b",
+    "side": "right",
+    "crop_box": [
+      2077,
+      0,
+      4314,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/63efb7096f0cef2e5f0d8b35.jpg",
+    "crop_sha256": "cdae60f0ef8df17473667b4e8de58d95e9307bd94b702cda86b2afbd674ca5e4"
+  }
+}

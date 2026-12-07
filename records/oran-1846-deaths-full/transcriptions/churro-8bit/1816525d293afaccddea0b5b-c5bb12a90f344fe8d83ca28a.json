@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "83cc8dc2d4aa1d083e09dd41d023ba1f276f039f5f300df10061f0aeb4f15a12",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c5bb12a90f344fe8d83ca28a",
+  "page_id": "1816525d293afaccddea0b5b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper. Contains a fiscal stamp.</PhysicalDescription>\n    <Description>Record of a birth registration in Oran, Algeria, dated September 11, 1848, detailing the parents and the birth.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>Al 225</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE ROYAL 1F25\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N° 659</Line>\n        <Line>Enfants mort-né de</Line>\n        <Line>Francisca Antonia</Line>\n        <Line>Molina</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-09-11\">\n        <Paragraph>\n          <Line>de Bartolome Mio, natif dudit Pétrel, âgé</Line>\n          <Line>de dix neuf ans, journalier, domicilié et demeurant</Line>\n          <Line>à Pétrel, Susdit, est décidé dans son habitation.</Line>\n          <Line>Et l'etat civil du présent acte de Décès, les compar-</Line>\n          <Line>sans ont déclaré ne savoir écrire, Nous Officiers</Line>\n          <Line>de l'etat civil avons signé avec le sieur Hyppolite</Line>\n          <Line>Dumain, employé en cette Mairie lequel ayant</Line>\n          <Line>prêté serment entre nos mains, nous a servi</Line>\n          <Line>d'interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Lejeune</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1848-09-11\">\n        <DateLine>\n          <Line>L'an mil huit cent quarante huit le onze</Line>\n          <Line>Septembre, à deux heures et demie de selevée, Nous</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Charles Pascal Lepers, Maire de la ville d'Oran (algerie)</Line>\n          <Line>officiers de l'état civil, sur l'avis qui nous a été donné</Line>\n          <Line>par Madame la supérieure Doctriée de l'hôpital civil</Line>\n          <Line>d'Oran, nous sommes transporté au dit lair, accompa-</Line>\n          <Line>gné des sieurs Joseph Charles Mezin, âgé de trente sept ans,</Line>\n          <Line>employé, domicilié, et demeurant à Kerganthal, ban-</Line>\n          <Line>lieue d'Oran, et Joaquin Grech, âgé de vingt un ans</Line>\n          <Line>employé, domicilié et demeurant à Oran, rue</Line>\n          <Line>Napoléon, et la nous avons reconnu que la nommée</Line>\n          <Line>Francisca Antonia Molina natale de saint Paul</Line>\n          <Line>departement de la Drôme, âgée de dix sept ans.</Line>\n          <Line>Célebataire, sans profession, fille de François et d'antonette</Line>\n          <Line>Bosse, entré au dit hopital le dix Septembre</Line>\n          <Line>onze Septembre dix ans, aujourdhui</Line>\n          <Line>en ce Septembre dix ans, lequel nous est présenté</Line>\n          <Line>sans vie, l'accouchement à eu lieu à deux heures du</Line>\n          <Line>matin, Depuis nous avons dressé le présent</Line>\n          <Line>acte que les dits témoins, ont signé avec nous officiers</Line>\n          <Line>de l'état civil, après lecture faite.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. Grech</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lejeune</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/1816525d293afaccddea0b5b.png",
+    "sha256": "83cc8dc2d4aa1d083e09dd41d023ba1f276f039f5f300df10061f0aeb4f15a12",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.162476,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "71cd11b18226cdd462feb0ac3eb31c9be1f908f7dd1faed4c73f3b7a7f380a6f",
+    "visual_hash": "9abf812d706fe0f47b1b238ea2bb2dbb60d763d81ce7f9bc68e02ef5d2ee976c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.04155824999907,
+  "load_seconds": 2.0906503750011325,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1218052096,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1022,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "131e5b189ad00f48c3fbc915",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0465.jpg",
+    "canvas_id": "ark:/61561/55ad1acf3b471ccc1d74cb7c98ebf0e4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-55ad1acf3b471ccc1d74cb7c98ebf0e4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-55ad1acf3b471ccc1d74cb7c98ebf0e4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "MASSARD, JOSEPHINE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0465.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/131e5b189ad00f48c3fbc915.jpg",
+      "sha256": "62858f92e5c303d97c7ff9f42de4988c9dcbe3b7618140b3028c5ca223b24aec",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.153656,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "073f6d4c66bdb44c8dc37e4d578bee25f62da6017d31b8dbac56ef4e218a7d45",
+      "visual_hash": "ccecdcfc991a000a899db7564f0b494e8d4504f902203400dfac685deb387059",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "62858f92e5c303d97c7ff9f42de4988c9dcbe3b7618140b3028c5ca223b24aec",
+    "bytes": 1096979,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/1816525d293afaccddea0b5b.png",
+    "page_id": "1816525d293afaccddea0b5b",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/131e5b189ad00f48c3fbc915.jpg",
+    "crop_sha256": "83cc8dc2d4aa1d083e09dd41d023ba1f276f039f5f300df10061f0aeb4f15a12"
+  }
+}

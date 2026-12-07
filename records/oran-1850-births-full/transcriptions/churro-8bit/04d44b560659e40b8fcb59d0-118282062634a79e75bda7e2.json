@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4ee7478d8bbc845314b29cdf4e5c8cf03c646e62e1e273d38c50ce9962ca1acd",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "118282062634a79e75bda7e2",
+  "page_id": "04d44b560659e40b8fcb59d0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from Oran, Algeria, dated September 28, 1858, concerning a child abduction.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N. 740.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 741.</Line>\n        <Line>Luiz</Line>\n        <Line>Carregna</Line>\n        <Line>Exp<Emphasis type=\"underline\">onat</Emphasis></Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-09-28\">\n        <Paragraph>\n          <Line>En neuf heures du Quinze, le vingt huit Septembre a trois</Line>\n          <Line>heures de relevée, devant nous Pierre Nicolas Edouard, <Emphasis type=\"underline\">délégué</Emphasis></Line>\n          <Line>de la ville d'Oran (Algérie) adjoint au maire de la ville d'Oran (Algérie).</Line>\n          <Line>Délégué pour remplir les fonctions d'officier de l'état civil, par un préfet</Line>\n          <Line>du mairie, est comparu le sieur Eugène Jean Baptiste</Line>\n          <Line>Chavasin, âgé de trente six ans, charretier, né à Feuguerolles,</Line>\n          <Line>domicilié, demeurant à la maison de la rue Faubourg d'Oran, le</Line>\n          <Line>quatorze a dix huit que le vingt huit Septembre courant à sept heures du soir</Line>\n          <Line>seul dans son habitation un enfant dix-sept mois, qui est nom</Line>\n          <Line>primitif celui désirant le dame Lucie Chalabas, native</Line>\n          <Line>de Villessous (Marthe), âgé de trente trois ans,</Line>\n          <Line>sans profession, son épouse légitime demeurant pour lui, et donne</Line>\n          <Line>à l'enfant le prénom de <Emphasis type=\"underline\">Annette</Emphasis>, en présentation de</Line>\n          <Line>declarations faite en présence de <Emphasis type=\"underline\">Jean Praxy</Emphasis>, âgé de trente deux ans,</Line>\n          <Line>maçon, domicilié, demeurant à la même, et <Emphasis type=\"underline\">Jean Louis</Emphasis></Line>\n          <Line>Marguillanez, âgé de trente cinq ans, menuisier, domicilié,</Line>\n          <Line>demeurant même lieu que le précédent, et <Emphasis type=\"underline\">Lucien</Emphasis> faute sa présence</Line>\n          <Line>ont, en comparant par leur signataire officier</Line>\n          <Line>adjoint délégué</Line>\n          <Line>Marguillanez</Line>\n          <Line>Chavasi<Emphasis type=\"underline\">er</Emphasis></Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'annuit trente huit Cinquante le vingt Septembre à quatorze heures du</Line>\n          <Line>soir, devant nous Pierre Nicolas Edouard, d'adjoint au maire de la ville</Line>\n          <Line>d'Oran (Algérie) délégué pour remplir les fonctions d'officier de l'état civil,</Line>\n          <Line>pour enregistrer ce matin, est comparu le sieur Auguste Félix Spivak,</Line>\n          <Line>employé à l'hôpital civil d'Oran, âgé de trente un ans, domicilié</Line>\n          <Line>demeurant au dit Oran rue Saint-Joseph, lequel nous a déclaré</Line>\n          <Line>que le vingt huit Septembre courant à dix heures du soir, la nommée</Line>\n          <Line>Maria Carregna, native de Kozelos (Egyp<Emphasis type=\"underline\">te</Emphasis>) âgé de vingt trois</Line>\n          <Line>ans, sans profession, est amenée au dit hôpital d'un enfant</Line>\n          <Line>d'un enfant du nom <Emphasis type=\"underline\">Mousenid</Emphasis>, qui nous est présenté et fait déposer</Line>\n          <Line>en nomme Banquet, on déclare vouloir donner le prénom de <Emphasis type=\"underline\">Luiz</Emphasis></Line>\n          <Line>en présentation de déclarations faite en présence desdits A. Spivak</Line>\n          <Line>et A. Spivak</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Adjoint délégué</Line>\n          <Line>P. Valensi<Emphasis type=\"underline\">an</Emphasis></Line>\n          <Line>E. Thiery</Line>\n          <Line>P. Valensi<Emphasis type=\"underline\">an</Emphasis></Line>\n          <Line>E. Thiery</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/04d44b560659e40b8fcb59d0.png",
+    "sha256": "4ee7478d8bbc845314b29cdf4e5c8cf03c646e62e1e273d38c50ce9962ca1acd",
+    "width": 2318,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.088226,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b6f009d5904ed6885aab37a94eff8cbe40f6d0362c7f2c6c0f729931405e0b57",
+    "visual_hash": "4cf8e7e23c41122f489e3ed226daf2e8a5c3859e81004e00756ea7989a8c4f02",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.54147487499722,
+  "load_seconds": 2.1914327499980573,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1917009920,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1261,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "038006b006eefdeee18c3086",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0068.jpg",
+    "canvas_id": "ark:/61561/bce7aff366cef2228bbcd629cca88acb/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-bce7aff366cef2228bbcd629cca88acb/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-bce7aff366cef2228bbcd629cca88acb",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "CHEVALIER, ANNETTE"
+    },
+    "declared_width": 4477,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0068.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4477,
+    "info_height": 3104,
+    "width": 4477,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/038006b006eefdeee18c3086.jpg",
+      "sha256": "343af86d027d3b683989c987f8d59f9686a1aad310c6c9b16637dde1df03342f",
+      "width": 4477,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.070557,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "162aeac54ed349744b66bb418a380ddf51bcbfe9b312cc697367983114c84df6",
+      "visual_hash": "41c42c99c2a3153c18cf768ef3cb59ef3bdd4cbaa1f4f3dff9715cb8b02f8c25",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "343af86d027d3b683989c987f8d59f9686a1aad310c6c9b16637dde1df03342f",
+    "bytes": 783710,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/04d44b560659e40b8fcb59d0.png",
+    "page_id": "04d44b560659e40b8fcb59d0",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2318,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/038006b006eefdeee18c3086.jpg",
+    "crop_sha256": "4ee7478d8bbc845314b29cdf4e5c8cf03c646e62e1e273d38c50ce9962ca1acd"
+  }
+}

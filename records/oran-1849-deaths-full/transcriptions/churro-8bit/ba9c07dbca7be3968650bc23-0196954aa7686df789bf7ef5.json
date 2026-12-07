@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "02a090b2b36e3f0a6fb4c422326731d349b90ff56fa0cf09ca62771819bed23c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0196954aa7686df789bf7ef5",
+  "page_id": "ba9c07dbca7be3968650bc23",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book. The page contains two distinct entries.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, likely from the 19th century, detailing witness testimonies and related official acts.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>74</PageNumber>\n      <FolioNumber>f. 22</FolioNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2159.</Line>\n        <Line>Chétien</Line>\n        <Line>Antonin</Line>\n        <Line>français</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L’an mil huit Cent quarante neuf, le onze Décembre</Line>\n          <Line>à huit heures du matin, devant nous, Jean Jérémie Lebon,</Line>\n          <Line>mairie de la Ville d’Oran, Algérie, officier de l’Etat</Line>\n          <Line>civil, sont comparus les Sieurs Léon Frédéric Grault, infirmier</Line>\n          <Line>major, âgé de Vingt cinq ans, domicilié demeurant à l’hôpital</Line>\n          <Line>militaire d’Oran, et Louis Gauhé, soldat de première Classe, âgé</Line>\n          <Line>de Vingt Six ans domicilié à demeurant au même lieu que le précédent;</Line>\n          <Line>lesquels nous ont déclaré que le seize Octobre dernier à huit heures du</Line>\n          <Line>soir, le nommé Chétien Antonin, pionnier à la première</Line>\n          <Line>Compagnie de pionniers de discipline, fils de Chétien et de</Line>\n          <Line>Ve Catherine Bosch, né à Wingen (Bas Rhin), est décédé à</Line>\n          <Line>l’hôpital militaire d’Oran, à l’âge de Vingt sept ans; Et</Line>\n          <Line>lecture faite du présent acte de décès, les comparants ont signé</Line>\n          <Line>avec nous, officier de l’Etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Léon Frédéric Grault</Line>\n          <Line>J. J. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2160</Line>\n        <Line>Jean Baptiste</Line>\n        <Line>Louis françois</Line>\n        <Line>Bardoux</Line>\n        <Line>française</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L’an mil huit Cent quarante neuf le onze Décembre, à huit heures</Line>\n          <Line>Quinze minutes du matin, devant nous Jean Jérémie Lebon,</Line>\n          <Line>mairie de la Ville d’Oran, Algérie, officier de l’Etat civil, sont comparus</Line>\n          <Line>les Sieurs Léon Frédéric Grault, infirmier major, âgé de Vingt cinq ans,</Line>\n          <Line>domicilié à demeurant au même lieu que le précédent, lesquels nous ont déclaré</Line>\n          <Line>que le seize Octobre dernier à Sept heures du soir, le nommé Jean</Line>\n          <Line>Baptiste Louis François Bardoux, premier Soldat à la deuxième</Line>\n          <Line>Compagnie active du 10e d’Ordonnance du 2e régiment d’artillerie</Line>\n          <Line>de Paris (Seine), fils de Louis Simon, et de Marie Louise Gertrude</Line>\n          <Line>Guinard, est décédé à l’hôpital militaire d’Oran, à l’âge de trente un ans. Et lecture</Line>\n          <Line>faite du présent acte de décès, les Comparants ont signé avec nous</Line>\n          <Line>officier de l’Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Léon Frédéric Grault</Line>\n          <Line>J. J. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/ba9c07dbca7be3968650bc23.png",
+    "sha256": "02a090b2b36e3f0a6fb4c422326731d349b90ff56fa0cf09ca62771819bed23c",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.144135,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0c4ac8831ba0fc31e478745ffd162b3f1184a0c2e7e87a414dd8da24085bb7df",
+    "visual_hash": "23c3cf6ff86433d8e0289b863138572c4969ac733369f8f65ba0a1077e385edc",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.04640495800413,
+  "load_seconds": 2.3216140419826843,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1228406784,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1106,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d93dae4b3e142bc374404da5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0126.jpg",
+    "canvas_id": "ark:/61561/336df782322123d770cd3ea46a2dda81/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-336df782322123d770cd3ea46a2dda81/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-336df782322123d770cd3ea46a2dda81",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BARDOUX, JEAN, BAPTISTE, LOUIS, FRANCOIS"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0126.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/d93dae4b3e142bc374404da5.jpg",
+      "sha256": "db93396c1f470c349a6d59418e71ccf22e390aea177de1f3e935933a720e49f1",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.144012,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6d381cdf010946282bdd98f8ef1d77fb7c8513d648773af1837f2034e34880b1",
+      "visual_hash": "f8e9497e11517b14eea14ed5ba38d298624d5dafa29d764425ee5d1a7e0f9599",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "db93396c1f470c349a6d59418e71ccf22e390aea177de1f3e935933a720e49f1",
+    "bytes": 1016248,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/ba9c07dbca7be3968650bc23.png",
+    "page_id": "ba9c07dbca7be3968650bc23",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/d93dae4b3e142bc374404da5.jpg",
+    "crop_sha256": "02a090b2b36e3f0a6fb4c422326731d349b90ff56fa0cf09ca62771819bed23c"
+  }
+}

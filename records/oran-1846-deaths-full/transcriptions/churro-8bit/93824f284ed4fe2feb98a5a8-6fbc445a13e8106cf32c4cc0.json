@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "deccf8336a57d2ad8b5272b56aee82f87ff0add7ebd8226aae287413a2b6638a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6fbc445a13e8106cf32c4cc0",
+  "page_id": "93824f284ed4fe2feb98a5a8",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration in Oran, Algeria, dated December 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>63</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE ROYAL 1.25\"/>\n      <Paragraph>\n        <Line>Nous Charles Pascal Lepesps, Maire de la ville</Line>\n        <Line>d'Oran (algérie) officier de l'état civil, sont comparus</Line>\n        <Line>les suivis Guillaume Garrette, nais de Saint Feliu</Line>\n        <Line>d'amon, arrondissement de Perpignan, département</Line>\n        <Line>des Pyrénées orientales, âgé de trente trois ans, Sous</Line>\n        <Line>brigadier des douanes, domicilié et demeurant à</Line>\n        <Line>Oran, rue de la Marine; et Simon Ferratgé,</Line>\n        <Line>âgé de trente ans, plâtrur, domicilié et demeurant</Line>\n        <Line>rue de Tunisie n° 5. lesquels nous ont déclaré</Line>\n        <Line>qu'hier onze Décembre présente année, à</Line>\n        <Line>dix heures du soir, la nommée Marie Victorine</Line>\n        <Line>née à Oran le Vingt cinq novembre dernier, fille</Line>\n        <Line>légitime du premier déclarant, et de Dame Margue-</Line>\n        <Line>rite Marie Rose Mack, natié de Clarita, arron-</Line>\n        <Line>dissement Sus dit, âgé de trente sept ans, sans</Line>\n        <Line>profession son épouse. est décédée dans l'habitation</Line>\n        <Line>de ses auteurs après avoir vécu seize jours. Et</Line>\n        <Line>après lecture du présent acte de deuil, les comparans</Line>\n        <Line>ont signé avec nous officier de l'état civil. approuvé</Line>\n        <Line>le mot Décembre surchargé. le second comparant domi-</Line>\n        <Line>cilié et demeurant à Oran, rue de Tunisie n° 5.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Garrette</Line>\n        <Line>Ferratgé</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lepesps</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 964</Line>\n        <Line>Michel</Line>\n        <Line>Bau</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante six, le douze</Line>\n        <Line>Décembre, à huit heures et demie du matin ;</Line>\n        <Line>Nous Charles Pascal Lepesps, Maire de la Ville</Line>\n        <Line>d'Oran (algérie) officier de l'état civil, sur</Line>\n        <Line>l'avis qui nous a été donné par Mr Baudet</Line>\n        <Line>officier d'administration Comptable de l'hôpital</Line>\n        <Line>militaire de cette Ville, que le nommé Michel</Line>\n        <Line>Bau, Nativé de Pigeas, Département de la</Line>\n        <Line>Dordogne, fils de Pierre, et de Jeanne</Line>\n        <Line>Mangier, Cibibataine, Colon, Domicilié et</Line>\n        <Line>demeurant hors Ville, au ravin de Basclain</Line>\n        <Line>entré au dit hôpital le Vingt neuf octobre</Line>\n        <Line>présente année, y est décédé le neuf Décembre</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/93824f284ed4fe2feb98a5a8.png",
+    "sha256": "deccf8336a57d2ad8b5272b56aee82f87ff0add7ebd8226aae287413a2b6638a",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.192505,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a548fcb2389d73e2a8afcd75bd2ec5d648564b926037bfb304775fdf55ac2893",
+    "visual_hash": "4716e1742bb06dc64a34c7c201b6087a34bf718110a9b1c5e5efd7144260e8e6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.45460674999049,
+  "load_seconds": 2.130918416980421,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2101772288,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 981,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "68675f7b7ee0b448026a317d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0582.jpg",
+    "canvas_id": "ark:/61561/3d0ba25086ffdd358ac18760c5076b73/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3d0ba25086ffdd358ac18760c5076b73/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3d0ba25086ffdd358ac18760c5076b73",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "ALFONSI, ANTOINE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0582.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/68675f7b7ee0b448026a317d.jpg",
+      "sha256": "81cda6e8ce7a32e66e8ec23fe7563a68b29091185639ee802c909c1e8527faa8",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.195679,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "340932e4ec4e6ebe234cb1bc39d42b9bf4f5591b19931bd73d5690b14215adaa",
+      "visual_hash": "11cad786c394ee33d7720f639d3a7f0fcfa490c37d2da37965e3b74feed81ecf",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "81cda6e8ce7a32e66e8ec23fe7563a68b29091185639ee802c909c1e8527faa8",
+    "bytes": 1284612,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/93824f284ed4fe2feb98a5a8.png",
+    "page_id": "93824f284ed4fe2feb98a5a8",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/68675f7b7ee0b448026a317d.jpg",
+    "crop_sha256": "deccf8336a57d2ad8b5272b56aee82f87ff0add7ebd8226aae287413a2b6638a"
+  }
+}

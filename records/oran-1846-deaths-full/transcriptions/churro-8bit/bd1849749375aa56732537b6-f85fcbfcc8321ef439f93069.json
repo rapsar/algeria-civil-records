@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a426c5fff60627f0fd23666e3723557c64c19724964c8fc6a5e8b2b9c80c8c9a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f85fcbfcc8321ef439f93069",
+  "page_id": "bd1849749375aa56732537b6",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration or similar official act, likely from Oran, Algeria, dated April 1846.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°207</Line>\n        <Line>Jean</Line>\n        <Line>Yunker</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Natif d'aliante en Espagne, âgé de Vingt Sept</Line>\n          <Line>ans, tailleur d'habits, domicilié et demeurant à Oran,</Line>\n          <Line>rue Napoléon N° 18. et Jose Guilabert, âgé</Line>\n          <Line>de trente un ans, maçon, Domicilié et demeurant</Line>\n          <Line>à Oran, rue d'antibes N° 2. lesquels nous ont</Line>\n          <Line>declaré qu'hier, Douze Avril presente année</Line>\n          <Line>à deux heures après midi, le nommé Jose Maria,</Line>\n          <Line>né en cette Ville, le Six fevrier, mil huit cent quarante</Line>\n          <Line>Six, fils légitime du premier declarant, et de Dame</Line>\n          <Line>Vuentu Perez, native du dit aliainte, âgé de</Line>\n          <Line>Vingt neuf ans, Cigarrière, son épouse; est décidé</Line>\n          <Line>au domicile de ses auteurs à l'âge de Deux</Line>\n          <Line>mois Six jours. Et après lecture du présent acte</Line>\n          <Line>de dits les Comparans, parlant Français ont</Line>\n          <Line>signé avec nous officier de l'Etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Benderamet Josef Guilabert Le Maire</Line>\n          <Line>P. Lepepht</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent trente six au mois</Line>\n          <Line>de avril à deux heures du releve; Nous Berthe</Line>\n          <Line>Pascal Lemesp, Maire de la ville d'oran (Algérie) officier</Line>\n          <Line>de l'état civil, avons reçu de Mr. Ader, officier</Line>\n          <Line>d'administration comptable de l'hôpital militaire de</Line>\n          <Line>cette ville, l'avis que le sieur Jean Yunker, natif</Line>\n          <Line>d'Inwiller, département de la Meurthe, manœuvre</Line>\n          <Line>Veuf, de Marianne Val, domicilié et demeurant à</Line>\n          <Line>Oran, rue de Peres, fils de Jean Baptiste, et de Marguerite</Line>\n          <Line>Desmoue, entré au dit hôpital le six avril presente année</Line>\n          <Line>y est décidé le dix courant, à sept heures du soir,</Line>\n          <Line>âge de quarante sept ans. Accompagné des suivants</Line>\n          <Line>Joseph Charles Mezin, âgé de trente sept ans, employé</Line>\n          <Line>domicilié et demeurant à Marguntthoff banlieue d'oran,</Line>\n          <Line>et antoine Scharaluga, âgé de trente deux ans</Line>\n          <Line>Concierge de cette maison, y demeurant domicilié à</Line>\n          <Line>Oran, Nous nous sommes transportés au hôtel ci dessus</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/bd1849749375aa56732537b6.png",
+    "sha256": "a426c5fff60627f0fd23666e3723557c64c19724964c8fc6a5e8b2b9c80c8c9a",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.199783,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c325e8fe777fdd99f3a0821386ec46d9b8a9e4fd4959d4a14af8fdd6b204852e",
+    "visual_hash": "af7ad254913cb1c14019b7be4023a130b004f29a0b06a417c206b9c93ab0f4d0",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.553846625000006,
+  "load_seconds": 2.460052791982889,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1159069696,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 944,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "138392f5b7b894c485c29d2d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0314.jpg",
+    "canvas_id": "ark:/61561/8458ea28ce5002080129d25833544dd4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8458ea28ce5002080129d25833544dd4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8458ea28ce5002080129d25833544dd4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "YUNKER, JEAN"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0314.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/138392f5b7b894c485c29d2d.jpg",
+      "sha256": "2ed53fd0bf3f203838a49c43d76fb7657b5ddd18af8782203a684f282615efde",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.188751,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fd3ae57ce843fb0154a98bda5c937fcee01ebd3fe25d26d7ed2cf4db417e802c",
+      "visual_hash": "5a1fc46b02e184c8525e812a897e24596aa2aa5184fdf7042abb6a6ec4befa37",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2ed53fd0bf3f203838a49c43d76fb7657b5ddd18af8782203a684f282615efde",
+    "bytes": 1159446,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/bd1849749375aa56732537b6.png",
+    "page_id": "bd1849749375aa56732537b6",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/138392f5b7b894c485c29d2d.jpg",
+    "crop_sha256": "a426c5fff60627f0fd23666e3723557c64c19724964c8fc6a5e8b2b9c80c8c9a"
+  }
+}

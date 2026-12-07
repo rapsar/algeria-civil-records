@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "15940f2ce3f759092cac4bb67bf2b161f761b7cab5280fc4ce4ef9ad8aa625d7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2d1a62d57006e19c09b60bc2",
+  "page_id": "e6e25004e230d763458b3368",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, page 84.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated April 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>84</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c OUDJDA\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 321.</Line>\n        <Line>Vicenta</Line>\n        <Line>Rosalia</Line>\n        <Line>Pastor</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-19\">\n        <Paragraph>\n          <Line>L'université Cent Cinquante huit Avril à deux heures</Line>\n          <Line>du soir après midi, devant nous François Bernard Lebon, chanoine de</Line>\n          <Line>la Ligue d'Oran, maire de la ville d'Oran, algérie, officier de l'Etat</Line>\n          <Line>civil et Comparant, Etienne Juan Pastor, natif de Cherbourg province</Line>\n          <Line>d'Espagne, demeurant à Oran place Blanche, lequel nous a déclaré que le jour d'hier</Line>\n          <Line>avril courant à deux heures du matin, il est entré dans son habitation</Line>\n          <Line>en compagnie du concours de son épouse et de son fils, et de</Line>\n          <Line>donne Antonia Ayello, née de la rue du même lieu, qui a déclaré que</Line>\n          <Line>le lendemain, sans profiter de son état de femme, a donné à ce</Line>\n          <Line>lui, déclarant avoir donné à l'enfant le prénom de Vicenta Rosalia,</Line>\n          <Line>et a présenté les déclarations faites en présence du sieur Antoine</Line>\n          <Line>Bolengios, charcutier, âgé de vingt huit, domicilié et demeurant à</Line>\n          <Line>Oran, place Kohler, et Françoise Pomares, sa demoiselle, âgée de</Line>\n          <Line>vingt ans, domiciliée et demeurant à Oran, place de la</Line>\n          <Line>Sudure, faites en présence d'entre eux, et lesquelles déclarations</Line>\n          <Line>ont été écrites, et nous avons signé avec les sieurs</Line>\n          <Line>Joseph Salas, intitulé partie en cette maison Le Maire</Line>\n          <Line>J. P. Dureau</Line>\n          <Line>Chabas</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 322.</Line>\n        <Line>Marie</Line>\n        <Line>Thérèse</Line>\n        <Line>Tullot</Line>\n        <Line>Française</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-21\">\n        <Paragraph>\n          <Line>L'université Cent Cinquante huit avril, à deux heures et demie</Line>\n          <Line>de la soirée, nous François Bernard Lebon, chanoine de la Ligue d'Oran,</Line>\n          <Line>maire de la ville d'Oran, algérie, officier de l'Etat civil et Comparant,</Line>\n          <Line>et le sieur Gabriel Tullot, natif de Ségur, dans la province de</Line>\n          <Line>Cherbourg, âgé de trente sept ans, domicilié et demeurant à</Line>\n          <Line>Oran, rue montebello, maison charronnet, lequel nous a déclaré que</Line>\n          <Line>le jour d'hier, à trois heures du soir, il est entré dans</Line>\n          <Line>l'habitation en compagnie de ses femmes, qu'il nous a présenté et lui</Line>\n          <Line>déclarant être dame Emmanuelne Garcia, née de novation,</Line>\n          <Line>province d'Espagne, âgée de vingt huit ans, sans profession,</Line>\n          <Line>son épouse légitime demeurant avec lui, et il a déclaré vouloir donner à</Line>\n          <Line>l'enfant le prénom de Marie Thérèse, ces présentations et</Line>\n          <Line>déclarations faites en présence des sieurs Perigal, ancien employé, âgé</Line>\n          <Line>de cinquante trois ans, domicilié et demeurant à Oran, rue</Line>\n          <Line>guillotin, et Joseph Berger, marchand de vins, âgé de trente</Line>\n          <Line>onze ans, domicilié et demeurant à Oran, rue marquis, lesquels</Line>\n          <Line>comparants ont signé avec nous officier de l'état civil.</Line>\n          <Line>Le Maire</Line>\n          <Line>J. P. Dureau</Line>\n          <Line>Chabas</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>G. Gabriel Tullot</Line>\n        <Line>Perigal</Line>\n        <Line>Joseph Berger</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/e6e25004e230d763458b3368.png",
+    "sha256": "15940f2ce3f759092cac4bb67bf2b161f761b7cab5280fc4ce4ef9ad8aa625d7",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.165314,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "93e02b767d9efce5ed3c83abc328c51fba44f8fa5666612451823774c035e011",
+    "visual_hash": "5a6b593f4fe009e2e9748d03ec20db3f7b1d326d345cac084b9eeee581d7d75d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.636345750001055,
+  "load_seconds": 2.123182250001264,
+  "peak_mlx_bytes": 6067194177,
+  "process_peak_rss_bytes": 1382268928,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1312,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "256148c614341370273c72bb",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0670.jpg",
+    "canvas_id": "ark:/61561/2345439df1c7de2b5e1f41fd7d55fc23/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2345439df1c7de2b5e1f41fd7d55fc23/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2345439df1c7de2b5e1f41fd7d55fc23",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "MARTINEZ, FRANCISCO"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0670.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/256148c614341370273c72bb.jpg",
+      "sha256": "831cbf11a06954dbe4bf1334c67a2407e0527eb78b98b7e19b713974f3ce03b4",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.156662,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "492cabc2868f21eaf3a49e7f733d9ac610c9d6214afe33c9894fab3b483bb794",
+      "visual_hash": "9d29e8b2e5d95691ce2504d17f0b26963340490158f271dc6cd384193b89c6b9",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "831cbf11a06954dbe4bf1334c67a2407e0527eb78b98b7e19b713974f3ce03b4",
+    "bytes": 1410552,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/e6e25004e230d763458b3368.png",
+    "page_id": "e6e25004e230d763458b3368",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/256148c614341370273c72bb.jpg",
+    "crop_sha256": "15940f2ce3f759092cac4bb67bf2b161f761b7cab5280fc4ce4ef9ad8aa625d7"
+  }
+}

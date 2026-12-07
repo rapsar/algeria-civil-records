@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "562738eb3fba415c61a998348db54a9b2321735c7ea4616ba7818dd5e5e1cb9f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "68d0c8198b4cb8ff40084c4b",
+  "page_id": "7072be45321ae4c53d0284d4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper. Contains a fiscal stamp.</PhysicalDescription>\n    <Description>Page from a French civil register, likely from Oran, Algeria, detailing birth declarations or similar official records from 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>74</PageNumber>\n      <Heading type=\"other\">\n        <Line>8.</Line>\n      </Heading>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c. REPUBLIQUE FRANCAISE. SEINE ET OISE.\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 926.</Line>\n        <Line>Charles Honoré</Line>\n        <Line>Célestin Cornu</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>nous a déclaré que le neuf décembre courant à trois heures du soir,</Line>\n        <Line>la nommée Esther Hamo, âgée de vingt-cinq ans sans profession,</Line>\n        <Line>domiciliée et demeurant à Oran même maison que le déclarant son père;</Line>\n        <Line>ét accouchée <Addition>entre</Addition> veuve du sieur Abraham Hamo; est accouchée</Line>\n        <Line>en son domicile d'un enfant du sexe masculin, qui nous est</Line>\n        <Line>présente et auquel on déclare vouloir donner le prénom de</Line>\n        <Line>Abraham. Ces déclarations et présentation faites en présence des</Line>\n        <Line>sieurs Léon Levi, âgé de cinquante ans, marchand de légumes</Line>\n        <Line>demeurant à Oran rue d'Austerlitz, et Haim Elbas, âgé de cinquante</Line>\n        <Line>ans, Cordonnier, demeurant à Oran rue Wagram; tous deux domi=</Line>\n        <Line>ciliés à Oran. Et lecture faite du présent acte de naissance</Line>\n        <Line>les Comparans ont dit ne savoir écrire nous officiés de</Line>\n        <Line>l'état-civil avons signé avec le sieur Joseph Salas interprète en cette</Line>\n        <Line>maison. Approuvé la rature de trois mots et le mot léguemes surchargé</Line>\n        <Line>Le Maire</Line>\n        <Line>J. F. Renaud Chébourg</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante neuf le onze décembre à</Line>\n        <Line>deux heures du soir, devant nous Jean Félix Renaud (Lebon)</Line>\n        <Line>maire de la ville d'Oran (Algérie) officier de l'état-civil</Line>\n        <Line>est Comparu, le sieur Joseph Adolphe Cornu, âgé de quarante</Line>\n        <Line>ans, horloger, domicilié à Paris (Seine) demeurant à Oran rue Trobriant;</Line>\n        <Line>lequel nous a déclaré que cependant onze décembre à une heure</Line>\n        <Line>du matin, il est né en sa demeure un enfant du sexe masculin</Line>\n        <Line>qu'il nous <Addition>et</Addition> présente, de lui déclarant et de dame Rosalie Marie</Line>\n        <Line>Loiselle âgée de trente-deux ans, lingère Son épouse légitime</Line>\n        <Line>demeurant avec lui. Jl déclare vouloir donner à l'enfant les</Line>\n        <Line>prénoms de Charles Honoré Célestin. Ces présentation et</Line>\n        <Line>déclaration faites en présence des sieurs, Antoine Joyot, âgé</Line>\n        <Line>de quarante-sept ans, concierge à la Préfecture du département d'Oran</Line>\n        <Line>y demeurant, et Louis Joubert, âgé de trente-trois ans, Garçon</Line>\n        <Line>de bureau à la Préfecture demeurant à Oran rue de Dijonde; tous</Line>\n        <Line>deux domiciliés à Oran. Et lecture faite du présent acte</Line>\n        <Line>de naissance les Comparans ont signés avec nous officiés de</Line>\n        <Line>l'état-civil. Approuvé la rature d'un mot et le mot Son surchargé.</Line>\n        <Line>A Cornu Joyot Joubert</Line>\n        <Line>Le Maire</Line>\n        <Line>J. F. Renaud Chébourg</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/7072be45321ae4c53d0284d4.png",
+    "sha256": "562738eb3fba415c61a998348db54a9b2321735c7ea4616ba7818dd5e5e1cb9f",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.13974,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d8dac1a6d168050d6b527a5ddf5278dfa0b5d377fa12472277d0621bba8d2da1",
+    "visual_hash": "45c0077c5fdb2070ee166524b44359ddac74668f678e25656bd0d8dd62d373e2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.77792058303021,
+  "load_seconds": 2.052300875016954,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 1003831296,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1167,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6d27cc57f8e36e49e2a25ccb",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0337.jpg",
+    "canvas_id": "ark:/61561/2d97a740b3d2cc1a9145efe0f46c14f1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2d97a740b3d2cc1a9145efe0f46c14f1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2d97a740b3d2cc1a9145efe0f46c14f1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "SCHMACKER, CHRISTOPHE, ALBERT, EMILE"
+    },
+    "declared_width": 4480,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0337.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4480,
+    "info_height": 3104,
+    "width": 4480,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/6d27cc57f8e36e49e2a25ccb.jpg",
+      "sha256": "c9133561be283b65f5bdc6b82bfafb11910d4c89587b1564aab3d69e9dd8203d",
+      "width": 4480,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.157623,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a3d4cecfd3282ca78cedcb314b99b304bd9665e12f09bd4162e9f5e1d2d86e79",
+      "visual_hash": "1f4a5eec3aa77644dde7edfd1132d9755eaf3f0c256ed1b9faf0def94049f7e3",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c9133561be283b65f5bdc6b82bfafb11910d4c89587b1564aab3d69e9dd8203d",
+    "bytes": 1201296,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/7072be45321ae4c53d0284d4.png",
+    "page_id": "7072be45321ae4c53d0284d4",
+    "side": "right",
+    "crop_box": [
+      2160,
+      0,
+      4480,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/6d27cc57f8e36e49e2a25ccb.jpg",
+    "crop_sha256": "562738eb3fba415c61a998348db54a9b2321735c7ea4616ba7818dd5e5e1cb9f"
+  }
+}

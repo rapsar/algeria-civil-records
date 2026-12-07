@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c13cf4c048f3ce4a2cefddfa8a429e3a22f25fa2cdf09a021656f240433fd4c5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "073ce45a07d49e6270296a0e",
+  "page_id": "79f0fcc6d6cb537e714afadb",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a notary's book.</PhysicalDescription>\n    <Description>Notarial record entries from Oran, dated November 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>28</PageNumber>\n    </Header>\n    <Body>\n      <RecordEntry date=\"1858-11-27\">\n        <Heading type=\"other\">\n          <Line>N. 1273</Line>\n          <Line>Yacob</Line>\n          <Line>Benichou</Line>\n          <Line>=</Line>\n          <Line>Israëlite</Line>\n          <Line>=</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante, le Vingt Sept Novembre</Line>\n          <Line>à une heure de l'après midi, Devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, Adjoint délégué pour remplir les fonctions</Line>\n          <Line>de Maire et d'officier de l'Etat civil de la Ville d'Oran,</Line>\n          <Line>sont comparus les nomsés Benhaïm Thenania,</Line>\n          <Line>âgé de quarante cinq Ans, Bijoutier, domicilié à demeu-</Line>\n          <Line>rant à Oran, rue Monthabor, et Youssif ben Yaïch,</Line>\n          <Line>âgé de trente cinq Ans marchand d'étoffes, domici-</Line>\n          <Line>lié demeurant à Oran, rue Mustapha, tous deux</Line>\n          <Line>Israélites, lesquels nous ont déclaré que le nommé</Line>\n          <Line>Yacob Benichou, âgé de Vingt huit Mois, Nativ</Line>\n          <Line>d'Oran, Israélite, fils de Sadia, Bijoutier, de son</Line>\n          <Line>Epouse Nouma ben Saadoun, demeurant avec lui,</Line>\n          <Line>rue Mustapha à Oran, est décédé hier Vingt Six</Line>\n          <Line>courant à trois heures de relevée, au domicile de</Line>\n          <Line>ses auteurs. Lecture faite les comparants ayant</Line>\n          <Line>dit ne savoir signer, Nous officier de l'Etat civil</Line>\n          <Line>nous Signé avec l'Interprète L'adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1858-11-27\">\n        <Heading type=\"other\">\n          <Line>N. 1274</Line>\n          <Line>Claude François</Line>\n          <Line>Villemot</Line>\n          <Line>=</Line>\n          <Line>français</Line>\n          <Line>=</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante le Vingt Sept Novembre</Line>\n          <Line>à une heure et demie de relevée Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué pour</Line>\n          <Line>remplir les fonctions de Maire et d'officier de l'Etat</Line>\n          <Line>civil de la Ville d'Oran, sont comparus les</Line>\n          <Line>siens Auguste Désiré Squirli, âgé de trente</Line>\n          <Line>Un Ans, domicilié demeurant à Oran, Rue</Line>\n          <Line>Philippe, et Jacques Lapot Perdincard Chiery,</Line>\n          <Line>âgé de Vingt Sept Ans, tous deux Employés à l'hôpital</Line>\n          <Line>civil d'Oran, le Second y demeurant ; Lesquels</Line>\n          <Line>nous ont déclaré que le Sieur Claude François</Line>\n          <Line>Villemot, âgé de trente huit Ans, Nativ de</Line>\n          <Line>Millorey (Haute Saône) fils de Louis et de Françoise</Line>\n          <Line>Bagonel, Cultivateur, célibataire est décédé ce</Line>\n          <Line>jour d'hier à une heure du matin à l'hôpital civil</Line>\n          <Line>de Oran. Et Lecture faite du présent acte de décès,</Line>\n          <Line>les comparants ont Signé avec nous officier de</Line>\n          <Line>l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>A. Squirli</Line>\n        <Line>J. Thiery</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Edouard David</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/79f0fcc6d6cb537e714afadb.png",
+    "sha256": "c13cf4c048f3ce4a2cefddfa8a429e3a22f25fa2cdf09a021656f240433fd4c5",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.172287,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c22bbcf3de521ad14892d40bb5d2524f24b1269b8d4d0378121ccdb92d5fdab6",
+    "visual_hash": "c81938670c03fcfa4a7165dd2ae42a9bc8db9d15ba69b243d713ef8e05d2a5f7",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.552400958000135,
+  "load_seconds": 1.9991795839998758,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2939076608,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1195,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "43e5c91197fda863f5c3e6ea",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0665.jpg",
+    "canvas_id": "ark:/61561/cec76bb8e40cbcb9a7592d1528714c06/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-cec76bb8e40cbcb9a7592d1528714c06/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-cec76bb8e40cbcb9a7592d1528714c06",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "RUEDA, NICOLASSA"
+    },
+    "declared_width": 4315,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0665.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4315,
+    "info_height": 3168,
+    "width": 4315,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/43e5c91197fda863f5c3e6ea.jpg",
+      "sha256": "2e1840d823da3f56f0893d1e332329ed98e9760105b72ee92368cb29f2c59740",
+      "width": 4315,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.179245,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "36dc93773cb3764f0722386059416805f281cec7dedb9a1372027ead62d9f111",
+      "visual_hash": "0f86c3e54fa6bc9db671a7c57afe0eca6c6ce6bf51a6da3d1c1f9c4a8a06f45b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2e1840d823da3f56f0893d1e332329ed98e9760105b72ee92368cb29f2c59740",
+    "bytes": 1165968,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/79f0fcc6d6cb537e714afadb.png",
+    "page_id": "79f0fcc6d6cb537e714afadb",
+    "side": "right",
+    "crop_box": [
+      2077,
+      0,
+      4315,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/43e5c91197fda863f5c3e6ea.jpg",
+    "crop_sha256": "c13cf4c048f3ce4a2cefddfa8a429e3a22f25fa2cdf09a021656f240433fd4c5"
+  }
+}

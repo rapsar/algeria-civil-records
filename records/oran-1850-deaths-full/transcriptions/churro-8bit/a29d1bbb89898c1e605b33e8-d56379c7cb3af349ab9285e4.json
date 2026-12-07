@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "21c0ecb8f5d2da35b51e091dbaac34dfd48b1acd1e23a46c36c4af6b3d629dc3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d56379c7cb3af349ab9285e4",
+  "page_id": "a29d1bbb89898c1e605b33e8",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, dated 1850.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1339</Line>\n        <Line>Antonia Lopez</Line>\n        <Line>=</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1850-11-11\">\n        <Paragraph>\n          <Line>L'un mil huit Cent Cinquante, le onze Dé-</Line>\n          <Line>cembre à une heure de relevée, devant nous Pierre</Line>\n          <Line>Nicolas Edouard David, Adjoint délégué pour</Line>\n          <Line>remplir les fonctions de Maire d'office de l'Etat</Line>\n          <Line>civil de la Ville d'Oran, sont comparus les nommés</Line>\n          <Line>Diego Lopez, âgé de quarante quatre ans, et Francis-</Line>\n          <Line>co Marco, âgé de trente un ans, tous deux Journa-</Line>\n          <Line>liers, domiciliés et demeurant à Oran, d'attache</Line>\n          <Line>de l'Arsenal; lesquels nous ont déclaré que la</Line>\n          <Line>nommée Antonia Lopez, âgée de vingt Cinq ans,</Line>\n          <Line>Native d'Elche Espagne, fille du premier déclarant,</Line>\n          <Line>et de Son épouse Margarita Mas, demeurant avec</Line>\n          <Line>lui, est décédée hier Dix courant à cinq heures du</Line>\n          <Line>soir au domicile de Ses auteurs. Lecture faite</Line>\n          <Line>du présent acte de décès, les Comparants ont</Line>\n          <Line>eté mis en Soin de signer; Nous officier de l'Etat</Line>\n          <Line>civil avons Signé avec l'Interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Pierre Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1340</Line>\n        <Line>Mort né masculin de</Line>\n        <Line>Melchior</Line>\n        <Line>Baldagino</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1850-11-11\">\n        <Paragraph>\n          <Line>L'un mil huit Cent cinquante, le onze Décem-</Line>\n          <Line>bre à une heure de relevée, devant nous Pierre Ni-</Line>\n          <Line>colas Edouard David, Adjoint délégué pour</Line>\n          <Line>remplir les fonctions de Maire et d'officier de</Line>\n          <Line>l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les Sieurs Melchior Baldagino, âgé de trente</Line>\n          <Line>deux ans, menuisier, et Augustin Leroux, sergent</Line>\n          <Line>infirmier major à l'hôpital militaire d'Oran,</Line>\n          <Line>tous deux domiciliés et demeurant à Oran, Rue</Line>\n          <Line>de Médiine; lesquels nous ont déclaré que la</Line>\n          <Line>Dame Juana Pio, âgée de trente trois ans, née</Line>\n          <Line>à Ciudadela (Iles Baléares) Epouse du premier</Line>\n          <Line>déclarant, demeurant avec lui, est accouchée ce</Line>\n          <Line>jour d'hui à une heure de relevée, d'un en-</Line>\n          <Line>fant mort né du sexe masculin, au domicile</Line>\n          <Line>conjugal. Et lecture faite du présent acte de</Line>\n          <Line>décès, les comparants ont Signé avec nous Offi-</Line>\n          <Line>cier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Pierre Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/a29d1bbb89898c1e605b33e8.png",
+    "sha256": "21c0ecb8f5d2da35b51e091dbaac34dfd48b1acd1e23a46c36c4af6b3d629dc3",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.205978,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "eee80d5b96c08a095f7168af8eb3a03ccf1631b250d89b1ad266779c85911a29",
+    "visual_hash": "b9e588c4170ed6b128612328c916696b18fe165dfdcc508e8407d81d92f09d23",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.59557249999989,
+  "load_seconds": 10.527403374999722,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2552479744,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1095,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "860985edf705fd41a46eff2f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0682.jpg",
+    "canvas_id": "ark:/61561/163c25267839a0399cdde35cc652d547/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-163c25267839a0399cdde35cc652d547/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-163c25267839a0399cdde35cc652d547",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "BALDAQINO, [SANS]"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0682.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/860985edf705fd41a46eff2f.jpg",
+      "sha256": "093da0a9a3c336c9ef117ba6054066e6e83261e8c8f702b47f78b2e26dfd699a",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.206436,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2902308295723e1e661cb9e9c1c3bf1f809730f6fa4e64512a6df870a709eb5b",
+      "visual_hash": "88bd6e92679c94ee86defb6fde65c2082c9039d280a3e8dbc75b42fb608f99a6",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "093da0a9a3c336c9ef117ba6054066e6e83261e8c8f702b47f78b2e26dfd699a",
+    "bytes": 1178376,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/a29d1bbb89898c1e605b33e8.png",
+    "page_id": "a29d1bbb89898c1e605b33e8",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/860985edf705fd41a46eff2f.jpg",
+    "crop_sha256": "21c0ecb8f5d2da35b51e091dbaac34dfd48b1acd1e23a46c36c4af6b3d629dc3"
+  }
+}

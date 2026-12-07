@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "cb7dadebc3cab2e7b365218bb0caeb1621a0ca54bac9be0da66ed938b5e892f6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "afb2990701b054806116f0bf",
+  "page_id": "0c66fb7c0241d79cfedc5114",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Record of deaths and related administrative actions from October 1842, likely from Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 73.</Line>\n        <Line>Louis Abraham</Line>\n        <Line>Maréchal</Line>\n        <Line>français.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1842-10-21\">\n        <Paragraph>\n          <Line>dit département de la Vienne, Chasseur au premier bataillon</Line>\n          <Line>d'infanterie légère d'Afrique, est décédé à l'hôpital militaire</Line>\n          <Line>d'Oran, le vingt un Octobre courant à huit heures du matin</Line>\n          <Line>Lecture faite du présent acte de décès, les comparants ont</Line>\n          <Line>signé avec nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Groult <Emphasis type=\"other\">Gaueni</Emphasis> Les Maire</Line>\n          <Line>P. G. Reuanez <Emphasis type=\"other\">Lebouy</Emphasis></Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 74.</Line>\n        <Line>François</Line>\n        <Line>Mittoire</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1842-10-28\">\n        <Paragraph>\n          <Line>Le vingt huit Cent<Emphasis type=\"underline\">e</Emphasis> quarante neuf le vingt deux</Line>\n          <Line>Octobre à Sept heures trente cinq minutes du matin ; devant</Line>\n          <Line>nous Jean Felix Renaud Lebon, maire de la ville d'Oran</Line>\n          <Line>(Algérie), officier de l'Etat civil, sont comparus les sieurs Léon</Line>\n          <Line>Frédéric Groult, âgé de vingt cinq ans, sergent infirmier</Line>\n          <Line>major à l'hôpital militaire d'Oran, et Louis Gaché, âgé de</Line>\n          <Line>vingt sept ans, Caporal infirmier major au dit hôpital, tous</Line>\n          <Line>deux y demeurant, lesquels nous ont déclaré que le nommé</Line>\n          <Line>Louis Abraham Maréchal, fils de Joseph et de</Line>\n          <Line>Marie Biron, né le huit Septembre mil huit Cent treize</Line>\n          <Line>à St Laurent du Pont, département de l'Isère, fusillé à la</Line>\n          <Line>sixième Compagnie du troisième Bataillon, du cinquième Régi</Line>\n          <Line>ment d'infanterie de ligne, est décédé à l'hôpital militaire</Line>\n          <Line>d'Oran, hier vingt un Octobre courant à huit heures du matin</Line>\n          <Line>La lecture faite du présent acte de décès, les comparants ont signé avec</Line>\n          <Line>nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Groult <Emphasis type=\"other\">Gaueni</Emphasis> Les Maire</Line>\n          <Line>P. G. Reuanez <Emphasis type=\"other\">Lebouy</Emphasis></Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1842-10-29\">\n        <Paragraph>\n          <Line>Le vingt huit Cent<Emphasis type=\"underline\">e</Emphasis> quarante neuf et le vingt deux octobre</Line>\n          <Line>à Sept heures quarante minutes, devant nous Jean Felix Renaud</Line>\n          <Line>Lebon, maire de la ville d'Oran, officier de l'Etat civil, sont comparus</Line>\n          <Line>les sieurs Léon Frédéric Groult, âgé de vingt cinq ans sergent</Line>\n          <Line>infirmier major à l'hôpital militaire d'Oran et Louis Gaché,</Line>\n          <Line>âgé de vingt sept ans, Caporal infirmier major au dit hôpital</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/0c66fb7c0241d79cfedc5114.png",
+    "sha256": "cb7dadebc3cab2e7b365218bb0caeb1621a0ca54bac9be0da66ed938b5e892f6",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.142639,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f480f36ceed0ec10ea74f0b364528cf7620970045b9cfa2e2964b4dc9a954b7e",
+    "visual_hash": "35a703b4b62542fc10cdf71528da61287ab3edd87d4d3ec95aecfec582b57758",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.53629454202019,
+  "load_seconds": 2.222887165960856,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1761804288,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1136,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d1494a9a280e5e2ebb2bb291",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0069.jpg",
+    "canvas_id": "ark:/61561/05d53e6e7d3e27c5fef796a25bef028c/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-05d53e6e7d3e27c5fef796a25bef028c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-05d53e6e7d3e27c5fef796a25bef028c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "TUCAT, JEAN"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0069.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/d1494a9a280e5e2ebb2bb291.jpg",
+      "sha256": "e5c2406dad832509bb0d66462644140b010eac83ced707e5207cb7bb2f92337b",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.124725,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8a8558d45c95651f1eb0c2dba4e2390fe006dcf4d82ff2a8c175e3e3f99f902c",
+      "visual_hash": "b893533dddc5a87526d864844523c7e5f06ac7ea3e045da1228d17f4b475046d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e5c2406dad832509bb0d66462644140b010eac83ced707e5207cb7bb2f92337b",
+    "bytes": 1100091,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/0c66fb7c0241d79cfedc5114.png",
+    "page_id": "0c66fb7c0241d79cfedc5114",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/d1494a9a280e5e2ebb2bb291.jpg",
+    "crop_sha256": "cb7dadebc3cab2e7b365218bb0caeb1621a0ca54bac9be0da66ed938b5e892f6"
+  }
+}

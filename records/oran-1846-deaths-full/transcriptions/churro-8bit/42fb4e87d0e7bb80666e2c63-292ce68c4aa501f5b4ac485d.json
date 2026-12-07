@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "339e3fd0f3e7b8a4838747c367d5d93b4b95c0d7c1700b415b58d3557bce8e8f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "292ce68c4aa501f5b4ac485d",
+  "page_id": "42fb4e87d0e7bb80666e2c63",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, ink on paper.</PhysicalDescription>\n    <Description>Record of marriage declaration or similar legal act from Oran, Algeria, dated 1856.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 987</Line>\n        <Line>Eeresa</Line>\n        <Line>Navarro</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>premier ducrant et de dame Maria de Brogade</Line>\n        <Line>Natée de Valence (Espagne) âgée de vingt cinq</Line>\n        <Line>ans, sans profession Son épouse. Est décidée dans</Line>\n        <Line>l'habitation de ses auteurs, après avoir veu cinq Jours</Line>\n        <Line>Et après lecture du present acte de dix, les Comparans</Line>\n        <Line>ont déclaré ne savoir écrire, Nous Officiers de l'état</Line>\n        <Line>Civil avons signé avec le sieur Appelait Demain</Line>\n        <Line>employé en cette Mairie lequel ayant prêté Serment</Line>\n        <Line>Nous a servi d'interprète.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>P. Lefébure</Line>\n        <Line>P. Lefébure</Line>\n        <Line>Le Maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante Six, le Vingt</Line>\n        <Line>trois Décembre, à midi, Devant nous Charles</Line>\n        <Line>Pascal Lasseps, Notaire de la Ville d'Oran (algérie)</Line>\n        <Line>Officier de l'état civil. Sont comparus ; les sieurs</Line>\n        <Line>Jose Navarro, Nuth de Novelda province d'Albaze</Line>\n        <Line>(Espagne) âgé de Vingt-cinq ans, tuilier, domicilié</Line>\n        <Line>et demeurant à Oran, dans la ville au nouveau</Line>\n        <Line>Merganthah, proche la porte Saint André ; et fortino</Line>\n        <Line>Despo, âgé de Vingt un ans, Journalier, Domicilié</Line>\n        <Line>et demeurant à Oran, place de l'arsenal ;</Line>\n        <Line>Aquels nous ont déclaré qu'hier, Vingt deux</Line>\n        <Line>Décembre présente année, à trois heures du soir,</Line>\n        <Line>la Nommée Eeresa, Nativé d'Oran, fille</Line>\n        <Line>légitime du sieur Vicente Navarro, Nuth de</Line>\n        <Line>Novelda sus dit, âgé de vingt sept ans, tuilier,</Line>\n        <Line>Domicilié et demeurant même lieu que son frère</Line>\n        <Line>premier ducrant, et de dame Eeresa Albat,</Line>\n        <Line>Native de Pinoso, province d'aluante (Espagne)</Line>\n        <Line>âgée de Vingt neuf ans, sans profession Son épouse.</Line>\n        <Line>Est décidée dans l'habitation de ses auteurs, à</Line>\n        <Line>l'âge d'un an et six mois. Et après lecture du present</Line>\n        <Line>acte à dix, les comparans, parant Français, ont</Line>\n        <Line>déclaré ne savoir écrire ; Nous Officiers de l'état</Line>\n        <Line>Civil avons signé.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire.</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/42fb4e87d0e7bb80666e2c63.png",
+    "sha256": "339e3fd0f3e7b8a4838747c367d5d93b4b95c0d7c1700b415b58d3557bce8e8f",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.219208,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e21a8b06f541568fdeaa51e6df0bceb12e08e91e101205e9710fa4b5d85da0b4",
+    "visual_hash": "dd9a062114f6f4d072a848e755db1b9837fc9af9fc68f750790e69995a4f2009",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.18662445800146,
+  "load_seconds": 2.3518522499944083,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2966536192,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 952,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "08901741cfbeaba255aab493",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0591.jpg",
+    "canvas_id": "ark:/61561/7baf08361b9b98a79ac46a2173e0f99b/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7baf08361b9b98a79ac46a2173e0f99b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7baf08361b9b98a79ac46a2173e0f99b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "ROSSI, LUIGIA"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0591.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/08901741cfbeaba255aab493.jpg",
+      "sha256": "ecdd94ddd32c92b8bc6e471d66fc8e112b119afbd4f2debffe33f79ecf4f3bea",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.197098,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c92a0b534cf16c9d8208bd76401686fe2848396c77ae856b9170b368fe484fa6",
+      "visual_hash": "d9e4b7d33cfbb39a447b6397eb91552036c9c1b9b11ce8da0efe490bf36a0a47",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ecdd94ddd32c92b8bc6e471d66fc8e112b119afbd4f2debffe33f79ecf4f3bea",
+    "bytes": 1297269,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/42fb4e87d0e7bb80666e2c63.png",
+    "page_id": "42fb4e87d0e7bb80666e2c63",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/08901741cfbeaba255aab493.jpg",
+    "crop_sha256": "339e3fd0f3e7b8a4838747c367d5d93b4b95c0d7c1700b415b58d3557bce8e8f"
+  }
+}

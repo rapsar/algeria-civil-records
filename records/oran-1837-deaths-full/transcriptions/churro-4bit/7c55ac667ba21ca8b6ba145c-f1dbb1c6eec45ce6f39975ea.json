@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "71dd8976c67f8c9479dc77752d8a6efbcc1f3ec78c998aeed1c42aac41e66e38",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f1dbb1c6eec45ce6f39975ea",
+  "page_id": "7c55ac667ba21ca8b6ba145c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register.</PhysicalDescription>\n    <Description>Record of a declaration made on August 21, 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>60</PageNumber>\n      <Heading type=\"other\">\n        <Line>No. 125.</Line>\n      </Heading>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Haira</Line>\n        <Line>ben</Line>\n        <Line>Oldaly.</Line>\n        <Line>mem</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-08-21\">\n        <DateLine>\n          <Line>L'an mil huit Cent trente-sept, le trente</Line>\n          <Line>un aout, à une heure &amp; demie de relevée,</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>devant nous, Charles-Fabral Lesbeps, maire,</Line>\n          <Line>officier de l'Etat-civil à Oran (afrigue), est</Line>\n          <Line>Comparu le sieur achem ben Oldaly, âgé</Line>\n          <Line>de trente-trois ans, brigadier de Spahis,</Line>\n          <Line>du Corps régulier de ce nom, en garnison à</Line>\n          <Line>Orassi lequel a déclaré que hier, à huit</Line>\n          <Line>heures du matin, il est décédé au domicile</Line>\n          <Line>maternel rue Babasso (maison sans numéro,</Line>\n          <Line>en construction), la nommée Haira, sa</Line>\n          <Line>fille, âgée d'un an ; la mère Aouali</Line>\n          <Line>ben abdelah, âgée de Vingt-quatre ans,</Line>\n          <Line>sa femme légitime.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Cette déclaration faite en présence</Line>\n          <Line>de mohamed ben Saharaoui, âgé de</Line>\n          <Line>Vingt-cinq ans, &amp; adda Guisy, âgé de</Line>\n          <Line>Cinquante ans, tous deux Spahis au Corps</Line>\n          <Line>régulier de ce nom, en garnison à Orass,</Line>\n          <Line>Demeurants à leur Caserne, lesquels</Line>\n          <Line>ne savois signer, ainsi que le père</Line>\n          <Line>Oldaly, en présence de Toudef abraham,</Line>\n          <Line>sous-inspecteur de police, faisant</Line>\n          <Line>fonctions d'Interprète, lequel a signé</Line>\n          <Line>avec nous, officier de l'Etat-civil, le</Line>\n          <Line>présent acte de décer, après que lecture</Line>\n          <Line>leur en a été faite.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le maire</Line>\n          <Line>P. Lesseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>ont Déclaré :</Line>\n        <Line>le maire</Line>\n        <Line>P. Lesseps</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 36.937738666005316,
+  "load_seconds": 1.7600738750043092,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2295562240,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 838,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "9e76cb9e21ee80e13bdd09c6",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0663.jpg",
+    "canvas_id": "ark:/61561/f06f10232a5bbcd7dc44aa3b86612584/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f06f10232a5bbcd7dc44aa3b86612584/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f06f10232a5bbcd7dc44aa3b86612584",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "OLDALY, KAIRA"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0663.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "d80455a8f814c8aa4ba0bf7e76b13a0f9bf99e269e796dd3266ee70ead43bcd6",
+    "bytes": 852937,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/7c55ac667ba21ca8b6ba145c.png",
+    "page_id": "7c55ac667ba21ca8b6ba145c",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4312,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/9e76cb9e21ee80e13bdd09c6.jpg",
+    "crop_sha256": "71dd8976c67f8c9479dc77752d8a6efbcc1f3ec78c998aeed1c42aac41e66e38"
+  }
+}

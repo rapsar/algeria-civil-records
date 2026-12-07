@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2e6eee58261a35f567b7f1c64f9a4e870c7f33dd5a288a8f38be7cd660c1c004",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0fca720f39799e2c2b9ee77f",
+  "page_id": "958e99b70c181dea387c6ed9",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a declaration made by Monchi Dufaty and Héloïse Duglin regarding the death of their son, Néziem Darmon, in Oran, Algeria, dated October 16, 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 696.-</Line>\n        <Line>Héloïse</Line>\n        <Line>Duglin.</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-10-16\">\n        <Paragraph>\n          <Line>Monchi Dufaty, natal D'Oran, <Addition>17</Addition> <Addition>19</Addition> <Addition>17</Addition></Line>\n          <Line>deux et un ans, marchand quincaillier, domicilié et</Line>\n          <Line>Demeurant à Oran, rue Batistrogne N° 26-</Line>\n          <Line>et Moukhâï Coban, <Deletion>is</Deletion><Addition>is</Addition>taille, âgé de quarante cinq</Line>\n          <Line>ans, tailleur d'habits, domicilié et demeurant à</Line>\n          <Line>Oran, même maison que le précédent, lesquels</Line>\n          <Line>nous ont déclaré que cinq heures du ma-</Line>\n          <Line>tin la nommé Néziem Darmon,</Line>\n          <Line>natif d'Oran, veuve de Monchi Dufaty,</Line>\n          <Line>Sans profession, domicilié et demeurant à Oran</Line>\n          <Line>même maison que son petit fils premier</Line>\n          <Line>comparant, est décédé dans son habitation, à l'âge</Line>\n          <Line>de Cent Dix ans. Et après lecture du présent</Line>\n          <Line>acte de décès, les comparans ont dé-</Line>\n          <Line>claré ne savoir écrire. Nous Officiers de</Line>\n          <Line>l'Etat civil, avons signé avec le Sieur</Line>\n          <Line>Joseph Salat, employé, lequel ayant</Line>\n          <Line>prêté Serment nous a servi d'inter-</Line>\n          <Line>prète. approuvé un mot rayé</Line>\n          <Line>en, et la Suspension de un mot.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lekeps</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Sept,</Line>\n          <Line>le seize Octobre, à dix heures du Soir, devant</Line>\n          <Line>nous Charles Pascal Lepes, Maire de la</Line>\n          <Line>ville d'Oran (Algérie) Officier de l'etat</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/958e99b70c181dea387c6ed9.png",
+    "sha256": "2e6eee58261a35f567b7f1c64f9a4e870c7f33dd5a288a8f38be7cd660c1c004",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.184586,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "255f66b72ea915c2b64b7a6a33ec2dc83284032dd728a6f12d620328c1c35dd3",
+    "visual_hash": "600861e86436297f2b13278e90208bfb7619d010dafbb34bb23822348bdc5480",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 35.658848125021905,
+  "load_seconds": 2.121236457984196,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1452670976,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 788,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "92c2a9bf63fb6bb7e39e155b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0086.jpg",
+    "canvas_id": "ark:/61561/86b5abbcbaf12bda1704fc9a382d67e2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-86b5abbcbaf12bda1704fc9a382d67e2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-86b5abbcbaf12bda1704fc9a382d67e2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DARMON, MERIEM"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0086.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/92c2a9bf63fb6bb7e39e155b.jpg",
+      "sha256": "fb6205a919b523d9a81b55de730e2fc3927452034a55d928a937094310d85d85",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.200058,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "831ec36c43d385347b591e2bd74165047e855f0d173c0d33f8bd7d8086868f23",
+      "visual_hash": "a880851cc596f8861e9fcc38473794c4c85f5688a84f72329dafe992e6636c7e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fb6205a919b523d9a81b55de730e2fc3927452034a55d928a937094310d85d85",
+    "bytes": 1240920,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/958e99b70c181dea387c6ed9.png",
+    "page_id": "958e99b70c181dea387c6ed9",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/92c2a9bf63fb6bb7e39e155b.jpg",
+    "crop_sha256": "2e6eee58261a35f567b7f1c64f9a4e870c7f33dd5a288a8f38be7cd660c1c004"
+  }
+}

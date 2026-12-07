@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4ab8901a0da4c727e83114a24cae09a3d04f4ffeb0cab68ed124bbe8c9f76da1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "32cbef69024d5333aaf3e3d2",
+  "page_id": "6dd81bca49f357fd92800069",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14</PageNumber>\n      <Heading type=\"other\">\n        <Line>100.</Line>\n      </Heading>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16.1249</Line>\n        <Line>Bar</Line>\n        <Line>Mouna</Line>\n        <Line>épouse</Line>\n        <Line>Bon Jehan</Line>\n        <Line>Israëlite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-22\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt deux</Line>\n          <Line>Octobre, à deux heures et demie de relevée. Devant nous</Line>\n          <Line>Jean Felix Renaud (Liban) maire de la ville d'Oran, —</Line>\n          <Line>Officier de l'état civil, l'est présenté les sieurs Joseph</Line>\n          <Line>Sebban, âgé de vingt deux ans, portefaix, demeurant à</Line>\n          <Line>Oran, rue d'austrits, et Aaron d'Armon, âgé de trente</Line>\n          <Line>trois ans, marchand d'étoffes, demeurant à Oran,</Line>\n          <Line>rue passe d'Alin. Lesquels nous ont déclaré que ce</Line>\n          <Line>jour d'hui, à trois heures du matin, la nommée Mac-</Line>\n          <Line>Mouna, native de Tlemcen, épouse d'Abraham</Line>\n          <Line>Benichou, marchand de blé, est décédée à Oran dans la</Line>\n          <Line>maison conjuguale, rue Napoléon, à l'âge de</Line>\n          <Line>trente quatre ans. Le lecteur fait du présent acte</Line>\n          <Line>de décès, les comparants ont déclaré ne</Line>\n          <Line>pas avoir figure. Nous officier de l'état civil</Line>\n          <Line>avons Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Liban)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>n°1250</Line>\n        <Line>Pape</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-22\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt deux</Line>\n          <Line>Octobre auant à deux heures quarante minutes</Line>\n          <Line>de relevée. Devant nous Jean Felix Renaud (Liban) Maire</Line>\n          <Line>de la commune d'Oran, officier de l'Etat civil sont</Line>\n          <Line>comparus, les sieurs Robin, Touphon, âgé de trente six</Line>\n          <Line>ans, monculier, domicilié demeurant à Oran boulevard</Line>\n          <Line>Oudinot et Meier Villet, Charles, âgé de quarante un</Line>\n          <Line>ans, libraire, domicilié et demeurant boulevard Oudinot</Line>\n          <Line>Lesquels nous ont déclarés que ce jour d'hui à quatre heures</Line>\n          <Line>de relevée le nommé Papeon Pierre, âgé de trente six</Line>\n          <Line>ans, fils légitime d'Antoine et de Feue Marguerite Boule,</Line>\n          <Line>natif du Pauvraie département du Puy Dôme, (nous</Line>\n          <Line>et prenons de son épouse mémus) est décédé au</Line>\n          <Line>domicile conjuguale à l'âge d'indin. et lecteur fait,</Line>\n          <Line>Du présent acte de décès, les déclarans ont signé</Line>\n          <Line>avec Nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire.</Line>\n          <Line>J. F. Renaud (Liban)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Figure>\n        <Description>Signature: Robin</Description>\n      </Figure>\n      <Figure>\n        <Description>Signature: Villet</Description>\n      </Figure>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/6dd81bca49f357fd92800069.png",
+    "sha256": "4ab8901a0da4c727e83114a24cae09a3d04f4ffeb0cab68ed124bbe8c9f76da1",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.18161,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "2ead638ce298d6543be713d800589c6936d0642a0fb2a5526a0df5ce8bb59c97",
+    "visual_hash": "f7d0d8e2edd11a6e0761fe923c494f07e6b29448da9cf4b8805318dd862933d6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.91308733302867,
+  "load_seconds": 2.1130720420042053,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1054343168,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1170,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "cdfbde98b10113ece54aa193",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0370.jpg",
+    "canvas_id": "ark:/61561/183254efb7f4b5c9f8609a2e9e289d17/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-183254efb7f4b5c9f8609a2e9e289d17/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-183254efb7f4b5c9f8609a2e9e289d17",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MORALES, LUCIA"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0370.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/cdfbde98b10113ece54aa193.jpg",
+      "sha256": "febd27096ec07802940274659c44d5e76d6cd5e58df7fcc33b4d549aa1413ebc",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.192719,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6981d83e0ac30e88c5c42175153a97168c7ba57db6749fd14f2136d64538f882",
+      "visual_hash": "a07e766aa0bd0125f8fdec31c6458611964943b2bc18475ad98005a0e135bdb2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "febd27096ec07802940274659c44d5e76d6cd5e58df7fcc33b4d549aa1413ebc",
+    "bytes": 1175486,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/6dd81bca49f357fd92800069.png",
+    "page_id": "6dd81bca49f357fd92800069",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/cdfbde98b10113ece54aa193.jpg",
+    "crop_sha256": "4ab8901a0da4c727e83114a24cae09a3d04f4ffeb0cab68ed124bbe8c9f76da1"
+  }
+}

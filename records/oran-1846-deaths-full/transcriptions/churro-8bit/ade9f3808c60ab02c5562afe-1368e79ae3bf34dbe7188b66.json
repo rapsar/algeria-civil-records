@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "76e368300ac1bc904c239782472ed44164050e1b28650a7813aa9e0e2e5e0c71",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1368e79ae3bf34dbe7188b66",
+  "page_id": "ade9f3808c60ab02c5562afe",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1846.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N°. 27</Line>\n        <Line>-</Line>\n        <Line>Miloud</Line>\n        <Line>Salem.</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-01-13\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six le onze Janvier</Line>\n          <Line>à neuf heures et demie du matin, devant nous char-</Line>\n          <Line>les Pascal Lesseps, Maire de la ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état civil, sont comparus, les sieurs,</Line>\n          <Line>hadj Salem, nègre, natif du soudan; âgé de trente</Line>\n          <Line>ans, porteur d'eau, demeurant rue de la Moscova N°6.</Line>\n          <Line>et Salem, âgé de vingt quatre ans, aussi porteur d'eau</Line>\n          <Line>demeurant impasse Sediman, tous deux domiciliés à</Line>\n          <Line>Oran; lesquels nous ont déclaré, que le dit Janvier,</Line>\n          <Line>courant, à dix heures du soir, le nommé Miloud</Line>\n          <Line>fils légitime du premier déclarant, et de Yasmina</Line>\n          <Line>sa femme, nègresse, native du soudan, âgé de trente</Line>\n          <Line>cinq ans, est décédé au domicile de ses auteurs, à</Line>\n          <Line>l'âge de huit ans.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Et après lecture du présent acte de décès les</Line>\n          <Line>comparans ont déclaré ne savoir écrire. Nous, officier</Line>\n          <Line>de l'état civil avons signé avec le sieur antoine Schal-</Line>\n          <Line>luga, concierge de cette Mairie, lequel ayant prêté serm-</Line>\n          <Line>ent entre nos mains, nous de Servi d'interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Schalluga</Line>\n          <Line>Pascal Lesseps</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N° 28</Line>\n        <Line>-</Line>\n        <Line>Pascal</Line>\n        <Line>Masse</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-01-12\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le douze Janvier</Line>\n          <Line>à huit heures du matin, Nous Charles Pascal</Line>\n          <Line>Lesseps, Maire de la ville d'Oran (Algérie) officier</Line>\n          <Line>de l'état civil, avons reçu de Monsieur le commissant</Line>\n          <Line>de place désigné ci-après, l'extrait mortuaire dont</Line>\n          <Line>la tenue suit. « L'an mil huit cent quarante six, le dix</Line>\n          <Line>Janvier, à une heure de l'après midi; devant nous Eugène</Line>\n          <Line>Louis Vincent Cordouier, chevalier de l'ordre de la Légion</Line>\n          <Line>d'honneur, capitaine, adjudant commandant, faisant fonctions</Line>\n          <Line>d'officier d'officier de l'état civil à Misirghin, se sont pré-</Line>\n          <Line>sentés, les sieurs Pascal Masse, âgé de vingt cinq ans, Jardi-</Line>\n          <Line>neur; et Vicente Garcia, âgé de trente huit ans</Line>\n          <Line>journalier; tous deux demeurant à Misirghin, lesquels</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/ade9f3808c60ab02c5562afe.png",
+    "sha256": "76e368300ac1bc904c239782472ed44164050e1b28650a7813aa9e0e2e5e0c71",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.144836,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c7a344a9a0b2ff077fbb633a3d79a33f08f0220070471c036166e6c281471916",
+    "visual_hash": "b4b4b9da2870438f46daae9cc79b2625c231939f8d526b7fdd0cb38b007e2d88",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.29229337500874,
+  "load_seconds": 2.177070250007091,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 960692224,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1071,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d6495860fc986be33dba20ff",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0252.jpg",
+    "canvas_id": "ark:/61561/809bd6f845a97d0c537708bd70824329/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-809bd6f845a97d0c537708bd70824329/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-809bd6f845a97d0c537708bd70824329",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "MIRA, JOSE"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0252.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4301,
+    "info_height": 3168,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/d6495860fc986be33dba20ff.jpg",
+      "sha256": "7b3381ff66bd7c4e56935de5b83400bcc06e64d945b400040866a0bf78081e44",
+      "width": 4301,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.162445,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9b1ad6c5d3eb279137d25071907de808235a4941fdc3f24efe9f0aa527b46ca9",
+      "visual_hash": "9452b2c643ad6ddb8031cf92333f88dc48acd5a665068a39cda2296318b24d3f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7b3381ff66bd7c4e56935de5b83400bcc06e64d945b400040866a0bf78081e44",
+    "bytes": 1151075,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/ade9f3808c60ab02c5562afe.png",
+    "page_id": "ade9f3808c60ab02c5562afe",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/d6495860fc986be33dba20ff.jpg",
+    "crop_sha256": "76e368300ac1bc904c239782472ed44164050e1b28650a7813aa9e0e2e5e0c71"
+  }
+}

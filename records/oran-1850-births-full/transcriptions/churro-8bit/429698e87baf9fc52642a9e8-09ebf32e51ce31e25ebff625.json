@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "708d7cbb40a512751ecc20330a60ff452f76d55777adfeeb95785781fd9f4b59",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "09ebf32e51ce31e25ebff625",
+  "page_id": "429698e87baf9fc52642a9e8",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a hearing at the Tribunal Civil de la Seine, dated June 28, 1878, concerning a complaint by Camara Schou against Esther Natmané.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 337</Line>\n        <Line>Camara</Line>\n        <Line>Schou</Line>\n        <Line>et</Line>\n        <Line>Esther</Line>\n        <Line>Natmané</Line>\n        <Line>N. 338</Line>\n        <Line>Charles Louis</Line>\n        <Line>Alexandre</Line>\n        <Line>Huchet.</Line>\n        <Line>François.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-06-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit jour dix à huit heures</Line>\n          <Line>du matin, devant monsieur Jean Jules Renard Lebon, charcutier de la Légion</Line>\n          <Line>d'honneur, maire de la ville d'Oran, algérie, officier de l'Etat civil, en</Line>\n          <Line>comparait le sieur Judas Schou, notaire d'Oran, âgé de trente</Line>\n          <Line>neuf ans, habite, domicilié à Oran, rue de guerick,</Line>\n          <Line>n° 2, lequel nous déclare qu'il vient d'ouvrir sa maison à</Line>\n          <Line>onze heures du soir et est entré dans son habitation en y faisant des</Line>\n          <Line>conversations, qu'il nous présente de lui déclarant qu'il était</Line>\n          <Line>Esther Natmané, notaire d'Oran, âgée de vingt huit ans,</Line>\n          <Line>sans profession, son épouse est absente et qu'il est venu</Line>\n          <Line>rester comme sujet de la personne de Camara, en présence</Line>\n          <Line>des assertions faites en présence d'Abraham Lévy, négociant,</Line>\n          <Line>âgé de trente ans, domicilié à Oran, rue de Batistienne,</Line>\n          <Line>n° 20 à Oran, négociant, âgé de vingt huit ans, domicilié à</Line>\n          <Line>Oran, rue d'Amsterdam, et toutes faits de</Line>\n          <Line>grains et de vins, et comparant par la suite, et</Line>\n          <Line>enregistré comme non officiel de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Abraham Lévy</Line>\n          <Line>Notaire</Line>\n          <Line>Paris</Line>\n          <Line>81381</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le</Line>\n          <Line>Commissaire</Line>\n          <Line>Lebon</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit</Line>\n          <Line>jour à huit heures dix, devant monsieur Jean Jules Renard</Line>\n          <Line>Lebon, charcutier de la Légion d'honneur, maire de la ville d'Oran</Line>\n          <Line>algérie, et comparait le nommé Nathanaël Constantin Bourgignon,</Line>\n          <Line>âgé de vingt ans, domicilié à Oran, rue d'Amsterdam, et toutes faits de</Line>\n          <Line>grains et de vins, et comparant par la suite, et</Line>\n          <Line>enregistré comme non officiel de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le</Line>\n          <Line>Commissaire</Line>\n          <Line>Lebon</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le</Line>\n          <Line>Commissaire</Line>\n          <Line>Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/429698e87baf9fc52642a9e8.png",
+    "sha256": "708d7cbb40a512751ecc20330a60ff452f76d55777adfeeb95785781fd9f4b59",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.064438,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a742ea775db58ffc5ba9b359e28b22c5978ab717cdbb8efb3ea1d7b1084b5379",
+    "visual_hash": "9c93ae6cb242333956fb52fd70d9c8d412811757795421e40a6988968b65181e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.692354499999055,
+  "load_seconds": 2.12260754199815,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2615164928,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1049,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "968b5e566643d8209e258036",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0015.jpg",
+    "canvas_id": "ark:/61561/a3de0f45b6487c8a92b3d5a026d92fa9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a3de0f45b6487c8a92b3d5a026d92fa9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a3de0f45b6487c8a92b3d5a026d92fa9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "ICHOU, KAMERA"
+    },
+    "declared_width": 4480,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0015.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4480,
+    "info_height": 3104,
+    "width": 4480,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/968b5e566643d8209e258036.jpg",
+      "sha256": "956606eacbdc3a04d06a3cd010b8364dca09817f23227ad1e070d0a1c1d598ad",
+      "width": 4480,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.061081,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f0bcd49175f39e10d6f7ae7586a48e53916e5df3377a1a3a503fbab26fe36a82",
+      "visual_hash": "83a166ac8f5622de55ad96e5c533da8629dcdbc199b97e010017c79a15f65871",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "956606eacbdc3a04d06a3cd010b8364dca09817f23227ad1e070d0a1c1d598ad",
+    "bytes": 756909,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/429698e87baf9fc52642a9e8.png",
+    "page_id": "429698e87baf9fc52642a9e8",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2320,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/968b5e566643d8209e258036.jpg",
+    "crop_sha256": "708d7cbb40a512751ecc20330a60ff452f76d55777adfeeb95785781fd9f4b59"
+  }
+}

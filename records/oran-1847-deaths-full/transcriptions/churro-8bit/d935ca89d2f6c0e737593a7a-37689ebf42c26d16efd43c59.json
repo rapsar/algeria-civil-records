@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6f0e7c2c36d7ffa21b87174bf6d2bd2a5451fbd6fa84f52d67d8fee66369d72e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "37689ebf42c26d16efd43c59",
+  "page_id": "d935ca89d2f6c0e737593a7a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>230</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 646</Line>\n        <Line>Victoire</Line>\n        <Line>Maréchal</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>à Oran rue de Madrid, nous avons <Emphasis type=\"underline\">230</Emphasis></Line>\n          <Line>transportés au lieu ci-dessus indiqué et il nous a</Line>\n          <Line>été déclaré que le dit Bernard David est réellement</Line>\n          <Line>décédé. De quoi nous avons dressé le présent</Line>\n          <Line>acte de décès que les dits témoins ont signé avec</Line>\n          <Line>nous. Officiers de l'état Civil.</Line>\n          <Line>Signé: Schacaluga, Salas et Plessys Maire</Line>\n          <Line>P. Lefsepus</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <DateLine>\n          <Line>Du mil huit cent <Emphasis type=\"underline\">sept</Emphasis> le</Line>\n          <Line>Vingt-neuf Septembre à une heure et demie du</Line>\n          <Line>soir, devant nous Charles Pascal Lesseps Maire</Line>\n          <Line>de la Ville d'Oran (Algérie) Officier de l'état-</Line>\n          <Line>-Civil sont comparus les sieurs Sébastien Maré-</Line>\n          <Line>=chal, natif de Petitmagne, Canton de Gironne-</Line>\n          <Line>=gny département du Haut-Rhin, âgé de Vingt</Line>\n          <Line>huit ans, Charcutier, domicilié à Bourg-en-Breste,</Line>\n          <Line>département de l'Ain, demeurant à Oran faubourg</Line>\n          <Line>de Merganthal et Joseph Maréchal, âgé de cinquante</Line>\n          <Line>huit ans, maçon Domicilié à GrandVillars Dépar-</Line>\n          <Line>-tement du Haut Rhin, demeurant à Oran même</Line>\n          <Line>maison que son fils, précédemt déclarant,</Line>\n          <Line>lesquels nous ont déclaré qu'hier Vingt huit</Line>\n          <Line>Septembre présente année à midi, la nommée</Line>\n          <Line>Victoire, native de GrandVillars département</Line>\n          <Line>du Haut Rhin fille légitime du premier décla-</Line>\n          <Line>=rant et de Marianne Glazneuve native de Vélécq</Line>\n          <Line>département du Erdt, âgé de Vingt cinq ans sans pro-</Line>\n          <Line>-fession son épouse, est décédée dans l'habitation</Line>\n          <Line>de ses auteurs à l'âge de huit mois. Et, l'acte</Line>\n          <Line>faite du présent acte de décès, les Comparans ont</Line>\n          <Line>signé avec nous Officiers de l'état Civil</Line>\n          <Line>Signé: Maréchal, Joseph Maréchal et Plessys Maire</Line>\n          <Line>Pour copie conforme</Line>\n          <Line>Le maire</Line>\n          <Line>P. Lefsepus</Line>\n        </DateLine>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 647</Line>\n        <Line>Marie Emile Graille</Line>\n        <Line>épouse</Line>\n        <Line>Famaillier</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <DateLine>\n          <Line>Du mil huit cent <Emphasis type=\"underline\">sept</Emphasis> le Vingt-neuf</Line>\n          <Line>Septembre à trois heures de relevée, devant nous</Line>\n        </DateLine>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d935ca89d2f6c0e737593a7a.png",
+    "sha256": "6f0e7c2c36d7ffa21b87174bf6d2bd2a5451fbd6fa84f52d67d8fee66369d72e",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.077713,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "29e60701c388eca864e7cb17da077883e5d2887002a316926a1f84087181d393",
+    "visual_hash": "27e50d457f67da36ba6c1349b43bb8bca265c3055c40b43b8505407fbf109f5f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.18949304198031,
+  "load_seconds": 2.1021705829771236,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1885519872,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1058,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "1ed24516d440ce1186f77bea",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0402.jpg",
+    "canvas_id": "ark:/61561/098cb485b73e7033502c95b6fefe9479/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-098cb485b73e7033502c95b6fefe9479/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-098cb485b73e7033502c95b6fefe9479",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "MARECHAL, VICTOIRE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0402.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/1ed24516d440ce1186f77bea.jpg",
+      "sha256": "035b95b3ca3e8b55a670ef6bd614d1b669c21e3c759e006c8b7afc6ca8b90b0d",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.064682,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "eb33cf247285347f9dcb0280e21effca26052e15e59879321f6298241769041a",
+      "visual_hash": "d2a45046e000684a5854a7c6d81fe35eeb425b7fcb6b57936eb45da5c74e068d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "035b95b3ca3e8b55a670ef6bd614d1b669c21e3c759e006c8b7afc6ca8b90b0d",
+    "bytes": 750202,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d935ca89d2f6c0e737593a7a.png",
+    "page_id": "d935ca89d2f6c0e737593a7a",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/1ed24516d440ce1186f77bea.jpg",
+    "crop_sha256": "6f0e7c2c36d7ffa21b87174bf6d2bd2a5451fbd6fa84f52d67d8fee66369d72e"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8c34bef7c4306a0ea73d870749aecda5c81e1043058f713feff2880183394537",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "df657d33a36e08dbe4393ae1",
+  "page_id": "565261d922605d196b613af7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated June 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 351</Line>\n        <Line>Habib</Line>\n        <Line>Hamla</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-06-22\">\n        <Paragraph>\n          <Line>nouveau Kerguentah, bâtisseur de cette ville et Jean Guillabert</Line>\n          <Line>âgé de trente quatre ans, Maçon demeurant rue d'Austerlitz n°2</Line>\n          <Line>l'un et l'autre domiciliés à Oran, lesquels nous ont déclaré que</Line>\n          <Line>le vingt deux juin courant à neuf heures du matin le nommé</Line>\n          <Line>Jose Basu Natif d'Elcho Province d'Abrantes (Espagne) journalier</Line>\n          <Line>domicilié à Oran épousa à Josefa Pareño et Pérdu dans l'habitation</Line>\n          <Line>conjuguée au dit Kerguentah route d'Argent à l'âge de trente ans</Line>\n          <Line>Et après lecture du présent acte de décès les Comparans ont signé</Line>\n          <Line>avec Nous officier de l'Etat civil et le sieur Charles Dumain secrétaire</Line>\n          <Line>de cette Mairie ayant prêté serment nous avons d'interprète</Line>\n          <Line>Signé Jose Guillabert, Jean Mas, Et Prestespa Maire</Line>\n          <Line>Pour Copie Conforme</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lestepa</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 352.</Line>\n        <Line>Mari Etien</Line>\n        <Line>Calinot</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-06-24\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante sept le vingt trois juin à neuf</Line>\n          <Line>heures un quart du matin devant Nous Charles Pascal Lestepa</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'Etat civil nous</Line>\n          <Line>comparus les sieurs Mohammed Hamla âgé de trente ans</Line>\n          <Line>Arabe de la tribu des Emelas demeurant rue Vieille Carbet et</Line>\n          <Line>Gustave Pourtalès âgé de trente trois ans employé demeurant rue</Line>\n          <Line>de Dreux, l'un et l'autre domiciliés à Oran, lesquels nous ont</Line>\n          <Line>déclaré que le vingt deux juin courant à deux heures après midi.</Line>\n          <Line>Le nommé Habib fils du premier déclarant et de Dame Faisse</Line>\n          <Line>Montassad trahi de la même tribu âgé de vingt ans son épouse</Line>\n          <Line>est décédée dans l'habitation de son antèvre à l'âge de dix mois</Line>\n          <Line>Et après lecture du présent acte de décès le sieur Mohammed Hamla</Line>\n          <Line>a déclaré ne savoir écrire Nous officier de l'Etat civil avons signé</Line>\n          <Line>avec le sieur Gustave Pourtalès et le sieur Joseph Salan qui</Line>\n          <Line>ayant prêté serment nous a servi d'interprète.</Line>\n          <Line>Signé G. Pourtalès, Salan Et P. Lestepa Maire</Line>\n          <Line>Pour Copie Conforme</Line>\n          <Line>L. Maire</Line>\n          <Line>P. Lestepa</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/565261d922605d196b613af7.png",
+    "sha256": "8c34bef7c4306a0ea73d870749aecda5c81e1043058f713feff2880183394537",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.072678,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5c70c3970f9d26abcd3dc9e07656c9356f91706889281f40c621aeb6d8ef2f21",
+    "visual_hash": "fd5b07851669327e4e008243b084297cb104b7d5de8da9fb9200bafe5e5e83b4",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.02412816698779,
+  "load_seconds": 2.2761857500008773,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2699804672,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1032,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0552fc40855e77f8981e01d2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0299.jpg",
+    "canvas_id": "ark:/61561/848e15ae454f577ce1a7e978247b677f/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-848e15ae454f577ce1a7e978247b677f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-848e15ae454f577ce1a7e978247b677f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "CATINOT, MARIE, THERESE"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0299.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/0552fc40855e77f8981e01d2.jpg",
+      "sha256": "585a5d31b10eca7c86ece8c7a0e5dd84a70166f6fcf0c7a0974dbd967a92c108",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.069321,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8e209676da5fa939d3e2188b690f53b8a077ae77be690d1f29538b6f3d10c5b1",
+      "visual_hash": "52d52a3295721b6d66e374224952132d66b9131c7d78efb65ea4e071aef2081b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "585a5d31b10eca7c86ece8c7a0e5dd84a70166f6fcf0c7a0974dbd967a92c108",
+    "bytes": 745638,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/565261d922605d196b613af7.png",
+    "page_id": "565261d922605d196b613af7",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/0552fc40855e77f8981e01d2.jpg",
+    "crop_sha256": "8c34bef7c4306a0ea73d870749aecda5c81e1043058f713feff2880183394537"
+  }
+}

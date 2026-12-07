@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "01e21564d9b40831513c388e41b4ec01b597564fa8c6e07a258af306bcbeb3c8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "bbfd3ca100af3a87392f80fe",
+  "page_id": "d163729462d8dbedde46565b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Excerpt from a notarial or administrative record, likely from Oran, Algeria, dated around 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 820</Line>\n        <Line>Rose</Line>\n        <Line>Maréchal</Line>\n        <Line>épouse</Line>\n        <Line>Lacruze</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>rue Philippe et Joseph Salas âgé de Vingt</Line>\n        <Line>quatre ans, employé demeurant rue de Tunis</Line>\n        <Line>tous deux domiciliés à Oran. Nous nous som-</Line>\n        <Line>mes transportés au lieu ci-dessus indiqué, où</Line>\n        <Line>il nous a été déclaré, que le dit François Garcia</Line>\n        <Line>est réellement décédé. De quoi nous avons</Line>\n        <Line>dressé le présent acte de décès, que les dits</Line>\n        <Line>témoins ont signé avec nous officier de</Line>\n        <Line>l'état civil après lecture faite.</Line>\n        <Line>Signé: Schacalaga, Salas et Lhuyer maire</Line>\n        <Line>pour copie Conforme</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lhopital</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>En mil huit cent sept</Line>\n        <Line>Le quinze novembre à neuf heures et demie</Line>\n        <Line>du matin Nous Charles Pascal Lhuyer maire</Line>\n        <Line>de la Ville d'Oran (Algérie) officier de l'état</Line>\n        <Line>Civil; sur l'avis qui nous a été donné par</Line>\n        <Line>M. <Deletion>Madame</Deletion> madame la supérieure Directrice</Line>\n        <Line>de l'hôpital civil de cette Ville que la</Line>\n        <Line>nommée Marie Rose Maréchal native</Line>\n        <Line>de Presse département des Vosges, fille</Line>\n        <Line>de Michel, et de Jeanne Freichemer épouse</Line>\n        <Line>de Lacruze entrée au dit hôpital le huit</Line>\n        <Line>novembre présente année, y est décédée le</Line>\n        <Line>quatorze novembre courant à midi à l'âge</Line>\n        <Line>de soixante deux ans accompagné des</Line>\n        <Line>Sieurs Antoine Schacalaga, âgé de trente</Line>\n        <Line>quatre ans, afficheur public, domicilié et</Line>\n        <Line>demeurant à Oran rue Philippe, et Joseph</Line>\n        <Line>Salas âgé de vingt quatre ans employé —</Line>\n        <Line>domicilié et demeurant à Oran rue de Tunis</Line>\n        <Line>nous nous sommes transportés au lieu</Line>\n        <Line>ci-dessus indiqué, où il nous a été déclaré</Line>\n        <Line>que la dite Marie Rose Maréchal est</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d163729462d8dbedde46565b.png",
+    "sha256": "01e21564d9b40831513c388e41b4ec01b597564fa8c6e07a258af306bcbeb3c8",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.089935,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "73a7fbe2d46e253fe72b6e07285a3823a398b46b27c0d090efe7785eed92642a",
+    "visual_hash": "27b467eb58c6e1688df0ed0774afaa58969aa228ae332624a0d4a919a61b1c7a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 37.58028599998215,
+  "load_seconds": 2.1880805420223624,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2070413312,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 840,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b1db73ad9f1dd4292d0cba67",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0465.jpg",
+    "canvas_id": "ark:/61561/52368de4f4cc24ef052f3ba3e82ab282/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-52368de4f4cc24ef052f3ba3e82ab282/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-52368de4f4cc24ef052f3ba3e82ab282",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "CHOLBI, BASILIA"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0465.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/b1db73ad9f1dd4292d0cba67.jpg",
+      "sha256": "3bb253d8e9850f5f80df24d7f729cafa605b034bb351346eb54c0e0691491428",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.064575,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fe4a6b3b9efcd155cad3454eb1e2e8879dbd3f848d678d383b7f70d241f28f5f",
+      "visual_hash": "60a977fa223e7c27b457f3ad1bbbc91f3b88408d8cc2e8c81f394363701de23b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "3bb253d8e9850f5f80df24d7f729cafa605b034bb351346eb54c0e0691491428",
+    "bytes": 687649,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d163729462d8dbedde46565b.png",
+    "page_id": "d163729462d8dbedde46565b",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/b1db73ad9f1dd4292d0cba67.jpg",
+    "crop_sha256": "01e21564d9b40831513c388e41b4ec01b597564fa8c6e07a258af306bcbeb3c8"
+  }
+}

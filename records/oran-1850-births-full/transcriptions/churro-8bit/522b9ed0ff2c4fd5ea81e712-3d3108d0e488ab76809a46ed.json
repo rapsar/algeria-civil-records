@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "23b0195e10c6857c76382c489f9d92fe1a8fcffb485b3c7f1ffc661a8c8ec25a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3d3108d0e488ab76809a46ed",
+  "page_id": "522b9ed0ff2c4fd5ea81e712",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or oaths from Orleans, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14</PageNumber>\n      <PageNumber>163</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 634.</Line>\n        <Line>Guillaume</Line>\n        <Line>Samet</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-02-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le dix sept aout à huit heures du</Line>\n          <Line>matin, devant nous Jean Jules Rennard Eben, charcutier délibéré</Line>\n          <Line>d'honneur, maire de la ville d'Oran, Coligny officier de l'Etat-</Line>\n          <Line>major, et comparu le Sieur Bernard Samet, notif de Bayonne,</Line>\n          <Line>département de l'and, âgé d'vingt huit ans, carreur, domicilié</Line>\n          <Line>actuellement à la mosquée de l'Argentat faubourg d'Oran, lequel</Line>\n          <Line>a déclaré que le jour d'hier, s'est auroit trouvé à sept heures du matin, il est</Line>\n          <Line>allé dans son habitation en compagnie de sa femme et de son enfant</Line>\n          <Line>de lui disant à sa dame Elisa Andrine Gouage, notaire de la ville</Line>\n          <Line>(pyrenées Orientales) âgé de vingt deux ans, sans profession, son</Line>\n          <Line>épouse légitime demeurant a ce lieu, il est allé demeurer à l'enfant de</Line>\n          <Line>principe de Guillaume, en présence de l'Etat civil et de la</Line>\n          <Line>présence du Sieur Jean Moulinot, âgé de Cinquante ans, Coiffeur</Line>\n          <Line>de Paris, domicilié demeurant à ce lieu rue Philippe, et Chaudere-</Line>\n          <Line>Violle, âgé de Trente ans, tailleur de Paris, domicilié demeurant à la</Line>\n          <Line>mosquée de l'Argentat, et celui de son enfant, le disant</Line>\n          <Line>a dit ne savoir rien, nous officier de l'Etat civil avons signé avec</Line>\n          <Line>les Précédents.</Line>\n          <Line>Le Maire</Line>\n          <Line>J. Rennard Eben</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 635.</Line>\n        <Line>Anne</Line>\n        <Line>Maria</Line>\n        <Line>Josefa.</Line>\n        <Line>Belos</Line>\n        <Line>Espegnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-02-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent Cinquante le dix sept aout à neuf heures du</Line>\n          <Line>matin, devant nous Jean Jules Rennard Eben, charcutier délibéré</Line>\n          <Line>d'honneur, maire de la ville d'Oran Coligny officier de l'Etat major,</Line>\n          <Line>et comparu le Sieur Pedro Belos, notif de notre Capitale</Line>\n          <Line>âgé de vingt huit ans, menuisier, domicilié à ce lieu place de</Line>\n          <Line>l'hôpital, lequel nous a déclaré que le jour d'hier s'est trouvé</Line>\n          <Line>à trois heures de l'après-midi, il est allé dans son habitation en</Line>\n          <Line>compagnie de son enfant, que il nous présente d'abord disant</Line>\n          <Line>qu'il était Marmelo Martinez, notaire en ce lieu, puis a déclaré</Line>\n          <Line>âgé de dix neuf ans, sans profession, son épouse légitime demeurant</Line>\n          <Line>avec lui, il a déclaré donner à l'enfant de Anne</Line>\n          <Line>Maria Josefa, en présence de l'Etat civil et de la</Line>\n          <Line>présence du Sieur Joaquin Escolano, âgé de vingt neuf ans,</Line>\n          <Line>journalier, domicilié à Oran avenue longue du</Line>\n          <Line>Butant, et Vicente Bate, âgé d'vingt huit ans, domicilié</Line>\n          <Line>demeurant à Oran rue de la mairie, et dernier, journalier</Line>\n          <Line>et tailleur, et a dit ne savoir rien, nous officier de l'Etat civil avons signé avec</Line>\n          <Line>les Précédents.</Line>\n          <Line>Le Maire</Line>\n          <Line>J. Rennard Eben</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/522b9ed0ff2c4fd5ea81e712.png",
+    "sha256": "23b0195e10c6857c76382c489f9d92fe1a8fcffb485b3c7f1ffc661a8c8ec25a",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.074661,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "74e0cccaab0bcc5f8e2d3fb026a39d69592d613ca6fa0799465e98cd592a6260",
+    "visual_hash": "870f779ec1c18d435e568585bb0fd29fa524e7c1d975d6c41eb1786789160f37",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 50.2896902920038,
+  "load_seconds": 2.0428543750022072,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 1012498432,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1317,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "1625c598b576d4d8ac3c286b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0040.jpg",
+    "canvas_id": "ark:/61561/b7ea63d1de0dbedcae4a114d7c750502/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b7ea63d1de0dbedcae4a114d7c750502/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b7ea63d1de0dbedcae4a114d7c750502",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "GOMEZ, AGUEDA"
+    },
+    "declared_width": 4482,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0040.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4482,
+    "info_height": 3104,
+    "width": 4482,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/1625c598b576d4d8ac3c286b.jpg",
+      "sha256": "a99321ea4592a616360e75c2031d2fd0cea12f27333a44e09b198d9fef479034",
+      "width": 4482,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.077332,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fe3adc1d812236838f5d44c7654008e41c4cdd724e22ee232fdf11c197d5df3b",
+      "visual_hash": "5ccb7ef5a7596192f972da423713b4763b36c58080ed6bcf1cc3497648aa4cbe",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "a99321ea4592a616360e75c2031d2fd0cea12f27333a44e09b198d9fef479034",
+    "bytes": 827322,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/522b9ed0ff2c4fd5ea81e712.png",
+    "page_id": "522b9ed0ff2c4fd5ea81e712",
+    "side": "right",
+    "crop_box": [
+      2161,
+      0,
+      4482,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/1625c598b576d4d8ac3c286b.jpg",
+    "crop_sha256": "23b0195e10c6857c76382c489f9d92fe1a8fcffb485b3c7f1ffc661a8c8ec25a"
+  }
+}

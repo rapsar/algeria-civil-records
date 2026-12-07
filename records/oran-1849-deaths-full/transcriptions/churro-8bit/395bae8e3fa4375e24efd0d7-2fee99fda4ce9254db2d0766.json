@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "23cdad0c30b46e2bdfe27ede71c86d55653f81d42084c91c73db5367054093b9",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2fee99fda4ce9254db2d0766",
+  "page_id": "395bae8e3fa4375e24efd0d7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before notary J. Renauld Chéroy in Oran, Algeria, on November 16, 1859, concerning the death of Joséphine Lizee and the birth of Sampéré.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>95 f</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>n° 1869</Line>\n        <Line>Josephine</Line>\n        <Line>Lizee</Line>\n        <Line>française</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-16\">\n        <Paragraph>\n          <Line>L'un mil huit Cent quarante neuf le six novembre</Line>\n          <Line>à midi quarante minutes, Devant nous Jean Felix Renaud</Line>\n          <Line>Lebon, maire de la Ville d'Oran / Algérie / officier d'Etat civil,</Line>\n          <Line>sont comparus les 1er Jean Baptiste Colley, forgeron, âgé</Line>\n          <Line>de Cinquante ans, demeurant à Oran, rue de l'Arsenal et</Line>\n          <Line>Jacques Aravena, Collecteur des Marchés, âgé de vingt cinq ans,</Line>\n          <Line>demeurant à Oran, place d'Allions, lesquels ont déclaré, que</Line>\n          <Line>la nommée Joséphine Lizee, Osephine, originaire de</Line>\n          <Line>blanchebe (haute savoie) est décédée hier neuf No-</Line>\n          <Line>vembre courant, au domicile de Jean Baptiste Colley</Line>\n          <Line>l'un des Comparants, à l'âge de huit ans.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Et lecture faite du présent</Line>\n          <Line>acte de décès, les Comparants ont</Line>\n          <Line>signé avec nous officier de l'Etat</Line>\n          <Line>Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. Renauld Chéroy</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>n° 1870.</Line>\n        <Line>J'aissens</Line>\n        <Line>Sampéré</Line>\n        <Line>espagnol</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-16\">\n        <Paragraph>\n          <Line>Le mil huit cent quarante neuf le six Novembre à midi</Line>\n          <Line>cinquante minutes. Devant nous Jean Felix Renaud</Line>\n          <Line>Lebon) Maire de la ville d'Oran (Algérie) Officier d'Etat</Line>\n          <Line>Civil sont comparus les sieurs Jaïmer Sclapez, âgé de</Line>\n          <Line>trente ans, charretier domicilié et demeurant à Oran rue de</Line>\n          <Line>l'Arsenal et Antonio Rueda, âgé de vingt six ans, boulanger</Line>\n          <Line>domicilié et demeurant à Oran rue de Wagram. Lesquels</Line>\n          <Line>parlant français, nous ont déclaré que le nommé Jaïmer</Line>\n          <Line>Sampéré, âgé de vingt huit ans, journalier, époux légitime</Line>\n          <Line>de Josefa Garcia, âgée de trente cinq ans domiciliée et</Line>\n          <Line>demeurant à Elche (Espagne), né à Elché, est décédé hier</Line>\n          <Line>à six heures du soir à son domicile. Et lecture faite du présent</Line>\n          <Line>acte de décès les premier déclarant à dit ne savoir écrire</Line>\n          <Line>Nous officier de l'Etat Civil avons signé avec le second.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. Renauld Chéroy</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/395bae8e3fa4375e24efd0d7.png",
+    "sha256": "23cdad0c30b46e2bdfe27ede71c86d55653f81d42084c91c73db5367054093b9",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.171356,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "dac83650082113a7594d5c12f44a76c978c4f0bc610d5182d06e05e1f80c6bae",
+    "visual_hash": "e60b2302b86723811f1d08c5cbdce56f72fc33a4af33905a873027ce0e6e5c8f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.66127316595521,
+  "load_seconds": 2.1469854169990867,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 955383808,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1094,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "53f3adcc0f95d04409a3c00d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0053.jpg",
+    "canvas_id": "ark:/61561/7005625abf6420863299ab2c1b47df7c/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7005625abf6420863299ab2c1b47df7c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7005625abf6420863299ab2c1b47df7c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "PETRO, MICHEL"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0053.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/53f3adcc0f95d04409a3c00d.jpg",
+      "sha256": "c5e18d92b5634b8fc50f3924a8ed60c018780a69dd30e7a9d7f69849b4a96010",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.17807,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "890512a8cd56b53b3abef812aa2660a5627c24dd6bd5ea5e3ae6455dd483644b",
+      "visual_hash": "dea6bc5e557f3468e7130592a150a0d13d613c07a9afe186ef86b8fff386fa90",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c5e18d92b5634b8fc50f3924a8ed60c018780a69dd30e7a9d7f69849b4a96010",
+    "bytes": 1107901,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/395bae8e3fa4375e24efd0d7.png",
+    "page_id": "395bae8e3fa4375e24efd0d7",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4313,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/53f3adcc0f95d04409a3c00d.jpg",
+    "crop_sha256": "23cdad0c30b46e2bdfe27ede71c86d55653f81d42084c91c73db5367054093b9"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2c0260772bc06e424f8c8d3d8bada447e324077a21c9173d540ca39e2cb28b54",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1ff367e983b2949b8e46a29a",
+  "page_id": "50dcd87397e0816e4762955c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or proceedings from Oran, Algeria, dated 1875.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>148</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE ROYAL 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 975</Line>\n        <Line>Camara</Line>\n        <Line>Bensalem</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Maritie</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1875-07-07\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le dix sept Juillet à sept heures du</Line>\n          <Line>matin, devant nous Jean Felix Renaud-Libon, chevalier de la Légion d'honneur,</Line>\n          <Line>maire de la ville d'Oran, algérie, officier de l'état civil, et Compagnon de</Line>\n          <Line>honneur, notif de monsieur proviseur d'Oran, bijoutier, âgé de vingt quatre ans</Line>\n          <Line>demisier et demeurant à Oran rue de Bagrame, liquideur ordinaire qu'elle</Line>\n          <Line>qualifie Théophile Courant à trois heures de l'après midi, il est né dans son</Line>\n          <Line>habitation un enfant du sexe feminin, qu'il nous présente de lui déclarant</Line>\n          <Line>8, et dame Thara Coubeul, native d'Oran, âgée de vingt douze ans sans</Line>\n          <Line>profession, sera épouse legitime de monsieur Courant, et l'enfant</Line>\n          <Line>le premier de Camara ; en presence de ses parents et déclarations faites en</Line>\n          <Line>présence du sieur Aaron Marsiano, pharmacien, âgé de trente quatre</Line>\n          <Line>ans, domicilié et demeurant à Oran rue montrober, et Aaron Hamelé,</Line>\n          <Line>marchand ambulant, âgé de trente cinq ans, domicilié et demeurant</Line>\n          <Line>à Oran même rue que le déclarant sait, et l'enfant de son mariage les Comparans par leur adresse avec nous</Line>\n          <Line>officiers de l'état civil, à l'exception du premier pour qui dit ne</Line>\n          <Line>savoir rien.</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Delory</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 976.</Line>\n        <Line>Catalina</Line>\n        <Line>Ricarte</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Epagnules</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1875-07-08\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le dix sept Juillet à huit heures du</Line>\n          <Line>matin, devant nous Jean Felix Renaud Libon, chevalier de la Légion</Line>\n          <Line>d'honneur, maire de la ville d'Oran, algérie, officier de l'état civil,</Line>\n          <Line>et Compagnon de honneur, âgé de trente ans, domicilié et demeurant</Line>\n          <Line>à Oran rue de Misirghin, lequel nous a déclaré qu'il est</Line>\n          <Line>seul Juige Juillet courant à sept heures du matin, il est né dans</Line>\n          <Line>son habitation un enfant du sexe feminin et nous présente</Line>\n          <Line>de lui Eustache et de dame Nicolas fernandez, native de caravaca</Line>\n          <Line>(province de murcie (Espagne) âgé de vingt cinq ans, sans profession,</Line>\n          <Line>sera épouse legitime de monsieur Courant, et l'enfant</Line>\n          <Line>le premier de Catalina ; en presence de ses parents et déclarations</Line>\n          <Line>faites en presence du sieur Juan Dejan Matting, journalier</Line>\n          <Line>âgé de trente neuf ans, domicilié et demeurant à Oran rue montrober,</Line>\n          <Line>et Antonio Periz, journalier, âgé de vingt trois ans, domicilié</Line>\n          <Line>et demeurant à Oran même rue que le premier. Toutes les</Line>\n          <Line>déclarations faites en presence de nos seuls, les Comparans ont été respecit</Line>\n          <Line>écrites, nous officiers de l'état civil avons signé avec les nôtres et</Line>\n          <Line>Alban interprète confirmé.</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Delory</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/50dcd87397e0816e4762955c.png",
+    "sha256": "2c0260772bc06e424f8c8d3d8bada447e324077a21c9173d540ca39e2cb28b54",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.086075,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b547d914162aa526dbf957fd6b863b3d3df98b58e4bfd7deeb3bd0b4125790c6",
+    "visual_hash": "4934766fbd319fafcd059aaf26a9952863fc1c434f298b1dbe311a76688cdef7",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.02694404099748,
+  "load_seconds": 2.302932624996174,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 2342486016,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1294,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ad5c70b0001c7a6c21e45009",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0024.jpg",
+    "canvas_id": "ark:/61561/c415cd7e79a834d64604caa9b18f0e77/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-c415cd7e79a834d64604caa9b18f0e77/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-c415cd7e79a834d64604caa9b18f0e77",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "TORRES, ANTONIO"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0024.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/ad5c70b0001c7a6c21e45009.jpg",
+      "sha256": "c95b09e5c4ce901a2512739e0e8c7dba946419190f5342353ede588d303b5850",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.077438,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f96b0a46bc7227a6cdce4075b1f9a75880c07da8934708d985508c8b8f4ff686",
+      "visual_hash": "d7391f56058a899c62099be1f4758dfed5f08d1612e06d58029b630f5e13b245",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c95b09e5c4ce901a2512739e0e8c7dba946419190f5342353ede588d303b5850",
+    "bytes": 843675,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/50dcd87397e0816e4762955c.png",
+    "page_id": "50dcd87397e0816e4762955c",
+    "side": "right",
+    "crop_box": [
+      2161,
+      0,
+      4483,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/ad5c70b0001c7a6c21e45009.jpg",
+    "crop_sha256": "2c0260772bc06e424f8c8d3d8bada447e324077a21c9173d540ca39e2cb28b54"
+  }
+}

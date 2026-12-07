@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "cb0815c6bf1697938b525146a24573725048ed18719dc9a5f6da841b6e19a075",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d906b7fc99a5aa88074734eb",
+  "page_id": "a57ca4caff116a170b950195",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, ink on paper.</PhysicalDescription>\n    <Description>Record of a hearing or declaration, likely from Oran, Algeria, dated 1838.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>Laquelle nous ont déclaré qu'hier, à onze heures du</Line>\n        <Line>soir, est déclaré, au domicile ci-juge, dame Marie</Line>\n        <Line>Rosse, âgée de trente-six ans, née d'Algajola</Line>\n        <Line>(Corse), épouse du S. Jacques-Philippe Padovanis,</Line>\n        <Line>âgé de trente-quatre ans, natif de Lumio (même</Line>\n        <Line>Département), Directeur de l'école d'Enseignement</Line>\n        <Line>muet et privé du préfet de Justice.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les comparus signé avec nous le présent acte de</Line>\n        <Line>décret, après qu'il leur en a été donné lecture.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Alger, le Maire</Line>\n        <Line>P. Lefebvre</Line>\n        <Line>G. Fauil</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16° 23.</Line>\n        <Line>Ben Zikri.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent trente-sept, le dix-sept février,</Line>\n        <Line>à deux heures du relevée, devant M. Charles-Pascal</Line>\n        <Line>Lesseps, Maire, Officier de l'état-civil à Oran (Algérie),</Line>\n        <Line>sont comparus :</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Idi Mohammed ben Rondoura, âgé de quarante</Line>\n        <Line>ans, Cadi de la ville d'Oran, rue Bassano, n°1; et</Line>\n        <Line>Idi Ali ben Merzouka, âgé de trente-cinq ans, Nephri</Line>\n        <Line>de cette même ville, demeurant à la grande Mosquée,</Line>\n        <Line>rue Philippe ;</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Lesquels nous ont déclaré qu'hier, à dix heures</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 44.2699024159956,
+  "load_seconds": 3.678898250000202,
+  "peak_mlx_bytes": 6066882509,
+  "process_peak_rss_bytes": 2841722880,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 650,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "da03e32516cea2c525550a86",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0615.jpg",
+    "canvas_id": "ark:/61561/15ab7edd2ada57ad851d878b4e47a920/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-15ab7edd2ada57ad851d878b4e47a920/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-15ab7edd2ada57ad851d878b4e47a920",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "FATMA BENT HAMED, [SANS]"
+    },
+    "declared_width": 4315,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0615.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4315,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "18dc0cceed32f0e182505a47aad65c51611cafb1ed0d52b2e585bce140caa117",
+    "bytes": 651457,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/a57ca4caff116a170b950195.png",
+    "page_id": "a57ca4caff116a170b950195",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/da03e32516cea2c525550a86.jpg",
+    "crop_sha256": "cb0815c6bf1697938b525146a24573725048ed18719dc9a5f6da841b6e19a075"
+  }
+}

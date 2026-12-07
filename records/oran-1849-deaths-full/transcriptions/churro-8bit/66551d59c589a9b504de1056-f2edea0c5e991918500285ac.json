@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8f9ba90dfc794b3fb74d72deb137632bcd13fd5c13e08f75b699fc8ee1eadd51",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f2edea0c5e991918500285ac",
+  "page_id": "66551d59c589a9b504de1056",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from 19th-century France, detailing legal or administrative records.</PhysicalDescription>\n    <Description>Transcription of a page from a French historical register, likely from the Prud'hommes Court records, detailing witness testimonies or declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf et les vingt quatre</Line>\n          <Line>octobre à huit heures vingt minutes du matin, Devant nous</Line>\n          <Line>Jean félix Renaud Lebon, Maire de la ville d'Oran, Algérie,</Line>\n          <Line>officier de l'état civil, sont comparus les sieurs Léon frédéric</Line>\n          <Line>Groult, agé de vingt cinq ans, sergent infirmier major à</Line>\n          <Line>l'hôpital militaire d'Oran, et Louis Gaudin agé de vingt</Line>\n          <Line>sept ans, caporal infirmier major, au dit hopi</Line>\n          <Line>tal, tous deux y demeurant, lesquels nous ont dé</Line>\n          <Line>claré que le nommé Joseph Drain, chasseur au trois</Line>\n          <Line>ciné escadron du deuxième régiment de chasseurs</Line>\n          <Line>d'Afrique, fils de père inconnu, et de feu françoise Drain</Line>\n          <Line>agé de vingt six ans, né à Chalons sur Marne, canton</Line>\n          <Line>du dit Département Saône et Loire est décédé à</Line>\n          <Line>l'hôpital militaire d'Oran, le jour d'hier vingt trois</Line>\n          <Line>octobre courant, et l'article fait du présent acte de décès les</Line>\n          <Line>comparans ont signé avec nous officier de l'état civil. Approuvons</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>Jean Félix Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante</Line>\n          <Line>neuf et le vingt quatre octobre à huit heures vingt cinq</Line>\n          <Line>minutes du matin. Devant nous Jean félix Renaud</Line>\n          <Line>Lebon, Maire d'Oran, Algérie, officier de l'état civil, sont</Line>\n          <Line>comparus les sieurs Léon frédéric Groult, agé de vingt cinq</Line>\n          <Line>ans, sergent infirmier major, à l'hôpital militaire d'Oran</Line>\n          <Line>et Louis Gaudin agé de vingt sept ans, caporal infirmier major au</Line>\n          <Line>dit-hospital, tous deux y demeurant, lesquels nous ont</Line>\n          <Line>déclaré que le nommé Louis Weber, chasseur au premier</Line>\n          <Line>escadron du deuxième régiment de chasseurs d'Afrique, fils de louis</Line>\n          <Line>de Berthée Salignac agé de vingt cinq ans, né à Billeshoffen</Line>\n          <Line>canton de Soultz sous Forêts, Département du Bas Rhin, est</Line>\n          <Line>décédé à l'hôpital d'Oran le jour d'hier vingt trois octobre courant</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/66551d59c589a9b504de1056.png",
+    "sha256": "8f9ba90dfc794b3fb74d72deb137632bcd13fd5c13e08f75b699fc8ee1eadd51",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.163406,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b5f35a0afb79b537a85d6d62b6200f56d71695552f2e876893683f441caa7273",
+    "visual_hash": "eeec24962fd6ee544712271b5526d8227581122fa433e3c3199f06183f638a1a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.73903733299812,
+  "load_seconds": 3.1633781249984168,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 902430720,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 929,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d8b390b2c9ffbd39a254cd12",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0095.jpg",
+    "canvas_id": "ark:/61561/5a9f0e9f6533721a369b0bf2824b656a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5a9f0e9f6533721a369b0bf2824b656a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5a9f0e9f6533721a369b0bf2824b656a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BARRON, ARSENE"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0095.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/d8b390b2c9ffbd39a254cd12.jpg",
+      "sha256": "5c83cb3a186ad112130625965a678f84cf9dcdcf1cc32770e09e278abdce4224",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.155594,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "40682542c68a0ede9f0da22950fc6d18e5fe73c8978285bfd9750d7f82e22c65",
+      "visual_hash": "5e24523881bda350d4e29979811d25ccdaf3fec6b9bb8f102321658debe00022",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5c83cb3a186ad112130625965a678f84cf9dcdcf1cc32770e09e278abdce4224",
+    "bytes": 1170600,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/66551d59c589a9b504de1056.png",
+    "page_id": "66551d59c589a9b504de1056",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/d8b390b2c9ffbd39a254cd12.jpg",
+    "crop_sha256": "8f9ba90dfc794b3fb74d72deb137632bcd13fd5c13e08f75b699fc8ee1eadd51"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6267639e698f01f3c72bae69406ddb482e616c42825e3a1edf99cbfab9c37c6c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b76f23bfb6d2b4b397710268",
+  "page_id": "2bfafa03651dccdbc11f4361",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of marriage declarations from Paris, dated January 18, 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 169.</Line>\n        <Line>Célestin</Line>\n        <Line>Semon,</Line>\n        <Line>pratique</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-01-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante et un jour dix huit Janvier à neuf</Line>\n          <Line>heures treize minutes du matin, devant nous Célestin</Line>\n          <Line>Almaud Lebon, chevalier de la Légion d'honneur, maire</Line>\n          <Line>de la Ville d'Oran, algérien, officier de l'état civil, en compagnie</Line>\n          <Line>du sieur Jacob Semon, jurisconsulte, âgé de vingt huit</Line>\n          <Line>ans, domicilié 8 demeurant à Oran rue Montabor, le</Line>\n          <Line>quel nous a déclaré que le dix sept Janvier courant à</Line>\n          <Line>quatre heures du soir, il est né dans son habitation</Line>\n          <Line>un enfant du sexe masculin, qu'il nous présente de son</Line>\n          <Line>éclaraout 18 de dame Esther Souef, âgé de vingt ans,</Line>\n          <Line>demeurant avec lui, il déclare donner à l'enfant le</Line>\n          <Line>prénom de Abraham, en présentation de déclaration</Line>\n          <Line>faite en présence du sieur henri Guerbien, jurisconsulte</Line>\n          <Line>âgé de vingt trois ans, domicilié demeurant au même lieu</Line>\n          <Line>qu'elle déclarent, et Salomon Levy, jurisconsulte, âgé de vingt</Line>\n          <Line>quatre ans, domicilié demeurant à Oran rue d'Agaram,</Line>\n          <Line>reluture faite du présent acte de naissance, le Comparant</Line>\n          <Line>ont dit ne pas écrire, nous officiers de l'état civil avons</Line>\n          <Line>signé avec le sieur Joseph talon interprète en cette occasion</Line>\n          <Line>Etat civil</Line>\n          <Line>Par Mairie</Line>\n          <Line>J. P. Renaud (Clerc)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 170.</Line>\n        <Line>Lucien Charles.</Line>\n        <Line>Gaston</Line>\n        <Line>Schmidt</Line>\n        <Line>Français.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-01-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante et un jour dix huit Janvier</Line>\n          <Line>à neuf heures de l'après midi, devant nous Théophile Renaud Lebon,</Line>\n          <Line>chevalier de la Légion d'honneur, maire de la Ville d'Oran, algérien, officier</Line>\n          <Line>de l'état civil, et Commissaire de police, et François Louis Schmitz,</Line>\n          <Line>contrutent militaire adjoint, âgé de trente trois ans, domicilié</Line>\n          <Line>et demeurant à Oran rue Philippe, lequel nous a déclaré que</Line>\n          <Line>le dix sept Janvier courant à onze heures du soir, il est né dans</Line>\n          <Line>son habitation commune avec son Mari en présence de lui déclarent</Line>\n          <Line>et de dame Josephine Marie Coqueau,</Line>\n          <Line>sans profession, son épouse légitime, âgée de vingt quatre ans,</Line>\n          <Line>demeurant au lieu et déclare donner à l'enfant le prénom</Line>\n          <Line>de Lucien Charles Gaston, en présentation de</Line>\n          <Line>déclaration faite en présence du sieur Auguste Fernand dion</Line>\n          <Line>et de la dame Josephine de Las Cases, son interprète en</Line>\n          <Line>présence adjoint, âgé de trente cinq ans, domicilié 14 demeurant à Oran, boulevard d'Agaram</Line>\n          <Line>mesdames Coluche, et Alphonsine Louis Charles du Cazal, docteur en médecine</Line>\n          <Line>âgé de cinquante huit ans, domiciliés demeurant à Oran, rue Philippe</Line>\n          <Line>reluture faite du présent acte de naissance et le Comparant</Line>\n          <Line>ont signé avec nous officiers de l'état civil. Table.</Line>\n          <Line>Etat civil</Line>\n          <Line>Par Mairie</Line>\n          <Line>J. P. Renaud (Clerc)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/2bfafa03651dccdbc11f4361.png",
+    "sha256": "6267639e698f01f3c72bae69406ddb482e616c42825e3a1edf99cbfab9c37c6c",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.184387,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e23fe958c46f8a95f532b653e9a09a270877d633c37a5989ee54f197e81845f9",
+    "visual_hash": "5c172f3ac2ffbd53c645754488ff3b9ebec644df4e275ab5d4fb98d21a4cdc34",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 58.876253124999494,
+  "load_seconds": 2.7261150419999467,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2317533184,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1306,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "09a49f78065b5e69e588f593",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0631.jpg",
+    "canvas_id": "ark:/61561/ba2b56a1e658f6f60d52be8eb7e82d8b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ba2b56a1e658f6f60d52be8eb7e82d8b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ba2b56a1e658f6f60d52be8eb7e82d8b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "SEMON, ABRAHAM"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0631.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/09a49f78065b5e69e588f593.jpg",
+      "sha256": "1a4f8a894fc0cdce2b915a1397db6166bf9e272311ac530b514990bd4049b0c4",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.180328,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9b2c5e791780053d91fbc3cd968a157761cf41ad54b5c42a231609919f525fa7",
+      "visual_hash": "ec82436232c6c0ae477075745b4bcc85ee2827d71f2a5ea3a7b3d205fe726021",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1a4f8a894fc0cdce2b915a1397db6166bf9e272311ac530b514990bd4049b0c4",
+    "bytes": 1416911,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/2bfafa03651dccdbc11f4361.png",
+    "page_id": "2bfafa03651dccdbc11f4361",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/09a49f78065b5e69e588f593.jpg",
+    "crop_sha256": "6267639e698f01f3c72bae69406ddb482e616c42825e3a1edf99cbfab9c37c6c"
+  }
+}

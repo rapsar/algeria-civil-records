@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c39c1679e946e6054a08f50d17f5f7ee8ab080a31dd013f98f7f6bb5225502a7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "da6a011c98905e9f7451df4b",
+  "page_id": "fa59c8dc45d0957fb6478e1c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page from a marriage register, likely from Oran, Algeria, dated 1846.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>105</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 301</Line>\n        <Line>Marie Josephine</Line>\n        <Line>Bertrand</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le dia huit</Line>\n          <Line>Mai, à midi, Devant nous Charles Pascal Lespes</Line>\n          <Line>Maire de la Ville d'oran (algérie). Officier de l'état civil,</Line>\n          <Line>sont comparus, les sieurs hyacinthe Pégot, âgé de</Line>\n          <Line>vingt trois ans, garçon limonadier, Domicilié et</Line>\n          <Line>demeurant à Oran, rue Philippe N°8; et Laurent</Line>\n          <Line>Jacques Duffieux, âgé de vingt-cinq ans, marchand</Line>\n          <Line>tailleur, Domicilié et demeurant à Oran, même</Line>\n          <Line>maison que le président; lesquels nous ont déclaré</Line>\n          <Line>qu'hier, dix-sept Mai présente année, à sept</Line>\n          <Line>heures du soir, la nommée, Marie Josephine</Line>\n          <Line>Native de La Seyne, arrondissement de Toulon</Line>\n          <Line>département du Var, fille légitime du sieur</Line>\n          <Line>Auxille-Mathias Bertrand, natif de Pallas,</Line>\n          <Line>arrondissement de Draguignan département sus-dit,</Line>\n          <Line>âgé de trente six ans, limonadier, Domicilié à</Line>\n          <Line>Pallas, demeurant à Oran, rue Philippe N°8. et de</Line>\n          <Line>dame Elisabeth Nazarine Lamy, née à La Seyne,</Line>\n          <Line>arrondissement de Toulon, département du Var,</Line>\n          <Line>âgée de trente ans, sans profession Son épouse. Est</Line>\n          <Line>décédée dans l'habitation de ses auteurs, à l'âge de</Line>\n          <Line>Deux ans, quatre mois. Et huit ans du présent</Line>\n          <Line>acte de dires les comparans ont signé avec nous</Line>\n          <Line>Officier de l'état civil.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 302.</Line>\n        <Line>Joaquin</Line>\n        <Line>Quesada</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>P. Lespes</Line>\n          <Line>H. Pégot <Emphasis type=\"other\">P. Puffieux</Emphasis></Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le dia huit</Line>\n          <Line>Mai, à une heure après midi, Devant Nous</Line>\n          <Line>Charles Pascal Lespes, Maire de la Ville d'oran</Line>\n          <Line>(algérie) officier de l'état civil sont comparus les</Line>\n          <Line>sieurs, Miguel Quesada, natif de Crevillente</Line>\n          <Line>Province d'Alicante (Espagne) âgé de trente six</Line>\n          <Line>ans, Journalier, Domicilié et demeurant à Oran</Line>\n          <Line>rue de Madrid, et Francisco Lledo, âgé de</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/fa59c8dc45d0957fb6478e1c.png",
+    "sha256": "c39c1679e946e6054a08f50d17f5f7ee8ab080a31dd013f98f7f6bb5225502a7",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.171219,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "dadc0a930ac4f7f3f398b08b9571946f0442a9f6fec187e88476502d8bf62cdd",
+    "visual_hash": "4e90d311f1e40fa81e85dbe4fd1cbcf55a4f8bc6895c99e060f14b6a7cad6dd9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.65274745802162,
+  "load_seconds": 2.125125916005345,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 3010150400,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 996,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2eb13ff2946f7274b8e30b78",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0346.jpg",
+    "canvas_id": "ark:/61561/48184738a591f36f0ed4e0623911c555/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-48184738a591f36f0ed4e0623911c555/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-48184738a591f36f0ed4e0623911c555",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "SAUGIER, ELISA"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0346.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/2eb13ff2946f7274b8e30b78.jpg",
+      "sha256": "522fa0fc65b7042706ba769ff01deaed88d97efad8bfb2b34c13140cdcd5196f",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.174667,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "312870ce0bd4cfe68a7ac342903a9e0b6b69b1f60daeb25223680133bf8d2dce",
+      "visual_hash": "5e007d492fc32109369ab17000966ec5f3b9d132b58e5330ab4a84c2003c3d22",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "522fa0fc65b7042706ba769ff01deaed88d97efad8bfb2b34c13140cdcd5196f",
+    "bytes": 1141858,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/fa59c8dc45d0957fb6478e1c.png",
+    "page_id": "fa59c8dc45d0957fb6478e1c",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/2eb13ff2946f7274b8e30b78.jpg",
+    "crop_sha256": "c39c1679e946e6054a08f50d17f5f7ee8ab080a31dd013f98f7f6bb5225502a7"
+  }
+}

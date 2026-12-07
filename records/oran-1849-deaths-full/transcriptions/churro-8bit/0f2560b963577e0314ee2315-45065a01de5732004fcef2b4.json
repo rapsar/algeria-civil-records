@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "58f98a341de8d2cf0890373d4860e467033e7fbc5ccc1b21c28ebb0154a9bc67",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "45065a01de5732004fcef2b4",
+  "page_id": "0f2560b963577e0314ee2315",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1848. The first entry is for Alexandre Barra and Lorenzo Erraz. The second entry is for Lorenzo Erraz and Francisco Pesol.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <Heading type=\"other\">\n        <Line>N=o 834</Line>\n      </Heading>\n      <Heading type=\"other\">\n        <Line>alexandre</Line>\n        <Line>Barra</Line>\n      </Heading>\n    </Header>\n    <Body>\n      <RecordEntry date=\"1848-09-19\">\n        <Paragraph>\n          <Line>En mil huit cent quarante neuf le dix sept</Line>\n          <Line>Septembre à trois heures du soir, devant nous</Line>\n          <Line>Jean Félix Renaud, lebon, maire de la ville</Line>\n          <Line>d'Oran (Algérie) officier de l'état-civil, sont com-</Line>\n          <Line>parus, les Sieurs Pierre Buffeteau âgé de trente-trois</Line>\n          <Line>ans, Elève d'administration à l'hôpital militaire d'Oran</Line>\n          <Line>et Pierre Augustin Leroux âgé de vingt-sept ans,</Line>\n          <Line>Sergent infirmier Major au dit hôpital, tous deux</Line>\n          <Line>y demeurant; Lesquels nous ont déclaré que le</Line>\n          <Line>quinze Septembre Courant à six heures du matin,</Line>\n          <Line>le nommé Alexandre Barra, né à Paris, départe-</Line>\n          <Line>ment de la Seine, ex-canonier servant à la sixième</Line>\n          <Line>Batterie du quatrième régiment d'artillerie; fils de</Line>\n          <Line>henry et de Marie Rosalie Vion; est décédé à</Line>\n          <Line>l'hôpital militaire d'Oran à l'âge de vingt-quatre</Line>\n          <Line>ans. Et lecture faite du présent acte de décès Les</Line>\n          <Line>déclarans ont signé avec nous officiers de l'état</Line>\n          <Line>-civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Buffeteau</Line>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N 835</Line>\n        <Line>Lorenzo</Line>\n        <Line>Erraz</Line>\n        <Line>expagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-09-19\">\n        <Paragraph>\n          <Line>Dame mil huit cent quarante neuf, le dix huit Septembre</Line>\n          <Line>à trois heures du soir, devant nous, Jean Felix Renaud, lebon,</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil; sont</Line>\n          <Line>Comparus, les dits Francisco Pesol, âgé de vingt-deux</Line>\n          <Line>ans, Maçon, domicilié à Marquetals faubourg d'Oran</Line>\n          <Line>et Costenio Carrasco, âgé de vingt-un ans, Journalier</Line>\n          <Line>domicilié et demeurant à Oran à la Mosquée faubourg</Line>\n          <Line>d'Oran; Lesquels nous ont déclaré, que ce jour d'hier, dix-</Line>\n          <Line>huit Septembre à cinq heures du matin, le nommé Lorenzo</Line>\n          <Line>Erraz, âgé de Six Jours, né à Oran, fils de Lorenzo,</Line>\n          <Line>maçon domicilié et demeurant à Barcecula Sud-est, et de</Line>\n          <Line>Dame Franca et Visso, Couturière âgée de vingt-cinq ans</Line>\n          <Line>Son épouse légitime demeurant avec lui; ont décédé au domicile</Line>\n          <Line>de leur Auteur, à Marquetals Sud-est Et lecture faite</Line>\n          <Line>du présent acte de décès Les comparans ont dit</Line>\n          <Line>ne savoir écrire, Nous officiers de l'état civil avons</Line>\n          <Line>signé avec le Sieur Joseph Salas Interprète en cette occasion</Line>\n          <Line>apposim les actes de deux mots</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J F Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/0f2560b963577e0314ee2315.png",
+    "sha256": "58f98a341de8d2cf0890373d4860e467033e7fbc5ccc1b21c28ebb0154a9bc67",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.145859,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "2e8c4a03277357306662da8f2f896e5676938f5c99664e09fb39d99ea6ece3ed",
+    "visual_hash": "70b7c713a80edfaa4a11345ac396ac5ead8ebea5c1fd97cb07b7f1d031e1a3bb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.053339915990364,
+  "load_seconds": 2.1339879580191337,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1183088640,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1189,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a54b72403cb13008b71cf15e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0624.jpg",
+    "canvas_id": "ark:/61561/2a382748e7ee5617ae190cfe21d61481/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2a382748e7ee5617ae190cfe21d61481/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2a382748e7ee5617ae190cfe21d61481",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BELLU, [SANS]"
+    },
+    "declared_width": 4316,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0624.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4316,
+    "info_height": 3168,
+    "width": 4316,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/a54b72403cb13008b71cf15e.jpg",
+      "sha256": "1115629aa8532ae0dbd19e7414bb4ca54e7dcc30da7a3f3ed595a8f7b3a0b8db",
+      "width": 4316,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.1315,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "b325a7ad2730fbc9b81239a273467aec1400518d4a74a0d99642262f4782a8ba",
+      "visual_hash": "9d1f0bf894525d24567a9417dd28d557e882028e70e59a7ee2f5c517bb8c49ee",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1115629aa8532ae0dbd19e7414bb4ca54e7dcc30da7a3f3ed595a8f7b3a0b8db",
+    "bytes": 1046163,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/0f2560b963577e0314ee2315.png",
+    "page_id": "0f2560b963577e0314ee2315",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2238,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/a54b72403cb13008b71cf15e.jpg",
+    "crop_sha256": "58f98a341de8d2cf0890373d4860e467033e7fbc5ccc1b21c28ebb0154a9bc67"
+  }
+}

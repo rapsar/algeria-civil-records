@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9b354a2831ca78e732b5447999c3c5eaac962c70929b4ef7003cfdfc49fd619e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "df8237b7f310612f15ad9acb",
+  "page_id": "686703a82377a408bb373375",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries on a single sheet of paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated September 1846.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 657</Line>\n        <Line>Josephine</Line>\n        <Line>Massard</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-09-10\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le dix Septembre</Line>\n          <Line>à une heure de relevée, devant nous Charles Pascal Lepes</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil</Line>\n          <Line>sont comparus les Suivrs Prosper Bastide, âgé de trente deux</Line>\n          <Line>ans, journalier, domicilié et demeurant à Oran, rue</Line>\n          <Line>Sainte Marie; et Joseph Massard, âgé de vingt six</Line>\n          <Line>ans, domestique, domicilié et demeurant à Oran</Line>\n          <Line>impasse Philippe, lesquels nous ont déclaré qu'hier</Line>\n          <Line>neuf Septembre présente année, à quatre heures du</Line>\n          <Line>soir, la nommée Josephine, native d'Oran,</Line>\n          <Line>fille légitime de Jean Massard, natif de Saint</Line>\n          <Line>Symphorien, département du Rhône, âgé de vingt</Line>\n          <Line>huit ans, distillateur, domicilié et demeurant à Oran</Line>\n          <Line>rue Napoléon, et Marguerite Nogues, native de Passat</Line>\n          <Line>département des Pyrénées Orientales, âgée de trente</Line>\n          <Line>ans sans profession, son épouse, tous les deux momentané</Line>\n          <Line>ment en France, en décidé dans l'habitation du</Line>\n          <Line>premier déclarant, à l'age de trois mois et demi</Line>\n          <Line>et lecture faite du présent acte de droit, les comparans</Line>\n          <Line>ont signé avec nous officier de l'état civil. —</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Bastide <Emphasis type=\"underline\">B</Emphasis> <Emphasis type=\"underline\">R</Emphasis> <Emphasis type=\"underline\">M</Emphasis> <Emphasis type=\"underline\">P</Emphasis></Line>\n          <Line>Le Maire <Emphasis type=\"underline\">P. Lepesqy</Emphasis></Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 658</Line>\n        <Line>Ceresa Montesinos</Line>\n        <Line>Quex Mico</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-09-11\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six le onze Septembre</Line>\n          <Line>à deux heures de relevée, devant nous Charles Pascal Lepes</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil, sont</Line>\n          <Line>comparus les Suivrs Francisco Paya, âgé de huit ans</Line>\n          <Line>journalier, domicilié et demeurant à Oran, rue Napoléon,</Line>\n          <Line>et Antonio Sans, âgé de vingt un ans, journalier</Line>\n          <Line>domicilié et demeurant à Oran, rue Pontéba, lesquels</Line>\n          <Line>nous ont déclaré qu'hier dix Septembre présente année</Line>\n          <Line>à dix heures du soir, la nommée Ceresa Montesinos</Line>\n          <Line>native de Potes (province d'Alicante, Espagne) âgée</Line>\n          <Line>de vingt deux ans, sans profession, domicilié et demeu</Line>\n          <Line>rant à Erganstah, banlieue d'Oran, épouse légitime</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/686703a82377a408bb373375.png",
+    "sha256": "9b354a2831ca78e732b5447999c3c5eaac962c70929b4ef7003cfdfc49fd619e",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.148376,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e83235ec1bd5c8fd0b97eba40588825e3912a0dbeee7c503dc9612d1cff27508",
+    "visual_hash": "dae54968764df499a018cb993b3924d29708423e61d82c1a69b3886b4e746f4b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.69416820901097,
+  "load_seconds": 2.0906503750011325,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1218052096,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1085,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "131e5b189ad00f48c3fbc915",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0465.jpg",
+    "canvas_id": "ark:/61561/55ad1acf3b471ccc1d74cb7c98ebf0e4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-55ad1acf3b471ccc1d74cb7c98ebf0e4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-55ad1acf3b471ccc1d74cb7c98ebf0e4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "MASSARD, JOSEPHINE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0465.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/131e5b189ad00f48c3fbc915.jpg",
+      "sha256": "62858f92e5c303d97c7ff9f42de4988c9dcbe3b7618140b3028c5ca223b24aec",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.153656,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "073f6d4c66bdb44c8dc37e4d578bee25f62da6017d31b8dbac56ef4e218a7d45",
+      "visual_hash": "ccecdcfc991a000a899db7564f0b494e8d4504f902203400dfac685deb387059",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "62858f92e5c303d97c7ff9f42de4988c9dcbe3b7618140b3028c5ca223b24aec",
+    "bytes": 1096979,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/686703a82377a408bb373375.png",
+    "page_id": "686703a82377a408bb373375",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/131e5b189ad00f48c3fbc915.jpg",
+    "crop_sha256": "9b354a2831ca78e732b5447999c3c5eaac962c70929b4ef7003cfdfc49fd619e"
+  }
+}

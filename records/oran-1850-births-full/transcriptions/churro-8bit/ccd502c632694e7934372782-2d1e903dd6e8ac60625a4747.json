@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "82d6082f790b29a1a9940fb304b67b13a29df57edae6e709f318babd9e1a00bb",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2d1e903dd6e8ac60625a4747",
+  "page_id": "ccd502c632694e7934372782",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page 60 of a French notarial register, dated 1858, detailing testimony and declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>60</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 227.</Line>\n        <Line>Joseph</Line>\n        <Line>Cohen</Line>\n        <Line>pratise</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-12\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le douze mars à huit heures</Line>\n          <Line>du matin, devant nous Jean Jules Renaud Libon, chretien de</Line>\n          <Line>la Ligue d'honneur, maire de la ville d'Oran, algérie, officier de l'In-</Line>\n          <Line>curie, et comparut le sieur Penaas Cohen, tailleur d'habits,</Line>\n          <Line>notif d'Oran, âgé de vingt trois ans, domicilié à Oran</Line>\n          <Line>place blanche, lequel nous a déclaré quels diez mois</Line>\n          <Line>peuans, à midi, s'est né dans son habitation, un enfant de</Line>\n          <Line>leur masculin, qu'il nous présente de lui déclarant et dame</Line>\n          <Line>Meriem Cohen, native de Tanger, âgée de dix neuf ans, sans</Line>\n          <Line>profession, son épouse légitime demeurant avec lui, il déclare vouloir</Line>\n          <Line>donner à l'enfant le prénom de Joseph; ces présentations et déclarations</Line>\n          <Line>faites en présence des sieurs Salomon Baïm, marchand d'offres,</Line>\n          <Line>âgé de trente cinq ans, domicilié à Oran, au même lieu</Line>\n          <Line>que le déclarant, et Jacob Acaza, marchand de légumes, âgé de</Line>\n          <Line>vingt deux ans, domicilié à Oran, ainsi que les précédents.</Line>\n          <Line>Place blanche à Oran, à la suite faite du présent acte de naissance</Line>\n          <Line>des preuves par la suite française ont été ensuite écrites à l'encre</Line>\n          <Line>du procureur fiscal de l'état civil.</Line>\n          <Line>Signé</Line>\n          <Line>J. F. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 228</Line>\n        <Line>Esther</Line>\n        <Line>Cohen</Line>\n        <Line>pratise</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-12\">\n        <Paragraph>\n          <Line>Par mil huit cent cinquante le douze mars à huit heures trente</Line>\n          <Line>minutes du matin, devant nous Jean Jules Renaud Libon, chretien de la</Line>\n          <Line>Ligue d'honneur, maire de la ville d'Oran, algérie, officier de l'Incurie,</Line>\n          <Line>et comparut le sieur Joseph Cohen, natif d'Oran, partis faire</Line>\n          <Line>âgé de vingt sept ans, domicilié à Oran, rue capoulion</Line>\n          <Line>N° 7, lequel nous a déclaré qu'il est jour d'hier, onze mars courant,</Line>\n          <Line>à douze heures et l'après midi, il est né dans son habitation</Line>\n          <Line>un enfant du sexe féminin, qu'il nous présente de lui déclarant</Line>\n          <Line>et dame Rebecca David, Hensalem, native d'Oran, âgée</Line>\n          <Line>de vingt deux ans, sans profession, son épouse légitime, demeurant</Line>\n          <Line>avec lui, il déclare vouloir donner à l'enfant le prénom de</Line>\n          <Line>Esther, ces présentations et déclarations faites en présence</Line>\n          <Line>des sieurs Léon Djan, cordonnier, âgé de vingt sept ans,</Line>\n          <Line>domicilié à Oran rue d'ousteritz N° 2, et Pendoux</Line>\n          <Line>Cohen, non parent du déclarant, tailleur d'habits, âgé de</Line>\n          <Line>vingt trois ans, domicilié à Oran place blanche,</Line>\n          <Line>à la suite faite du présent acte de naissance les comparant</Line>\n          <Line>par la suite française ont été ensuite écrites à l'encre du procureur</Line>\n          <Line>fiscal de l'état civil.</Line>\n          <Line>Signé</Line>\n          <Line>J. F. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/ccd502c632694e7934372782.png",
+    "sha256": "82d6082f790b29a1a9940fb304b67b13a29df57edae6e709f318babd9e1a00bb",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.170288,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a07361faa56cf565d9804b5855ac2e6c17563adce1c045b08c2936b9957a3b0c",
+    "visual_hash": "b04100f8767f8e4b3ecb6e4af444d154cf0078d3425babc289b3bfe6a20b99a8",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.71182962500097,
+  "load_seconds": 2.12747437500002,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2219933696,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1294,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0957dd4b464fefdb1f9e2630",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0646.jpg",
+    "canvas_id": "ark:/61561/58fadeeeb1732efdb155adb8c8cd3a00/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-58fadeeeb1732efdb155adb8c8cd3a00/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-58fadeeeb1732efdb155adb8c8cd3a00",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "THIERRY, VICTORINE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0646.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/0957dd4b464fefdb1f9e2630.jpg",
+      "sha256": "1e709fec58376804fbf1d222a56940881f56ce05f6a8142a584369a4f5019850",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.167542,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d25351769cf4830a95951671b92d48f269672a9918177cc936947b6eb7d7638a",
+      "visual_hash": "742b5ccc97bb4a21be7e8b5d0ecd232202acf9b41380660ce486efcdae6d60c1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1e709fec58376804fbf1d222a56940881f56ce05f6a8142a584369a4f5019850",
+    "bytes": 1441657,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/ccd502c632694e7934372782.png",
+    "page_id": "ccd502c632694e7934372782",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/0957dd4b464fefdb1f9e2630.jpg",
+    "crop_sha256": "82d6082f790b29a1a9940fb304b67b13a29df57edae6e709f318babd9e1a00bb"
+  }
+}

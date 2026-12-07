@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d8608c7e71ae10714fbb774944a534f2d0387908fb95e5694d21cc2039d6d374",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ad89591a4713b5f005bd36ca",
+  "page_id": "7173e595e80e303199571136",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before an official in Oran, Algeria, dated February 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 118.</Line>\n        <Line>Louise Thérèse</Line>\n        <Line>Joséphine Saral</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-02-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, huit Février à neuf</Line>\n          <Line>heures trois quarts du matin, devant nous, Jean Félix Renaud</Line>\n          <Line>(Libon) Maire de la ville d'Oran (Algérie) officier de l'état</Line>\n          <Line>civil, est comparu le sieur Mederie Borel, âgé de vingt neuf</Line>\n          <Line>ans, maréchal Ferrant, domicilié et demeurant à Oran, rue</Line>\n          <Line>d'Orléans, lequel nous a déclaré que le jour d'avant hier, à dix heures et</Line>\n          <Line>demi du soir, la nommée Josefa Saral, âgée de vingt neuf ans,</Line>\n          <Line>dans profession veuve (nom et prénoms de son mari défunt inconnus) depuis</Line>\n          <Line>environ deux ans, est accouchée dans son domicile, rue d'Orléans n° 44,</Line>\n          <Line>d'un enfant du sexe féminin, qui nous est présenté, issu de père</Line>\n          <Line>inconnu et auquel on donne les prénoms de Louise Thérèse</Line>\n          <Line>Joséphine. En présentation et déclaration faite en présence</Line>\n          <Line>des sieurs Joseph Feautrier, âgé de cinquante ans, relieur, demeurant</Line>\n          <Line>Boulevard Oudinot, et François Morel, âgé de cinquante deux</Line>\n          <Line>ans, cuisinier, demeurant passage Maufraix, tous deux</Line>\n          <Line>domiciliés à Oran. Et, après lecture du présent acte de naissance.</Line>\n          <Line>Les comparans ont signé avec nous, officier de l'état civil. -</Line>\n          <Line>J. F. Feautrier</Line>\n          <Line>Le Borel</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 119</Line>\n        <Line>Miguel Magro</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-02-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le <Deletion>18</Deletion> Février</Line>\n          <Line>à midi et demie, devant nous Jean Félix Renaud</Line>\n          <Line>(Libon) Maire de la ville d'Oran (Algérie). officier de l'état</Line>\n          <Line>civil, en comparu le sieur Miguel Magro, âgé de</Line>\n          <Line>trente deux ans, journalier, domicilié et demeurant à Oran</Line>\n          <Line>rue de Medine, lequel nous a déclaré que le jour d'hier, à</Line>\n          <Line>sept heures du soir, la nommée Maria Pilar, âgée de</Line>\n          <Line>trente deux ans, sans profession, sa légitime épouse, est</Line>\n          <Line>accouchée dans son domicile, d'un enfant du sexe masculin,</Line>\n          <Line>qu'il nous présente et auquel il donne le prénom de</Line>\n          <Line>Miguel. En présentation et déclaration faite en présence</Line>\n          <Line>des sieurs Joaquin Fernandez, âgé de vingt sept ans,</Line>\n          <Line>journalier, demeurant à dite rue de Medine, et Vicente Lobill,</Line>\n          <Line>âgé de vingt huit ans, journalier, demeurant au même lieu,</Line>\n          <Line>tous deux domiciliés à Oran. Et, après lecture du présent acte de</Line>\n          <Line>naissance les comparans ont déclaré ne savoir enir, nous officier</Line>\n          <Line>de l'état civil avons signé avec les sieurs Joseph Salas, inter-</Line>\n          <Line>prète en cette Maison.</Line>\n          <Line>Salas</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud</Line>\n          <Line>Chérouy</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/7173e595e80e303199571136.png",
+    "sha256": "d8608c7e71ae10714fbb774944a534f2d0387908fb95e5694d21cc2039d6d374",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.192856,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "642be8c8903ad30fc40043951c7c228db0692dff61f8d7f63272d457f433d7b6",
+    "visual_hash": "146cb499fd12a14655923b7ad8d05a9232064758558250889053636d813c4a43",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.37284866702976,
+  "load_seconds": 2.2437465409748256,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2735210496,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1233,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "265520b55af85749ed19f164",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0121.jpg",
+    "canvas_id": "ark:/61561/8bf850d827da8f1833e94968d9f234a8/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8bf850d827da8f1833e94968d9f234a8/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8bf850d827da8f1833e94968d9f234a8",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "SARAL, LOUISE, THERESE, JOSEPHINE"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0121.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/265520b55af85749ed19f164.jpg",
+      "sha256": "5e43c1446e08620337430974fce466a5319bf9ebe2340a50fe75ecf6d2da6345",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.13707,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0c244c4b7fd375736dce899eb51253216a6bfef155bb5d5eeb6298257cc1b9d9",
+      "visual_hash": "54ff78fd2ffd279220284f423fe50cc23a7f34ae7ddc2c456505074dd7258470",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5e43c1446e08620337430974fce466a5319bf9ebe2340a50fe75ecf6d2da6345",
+    "bytes": 1183065,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/7173e595e80e303199571136.png",
+    "page_id": "7173e595e80e303199571136",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2321,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/265520b55af85749ed19f164.jpg",
+    "crop_sha256": "d8608c7e71ae10714fbb774944a534f2d0387908fb95e5694d21cc2039d6d374"
+  }
+}

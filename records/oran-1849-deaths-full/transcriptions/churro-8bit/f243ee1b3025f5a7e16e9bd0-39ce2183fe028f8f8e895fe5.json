@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "81443a053ab028d05df652e4aa0abc5713f01231f125db7431cb6695db0eb5be",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "39ce2183fe028f8f8e895fe5",
+  "page_id": "f243ee1b3025f5a7e16e9bd0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from October 1803.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1603.</Line>\n        <Line>Francisco</Line>\n        <Line>Morales</Line>\n        <Line>num</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1803-10-31\">\n        <Paragraph>\n          <Line>L'An Mil huit Cent quarante neuf, le trente</Line>\n          <Line>octobre, à quatre heures dix minutes du soir, devant</Line>\n          <Line>vous Jean Jérémie Renaud Lebon Maire de la ville d'Oran</Line>\n          <Line>Algérie, officier de l'état Civil, sont comparus les</Line>\n          <Line>Sires Tomas Prot, âgé dix neuf ans, Algérien</Line>\n          <Line>domicilié et demeurant à Oran, rue de Trente ; et</Line>\n          <Line>Francisco Garcia, âgé dix huit ans, Cordonnier</Line>\n          <Line>domicilié et demeurant à Oran rue Trois Rois ;</Line>\n          <Line>lesquels nous ont déclaré qu'hier, à six heures</Line>\n          <Line>du soir, le nommé Francisco Morales célibataire</Line>\n          <Line>né à Elche, province d'Alacant (Espagne), en</Line>\n          <Line>décédé en son domicile, rue de Trente, à l'âge de vingt</Line>\n          <Line>huit ans. Et lecture faite au présent acte de décès, les décla-</Line>\n          <Line>ram par la suite français ont dû ne savoir écrire, Nous officier</Line>\n          <Line>de l'état Civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. J. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1604</Line>\n        <Line>Maria</Line>\n        <Line>Lledo</Line>\n        <Line>on</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1803-10-31\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le trente Octobre à</Line>\n          <Line>quatre heures et demi Devant nous Jean Jérémie Renaud</Line>\n          <Line>Lebon, maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>l'état Civil sont comparus les Sires Miguel Lledo</Line>\n          <Line>âgé de trente neuf ans, journalier, domicilié et demeurant</Line>\n          <Line>à Oran rue de la Mosquée, et Rafael Roblez, âgé</Line>\n          <Line>de trente deux ans, journalier, domicilié et demeurant à</Line>\n          <Line>Oran rue de Lodi. Lesquels nous ont déclaré que la nommée</Line>\n          <Line>Maria Lledo, âgée dix huit ans, née à Oran,</Line>\n          <Line>fille du premier déclarant et de dame Teresa Alvar</Line>\n          <Line>est décédée hier à deux de l'après midi au domicile</Line>\n          <Line>de ses parents. Et lecture faite du présent acte des</Line>\n          <Line>décédés déclarants, par la suite français ont dû ne savoir</Line>\n          <Line>écrire Nous officier de l'état civil avons signé</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. J. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/f243ee1b3025f5a7e16e9bd0.png",
+    "sha256": "81443a053ab028d05df652e4aa0abc5713f01231f125db7431cb6695db0eb5be",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.175308,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c68a5c0adc6adc9062e692dabf01c4f2779d85a9256a233b415adf68a8c2857c",
+    "visual_hash": "ea2e1056dd3921c09c1a991ddee0e720eabbf11ee2132467cd5d81c82e580b8e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.8606836249819,
+  "load_seconds": 2.250120499986224,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1578041344,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 987,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ba05b3d81e502506140a6dd5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0673.jpg",
+    "canvas_id": "ark:/61561/30209c632c96c30d9c1498b739804c5a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-30209c632c96c30d9c1498b739804c5a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-30209c632c96c30d9c1498b739804c5a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MIRALES, FRANCISCO"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0673.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/ba05b3d81e502506140a6dd5.jpg",
+      "sha256": "cebe00bb73bbcc9e7d1a13e9c6acaf766f706df6e77ab10304ac47ae5ef346c8",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.168228,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8d98692799871d0869daf1513c312024ccd801c29a6513c89dc2278c9e3882c6",
+      "visual_hash": "588d976abb32e83600d2aa7aba9365439b8e28406b36327782308ca98794d4b2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "cebe00bb73bbcc9e7d1a13e9c6acaf766f706df6e77ab10304ac47ae5ef346c8",
+    "bytes": 1113210,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/f243ee1b3025f5a7e16e9bd0.png",
+    "page_id": "f243ee1b3025f5a7e16e9bd0",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/ba05b3d81e502506140a6dd5.jpg",
+    "crop_sha256": "81443a053ab028d05df652e4aa0abc5713f01231f125db7431cb6695db0eb5be"
+  }
+}

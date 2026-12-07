@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "91ca77514294218aeaa920b7a591c67077201ff6b74131f03d3d83dc90469038",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3b660117ecf8e88274bbe7fb",
+  "page_id": "40f8e8757a8b016133c18b66",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two entries from a French administrative or notarial register, dated 1858, concerning deaths and declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N° 553</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 554</Line>\n        <Line>Gilbert.</Line>\n        <Line>Ducord.</Line>\n        <Line>Francetto.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-02\">\n        <Paragraph>\n          <Line>En mil huit cent quarante huit en le deux Novembre à huit heures</Line>\n          <Line>Cinquante Minutes du matin, Devant Nous Jean Felix Renaud le bon</Line>\n          <Line>Maire de la Ville d'Oran (Algérie) Officier de l'Etat Civil, Sont Comparus</Line>\n          <Line>les Sieurs Maurice Bernard agé de Soixante ans Entrepreneur</Line>\n          <Line>des Sublimations demeurant à Oran rue Philippe &amp; Jean</Line>\n          <Line>Jacques Giaconni, agé de Trente Cinq ans contrôleur</Line>\n          <Line>des Eaux Municipales, demeurant à Oran Rue de</Line>\n          <Line>Mers-el-Kibir. Les quels Nous ont déclaré que la</Line>\n          <Line>Nommée Pepa Martinez, Femme Bernard, agée</Line>\n          <Line>de Trente ans Espagnole Sans autres renseignements,</Line>\n          <Line>est décédée à l'hôpital Civil d'Oran le Jour d'hier Premier</Line>\n          <Line>Novembre courant à huit heures du Soir, Et Electre</Line>\n          <Line>faite du présent acte de Décès ; Les Comparans ont Signé</Line>\n          <Line>avec Nous Officiers de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud</Line>\n          <Line>Le Maire</Line>\n          <Line>P. F. Renaud</Line>\n          <Line>Adjudant</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1858-11-03\">\n        <Paragraph>\n          <Line>L'an Mil huit cent quarante neuf en le trois Novembre à Sept heures du</Line>\n          <Line>matin, Devant Nous Jean Felix Renaud le bon Maire de la Ville d'Oran</Line>\n          <Line>(Algérie) Officier de l'Etat civil, Sont Comparus les Sieurs Georges</Line>\n          <Line>Victor Donastre agé de Vingt quatre ans Caporal Infirmier Major à</Line>\n          <Line>l'hôpital Militaire d'Oran &amp; Charles Robert agé de Vingt Cinq ans</Line>\n          <Line>Caporal Infirmier Major en dit hôpital, tous deux y demeurant</Line>\n          <Line>Les quels nous ont déclaré que le Nommé Gilbert Ducord,</Line>\n          <Line>Chasseur au douzième Régiment d'Infanterie Légère deuxième Bataillon</Line>\n          <Line>deuxième Compagnie, fils de Georges et de Catherine Legoulaoges -</Line>\n          <Line>Né le dix Neuf Septembre Mil huit Cent dix Sept à Aubierle Canton de S<Above>t</Above> Naouy le 1er</Line>\n          <Line>Département de la Loire, est décédé à l'hôpital Militaire d'Oran le jour d'hier deux Novembre</Line>\n          <Line>courant à Minuit et demie, Et Electre faite du présent acte de Décès les Comparans</Line>\n          <Line>ont Signé avec Nous Officiers de l'Etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud</Line>\n          <Line>Le Maire</Line>\n          <Line>P. F. Renaud</Line>\n          <Line>Adjudant</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/40f8e8757a8b016133c18b66.png",
+    "sha256": "91ca77514294218aeaa920b7a591c67077201ff6b74131f03d3d83dc90469038",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.125397,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "4b5fa10f9aa7892fee8ca2721871900f2552ceb25763ed70228d07c9c1113260",
+    "visual_hash": "0518143f7d28117c85103101e3ac9857def311b2bdee754be710212d8cad45e2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.25440591701772,
+  "load_seconds": 2.232804417028092,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2286174208,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1059,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2a9427cfed57249d90f9074e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0188.jpg",
+    "canvas_id": "ark:/61561/184a698faab2fe1fa96b6ae2a479c9c4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-184a698faab2fe1fa96b6ae2a479c9c4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-184a698faab2fe1fa96b6ae2a479c9c4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "PROST, HENRY"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0188.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4301,
+    "info_height": 3168,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/2a9427cfed57249d90f9074e.jpg",
+      "sha256": "9b6404bd0b4a9ad8c6c6810f6e3a6d41782cf1dad1454509363f3bf43661a651",
+      "width": 4301,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.156357,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d8cfc01a348f76950cc77f548be6ba143eadf08a4d961861f72a31209aafb42a",
+      "visual_hash": "0bee2aea936ed97c88ab92b1cb426b1a22375f73b872181cb007ce8f1fae6492",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "9b6404bd0b4a9ad8c6c6810f6e3a6d41782cf1dad1454509363f3bf43661a651",
+    "bytes": 1064425,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/40f8e8757a8b016133c18b66.png",
+    "page_id": "40f8e8757a8b016133c18b66",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/2a9427cfed57249d90f9074e.jpg",
+    "crop_sha256": "91ca77514294218aeaa920b7a591c67077201ff6b74131f03d3d83dc90469038"
+  }
+}

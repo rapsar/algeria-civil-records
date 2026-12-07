@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2afec20a6ae7fa06efd45705e40e5958960268ab2ee3e2ea734191fa2587d84c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "59ce48ae91f2b9e18be52f98",
+  "page_id": "614c1281db4ee7d5494edb3e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated October 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>76° 1180.</Line>\n        <Line>Antonia</Line>\n        <Line>Navarro.</Line>\n        <Line>Epouse de</Line>\n        <Line>antonio</Line>\n        <Line>Albarano</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt un Octobre</Line>\n          <Line>à Deux heures quarante minutes de relevée, Devant nous</Line>\n          <Line>Jean Felix Benaud (Libon) Maire de la ville d'Oran, —</Line>\n          <Line>officier de l'état civil, l'est présenté les Sieurs Antonio</Line>\n          <Line>Albarano, âgé de trente huit ans, cordonnier, demeurant</Line>\n          <Line>à Oran, près l'hôpital, et Ramon Santanero, âgé de</Line>\n          <Line>vingt-un ans, journalier, demeurant à Oran rue Philispe, —</Line>\n          <Line>lesquels nous ont déclaré qu'hier à deux heures de</Line>\n          <Line>l'après midi, la nommée Antonia Navarro épouse du —</Line>\n          <Line>premier déclarant est décédée au domicile conjugal —</Line>\n          <Line>à l'âge de vingt huit ans. Et l'acte de naissance du premier</Line>\n          <Line>et de la seconde déclarante, parait français, ont déclaré</Line>\n          <Line>ne savoir écrire. Nous officier de l'état civil avons</Line>\n          <Line>signé nature de Novelda (Espagne). approuvé le renvoi.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire,</Line>\n          <Line>J F Benaud</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>76° 1181</Line>\n        <Line>Ceresa</Line>\n        <Line>Sanchez</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-20\">\n        <Paragraph>\n          <Line>L'On Mil huit Cent Quarante neuf</Line>\n          <Line>le Vingt Octobre, à Deux heures Cinquante mi-</Line>\n          <Line>nutes, devant nous, Jean Felix Benaud, Maire</Line>\n          <Line>de la Ville d'Oran (Algérie) officier de l'Etat</Line>\n          <Line>Civil sont comparus, les Sieurs Domingo Sarnal</Line>\n          <Line>âgé de cinquante cinq ans, domicilié à demeu-</Line>\n          <Line>rant à Oran, rue Mustapha, et Antonio</Line>\n          <Line>Sanchez, âgé de cinquante huit ans,</Line>\n          <Line>journalier, domicilié et demeurant à Oran,</Line>\n          <Line>rue Mustapha, lesquels nous ont</Line>\n          <Line>déclaré, que le jour d'hier à onze heures</Line>\n          <Line>du soir la nommée Ceresa Sanchez, née</Line>\n          <Line>à Alvaera Province d'Alicante (Espagne)</Line>\n          <Line>fille d'Antonio Sanchez et de Dame Ceresa</Line>\n          <Line>Sarnal, est décédée au domicile de ses</Line>\n          <Line>auteurs, Rue Mustapha, à l'âge de</Line>\n          <Line>treize ans. Et l'acte de décès, les déclarants, parlant</Line>\n          <Line>français, ont dit ne savoir écrire ; Nous</Line>\n          <Line>officier de l'Etat civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Benaud</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/614c1281db4ee7d5494edb3e.png",
+    "sha256": "2afec20a6ae7fa06efd45705e40e5958960268ab2ee3e2ea734191fa2587d84c",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.193024,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3bd3e2705963124c3282f9258e0e740f49746be3d3eaffcdb08d732b62758222",
+    "visual_hash": "fd5edb54e5c0435e4fff86134b4ab4ba4111d7efb7201c61c061fc84ef3ddc58",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.20369091699831,
+  "load_seconds": 2.131035917031113,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2087223296,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1097,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e62111fe8c64c0c393eafd73",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0353.jpg",
+    "canvas_id": "ark:/61561/a9c23416e542e9c0cd6833ff5a86e265/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a9c23416e542e9c0cd6833ff5a86e265/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a9c23416e542e9c0cd6833ff5a86e265",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "NAVARRO, ANTONIA"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0353.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4301,
+    "info_height": 3168,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/e62111fe8c64c0c393eafd73.jpg",
+      "sha256": "1bfdcbd2e4886944c51dc98d778436ad4f2eef01d51665f089700abbeea04eb4",
+      "width": 4301,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.18721,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0b76e8b26ed1a8a70157d42eb1a7cccda88a0e62ffcc548b202bf0bf04e72170",
+      "visual_hash": "7f7f102066f8e582d2860bee4f41ba1ca624113fb1e3bb62f8a410161d3593b2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1bfdcbd2e4886944c51dc98d778436ad4f2eef01d51665f089700abbeea04eb4",
+    "bytes": 1160190,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/614c1281db4ee7d5494edb3e.png",
+    "page_id": "614c1281db4ee7d5494edb3e",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/e62111fe8c64c0c393eafd73.jpg",
+    "crop_sha256": "2afec20a6ae7fa06efd45705e40e5958960268ab2ee3e2ea734191fa2587d84c"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "bf275208342f13787921816fef3816dc1b1aeb22df2c6664e0ddfe3bb92e52d8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1454113d9c23ca7f7ffdd96b",
+  "page_id": "e8a2ba083f63473a97401382",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Page from a handwritten register, paper, good condition.</PhysicalDescription>\n    <Description>Record of two legal declarations made before notary P. F. Renaud (de Bay) in Oran, Algeria, on May 11, 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>114</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 136</Line>\n        <Line>Felix</Line>\n        <Line>Menier</Line>\n        <Line>Ymais</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-05-11\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante le dix-neuf mai à huit heures du</Line>\n          <Line>matin, devant nous, Jean Felix Menier, chevalier de la Légion</Line>\n          <Line>d'honneur, maire de la ville d'Oran, en Algérie, officier de l'Etat civil, en</Line>\n          <Line>comparait Jean Felix Menier, natal de Givors, Département de l'Eure,</Line>\n          <Line>propriétaire, cultivateur, âgé de trente quatre ans, domicilié et demeurant</Line>\n          <Line>à la ferme de l'Erbeude, banlieue d'Oran, lequel nous a déclaré</Line>\n          <Line>qu'il était d'hier, du huit courant à midi, et est parti dans sa</Line>\n          <Line>habitation avec son fils menier, âgé de deux ans, Jean</Line>\n          <Line>Camdenne, natalité à Oran (bassin supérieur) sans profession, âgé</Line>\n          <Line>de vingt deux ans, et du lieu disparaissant actuellement en cette</Line>\n          <Line>partie; il déclare vouloir demeurer à l'enfant le prisonnier de Felix;</Line>\n          <Line>ces présentes et ses déclarations faites en présence de M. Henri</Line>\n          <Line>Jacques Jeanne, David, âgé de quarante ans, bourre, domicilié et</Line>\n          <Line>demeurant à Oran rue de Philippe, et Louis Jacques Lejeune,</Line>\n          <Line>âgé de quarante dix ans, praticien, domicilié et demeurant</Line>\n          <Line>à Oran, impasse Sediman, et la pure faite du prisonnier avec</Line>\n          <Line>de maîtres; les Comparans ont signé avec nous</Line>\n          <Line>officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Menier</Line>\n          <Line>Lejeune</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P F Renaud (de Bay)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 437.</Line>\n        <Line>Vemha</Line>\n        <Line>Parfait</Line>\n        <Line>Ymais</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-05-11\">\n        <Paragraph>\n          <Line>L'an mil huit Cinquante le dix-neuf mai à huit heures du matin,</Line>\n          <Line>devant nous Jean Felix Menier, chevalier de la Légion d'honneur, maire de la</Line>\n          <Line>ville d'Oran, algérien, officier de l'Etat civil, en comparant le sieur Jacob Sarfaty,</Line>\n          <Line>natalité d'Oran, maréchal de cavalerie, âgé de vingt quatre ans, domicilié et</Line>\n          <Line>demeurant à Oran, rue d'Andréleff, lequel nous a déclaré qu'il était</Line>\n          <Line>actuellement à huit heures du matin, chez M. Henri David</Line>\n          <Line>et demeurant à Oran, rue de Philippe, et que le prisonnier est parti</Line>\n          <Line>avec son enfant le prisonnier Vemha; ces présentes et ses déclarations</Line>\n          <Line>faits en présence du sieur Baruch Guenon, avoué, âgé de vingt</Line>\n          <Line>huit ans, domicilié et demeurant à Oran rue des Indes, et Michel</Line>\n          <Line>Israël, âgé de vingt ans, garde de Saint, domicilié et demeurant à</Line>\n          <Line>Oran rue de Philippe, et la pure faite du prisonnier avec ses</Line>\n          <Line>maîtres; les Comparans se sont portés seuls pour signer ces présentes</Line>\n          <Line>en présence de l'enfant, qui est un nommé officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Lejeune</Line>\n          <Line>Baruch Guenon</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P F Renaud (de Bay)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/e8a2ba083f63473a97401382.png",
+    "sha256": "bf275208342f13787921816fef3816dc1b1aeb22df2c6664e0ddfe3bb92e52d8",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.205444,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "73620f9cc552f78fab3ff1e14b11331068fa369e9dcbdb700d7ef1861b5a9e95",
+    "visual_hash": "950e21b9261c3cadb9082bc9b7026eb3eba7cd4480c0b5e76fd42876e4b642ad",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 124.91905833399869,
+  "load_seconds": 2.1140834590005397,
+  "peak_mlx_bytes": 6067194549,
+  "process_peak_rss_bytes": 2544451584,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1283,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7a954afc2a07904157dc4ffa",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0702.jpg",
+    "canvas_id": "ark:/61561/8825ecd71cd9919fda860a07b8012098/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8825ecd71cd9919fda860a07b8012098/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8825ecd71cd9919fda860a07b8012098",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "RESQUE, AUGUSTINE, ETIENNETTE"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0702.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/7a954afc2a07904157dc4ffa.jpg",
+      "sha256": "ccfdf56ca5c5588ec8ff5566288fd970d66371a0d6f4c0bf0e15bc8c2a8a9065",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.204712,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "902dd2cd58e20f576a4ac0977af022bb06708b0ad9a24594714844058833df4d",
+      "visual_hash": "16f0e3c713c517bc4528c5a1e1020898a40d255e8b7494f1fed4e23cd7adaba3",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ccfdf56ca5c5588ec8ff5566288fd970d66371a0d6f4c0bf0e15bc8c2a8a9065",
+    "bytes": 1393852,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/e8a2ba083f63473a97401382.png",
+    "page_id": "e8a2ba083f63473a97401382",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4303,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/7a954afc2a07904157dc4ffa.jpg",
+    "crop_sha256": "bf275208342f13787921816fef3816dc1b1aeb22df2c6664e0ddfe3bb92e52d8"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5541a14b1569fa2569519e8bf32bab11107dc7cf5bf6f3c01ec7c08e529c184a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8f61bc1b990534a26fdee4be",
+  "page_id": "a8f939538c9b78f47d4a9c32",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, concerning a dispute over child labor.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 692</Line>\n        <Line>Carlos</Line>\n        <Line>Amat</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Lundi huit cent Cinquante six vingt trois au Pr</Line>\n          <Line>lundi du soir, devant nous François Renaud, huissier</Line>\n          <Line>de la Ligue d'hommes, notaire de la ville d'Oran (Algérie) officier</Line>\n          <Line>de l'ordre civil, comparut le sieur Carlos Amat, natif de</Line>\n          <Line>Elbe (Espagne) âgé vingt huit ans, journalier, domicilié,</Line>\n          <Line>demeurant route de la Souda, à la ferme de Messieurs de</Line>\n          <Line>Montigny, Boutin d'Oran, lequel nous a déclaré que le</Line>\n          <Line>jour d'hier, vingt quatre décembre dernier, il était entré dans</Line>\n          <Line>son habitation avec enfant du sieur manuel Gilez, natal de Bar (Espagne), âgé</Line>\n          <Line>de vingt neuf ans, sans profession, comme journalier demeurant avec</Line>\n          <Line>lui, et donné à l'enfant la preuve de <Emphasis type=\"underline\">Carlos</Emphasis>. et prenait son</Line>\n          <Line>3 dollars et cinq cents francs de soins de Messieurs Antonio Rodenas, âgé de</Line>\n          <Line>seize huit ans, domicilié à Oran rue hongroise et Antonio</Line>\n          <Line>Clout, âgé de quatorze ans, domicilié à la morgue de</Line>\n          <Line>Belgique, et de soixante et un francs, le compte ayant</Line>\n          <Line>été ne saurait avoir, nous, officiers de la Cour nous rejetons</Line>\n          <Line>les dires de Manuel Valentin, interprète en cette matière.</Line>\n          <Line>J. Delvigne</Line>\n          <Line>M Valentin</Line>\n          <Line>F. F. Renaud</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 693.</Line>\n        <Line>Maria</Line>\n        <Line>Candela</Line>\n        <Line>Epagnole.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Lundi huit cent Cinquante six vingt quatre au huit</Line>\n          <Line>heures du matin, devant nous François Renaud, huissier</Line>\n          <Line>de la Ligue d'hommes, notaire de la Ville d'Oran (Algérie)</Line>\n          <Line>officier de l'ordre civil, et comparut le sieur Vicente Candela,</Line>\n          <Line>natif de Carlet (Espagne) âgé de vingt un ans, journalier,</Line>\n          <Line>domicilié, demeurant à Oran, rue de Sedan, lequel nous a</Line>\n          <Line>déclaré que le jour d'hier vingt trois décembre à sept heures du</Line>\n          <Line>matin, la nommée Maria Belso, natal de Elbe (Espagne)</Line>\n          <Line>âgée de vingt cinq ans, célibataire, journalière, domiciliée</Line>\n          <Line>en recueillant en elle le jure, il donne à l'enfant la preuve</Line>\n          <Line>de Maria, en présence de Messieurs Vicente Lopez, âgé de vingt cinq ans, et</Line>\n          <Line>journalier, domicilié, demeurant rue du Maréchal Foch, et</Line>\n          <Line>Antonio Rojo, journalier, âgé de vingt et un ans, domicilié</Line>\n          <Line>devant à Oran, rue de Lisbonne; et, le bureau du procureur</Line>\n          <Line>public, le comparant ont été en sauvé, nous officiers de la Cour</Line>\n          <Line>avons signé avec le sieur Manuel Valentin, interprète</Line>\n          <Line>en cette matière</Line>\n          <Line>M. Valentin F. F. Renaud</Line>\n          <Line>Delvigne</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/a8f939538c9b78f47d4a9c32.png",
+    "sha256": "5541a14b1569fa2569519e8bf32bab11107dc7cf5bf6f3c01ec7c08e529c184a",
+    "width": 2317,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.083755,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "77c3ccdbd378acf1006a57f518943335f2e35803efb55c746d7386cb271c615d",
+    "visual_hash": "8dea2f6b548eae8a148530299c65977a2cfb53c7bb8a12cb3cd795d02d4eb1fe",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.08495916600077,
+  "load_seconds": 2.0688382500011357,
+  "peak_mlx_bytes": 6090294675,
+  "process_peak_rss_bytes": 1496252416,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1181,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5bdce169d1acd0b8ffdf2581",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0045.jpg",
+    "canvas_id": "ark:/61561/e2b864e26953ddfb8847ed889842f6d6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e2b864e26953ddfb8847ed889842f6d6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e2b864e26953ddfb8847ed889842f6d6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "AMAT, CARLOS"
+    },
+    "declared_width": 4475,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0045.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4475,
+    "info_height": 3104,
+    "width": 4475,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/5bdce169d1acd0b8ffdf2581.jpg",
+      "sha256": "8176bbd86fcd008d9022fc3627d66da5d00f78e93ef47d87198d3a6d72b0af5b",
+      "width": 4475,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.077469,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "377ed7e45e4ec80ee77d647c23fae5f676d87e362301ad375a5af321ac0ebc1b",
+      "visual_hash": "20ff8fb17dba8fa6cd288837d9bd3bb61b7ba37bc1375ab6e43df0ed4e8b024c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "8176bbd86fcd008d9022fc3627d66da5d00f78e93ef47d87198d3a6d72b0af5b",
+    "bytes": 820476,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/a8f939538c9b78f47d4a9c32.png",
+    "page_id": "a8f939538c9b78f47d4a9c32",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2317,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/5bdce169d1acd0b8ffdf2581.jpg",
+    "crop_sha256": "5541a14b1569fa2569519e8bf32bab11107dc7cf5bf6f3c01ec7c08e529c184a"
+  }
+}

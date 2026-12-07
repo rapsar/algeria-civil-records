@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "10983af5428d1c114d56adcb481c65b6b4c733234afc20e1118571e56b5d8a95",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "aaddbbb39bfd4575b6b9d3da",
+  "page_id": "68b7de57e90b43a0c76a891c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Page from a notarial register.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859. Includes declarations and entries related to individuals and events.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>13</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 1F 25c REPUBLIQUE FRANCAISE\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 119</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>cais, ont déclaré que le vingt-neuf Janvier Courant, à</Line>\n          <Line>quatre heures du soir, le nommé Ange Traverso, né</Line>\n          <Line>Sextri di Potente (états sardes), fils de Manuelle et</Line>\n          <Line>de Madalena; Célibataire jardinier, domicilié et demeu-</Line>\n          <Line>rant à Kerganthak; est décédé dans son habitatio</Line>\n          <Line>à l'âge de vingt-neuf ans. Et lecture faite du</Line>\n          <Line>présent acte de décès les déclarans ont signé avec</Line>\n          <Line>nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Carretto Somma<Emphasis type=\"underline\">gy</Emphasis> Giuseppe Scotto Le Maire</Line>\n          <Line>J. Renaud Chabry</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Joseph</Line>\n        <Line>Schneider</Line>\n        <Line>Fruissien</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-01-30\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le trente Janvier</Line>\n          <Line>à midi et demie, devant nous Jean Felix Renaud (lebon)</Line>\n          <Line>maire de la Ville d'Oran (Algérie) officier de l'état</Line>\n          <Line>Civil, Sont Comparus, les Sieurs Antoine Sciacaluga</Line>\n          <Line>âgé de trente quatre ans, entrepreneur des Inhumations</Line>\n          <Line>domicilié et demeurant à Oran hors ville au ravin Vert,</Line>\n          <Line>et Juan Diez, âgé de quarante Cinq ans, domicilié et</Line>\n          <Line>demeurant à Oran rue de la Moscova; lesquels nous</Line>\n          <Line>ont déclaré que le vingt huit Janvier Courant à</Line>\n          <Line>onze heures du matin le nommé Joseph Schneider,</Line>\n          <Line>né à Kreisbrimen (Pusse) fils de Joseph et de</Line>\n          <Line>feue Maria Fridrez; est décédé à l'hospice civil à</Line>\n          <Line>l'âge de quinze mois. Et lecture faite du présent acte</Line>\n          <Line>de décès le second déclarant à dit ne savoir écrire, nous</Line>\n          <Line>officier de l'état civil avons signé avec le premier</Line>\n          <Line>tous parlent français.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Sciacaluga</Line>\n          <Line>Le Maire</Line>\n          <Line>J. Renaud Chabry</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°120</Line>\n        <Line>Marguerite</Line>\n        <Line>Broker</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-01-30\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le trente Janvier</Line>\n          <Line>à une heure de relevée, devant nous Jean Felix Renaud</Line>\n          <Line>lebon, maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>l'état Civil, Sont Comparus les Sieurs Antoine Sciacaluga</Line>\n          <Line>âgé de trente quatre ans, Entrepreneur des Inhumations,</Line>\n          <Line>domicilié et demeurant à Oran hors ville au ravin Vert</Line>\n          <Line>et Juan Diez, âgé de quarante Cinq ans, domicilié et</Line>\n          <Line>demeurant à Oran rue de la Moscova; lesquels parlant</Line>\n          <Line>français, nous ont déclaré que le vingt-neuf Janvier</Line>\n          <Line>Courant à deux heures du matin la nommée Marguerite</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/68b7de57e90b43a0c76a891c.png",
+    "sha256": "10983af5428d1c114d56adcb481c65b6b4c733234afc20e1118571e56b5d8a95",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.133484,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a026ef591f12c2e038d8bd0b07153a8a800801d0eb0191cecebe4c69f4ef0b11",
+    "visual_hash": "21ce004791742f591f60119b65850554905d0b8f885c51996b7ba98e9a466353",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.63974879204761,
+  "load_seconds": 2.431433834019117,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1855799296,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1216,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "fe8edeada03fe2f3fb7dca57",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0444.jpg",
+    "canvas_id": "ark:/61561/5035c9367b747c71d126904a55838172/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5035c9367b747c71d126904a55838172/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5035c9367b747c71d126904a55838172",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "EL ACHEMI OULD GANAIEM, [SANS]"
+    },
+    "declared_width": 4300,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0444.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4300,
+    "info_height": 3168,
+    "width": 4300,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/fe8edeada03fe2f3fb7dca57.jpg",
+      "sha256": "4cff638b127462b06cc8d6f10b40ad2d855c5b69c1cc9da747815ed7d34bb7b7",
+      "width": 4300,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.13266,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c771b3fa2ea6bc625d9500d2f7ebbae68936cb3192de82d6c3ae6bdc50beb420",
+      "visual_hash": "dee57451b3b9495e633bd7ef220b23d292521dbaa4a31f27b09835c4cff2ee4d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4cff638b127462b06cc8d6f10b40ad2d855c5b69c1cc9da747815ed7d34bb7b7",
+    "bytes": 1065106,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/68b7de57e90b43a0c76a891c.png",
+    "page_id": "68b7de57e90b43a0c76a891c",
+    "side": "right",
+    "crop_box": [
+      2070,
+      0,
+      4300,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/fe8edeada03fe2f3fb7dca57.jpg",
+    "crop_sha256": "10983af5428d1c114d56adcb481c65b6b4c733234afc20e1118571e56b5d8a95"
+  }
+}

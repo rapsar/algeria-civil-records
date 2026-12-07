@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "42c11c3a195acc59cf86156b58f34ef0cf5aadda70bdde434909c98a02fe6f09",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "160c86eae5136c02a0435d0a",
+  "page_id": "341edbef7ed9ba7ed7c79084",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Page from a French notarial or administrative register, likely from the late 19th century, detailing birth and death records.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>+</Line>\n        <Line>du Soir</Line>\n        <Line>Lafforgue</Line>\n        <Line>(Cairent Aum.)</Line>\n        <Line>Le Maire</Line>\n        <Line>J. P. Renard (Chabou)</Line>\n        <Line>N° 145</Line>\n        <Line>Vincent</Line>\n        <Line>Lageyre</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>de vingt deux ans, Chaudronnier, domicilié et demeurant</Line>\n          <Line>rue Napoléon, et Moise Ancelain Courcier, âgé de</Line>\n          <Line>trente quatre ans, Chaudronnier, domicilié et demeurant</Line>\n          <Line>à Oran Place de l'hôpital; lesquels nous ont Déclaré</Line>\n          <Line>que ce jour d'huî cinq février à deux heures du matin</Line>\n          <Line>le nommé Hyppolite Lafforgue, né à Fumel arrondissement</Line>\n          <Line>de Villeneuve sur Lot, département de Lot</Line>\n          <Line>et Garonne fils de Bertrand Lafforgue et de Clémence</Line>\n          <Line>Lacoste, fière du premier déclarant, Célibataire Chau=</Line>\n          <Line>dronnier, est décédé dans l'habitation de ses auteurs</Line>\n          <Line>route de la Senia à l'âge de dix neuf ans. Et</Line>\n          <Line>lecture faite du présent acte de décès les déclarans</Line>\n          <Line>ont signé avec nous officier de l'état civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Lafforgue (Cairent Aum.)</Line>\n          <Line>Le Maire</Line>\n          <Line>J. P. Renard (Chabou)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>agé de vingt sept ans</Line>\n        <Line>Baillou</Line>\n        <Line>Leroux</Line>\n        <Line>Le Maire</Line>\n        <Line>J. P. Renard (Chabou)</Line>\n        <Line>N° 146</Line>\n        <Line>Auguste</Line>\n        <Line>Boulard</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1908-02-05\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le cinq février</Line>\n          <Line>à trois heures du soir, devant nous Jean Félix Renaud</Line>\n          <Line>lebon maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>l'état civil, sont comparus les sieurs Pierre Buffeteau</Line>\n          <Line>âgé de trente trois ans, Elève d'administration à</Line>\n          <Line>l'hôpital militaire d'Oran y demeurant, et Pierre</Line>\n          <Line>Augustin Leroux, Sergent Infirmer Major à l'hôpital</Line>\n          <Line>militaire d'Oran y demeurant; lesquels nous ont Déclaré</Line>\n          <Line>que le deux février à une heure du soir le nommé</Line>\n          <Line>Vincent Lageyre, né à Donzacq Canton d'Amou</Line>\n          <Line>département des Landes Chasseur de deuxième classe</Line>\n          <Line>à la quatrième Compagnie du huitième Bataillon</Line>\n          <Line>de chasseurs à pied, fils de Jean et de Jeanne Cazalis</Line>\n          <Line>est décédé à l'hôpital militaire d'Oran à l'âge de</Line>\n          <Line>vingt-cinq ans. Et lecture faite du présent acte de</Line>\n          <Line>décès les déclarans ont signé avec nous officier de</Line>\n          <Line>l'état civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Baillou Leroux</Line>\n          <Line>Le Maire</Line>\n          <Line>J. P. Renard (Chabou)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/341edbef7ed9ba7ed7c79084.png",
+    "sha256": "42c11c3a195acc59cf86156b58f34ef0cf5aadda70bdde434909c98a02fe6f09",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.144394,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "fb69d1fab768f3063fdc7e78223fb394482d53da143134a8d041bfa830988486",
+    "visual_hash": "8ce39eb97194fe537cef270dda5ade238de217c49d0a4660ed269ef32d9d8c74",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.209595250023995,
+  "load_seconds": 2.0821148750255816,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1047887872,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1160,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "241f5d16ba6625cbbf45d5f8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0451.jpg",
+    "canvas_id": "ark:/61561/88af1b92e4876e7dff4101c68c0d4a72/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-88af1b92e4876e7dff4101c68c0d4a72/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-88af1b92e4876e7dff4101c68c0d4a72",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "LAGEYRE, VINCENT"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0451.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/241f5d16ba6625cbbf45d5f8.jpg",
+      "sha256": "b8e7f7b246c67f69f6ef3eb6b438958feb8c9ea8ab8a6b29928c72278cc7c7db",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.139465,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "35ea972b1fb1c2fe70d775a47274d78914ae73c38d7beb5d75f822d7fb396b7d",
+      "visual_hash": "60a5a1ae9380d043177be48612e0731b0df06086fc6458fa52983519b26bab51",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b8e7f7b246c67f69f6ef3eb6b438958feb8c9ea8ab8a6b29928c72278cc7c7db",
+    "bytes": 1101336,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/341edbef7ed9ba7ed7c79084.png",
+    "page_id": "341edbef7ed9ba7ed7c79084",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/241f5d16ba6625cbbf45d5f8.jpg",
+    "crop_sha256": "42c11c3a195acc59cf86156b58f34ef0cf5aadda70bdde434909c98a02fe6f09"
+  }
+}

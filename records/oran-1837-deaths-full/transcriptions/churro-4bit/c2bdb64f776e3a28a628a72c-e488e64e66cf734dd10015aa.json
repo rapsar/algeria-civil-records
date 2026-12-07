@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a9831e8064701147c4468441508eff1cc3d62a45cd76910cd87f8012641a92cd",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e488e64e66cf734dd10015aa",
+  "page_id": "c2bdb64f776e3a28a628a72c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial deed concerning the declaration of death and related legal proceedings.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>88</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>approuvé le mot</Line>\n        <Line>juste, à la première</Line>\n        <Line>ligne. Le maire</Line>\n        <Line>P. Celsepax</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>† + Tous comparus les sieurs David</Line>\n        <Line>Benichou, âgé de quarante un ans, Journalier,</Line>\n        <Line>Demeurant Impasse Léopold N° 4; et Joseph</Line>\n        <Line>Ben Kalifa, âgé de trente neuf ans, fabricant,</Line>\n        <Line>Demeurant aussi en cette ville, Impasse Lybras,</Line>\n        <Line>N° 11; lesquels nous ont déclaré que hier, à</Line>\n        <Line>midi, ainsi qu'il est constaté par le certificat</Line>\n        <Line>ci- annexé de Mr. le Docteur Blanu, est décédé,</Line>\n        <Line>au domicile paternel et matériel, le nommé</Line>\n        <Line>Joseph Ben Sussen, âgé de dix mois, fils de</Line>\n        <Line>Jacob Ben Sussen, absent depuis huit mois, et</Line>\n        <Line>de Sultana Ben Kaliffa, Son épouse légitime,</Line>\n        <Line>Concubins de Mascara et domiciliés à</Line>\n        <Line>Oran, y demeurant rue Napoléon N° 70.</Line>\n        <Line>Les dits témoins non Parens du défunt.</Line>\n        <Line>Et les dits comparans, requis de</Line>\n        <Line>signer le présent acte de décès, ont</Line>\n        <Line>déclaré ne savoir; et nous, officiers de</Line>\n        <Line>l'Etat-civil, l'avons signé cever le sieur</Line>\n        <Line>Yusef abraham, Sous-Inspecteur de police,</Line>\n        <Line>faisant fonctions d'Interprète.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>P. Celsepax</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°_183.</Line>\n        <Line>Juan Pastor</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'au mil huit cents trente-sept, le trente,</Line>\n        <Line>novembre, nous disons le premier décembre,</Line>\n        <Line>à huit heures du matin, Devant nous, Charles-</Line>\n        <Line>Pascal Lesseps maire, officier de l'Etat-civil</Line>\n        <Line>à oran (afrigues), sont comparus, les sieurs</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 28.720809083999484,
+  "load_seconds": 1.6180180840019602,
+  "peak_mlx_bytes": 4558807844,
+  "process_peak_rss_bytes": 2484142080,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 802,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f655ce601177df4469f2abd0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0010.jpg",
+    "canvas_id": "ark:/61561/c1a436e111d9487550c007cd70ee8147/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-c1a436e111d9487550c007cd70ee8147/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-c1a436e111d9487550c007cd70ee8147",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BEN SUSSEN, JOSEPH"
+    },
+    "declared_width": 4347,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0010.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4347,
+    "height": 3136,
+    "format": "JPEG",
+    "sha256": "038566186c7547182785a92bafcba8ae5436256b0207acf82b131da0fd570837",
+    "bytes": 1024943,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/c2bdb64f776e3a28a628a72c.png",
+    "page_id": "c2bdb64f776e3a28a628a72c",
+    "side": "right",
+    "crop_box": [
+      2093,
+      0,
+      4347,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/f655ce601177df4469f2abd0.jpg",
+    "crop_sha256": "a9831e8064701147c4468441508eff1cc3d62a45cd76910cd87f8012641a92cd"
+  }
+}

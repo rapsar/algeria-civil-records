@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "065c1332b8b0fec74256fb8ed8d656f077865780244d7949436c25afe01ed7c3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "cfdecd30804beee94ebaa66d",
+  "page_id": "d8aa4adac6560b4f1c2a8680",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, dated September 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 700.</Line>\n        <Line>Zara</Line>\n        <Line>Tanacis</Line>\n        <Line>Prôtes</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-09-11\">\n        <Paragraph>\n          <Line>Lundi matin Près le syndic à deux heures</Line>\n          <Line>30 demie du jour, devant nous Pierre Nicolas Edouard David, adjoint</Line>\n          <Line>maire de la Ville d'Oran, Algérie, délégué pour remplir les</Line>\n          <Line>fonctions d'officier de justice, par le procureur du maire, en</Line>\n          <Line>contre de M. Abraham Tanacis, natif d'Oran, âgé de</Line>\n          <Line>quarante dix ans, tailleur d'habits, demeurant à Oran</Line>\n          <Line>rue de Radisbonne, lequel nous a déclaré que le neuf septembre</Line>\n          <Line>courant à deux heures de l'après midi, il est venu dans son habitation</Line>\n          <Line>un enfant de sexe femine, qu'il nous présente de lui déclarant être</Line>\n          <Line>de dame Assena Djen, née de M. Djen, âgée de trente ans,</Line>\n          <Line>son professeur, son épouse légitime demeurant avec lui, il donne en</Line>\n          <Line>l'enfant le prénom de Zara, en présence de M. Aaron Ceyach, âgé de vingt</Line>\n          <Line>neuf ans, marchand ambulant, demeurant à Oran rue de</Line>\n          <Line>Vienne, et de M. Abraham Cohen, âgé de soixante cinq ans,</Line>\n          <Line>brocanteur, demeurant à Oran rue de Wagran, et lecteur</Line>\n          <Line>faire au premier actif, de l'enfant pour M. François Natel, encaisseur</Line>\n          <Line>l'écriture, le faire par lui signé comme receveur officier</Line>\n          <Line>de l'Etat civil.</Line>\n          <Line>Adjoint délégué</Line>\n          <Line>R. Bonichon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 701.</Line>\n        <Line>Sultana</Line>\n        <Line>Calsoun</Line>\n        <Line>Prôtes</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-09-11\">\n        <Paragraph>\n          <Line>Deux heures trente dix minutes du jour et demie du jour</Line>\n          <Line>près le syndic à deux heures du jour, devant nous Pierre Nicolas Edouard David, adjoint</Line>\n          <Line>maire de la Ville d'Oran, pour remplir les</Line>\n          <Line>fonctions d'officier de justice, par le procureur du maire, en</Line>\n          <Line>contre de M. Jacob Calsoun, natif d'Oran, âgé de quarante dix</Line>\n          <Line>ans, négociant propriétaire, demeurant à Oran rue de</Line>\n          <Line>Wienne, lequel nous a déclaré que le neuf septembre courant</Line>\n          <Line>à deux heures du jour, il est venu dans son habitation avec son enfant</Line>\n          <Line>de sexe femine qu'il nous présente de lui déclarant être de dame</Line>\n          <Line>Traki Sidid, née de Elouen, province d'Oran, âgée</Line>\n          <Line>de vingt dix ans, son professeur, son épouse légitime demeurant</Line>\n          <Line>avec lui, il donne le prénom de Sultana.</Line>\n          <Line>en présence de M. Aaron Ceyach, âgé de trente sept ans, demeurant</Line>\n          <Line>à Oran rue de Wagran, et lecteur</Line>\n          <Line>faire au premier actif, de l'enfant pour M. François Natel, encaisseur</Line>\n          <Line>l'écriture, le faire par lui signé comme receveur officier</Line>\n          <Line>de l'Etat civil.</Line>\n          <Line>Adjoint délégué</Line>\n          <Line>R. Bonichon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/d8aa4adac6560b4f1c2a8680.png",
+    "sha256": "065c1332b8b0fec74256fb8ed8d656f077865780244d7949436c25afe01ed7c3",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.110458,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ad364f9c098eb580b5b8ca6cc0a3f785f0b7e39a9846e6d4e1ed15680cea5469",
+    "visual_hash": "b0f43f76aa6ac5a1c12d99ebf755f15e192ae53ce277c988db10517c0c6cc839",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.88321425000322,
+  "load_seconds": 2.7594437500010827,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1133182976,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1197,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f3dc279b49bdfd198773d837",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0058.jpg",
+    "canvas_id": "ark:/61561/e92de66f891fc353175bb39611835fb6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e92de66f891fc353175bb39611835fb6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e92de66f891fc353175bb39611835fb6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "SANANES, ZARA"
+    },
+    "declared_width": 4485,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0058.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4485,
+    "info_height": 3104,
+    "width": 4485,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/f3dc279b49bdfd198773d837.jpg",
+      "sha256": "670e5f367fc9604800e84dbe354d4153d29a7e2b0eba181c6026ec338a17f682",
+      "width": 4485,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.083206,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6a851657c0bca851a9dc5b85ab8d8b7de2c9e0aeb3a74de6e2971776675d7844",
+      "visual_hash": "c2088ab729a4704c5ad1e2752b2fa74e60e551c6b2477cf2e6043520cc50b33d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "670e5f367fc9604800e84dbe354d4153d29a7e2b0eba181c6026ec338a17f682",
+    "bytes": 824069,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/d8aa4adac6560b4f1c2a8680.png",
+    "page_id": "d8aa4adac6560b4f1c2a8680",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2322,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/f3dc279b49bdfd198773d837.jpg",
+    "crop_sha256": "065c1332b8b0fec74256fb8ed8d656f077865780244d7949436c25afe01ed7c3"
+  }
+}

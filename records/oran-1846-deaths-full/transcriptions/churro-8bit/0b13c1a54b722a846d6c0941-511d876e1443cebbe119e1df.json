@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2b2c4c5cc981cea78e1c9cca140333e536087e861c940f247ba1b1907be0b692",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "511d876e1443cebbe119e1df",
+  "page_id": "0b13c1a54b722a846d6c0941",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial deed from Algiers, dated June 22, 1858, concerning a marriage registration or similar legal act.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N°. 409.</Line>\n        <Line>- Maria Sans</Line>\n        <Line>Epouse de Manuel</Line>\n        <Line>Asnau.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quatorze six le vingt quatre</Line>\n        <Line>Juin, à deux heures et demie de relevée, devant</Line>\n        <Line>nous Charles Pascal Lefseps, Maire de la ville</Line>\n        <Line>d'Oran (Algérie) officier de l'état civil, sont comparus</Line>\n        <Line>les Sieurs Manuel Asnau, natif de crevillent,</Line>\n        <Line>province d'alicante (Espagne) âgé de trente quatre</Line>\n        <Line>ans, charretier, domicilié et demeurant à Oran,</Line>\n        <Line>rue de Berlin; et Jose hurtado, âgé de trente</Line>\n        <Line>cinq ans, journalier, domicilié et demeurant</Line>\n        <Line>à Kerganthah, banlieue d'Oran, lesquels ont déclaré,</Line>\n        <Line>que ce jour d'huit vingt quatre juin courant à huit heures</Line>\n        <Line>du matin, la nommée Maria Sans, née de crevillent,</Line>\n        <Line>epouse du premier déclarant, sans profession</Line>\n        <Line>est décédée au domicile conjugal à l'âge</Line>\n        <Line>de vingt deux ans. Et lecture faite du présent</Line>\n        <Line>acte de décès, les comparans ont déclaré ne savoir</Line>\n        <Line>cerere. nous officier de l'état civil avons signé avec</Line>\n        <Line>le sieur hyppolite Dumasin qui a servi d'interprète</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lefseps</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/0b13c1a54b722a846d6c0941.png",
+    "sha256": "2b2c4c5cc981cea78e1c9cca140333e536087e861c940f247ba1b1907be0b692",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.190155,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9d5d51c0291816258cdbc0a1891cce9b4c0540f1661f31ce7fcf2ddaa3111d46",
+    "visual_hash": "b570c1aa6072489f3ec29b9c92ae5821a6a789b69605124d4d3a0646e215fd6a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 32.023382541985484,
+  "load_seconds": 2.739987291977741,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2152857600,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 605,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5aa7e24c1722930b5aa2b924",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0385.jpg",
+    "canvas_id": "ark:/61561/a5e338c237302331bc9e92d2c5620d39/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a5e338c237302331bc9e92d2c5620d39/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a5e338c237302331bc9e92d2c5620d39",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "BEYOU, JEAN"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0385.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/5aa7e24c1722930b5aa2b924.jpg",
+      "sha256": "ff35606dc6c5e5a29bc249edb882f3b462068dff35c6adce37eb9d5638d6f62c",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.17218,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9b26910194a44ae08d54806e3c62d576249ca3628ce69be28a75b271ebf16f95",
+      "visual_hash": "a780c35734db904a06a3cc18c9bdda473e7439c6ad12535e00671c02aee2d333",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ff35606dc6c5e5a29bc249edb882f3b462068dff35c6adce37eb9d5638d6f62c",
+    "bytes": 1108283,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/0b13c1a54b722a846d6c0941.png",
+    "page_id": "0b13c1a54b722a846d6c0941",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/5aa7e24c1722930b5aa2b924.jpg",
+    "crop_sha256": "2b2c4c5cc981cea78e1c9cca140333e536087e861c940f247ba1b1907be0b692"
+  }
+}

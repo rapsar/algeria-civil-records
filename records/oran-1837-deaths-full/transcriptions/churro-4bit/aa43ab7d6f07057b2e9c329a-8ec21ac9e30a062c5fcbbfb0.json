@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f708090bbaf00f520ccce4bbb17f30aec9e6e2ab684a74170603e4cb94162415",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8ec21ac9e30a062c5fcbbfb0",
+  "page_id": "aa43ab7d6f07057b2e9c329a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, likely 19th century.</PhysicalDescription>\n    <Description>Transcription of a page from a French historical register, detailing declarations and witness testimonies.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>fille de lui déclarant, et de Dame Rose-mariette,</Line>\n        <Line>son épouse légitime. Ce décès, constaté par certificat</Line>\n        <Line>de n°. Le docteur Blanc, est certifié par les témoins</Line>\n        <Line>ci-après désignés, savoir ; les sieurs Jean-</Line>\n        <Line>Louis-michel Romieux, Négociant, âgé de</Line>\n        <Line>trente-cinq ans demeurant rue Philippe,</Line>\n        <Line>14° 6 ; et Jean-Joseph Buis, négociant,</Line>\n        <Line>demeurant également rue Philippe, n° 21 ;</Line>\n        <Line>tous deux voisins du comparant, qui a</Line>\n        <Line>digné, ainsi que les dits témoins, le présent</Line>\n        <Line>acte de décès, après lecture, avec nous</Line>\n        <Line>officier de l'Etat civil l'enfant décédé avait deux ans.</Line>\n        <Line>Hubert Romieux J. Buis</Line>\n        <Line>Le maire P. Lefebvre</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 164.</Line>\n        <Line>Ariza</Line>\n        <Line>douas</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent trente-sept, le Vingt-cinq</Line>\n        <Line>octobre, à neuf heures du matin, Devant nous,</Line>\n        <Line>Charles-Pascal Lefébvre, maire, officier de l'Etat</Line>\n        <Line>civil à oran (afrigue), sont comparus, les sieurs</Line>\n        <Line>Jacob Douas, Israélite, Guide du Général, âgé de</Line>\n        <Line>trente-huit ans, Nativé de Glemecen, Domicilié à oran, y</Line>\n        <Line>demeurant, Yupasse Wagrau, n° 4, Père de la</Line>\n        <Line>décédée ci-après nommée ; Et David Ben Hemon,</Line>\n        <Line>âgé de trente-cinq ans, Journalier, demeurant en</Line>\n        <Line>cette Ville, rue de Wagrau, n° 14 ; lesquels nous</Line>\n        <Line>ont déclaré que hier, à midi, est décédé, au domicile</Line>\n        <Line>paternel et maternel, un enfant du sexe féminin,</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 37.52767070799746,
+  "load_seconds": 1.913903915999981,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2597076992,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 751,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "68501ea147f81f9810754c0f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0683.jpg",
+    "canvas_id": "ark:/61561/31825c8369bef9af90790c4a790e87e7/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-31825c8369bef9af90790c4a790e87e7/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-31825c8369bef9af90790c4a790e87e7",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "ROUAS, AZIZA"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0683.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "9b4904a659e9a4945da2e4ed70d39b3333ad468db752b6127742749dc0ecf9fd",
+    "bytes": 894212,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/aa43ab7d6f07057b2e9c329a.png",
+    "page_id": "aa43ab7d6f07057b2e9c329a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/68501ea147f81f9810754c0f.jpg",
+    "crop_sha256": "f708090bbaf00f520ccce4bbb17f30aec9e6e2ab684a74170603e4cb94162415"
+  }
+}

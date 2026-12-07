@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8e0cdfe09b7c1325cc2a077244c552a4e2da73aca3cc73505e9e5f526406c0ce",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5e06323f00e052929ea2e011",
+  "page_id": "da1a5478cc64fce9f3096df3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Excerpt from a French notarial or legal document from the 19th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>du soir, en Déféré, au domicile de son père et</Line>\n        <Line>de sa mère, à l'âge de deux mois six jours, le nommé</Line>\n        <Line>Antonio-Cagelano, fils du premier Déclarant, et de</Line>\n        <Line>dame Francastra Strilla, son épouse, âgé de</Line>\n        <Line>vingt sept ans.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Elle comparant, après lecture à eux faite</Line>\n        <Line>du présent acte de Déféré, ont déclaré ne savoir</Line>\n        <Line>Réguer.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>P. Le Besnerais</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16e 13.</Line>\n        <Line>Enfant mort-né,</Line>\n        <Line>fille de</Line>\n        <Line>Nathan Djian.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Elle mit huit cent trente-cinq, le trente et un mars</Line>\n        <Line>1871 à midi devant nous, Charles Pascal Lassale, Maire</Line>\n        <Line>officier de l'Etat-civil à Oran (Afrique), est</Line>\n        <Line>comparue le Sieur Nathan Djian, âgé de vingt</Line>\n        <Line>sept ans, tailleur, demeurant rue Napoléon</Line>\n        <Line>n° 56, avec le Sieur Joseph Djian, âgé de quarante-neuf</Line>\n        <Line>ans, orfèvre, rue Napoléon n° 64, son beau-frère ;</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Lesquels nous ont déclaré présents à quatre heures</Line>\n        <Line>du soir, la dame Esther Djian, épouse du premier</Line>\n        <Line>déclarant, âgée dix-neuf ans quarante, et mourant</Line>\n        <Line>au domicile conjugal, d'un enfant mort-né,</Line>\n        <Line>du sexe féminin.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et ont les comparant Signé avec Nous le présent acte,</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 27.458384665998892,
+  "load_seconds": 1.4271217079985945,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2358280192,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 684,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7e78797cb7901792ae9f2acc",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0610.jpg",
+    "canvas_id": "ark:/61561/afd77a1d2f02c858321c87839090e55a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-afd77a1d2f02c858321c87839090e55a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-afd77a1d2f02c858321c87839090e55a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BOUISSON, VINCENT, VICTOR"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0610.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "3c96481b621247570cb40fe1c3be0a0d19c0abd1ce87d22902bf6345dc9a98bd",
+    "bytes": 633501,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/da1a5478cc64fce9f3096df3.png",
+    "page_id": "da1a5478cc64fce9f3096df3",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/7e78797cb7901792ae9f2acc.jpg",
+    "crop_sha256": "8e0cdfe09b7c1325cc2a077244c552a4e2da73aca3cc73505e9e5f526406c0ce"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5574b8fb7970a9e6143f80f389a2f73b53a3879980343251515bdd4544c0dfa0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3fe4ed313a54bc4050de2fc6",
+  "page_id": "fcdc68ed139fae5a3fa31936",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Two entries from a French administrative or notarial register, dated 1849, concerning military personnel and declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>101.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 464</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 1F 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Barthelemy</Line>\n        <Line>François</Line>\n        <Line>La fontaine</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-06-07\">\n        <Paragraph>\n          <Line>L’an mil huit cent quarante neuf le sept Juin à deux</Line>\n          <Line>heures et Demie du soir, devant nous Jean Felix Renaud</Line>\n          <Line>Lebon, maire de la ville d’Oran (Algérie) officier de</Line>\n          <Line>L’état-Civil, sont Comparus, les sieurs Pierre Buffeteau</Line>\n          <Line>âgé de trente trois ans, Elève d’administration à l’hôpital</Line>\n          <Line>militaire d’Oran y demeurant, et Pierre Augustin Leroux</Line>\n          <Line>âgé de vingt-sept ans, sergent Infirmier Major à</Line>\n          <Line>L’hôpital militaire d’Oran y demeurant ; lesquels</Line>\n          <Line>nous ont déclaré que le trente mai dernier à trois</Line>\n          <Line>heures du matin le nommé Barthelemy François</Line>\n          <Line>La fontaine, né à Lyon, département du Rhône</Line>\n          <Line>Garçon Charretier, demeurant au Fiquier, fils de Pierre</Line>\n          <Line>et d’Anne Cattin, est décédé à l’hôpital militaire</Line>\n          <Line>d’Oran à l’âge de quinze ans dix mois. Et lecture</Line>\n          <Line>faite du présent acte de décès les déclarans</Line>\n          <Line>ont signé avec nous officier de l’état-civil</Line>\n          <Line>Buffeteau</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 465</Line>\n        <Line>Georges</Line>\n        <Line>Déché</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-06-07\">\n        <Paragraph>\n          <Line>L’an mil huit cent quarante neuf le sept Juin à trois heures</Line>\n          <Line>du soir, devant nous Jean Felix Renaud Lebon, maire de</Line>\n          <Line>la ville d’Oran (Algérie) officier de l’état-civil sont</Line>\n          <Line>Comparus, les sieurs Paul Martin, âgé de vingt-neuf</Line>\n          <Line>ans, Maréchal des Logis, à la sixième batterie du qua=</Line>\n          <Line>torzième d’artillerie en garnison à Kerganthah, domicilié</Line>\n          <Line>à Maçon département de Saône et Loire, et Simon Pierre</Line>\n          <Line>Glenard, âgé de vingt-quatre ans, Marchand de Platre,</Line>\n          <Line>domicilié et demeurant à Oran rue honscool; lesquels</Line>\n          <Line>nous ont déclaré que dans la nuit du six au sept Juin</Line>\n          <Line>le nommé Georges Déché, né à Mont, Canton de GerbeVille</Line>\n          <Line>département de la Meurthe, Maréchal des Logis à la six=</Line>\n          <Line>ième batterie du quatorzième d’artillerie, fils de françois et de</Line>\n          <Line>Barbe Garnier; est décédé à Kerganthah faubourg d’Oran</Line>\n          <Line>à l’âge de trente-six ans. Et lecture faite du présent acte</Line>\n          <Line>de décès les déclarans ont signé avec nous officier</Line>\n          <Line>de l’état-civil. Approuvé les mots sixième et Gerbeville</Line>\n          <Line>surchargés. + Courant. 4e régiment</Line>\n          <Line>P. Martin</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/fcdc68ed139fae5a3fa31936.png",
+    "sha256": "5574b8fb7970a9e6143f80f389a2f73b53a3879980343251515bdd4544c0dfa0",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.143646,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c15c6fcca83f37a1491b16b58870de516ec3a0483fb8892c9cf7df287e2fa043",
+    "visual_hash": "d24d0c01c9667b89485b39280533466106bdfacda5197d4846ed08aa7c3c6d33",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.33406504202867,
+  "load_seconds": 2.121120041992981,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1664958464,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1213,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "150796fd800a5551f5e0fe77",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0531.jpg",
+    "canvas_id": "ark:/61561/782f23ce887c0c5a5e07696c65715b46/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-782f23ce887c0c5a5e07696c65715b46/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-782f23ce887c0c5a5e07696c65715b46",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "DECHE, GEORGES"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0531.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/150796fd800a5551f5e0fe77.jpg",
+      "sha256": "ff8c39aea540606d731aaf337b7393f2d26f923d8d30fa4032203e34b3668280",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.143646,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a7d17522086f3dca6b70865b61b6add7615e8dd5e1936b1b3b1beca4bae9325b",
+      "visual_hash": "dfda9015d608b70ef342dabab57323dfa1564281c94554bc2dc2ca094bc3af5a",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ff8c39aea540606d731aaf337b7393f2d26f923d8d30fa4032203e34b3668280",
+    "bytes": 1078998,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/fcdc68ed139fae5a3fa31936.png",
+    "page_id": "fcdc68ed139fae5a3fa31936",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/150796fd800a5551f5e0fe77.jpg",
+    "crop_sha256": "5574b8fb7970a9e6143f80f389a2f73b53a3879980343251515bdd4544c0dfa0"
+  }
+}

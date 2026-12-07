@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e37852615f082d8cb4d9feb9f20c7fe56944730aa270ae67503dfd86a32dccd6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "98376c038cf7a1cc25367193",
+  "page_id": "e23d4d81527fa45974f855b2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of lined paper, handwritten in ink. A circular stamp is present in the center of the text block.</PhysicalDescription>\n    <Description>Official record entry from the Primo Register of the Maire of Orléans, dated 1851, concerning the opening of the register.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>23.</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Le Primo Register du Maire de</Line>\n        <Line>l'année mil huit cent cinquante un Contenant</Line>\n        <Line>quarante neuf actes, a été ouvert</Line>\n        <Line>par nous, Maire de la ville d'Orléans</Line>\n        <Line>le vingt un Décembre mil huit cent cinquante un</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Pour le Maire de la ville d'Orléans</Line>\n        <Line>L'adjoint délégué</Line>\n        <Line>Edmond Jauris</Line>\n      </Paragraph>\n      <Stamp description=\"Circular stamp with a central emblem (possibly a coat of arms or a building) and surrounding text, partially legible. Likely an official seal or tax stamp.\"/>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/e23d4d81527fa45974f855b2.png",
+    "sha256": "e37852615f082d8cb4d9feb9f20c7fe56944730aa270ae67503dfd86a32dccd6",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.054001,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e811922b981845dc9674916b3ad47f60e7df9562c32769d628d4f6c6c72da82a",
+    "visual_hash": "53bf728bd988c2658337ba6199528253e88ac78fea243f88f4defcda92460afd",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 26.89589262503432,
+  "load_seconds": 2.1299571670242585,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 1126711296,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 352,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "100457fc4d5e0efc479bad93",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0352.jpg",
+    "canvas_id": "ark:/61561/83ca05d97168b0ae836656d44474f56a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-83ca05d97168b0ae836656d44474f56a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-83ca05d97168b0ae836656d44474f56a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "LIPPMANN, MARIE, LOUISE"
+    },
+    "declared_width": 4480,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0352.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4480,
+    "info_height": 3104,
+    "width": 4480,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/100457fc4d5e0efc479bad93.jpg",
+      "sha256": "691c013339290a16015043f8a85cd7d6d50eb3b055b5bb87253fcaf71b2f9ada",
+      "width": 4480,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.086517,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "689cc269432ed04e76dbd6be4e145fe265a750b024fbb43650f6696c1d09b3ff",
+      "visual_hash": "2913bc925f3d66ea6016c5c53fdbf1cb2bfbacbc50d016a4e31e56da52f38a97",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "691c013339290a16015043f8a85cd7d6d50eb3b055b5bb87253fcaf71b2f9ada",
+    "bytes": 863705,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/e23d4d81527fa45974f855b2.png",
+    "page_id": "e23d4d81527fa45974f855b2",
+    "side": "right",
+    "crop_box": [
+      2160,
+      0,
+      4480,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/100457fc4d5e0efc479bad93.jpg",
+    "crop_sha256": "e37852615f082d8cb4d9feb9f20c7fe56944730aa270ae67503dfd86a32dccd6"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "872df9f7e4c515be1a89bd0af5da19ff4d4fad0df899c672d1471ffd53ec8694",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "301078f4483ba019a776290b",
+  "page_id": "b6888c735a1abc3900a63230",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 835.</Line>\n        <Line>Edouard Jules.</Line>\n        <Line>Rocher.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-09\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, les neuf</Line>\n          <Line>novembre, à neuf heures et demie du matin, devant</Line>\n          <Line>nous Jean Felix Renaud Lebon, Maire de la ville</Line>\n          <Line>d'Oran (Algérie) Officier de l'état Civil, a comparu</Line>\n          <Line>le sieur Jules Edouard Rocher, âgé de trente huit</Line>\n          <Line>ans, Ouvrier d'état d'artillerie, en garnison à Oran,</Line>\n          <Line>demeurant au Chateau neuf, lequel nous a déclaré</Line>\n          <Line>qu'il est huit novembre courant, à dix heures du matin,</Line>\n          <Line>il est né, en son domicile un enfant du sexe masculin</Line>\n          <Line>qu'il nous présente déclarant, et de dame</Line>\n          <Line>Jeanne Viont, âgée de trente trois ans, Sans profession,</Line>\n          <Line>Son épouse légitime, demeurant avec lui, il <Deletion>de</Deletion><Addition>vouloir</Addition> donner</Line>\n          <Line>al enfant les prénoms de Edouard</Line>\n          <Line>Jules. Les présentations et déclarations faites en présence</Line>\n          <Line>des Sieurs Ygnace Billing, âgé de trente six ans, ouvrier</Line>\n          <Line>d'état d'artillerie, et Jean Pierre Patinet Leblanc, âgé</Line>\n          <Line>de quarante trois ans, agent Spécial à la Direction</Line>\n          <Line>d'artillerie, tous deux, en garnison à Oran et demeurant</Line>\n          <Line>même lieu que le déclarant. Et lecture faite du</Line>\n          <Line>présent acte de naissance, les comparant ensemble</Line>\n          <Line>avec nous Officier de l'état Civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Edouard Rocher</Line>\n          <Line>Billing</Line>\n          <Line>Leblanc</Line>\n          <Line>Jules</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 836.</Line>\n        <Line>Antonio</Line>\n        <Line>Marques.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-09\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, les dix</Line>\n          <Line>novembre, à neuf heures du matin, devant nous Jean Felix Renaud</Line>\n          <Line>Lebon, Maire de la ville d'Oran (Algérie) Officier de l'état</Line>\n          <Line>Civil, a comparu le sieur Rafael Marques, âgé de vingt</Line>\n          <Line>neuf ans, maître jardinier, domicilié et demeurant à Oran, /ne</Line>\n          <Line>la poste Napoléon, lequel nous a déclaré qu'il est né</Line>\n          <Line>huit novembre courant, à dix heures du soir, il est né en son do-</Line>\n          <Line>micile, un enfant du sexe masculin, qu'il nous présente</Line>\n          <Line>de trente ans. Sans profession, Son épouse légitime, demeurant avec lui, il</Line>\n          <Line>declare vouloir donner al enfant les prénoms de Antonio. Les</Line>\n          <Line>présentations et déclarations faites en présence des Sieurs</Line>\n          <Line>Nicolas Sobrero, âgé de quarante huit ans, pro-</Line>\n          <Line>fitant, demeurant hors ville, faubourg Saint anton</Line>\n          <Line>et Francisco Garcia, âgé de quarante ans, garçon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/b6888c735a1abc3900a63230.png",
+    "sha256": "872df9f7e4c515be1a89bd0af5da19ff4d4fad0df899c672d1471ffd53ec8694",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.203812,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "09e1aa8022b6b764f568c39e567bdc35ef2fbd995f26c7170bfff91db60ee9a4",
+    "visual_hash": "05ba58b7793854b2b1960449018894b7fad7ecce8d07307434ee24c817c6eb11",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.131043417030014,
+  "load_seconds": 2.0858889580122195,
+  "peak_mlx_bytes": 6090294597,
+  "process_peak_rss_bytes": 939491328,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1122,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8dea90511d6b387f5828012e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0312.jpg",
+    "canvas_id": "ark:/61561/93459e60177a9f2094cc0a0235758ad2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-93459e60177a9f2094cc0a0235758ad2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-93459e60177a9f2094cc0a0235758ad2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "ROCHER, EDOUARD, JULES"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0312.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/8dea90511d6b387f5828012e.jpg",
+      "sha256": "a2310f914f8037dbcded2a9184c96a994f511f6880302be8d363bb9d067fdeb6",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.215424,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4d0b749e87f360c731811292d9b7a394dce47440154be8ef79756a14d6b3d372",
+      "visual_hash": "841e587176a5d66e87dd4d1a078c549d417324ae3f51fe3771352a067802bb19",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "a2310f914f8037dbcded2a9184c96a994f511f6880302be8d363bb9d067fdeb6",
+    "bytes": 1354567,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/b6888c735a1abc3900a63230.png",
+    "page_id": "b6888c735a1abc3900a63230",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2321,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/8dea90511d6b387f5828012e.jpg",
+    "crop_sha256": "872df9f7e4c515be1a89bd0af5da19ff4d4fad0df899c672d1471ffd53ec8694"
+  }
+}

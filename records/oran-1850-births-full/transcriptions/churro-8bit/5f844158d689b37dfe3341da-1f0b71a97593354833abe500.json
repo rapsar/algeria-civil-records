@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3e4627d7fc8287e17a4d0eb139907bf2f677d05461186d1a353ae9566746140c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1f0b71a97593354833abe500",
+  "page_id": "5f844158d689b37dfe3341da",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before notary J. P. Renard in Oran, Algeria, on March 21, 1858, concerning the birth of a child.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No. 213.</Line>\n        <Line>Angela Maria</Line>\n        <Line>Esclapis</Line>\n        <Line>Espagnole.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit heures du matin</Line>\n          <Line>devant nous Jean Jélin Renaud Liban, chvralis de la légion</Line>\n          <Line>d'honneur, maire de la ville d'Oran, algérie, officier de l'état civil</Line>\n          <Line>et comparut le sieur Jose Esclapis, agé de vingt six ans,</Line>\n          <Line>journalier, domicilié à Oran rue de Jeanville, le</Line>\n          <Line>quel nous a déclaré que le jour d'hier cinquante et</Line>\n          <Line>huit heures du soir, il est né son habitant au foyer</Line>\n          <Line>de ses femmes qu'il neuf présente de lui déclarant que</Line>\n          <Line>dame Florentina Betilla, agé de vingt trois ans, sa</Line>\n          <Line>profession, soué pour l'infante de son nom, D<Above>e</Above></Line>\n          <Line>Angela Maria; ces présentations et déclarations faites</Line>\n          <Line>en présence de sieurs François Bocler, voiturier, agé de</Line>\n          <Line>quarante huit ans, domicilié à Oran rue de Monnet,</Line>\n          <Line>et Barbieri Segara, brigadier, agé de vingt ans, domicilié</Line>\n          <Line>à Oran même, qui le déclarant, et l'infante faites</Line>\n          <Line>personne de majeure, les comparants par la note de</Line>\n          <Line>vers le nom écrit, nous officiers de l'état civil avons signé.</Line>\n          <Line>Le Maire</Line>\n          <Line>J. P. Renard J. Cabon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No. 214.</Line>\n        <Line>Maria Sophie.</Line>\n        <Line>Winter.</Line>\n        <Line>Texenne.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit mars à deux heures</Line>\n          <Line>de l'après midi, devant nous Jean Jélin Renaud Liban, chvralis de la</Line>\n          <Line>légion d'honneur, maire de la ville d'Oran, algérie, officier de l'état civil,</Line>\n          <Line>et comparut le sieur Ferdinand Winter, cité bataille, menuisier,</Line>\n          <Line>agé dix huit ans, domicilié à Oran même, qui le déclarant, et l'infante faites</Line>\n          <Line>personne de majeure, les comparants par la note de</Line>\n          <Line>vers le nom écrit, nous officiers de l'état civil avons signé.</Line>\n          <Line>Le Maire</Line>\n          <Line>F. Winter</Line>\n          <Line>J. P. Renard (Cachet)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/5f844158d689b37dfe3341da.png",
+    "sha256": "3e4627d7fc8287e17a4d0eb139907bf2f677d05461186d1a353ae9566746140c",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.174179,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c9c4b87ecd25149b9910a246c3bc9ae66d6f3d78be517afa82f74d4a9a49af09",
+    "visual_hash": "102a8139ea1de86415c765df885b304bcbb949189d52dbb9aa2bd645b9705a61",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.09799791600017,
+  "load_seconds": 2.21616258299764,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 1683161088,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 957,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "385f2123718dc8bfb2974345",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0643.jpg",
+    "canvas_id": "ark:/61561/42dcf2b468ac453a75a73e8e06432798/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-42dcf2b468ac453a75a73e8e06432798/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-42dcf2b468ac453a75a73e8e06432798",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "ESCLAPES, ANGELA, MARIA"
+    },
+    "declared_width": 4315,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0643.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4315,
+    "info_height": 3168,
+    "width": 4315,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/385f2123718dc8bfb2974345.jpg",
+      "sha256": "86d19dc09a959b443505764cedf9a6ecf5414f247b92b960d0df3cf464d8e788",
+      "width": 4315,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.163986,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a5e0a58f7085b19d6ba7418bece0683cbd76c75f1c6d7a5e8eec09eb7bcecbe5",
+      "visual_hash": "56256f179cbb0ae3d317b9da4a20a9b2897ca55626f6dee23ccbac20e3ca8f5d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "86d19dc09a959b443505764cedf9a6ecf5414f247b92b960d0df3cf464d8e788",
+    "bytes": 1436005,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/5f844158d689b37dfe3341da.png",
+    "page_id": "5f844158d689b37dfe3341da",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/385f2123718dc8bfb2974345.jpg",
+    "crop_sha256": "3e4627d7fc8287e17a4d0eb139907bf2f677d05461186d1a353ae9566746140c"
+  }
+}

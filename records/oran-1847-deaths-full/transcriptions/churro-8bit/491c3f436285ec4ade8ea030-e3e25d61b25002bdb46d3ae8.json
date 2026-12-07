@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a9146a2b3e9d484e48a9c854180f4f6dad6eea57247ecfda406a25ea09f446f5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e3e25d61b25002bdb46d3ae8",
+  "page_id": "491c3f436285ec4ade8ea030",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of paper, handwritten, with a faint embossed stamp in the upper left corner.</PhysicalDescription>\n    <Description>Record of a declaration made by Charles Pascal Lenges, an officer, regarding the death of Jean Pierre Fétigue, dated June 27, 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Stamp description=\"Embossed stamp, partially visible in upper left corner, text appears to be 'TIMBRE' or similar.\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 360.</Line>\n        <Line>Jean Pierre</Line>\n        <Line>Fétigue.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>non à faire d'entreprises.</Line>\n        <Line>Signé: F<Emphasis type=\"underline\">co</Emphasis> Lepuy, F<Emphasis type=\"underline\">co</Emphasis> Gabriel, H. Damiani et J. Lenges. Main</Line>\n        <Line>pour copie conforme</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lepuy</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>En mil huit Cent quarante Sept, le Vingt</Line>\n        <Line>Six Juin, à midi et demie, Mons. Charles Pascal Lenges</Line>\n        <Line>Main de la ville d'Oran (Algérie) Officier de l'état civil</Line>\n        <Line>Sur l'avis qui nous a été donné par M<Emphasis type=\"underline\">r</Emphasis> Ad<Emphasis type=\"underline\">r</Emphasis> officier</Line>\n        <Line>d'administration, Comptable de l'hôpital militaire</Line>\n        <Line>de cette ville qu'il nommé Jean Pierre Fétigue</Line>\n        <Line>natif de Hartzwiller, arrondissement de Sarrebourg</Line>\n        <Line>Département de la Moselle, fils de Michel et de</Line>\n        <Line>Marie Schwartz, époux legitimes de Catherine</Line>\n        <Line>Achot, domicilié et demeurant au dit Hartz</Line>\n        <Line>willer, Colon, terrassier demeurant</Line>\n        <Line>à Sidi Othman, Village District d'Oran, entré</Line>\n        <Line>au district le dix huit Juin présent</Line>\n        <Line>année et est décédé le Vingt Deux Juin courant</Line>\n        <Line>à sept heures du soir, à l'âge de trente neuf ans</Line>\n        <Line>Accompagné de M. Francisco Garcia, âgé</Line>\n        <Line>de trente huit ans, journalier, domicilié</Line>\n        <Line>et demeurant à Oran, rue Mont Labor et</Line>\n        <Line>Antoine Schacaluga, âgé de trente trois ans</Line>\n        <Line>apothicaire public, domicilié et demeurant</Line>\n        <Line>à Oran, place Kléber, nous nous</Line>\n        <Line>transporté au lieu et à devenir indiqué et</Line>\n        <Line>il nous a été déclaré que les dit<Emphasis type=\"underline\">s</Emphasis> témoins</Line>\n        <Line>ont déclaré avec nom Officier de l'état civil après</Line>\n        <Line>lecture faite à l'inscription du premier déclarant</Line>\n        <Line>qui a balné ne savon rien le dit Comparant par</Line>\n        <Line>lui parvenu. approuvé d'une note régional, et le</Line>\n        <Line>mot Hartzwiller surchargé.</Line>\n        <Line>Signé A. Schacaluga et J. Lenges. Main.</Line>\n        <Line>pour. –</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/491c3f436285ec4ade8ea030.png",
+    "sha256": "a9146a2b3e9d484e48a9c854180f4f6dad6eea57247ecfda406a25ea09f446f5",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.204422,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9b984e6fd83782eef58a5c5ebce480f5f13e7e0741f24560b232b8f285b1ba01",
+    "visual_hash": "7c7bbfad9740b4ef2c12fbe88f2c77c8eeb6f1b21a11b678cf33811a0d319ac8",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.8916366250196,
+  "load_seconds": 2.3648011249897536,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1805811712,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 981,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3d52786962c57bb981fa59f1",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0302.jpg",
+    "canvas_id": "ark:/61561/a0fa65ea961ebbf02839d53ef4bb9aea/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a0fa65ea961ebbf02839d53ef4bb9aea/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a0fa65ea961ebbf02839d53ef4bb9aea",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "FETIGUE, JEAN, PIERRE"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0302.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/3d52786962c57bb981fa59f1.jpg",
+      "sha256": "3af4f79ae677f27be59fb0d97b7dbf044dca11c25b810d9b2dda6aa2ed783873",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.206863,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "52d3edefeb869002d5a7df2beb8781f445bf6cf8f8d19db50dbef83994556bb6",
+      "visual_hash": "9c033407b0c55bf517ed737c9c146e1081184d890036ea4731b9251fc25a35c3",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "3af4f79ae677f27be59fb0d97b7dbf044dca11c25b810d9b2dda6aa2ed783873",
+    "bytes": 1171005,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/491c3f436285ec4ade8ea030.png",
+    "page_id": "491c3f436285ec4ade8ea030",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/3d52786962c57bb981fa59f1.jpg",
+    "crop_sha256": "a9146a2b3e9d484e48a9c854180f4f6dad6eea57247ecfda406a25ea09f446f5"
+  }
+}

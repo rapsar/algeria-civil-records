@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c051274504e7972844608e1db0c92803cb6d4d4535b3306fce79932b9ceb6ced",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a0b2c97af9f0757f9f1c68ed",
+  "page_id": "950bf76746a64e8760a44d61",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>177</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 768</Line>\n        <Line>Josefa</Line>\n        <Line>Marin</Line>\n        <Line>espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-08-26\">\n        <Paragraph>\n          <Line>L’an mil huit cent quarante neuf le vingt-six aout à</Line>\n          <Line>neuf heures du matin, devant nous Jean Felix Renaud</Line>\n          <Line>Lebon, maire de la ville d’Oran (algérie) officier de</Line>\n          <Line>L’état-civil, sont comparus, les sieurs, Felipe Marin</Line>\n          <Line>âgé de quarante ans, journalier, domicilié et demeu=</Line>\n          <Line>=rant à Oran plateau de l’arsenal, et Francisco Oardiola,</Line>\n          <Line>âgé de vingt-huit ans, Charretier, domicilié et demeu=</Line>\n          <Line>=rant à Oran plateau de l’arsenal; lesquels parlant</Line>\n          <Line>français, nous ont déclaré, que hier vingt-cinq aout</Line>\n          <Line>à neuf heures du soir la nommée Josefa Marin,</Line>\n          <Line>née a Oran fille légitime du premier déclarant et</Line>\n          <Line>de dame Catalina Eux, âgée de trente huit</Line>\n          <Line>ans, sans profession son épouse, est décidée au</Line>\n          <Line>domicile de ses père et mère à l’âge de un</Line>\n          <Line>an onze mois vingt six jours. Et lecture faite du</Line>\n          <Line>présent acte de décès les déclarans parlant français</Line>\n          <Line>ont dit ne savoir écrire nous officier de l’état civil</Line>\n          <Line>avons signé</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>F. J Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 769</Line>\n        <Line>Simha</Line>\n        <Line>Zermati</Line>\n        <Line>maëlite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-08-27\">\n        <Paragraph>\n          <Line>L’an mil huit cent quarante neuf le vingt-sept aout</Line>\n          <Line>à une heure du soir, devant nous Jean Felix Renaud</Line>\n          <Line>Lebon, maire de la ville d’Oran (algérie) officier</Line>\n          <Line>de l’état-civil, sont comparus, les sieurs Braim</Line>\n          <Line>Cohen, âgé de soixante ans, marchand ambulant, domi=</Line>\n          <Line>cilié et demeurant place Wagram, et menaim toati</Line>\n          <Line>âgé de vingt-huit ans, marchand de Comestibles, domi=</Line>\n          <Line>cilié et demeurant à Oran rue Montapha Bmaël.</Line>\n          <Line>Persquels nous ont déclaré que hier vingt six aout à cinq</Line>\n          <Line>heures du soir, la nommée Simha Zermati, née</Line>\n          <Line>à Oran, fille légitime de Moouchi Zermati, âgé de</Line>\n          <Line>trente ans, marchand Epicier, domicilié et demeurant</Line>\n          <Line>à Oran rue de Wagram et de Haza Cothen, âgée</Line>\n          <Line>de vingt-cinq ans sans profession son épouse, est décidée</Line>\n          <Line>au domicile de ses père et mère à l’âge de quatre mois</Line>\n          <Line>onze jours. Et lecture faite du présent acte de décès les décla=</Line>\n          <Line>=rans ont dit ne savoir écrire nous officier de l’état civil avons</Line>\n          <Line>signé avec le sieur Joseph Salas interprète en cette mairie. Approuvé</Line>\n          <Line>par les mots Zermati, marchand et Cohen sans marquis</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salas</Line>\n          <Line>F. J Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/950bf76746a64e8760a44d61.png",
+    "sha256": "c051274504e7972844608e1db0c92803cb6d4d4535b3306fce79932b9ceb6ced",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.152405,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9e46dfdf12b06f9300bc337d67672130d1f7da4541a05615a2fd7922e32f1a8e",
+    "visual_hash": "cd5a1953a2f1ef2979f8d8b777e0df5785f407726555e1cd28908828bd9dd4a3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.32139383297181,
+  "load_seconds": 2.2170043750084005,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 2132705280,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1202,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ad534330dc8ccf0642741188",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0607.jpg",
+    "canvas_id": "ark:/61561/bf1157d2349e58016c6f106d342d46a3/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-bf1157d2349e58016c6f106d342d46a3/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-bf1157d2349e58016c6f106d342d46a3",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BELLO, TOMAS"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0607.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/ad534330dc8ccf0642741188.jpg",
+      "sha256": "09677dcba01278e249a91d95c422a341bd9d68a2af22df83c1c8a206181ba3b0",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.160492,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f684d9ef5851362710cf70f98833fd710505e5fc3552be90f8485ae0bd068e64",
+      "visual_hash": "e3436d8c827581a86dfa56003970e26e0280b84abbbde0bdd6b68b570f096c17",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "09677dcba01278e249a91d95c422a341bd9d68a2af22df83c1c8a206181ba3b0",
+    "bytes": 1134965,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/950bf76746a64e8760a44d61.png",
+    "page_id": "950bf76746a64e8760a44d61",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4302,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/ad534330dc8ccf0642741188.jpg",
+    "crop_sha256": "c051274504e7972844608e1db0c92803cb6d4d4535b3306fce79932b9ceb6ced"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6173b6345dbc3c02f4ee10d3a17b3aabdb7ada7e20907ba85c6d3226e33c24c1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "514777dc824caaa3bf5c32ae",
+  "page_id": "c7f997901e2a44c18a88af6d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of testimony from a legal proceeding, Oran, Algeria, dated August 18, 1891.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14</PageNumber>\n      <FolioNumber>173</FolioNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 694.</Line>\n        <Line>Ramon</Line>\n        <Line>Juntos</Line>\n        <Line>Epagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1891-08-18\">\n        <Paragraph>\n          <Line>L'avoué huit cent cinquante le trente huit août à deux heures dix minutes</Line>\n          <Line>devant nous Pierre Nicolas Edouard David, adjoint au maire de la ville</Line>\n          <Line>d'Oran (Algérie) délégué pour remplir les fonctions d'officier de l'état civil par</Line>\n          <Line>un pâté de murs du maire, et Comparant lesdits Juan Juntas notif d'Elche</Line>\n          <Line>(Espagne) âgé de quarante sept ans, journalier, domicilié à Oran</Line>\n          <Line>passage neufras, lequel nous a déclaré que aujourd'hui trente huit à midi</Line>\n          <Line>au cours de trois heures du matin, il est né dans une habitation en dehors</Line>\n          <Line>du domicile médical, qu'il nous présente celui d'Isidore et de dame Josefa</Line>\n          <Line>Boque, native du même lieu que le déclarant, âgé de vingt huit</Line>\n          <Line>ans, sans profession, sans père légitime demeurant avec lui, et donne</Line>\n          <Line>l'enfant de ses mains de Ramon, en présentation de la situation de</Line>\n          <Line>prisonnier du sieur Antonio Assar, âgé de quarante neuf ans, maison</Line>\n          <Line>Concerté à Oran rue de l'arsenal, et Jayme Morel, âgé</Line>\n          <Line>de quarante huit ans, journalier, domicilié à Oran même</Line>\n          <Line>rue que le précédent, d'habitude habitée du présent actif le Comparant nous</Line>\n          <Line>dit ne savoir écrire, nous offrant des livres et nous signé contre le</Line>\n          <Line>sieur Maurice Valensin, interprète en ottomane.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Pierre David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 695.</Line>\n        <Line>Josefa Maria</Line>\n        <Line>Camalio</Line>\n        <Line>Epagnole.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1891-08-18\">\n        <Paragraph>\n          <Line>Le même jour à Cinquante le trente huit août à trois heures</Line>\n          <Line>et vingt cinq, devant nous Pierre Nicolas Edouard David, adjoint</Line>\n          <Line>au maire de la ville d'Oran (Algérie) délégué pour remplir les fonctions</Line>\n          <Line>d'officier de l'état civil, par un pâté de murs du maire, et Comparant lesdits</Line>\n          <Line>Antonio Camalio, natif de grande, âgé de trente huit ans, maison</Line>\n          <Line>d'activité, demeurant à Oran rue de l'arsenal, lequel nous a déclaré</Line>\n          <Line>que le jour d'hier, trente huit courant à onze heures du matin il</Line>\n          <Line>a né dans son habitation en dehors du même lieu que le précédent, son</Line>\n          <Line>prétendant et de dame Carmen Pitaño, native de la</Line>\n          <Line>province de Guadalajara (Espagne) âgé de vingt huit ans, sans profession, son</Line>\n          <Line>père légitime demeurant avec lui, et donne l'enfant de ses mains de</Line>\n          <Line>Josefa Maria, en présentation de la situation de prisonnier du sieur</Line>\n          <Line>Pose Obliguer, âgé de vingt sept ans, glazier,</Line>\n          <Line>domicilié à Oran rue de Feu, et, Jose Rodriguez,</Line>\n          <Line>âgé de trente six ans, journalier, domicilié à Oran, passage de l'arsenal.</Line>\n          <Line>Et le dit Maurice Valensin, interprète</Line>\n          <Line>en ottoman nous signé contre le sieur Maurice Valensin, interprète</Line>\n          <Line>en ottoman.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Pierre David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>M Valensin</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/c7f997901e2a44c18a88af6d.png",
+    "sha256": "6173b6345dbc3c02f4ee10d3a17b3aabdb7ada7e20907ba85c6d3226e33c24c1",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.067535,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "61091f34658f1430e0919b52a2c1ba017fc7ac7f5d72244283f5a3e23c47f0d5",
+    "visual_hash": "7f0fbb37826ba73bf24092705570608c6a1cd3f5151588ee3a6c9535d60df86c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.715965499999584,
+  "load_seconds": 2.163510625003255,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 2431565824,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1305,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e87cbef301214092246fe674",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0050.jpg",
+    "canvas_id": "ark:/61561/4f9dca3a712b75401b1c4bfc2be1e05d/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4f9dca3a712b75401b1c4bfc2be1e05d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4f9dca3a712b75401b1c4bfc2be1e05d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "MAURY, ANDRE, EUGENE"
+    },
+    "declared_width": 4484,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0050.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4484,
+    "info_height": 3104,
+    "width": 4484,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/e87cbef301214092246fe674.jpg",
+      "sha256": "c089db518f03ef9615fea93f59e7c98122aa8856420c206e8d026b57715f5e20",
+      "width": 4484,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.069168,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "aaa6641de852c484ea0f0b7eedef78d307fc5e6b90d374bf2e10e6b5674499ab",
+      "visual_hash": "736501739fa4f5650b622bec1a36fb24d083f977ec18266583a7651a4c9da8c9",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c089db518f03ef9615fea93f59e7c98122aa8856420c206e8d026b57715f5e20",
+    "bytes": 773994,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/c7f997901e2a44c18a88af6d.png",
+    "page_id": "c7f997901e2a44c18a88af6d",
+    "side": "right",
+    "crop_box": [
+      2162,
+      0,
+      4484,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/e87cbef301214092246fe674.jpg",
+    "crop_sha256": "6173b6345dbc3c02f4ee10d3a17b3aabdb7ada7e20907ba85c6d3226e33c24c1"
+  }
+}

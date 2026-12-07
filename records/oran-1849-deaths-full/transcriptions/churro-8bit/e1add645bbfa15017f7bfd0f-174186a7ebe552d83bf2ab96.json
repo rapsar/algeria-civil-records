@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b5c32bc8713a19c10a7f0d43ac594a311c8c213906ead7f3a3263db20f1c0ecf",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "174186a7ebe552d83bf2ab96",
+  "page_id": "e1add645bbfa15017f7bfd0f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a register, likely from Oran, Algeria, dated April 1849, concerning the death of José Mira and the declaration of Joseph Caquil.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 308</Line>\n        <Line>Jose</Line>\n        <Line>Mira</Line>\n        <Line>et Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-04-09\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le neuf avril à</Line>\n          <Line>une heure du soir, devant nous Jean Félix Renaud</Line>\n          <Line>(Lebon) maire de la ville d'Oran (Algérie) officier</Line>\n          <Line>de l'état civil sont comparus, les sieurs Vincent</Line>\n          <Line>Meisa, âgé de quarante ans, parlefaix, domicilié</Line>\n          <Line>et demeurant à Oran Porte Saint André, et Antonio</Line>\n          <Line>Davo, âgé de trente quatre ans, Plâtrier, domicilié</Line>\n          <Line>et demeurant à Oran rue de Moscou; lesquels parlant</Line>\n          <Line>français, nous ont déclaré que hier huit avril à</Line>\n          <Line>six heures du soir le nommé Jose Mira, —</Line>\n          <Line>né à Oran fils légitime de José Mira, âgé de</Line>\n          <Line>trente deux ans, Marchand de Comestibles domicilié</Line>\n          <Line>et demeurant à Oran Place de l'hôpital et de</Line>\n          <Line>Manuela Navarro, âgée de trente deux ans</Line>\n          <Line>son épouse; est décédé au domicile de son père</Line>\n          <Line>et mère à l'âge de un an. Et lecture faite du</Line>\n          <Line>présent acte de décès les déclarans ont déclaré</Line>\n          <Line>ne savoir écrire nous officiers de l'état civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 309</Line>\n        <Line>Joseph</Line>\n        <Line>Caquil</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-04-09\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le neuf</Line>\n          <Line>avril à une heure et demie du soir, devant nous Jean</Line>\n          <Line>Félix Renaud (Lebon) maire de la ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état civil, sont comparus les sieurs Pierre</Line>\n          <Line>Buffeteau âgé de trente trois ans, Elève d'administration</Line>\n          <Line>à l'hôpital militaire d'Oran y demeurant et Pierre</Line>\n          <Line>Augustin Leroux âgé de vingt sept ans, sergent</Line>\n          <Line>Infirmier Major à l'hôpital militaire d'Oran y</Line>\n          <Line>demeurant; lesquels nous ont déclaré que le quatre</Line>\n          <Line>avril courant à quatre heures et demie du matin</Line>\n          <Line>le nommé Joseph Caquil, né à Lamontélarie Canton</Line>\n          <Line>d'Angles, département du Tarn, fusilier à la sixième com-</Line>\n          <Line>pagnie du troisième bataillon du neuvième régiment</Line>\n          <Line>d'Infanterie de Ligne fils de Joseph et de Jeanne Brûlhes</Line>\n          <Line>est décédé à l'hôpital militaire d'Oran à l'âge</Line>\n          <Line>de vingt-deux ans trois mois. Et lecture faite du</Line>\n          <Line>présent acte de décès les déclarans ont signé avec nous</Line>\n          <Line>officiers de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/e1add645bbfa15017f7bfd0f.png",
+    "sha256": "b5c32bc8713a19c10a7f0d43ac594a311c8c213906ead7f3a3263db20f1c0ecf",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.153412,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "eb57bb5cb0bea5dbd0d906438371122634e5385d09b0ccc76fdbe60f8262a9b9",
+    "visual_hash": "ccbaed5849a9dc8798bfeed45606b8aeecd228470241ab4ac517a761841b106f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.69747424998786,
+  "load_seconds": 2.045720792026259,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1217200128,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1153,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "cd8cc37a2509fac04bb7805a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0492.jpg",
+    "canvas_id": "ark:/61561/59e283b4cc2452e73b874f6b34b9db2d/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-59e283b4cc2452e73b874f6b34b9db2d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-59e283b4cc2452e73b874f6b34b9db2d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "CAUQUIL, JOSEPH"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0492.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/cd8cc37a2509fac04bb7805a.jpg",
+      "sha256": "1f1b3125e3b77a0c188c765ef8d647f3410cd896905b3eb628243761d1d5d538",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.134842,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "b3cb3095c1155a2e5f8f0f1d14aa8f577849370fc90f1d071b336d4c8fd8cf22",
+      "visual_hash": "5d1fc1f02c6ddcf18eea0e53e26a446cbb7256caeddbbab0fea1338b4377b06d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1f1b3125e3b77a0c188c765ef8d647f3410cd896905b3eb628243761d1d5d538",
+    "bytes": 1040174,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/e1add645bbfa15017f7bfd0f.png",
+    "page_id": "e1add645bbfa15017f7bfd0f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/cd8cc37a2509fac04bb7805a.jpg",
+    "crop_sha256": "b5c32bc8713a19c10a7f0d43ac594a311c8c213906ead7f3a3263db20f1c0ecf"
+  }
+}

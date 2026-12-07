@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9266df8a55e4215f16c2c96fb17363c9c50f18c200d0aa9e6f6b378753d81030",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "461102fdd5d5b09e5642c175",
+  "page_id": "c374684e977e03b25d66ca17",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, dated September 25, 1875.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N° 724</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 724.</Line>\n        <Line>Victoriano</Line>\n        <Line>Canino</Line>\n        <Line>Espagnol,</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1875-09-25\">\n        <Paragraph>\n          <Line>Par moi l'un des juges du tribunal, le vingt cinq septembre à quinze</Line>\n          <Line>heures du soir, devant nous Pierre Nicolas Edouard David, adjoint</Line>\n          <Line>au maire de la ville d'Oran (Algérie) délégué pour remplir les fonctions</Line>\n          <Line>d'officier d'Etat civil, parmi présents : Du mercredi comparaissant</Line>\n          <Line>la femme Victorio Garcia, âgée cinquante deux ans, sage</Line>\n          <Line>femme, épouse de Jean Pasqual, domicilié, demeurant</Line>\n          <Line>à Oran rue de Tunis, et laquelle déclaré que le jour d'hier</Line>\n          <Line>vingt Septembre courant à deux heures du matin, la nommée Ana</Line>\n          <Line>Roca, native de Cadix (Espagne) âgée dix huit ans, sans</Line>\n          <Line>profession, épouse légitime de Victoriano Roquet Canino</Line>\n          <Line>boulanger, âgé de vingt cinq ans, natif de Tangos (Cordoue) domicilié</Line>\n          <Line>depuis vingt et un ans, et annoncée au domicile conjugal</Line>\n          <Line>d'une fausse femme nommée, qui n'est pas présente et auquel on donne</Line>\n          <Line>le prénom de Victoriano. en présence de plusieurs témoins</Line>\n          <Line>et d'interrogatoire faite au premier défenseur Juan Rizzo, âgé de trente quatre ans,</Line>\n          <Line>journalier, domicilié demeurant à Oran rue Medina, et Manuel</Line>\n          <Line>Pariz, âgé de vingt quatre ans, journalier, domicilié, demeurant même</Line>\n          <Line>rue que le précédent témoin, et élection faite du présent acte, les parties</Line>\n          <Line>en ont été entendues, nous officier de l'état civil avons signé devant le sieur</Line>\n          <Line>Marquis Valentin, juge de paix de cette mairie. L'adjoint délégué</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Edouard David</Line>\n          <Line>M. Valentin</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 725.</Line>\n        <Line>Mateo</Line>\n        <Line>Serrano,</Line>\n        <Line>Espagnol,</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1875-09-25\">\n        <Paragraph>\n          <Line>Par moi l'un des juges du tribunal le vingt cinq septembre à huit heures du matin</Line>\n          <Line>devant nous Pierre Nicolas Edouard David, adjoint au maire de la ville d'Oran</Line>\n          <Line>(Algérie) délégué pour remplir les fonctions d'officier d'Etat civil, parmi présents :</Line>\n          <Line>du mercredi comparaissant la femme Carmona Sanchez, épouse de Juan</Line>\n          <Line>Fernando Soriano, âgé de trente deux ans, domicilié demeurant à Oran</Line>\n          <Line>rue Blanche, laquelle nous a déclaré que le vingt cinq septembre onze</Line>\n          <Line>derniers, la nommée Isabelle Bernabé, née d'Aliante, âgée de trente</Line>\n          <Line>quatre ans, couturière, épouse de Juan Estevan Serrano, domicilié et demeurant</Line>\n          <Line>à Oran même ville, qui vient de naître</Line>\n          <Line>l'enfant de son habitation d'un enfant de deux mois et demi qui vient de mourir</Line>\n          <Line>et que l'enfant devrait être présenté au tribunal de la commune d'Oran</Line>\n          <Line>pour être inscrit au registre des naissances. Nous officier de l'état civil</Line>\n          <Line>avons signé devant le sieur Marquis Valentin, juge de paix de cette mairie.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué,</Line>\n          <Line>Edouard David</Line>\n          <Line>M. Valentin</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/c374684e977e03b25d66ca17.png",
+    "sha256": "9266df8a55e4215f16c2c96fb17363c9c50f18c200d0aa9e6f6b378753d81030",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.080383,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e2056072af9514beff25c79064f0672ecd87a0d63804af28eeb5e55437ddc535",
+    "visual_hash": "dac4ca6d50a0280d063abf957399af06bf05a2376053cc3a13a60e695b63f478",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.46868425000139,
+  "load_seconds": 2.2727384160025395,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2160852992,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1277,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3d875d64687e135d0a63bdb0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0064.jpg",
+    "canvas_id": "ark:/61561/a33e61bb0bbe5944f033f5b594c84687/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a33e61bb0bbe5944f033f5b594c84687/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a33e61bb0bbe5944f033f5b594c84687",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "CANINA, VICTORIANO"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0064.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/3d875d64687e135d0a63bdb0.jpg",
+      "sha256": "bb10fc0d5143375a77eb2ca758073e6f781d11777970b6e80e8a3b11ee3d116b",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.0634,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6f88d37b26d85dc9778ab8fe0c705a40768a368ea139f9ae94e1b5cdad114646",
+      "visual_hash": "70dea63721044ac2fcc267122221d132e9e12c9253b56fd84017a537b261c96d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "bb10fc0d5143375a77eb2ca758073e6f781d11777970b6e80e8a3b11ee3d116b",
+    "bytes": 751837,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/c374684e977e03b25d66ca17.png",
+    "page_id": "c374684e977e03b25d66ca17",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2321,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/3d875d64687e135d0a63bdb0.jpg",
+    "crop_sha256": "9266df8a55e4215f16c2c96fb17363c9c50f18c200d0aa9e6f6b378753d81030"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0d27e18a2915d50b2ac26e379c328468fdd46c47bc43a34900cc3e66441357f0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "50299aded34bc9bfb2cf146e",
+  "page_id": "8bbc214483e0c6c24a0dbbc2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage act from the Prud'hommes Court, Paris, dated February 18, 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>30</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 86</Line>\n        <Line>Marie Josephine</Line>\n        <Line>Bertholet</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>autres à l'âge de huit ans. et lecture faite du présent</Line>\n        <Line>acte de Dies le second Comparant a declaré ne savoir</Line>\n        <Line>enir, Nous, officier de l'état civil avons signé avec le</Line>\n        <Line>Prix de la Difunte et le Suis Antoine Schavalugas,</Line>\n        <Line>Concierge de cette mairie, lequel nous a Servi d'interprète</Line>\n        <Line>ainsi avoir préciserment entre nos mains. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Gegetano Massi</Line>\n        <Line>Seba Caluge</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>P. Lefebvre</Line>\n      </Paragraph>\n      <RecordEntry date=\"1878-02-18\">\n        <DateLine>\n          <Line>Paris, le dix huit fevrier, à trois heures de relevé, nous Charles Pascal</Line>\n          <Line>Lesseps, maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>l'état civil. Sur l'avis qui nous a été donné, par Mme</Line>\n          <Line>la Supérieure de l'hôpital civil d'Oran, que la nommée</Line>\n          <Line>Marie-Joséphine, née à Oran le vingt six Janvier</Line>\n          <Line>mil huit cent quarante six, fille légitime du sieur Simon</Line>\n          <Line>Bertholet, natal de Crémieux, arrondissement de</Line>\n          <Line>Mouans, département de la Loire, âgé de quarante trois</Line>\n          <Line>ans, menuisier, domicilié à Valence, département de l'Isère</Line>\n          <Line>demeurant à Oran, rue Napoléon, et de Claudine</Line>\n          <Line>Durel, natale du dit Crémieux, âgée de trente</Line>\n          <Line>Six ans, sans profession, son épouse, momentanément</Line>\n          <Line>à l'hôpital civil. y est décédée ce jour d'hui treize</Line>\n          <Line>fevrier, présente années, à cinq heures du matin</Line>\n          <Line>à l'âge de dix sept jours, accompagné des sieurs Joseph</Line>\n          <Line>Charles, Huzin, âgés de trente sept ans, employé, domicilié,</Line>\n          <Line>et demeurant à Mergantibus, banlieue d'Oran, et antoine</Line>\n          <Line>Schavalugas, âgé de trente deux ans, Camioniste de cette</Line>\n          <Line>Mairie, y demeurant, Domiciliés à Oran, nous nous</Line>\n          <Line>avons reconnu que la nommée Marie Josephine</Line>\n          <Line>Bertholet, est nullement Décédée en conséquence</Line>\n          <Line>nous avons dressé le présent acte de Dies, que les Dits</Line>\n          <Line>Primoires ont Signé avec Nous, officier de l'état civil après</Line>\n        </DateLine>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/8bbc214483e0c6c24a0dbbc2.png",
+    "sha256": "0d27e18a2915d50b2ac26e379c328468fdd46c47bc43a34900cc3e66441357f0",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.1595,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0fbf7a826344a20bf264c416f4c40630e4b6b194310496d6d6cda9a94912380f",
+    "visual_hash": "0c0705d50b38de6b284aac649fdaa04372e8460c7de24ee0bd6b19743d473f40",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.65965020802105,
+  "load_seconds": 2.2115974579937756,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1027309568,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 993,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8330a939542416780a018103",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0271.jpg",
+    "canvas_id": "ark:/61561/561af576ff9018432190e22decec9fc4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-561af576ff9018432190e22decec9fc4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-561af576ff9018432190e22decec9fc4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "MAS, ISABEL, MARIA"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0271.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/8330a939542416780a018103.jpg",
+      "sha256": "301520b4b6ca05e2e5542db013b473ec7526e6b578ad0d46439e756d4fef430e",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.155685,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2cd0131fda89cd78395e5293db1ccc61646b851e7358a00ec36cc6083a0a616c",
+      "visual_hash": "341a10d5f84a931c99befefd66bd3e4b1c7a581b6683423fc6ce38d9109119a0",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "301520b4b6ca05e2e5542db013b473ec7526e6b578ad0d46439e756d4fef430e",
+    "bytes": 1093045,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/8bbc214483e0c6c24a0dbbc2.png",
+    "page_id": "8bbc214483e0c6c24a0dbbc2",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/8330a939542416780a018103.jpg",
+    "crop_sha256": "0d27e18a2915d50b2ac26e379c328468fdd46c47bc43a34900cc3e66441357f0"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d5f12add518e453e8bef949d177bf203c10a5074bfb990635c19cbec8368ed95",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3546003574e2b5f165876e87",
+  "page_id": "59692ec407f8fd1af92c5b6f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page from a French marriage register, detailing entries for Sidomé Lisa Watel and Jean Nicolas Larette.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14</PageNumber>\n      <FolioNumber>f 65</FolioNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2312</Line>\n        <Line>Sidomé</Line>\n        <Line>Lisa</Line>\n        <Line>Watel</Line>\n        <Line>francaise</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>autres renseignements, est dédié à l'Hôpital.</Line>\n          <Line>Et lecture faite du présent acte de décès, les</Line>\n          <Line>déclarants ont signé avec nous officier de l'état civil,</Line>\n          <Line>à l'ordre du jour</Line>\n          <Line>Le Maire</Line>\n          <Line>P. J. Renaud (Cheruy</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1871-12-14\">\n        <DateLine>\n          <Line>L'an mil huit cent quarante neuf, le trente et</Line>\n          <Line>un décembre, à quatre heures cinquante minutes,</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>au soir devant nous Jean Félix Renard, Lebon</Line>\n          <Line>Maire de la ville d'Oran, Algérie; officier de l'état</Line>\n          <Line>civil, Sous Compains les Sieurs François Marie Souday</Line>\n          <Line>âgé de trente sept ans, employé, domicilié et demeu-</Line>\n          <Line>rant à Oran, à l'hôpital civil; et Auguste Désiré</Line>\n          <Line>Squerli, âgé de trente et un ans, employé, domicilié</Line>\n          <Line>et demeurant à Oran, rue Philippe; lesquels nous</Line>\n          <Line>ont déclaré que le quatorze décembre courant, à</Line>\n          <Line>cinquante, la nommée Sidomé Lisa Watel, née</Line>\n          <Line>à Pozières, arrondissement de Peronne, département</Line>\n          <Line>de la Somme, âgé de onze ans est décédée à</Line>\n          <Line>l'hospice civil, Sans autres renseignements. Et</Line>\n          <Line>lecture faite du présent acte de décès, les déclaran-</Line>\n          <Line>ts ont signé avec nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. J. Renaud (Cheruy</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2313.</Line>\n        <Line>Jean Nicolas</Line>\n        <Line>Larette</Line>\n        <Line>français</Line>\n        <Line>approuvé par la</Line>\n        <Line>première ligne, et</Line>\n        <Line>non discuté</Line>\n        <Line>Le Maire</Line>\n        <Line>J. J. Hébrard</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1871-12-14\">\n        <DateLine>\n          <Line>L'an mil huit cent cinquante, le trente et un décembre</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>à quatre heures cinquante cinq minutes au soir, devant nous</Line>\n          <Line>Jean Félix Renard, Maire de la ville d'Oran Algérie</Line>\n          <Line>officier de l'état civil, Sous Compains les Sieurs Léon Fédéric</Line>\n          <Line>Boult, âgé de vingt cinq ans, Ingent infirmier major</Line>\n          <Line>à l'hôpital militaire d'Oran; et Louis Panchis, Caporal</Line>\n          <Line>infirmier major, au dit hôpital, tous deux y demeurant.</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/59692ec407f8fd1af92c5b6f.png",
+    "sha256": "d5f12add518e453e8bef949d177bf203c10a5074bfb990635c19cbec8368ed95",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.140854,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9304afec055c83dbcb055fce2b6e9eb237b05759e7c19d15e3152d824d248593",
+    "visual_hash": "6266b27496bf9e4fd34d91da860b609f945df5e2b4e958978f96319d7144a8a8",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.638302625040524,
+  "load_seconds": 2.0987557920161635,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 924745728,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1099,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a8e01393995cf95a600e7587",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0169.jpg",
+    "canvas_id": "ark:/61561/79b936a4b28d8ed141aab1d22baf8129/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-79b936a4b28d8ed141aab1d22baf8129/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-79b936a4b28d8ed141aab1d22baf8129",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "WATEL, SIDOME, LISA"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0169.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/a8e01393995cf95a600e7587.jpg",
+      "sha256": "a3140553b9f64403b164fd3fe019cf471a2f2277ce935dbf611ae622b272bd95",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.147034,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "db73595bb84bcc6e19d83f8692d845de2ea94fd88a7d9be591acd8e3f3d25158",
+      "visual_hash": "a43b358884e2887e0e40d86e713e2dffbcbfe8902b4c34836101f53706dba6d0",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "a3140553b9f64403b164fd3fe019cf471a2f2277ce935dbf611ae622b272bd95",
+    "bytes": 1031778,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/59692ec407f8fd1af92c5b6f.png",
+    "page_id": "59692ec407f8fd1af92c5b6f",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/a8e01393995cf95a600e7587.jpg",
+    "crop_sha256": "d5f12add518e453e8bef949d177bf203c10a5074bfb990635c19cbec8368ed95"
+  }
+}

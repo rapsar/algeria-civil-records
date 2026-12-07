@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "90bd4b8bf4e55988cb727da48fe2e4dafecffe9f2d2fef66037fe281075f513b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "37e8ddb07896257e8b7aab43",
+  "page_id": "7a985104a80fed76a6e20605",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from Oran, Algeria, dated July 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>151</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°664</Line>\n        <Line>Jose</Line>\n        <Line>Brotons</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-07-20\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt neuf</Line>\n          <Line>Juillet, à huit heures du matin, devant nous, Jean Felix</Line>\n          <Line>Renaud (Libon), Maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>l'état civil, sont comparus, les Suivrs Vientes Brotons, agé</Line>\n          <Line>de vingt sept ans Journalier, domicilié et demeurant</Line>\n          <Line>à Oran, rue Desaix, et Jose Paya, agé de vingt</Line>\n          <Line>sept ans, Journalier, domicilié et demeurant à</Line>\n          <Line>Kerganstok, faubourg d'Oran, lesquels nous ont</Line>\n          <Line>déclaré que hier, vingt huit Juillet, à trois</Line>\n          <Line>heures du soir, le nommé Jose Brotons, né à Petrel</Line>\n          <Line>(province d'Albanië (Espagne)), fils légitime du premier</Line>\n          <Line>déclarant et de dame Josefa Paya, agée de vingt-</Line>\n          <Line>un ans, sans profession, son épouse ; est décédé au</Line>\n          <Line>domicile de son père et sa mère, à l'âge de un an</Line>\n          <Line>deux mois, Et, lecture faite du présent acte de décès</Line>\n          <Line>les comparans ont déclaré ne savoir écrire, Nous</Line>\n          <Line>officiers de l'état civil avons signé avec le Suivrs Joseph</Line>\n          <Line>Salas, interprète en cette Maison.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°665</Line>\n        <Line>Joseph</Line>\n        <Line>Parodi</Line>\n        <Line>Italien</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-07-20\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt neuf</Line>\n          <Line>Juillet, à huit heures un quart du matin, devant nous</Line>\n          <Line>Jean Felix Renaud (Libon), Maire de la ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état civil, sont comparus, les Suivrs</Line>\n          <Line>Giuseppe Parodi, agé de cinquante ans, propriétaire,</Line>\n          <Line>domicilié et demeurant à Oran, Boulevard Oudinot,</Line>\n          <Line>et Vincenzo Morant, agé de cinquante ans, jardinier.</Line>\n          <Line>domicilié et demeurant à La Senia, banlieue d'Oran,</Line>\n          <Line>lesquels nous ont déclaré que hier, vingt huit Juillet,</Line>\n          <Line>à huit heures et demie du matin, le nommé Joseph Parodi</Line>\n          <Line>matou du premier déclarant, né à La Senia surdit, fils</Line>\n          <Line>légitime du Suivrs Marcelo Parodi, agé de trente huit ans</Line>\n          <Line>jardinier, domicilié et demeurant à La Senia, et de dame Monica</Line>\n          <Line>Buozo, agée de huit quatorze ans, sans profession, son épouse</Line>\n          <Line>ont décédé au domicile de son oncle premier déclarant</Line>\n          <Line>à l'âge de trois ans. Et, lecture faite du présent acte,</Line>\n          <Line>déclaré les comparans, parlant français ont déclaré ne savoir</Line>\n          <Line>écrire, Nous officiers de l'état civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/7a985104a80fed76a6e20605.png",
+    "sha256": "90bd4b8bf4e55988cb727da48fe2e4dafecffe9f2d2fef66037fe281075f513b",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.123825,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f349852d7555da59e4073cfe5ba6e19c94999d68790621aca7777af0ef9ecd7f",
+    "visual_hash": "6bd61b34a2b1e2e828f9c4afd0b4bd57cf01ce97769c2a08c339f59333470d9f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.86776325001847,
+  "load_seconds": 2.1845454999711365,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 2424537088,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1207,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "4b04899252d08c78f60cca4b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0581.jpg",
+    "canvas_id": "ark:/61561/3fb533e9a1bb98cfddcd071cbd3c1b9b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3fb533e9a1bb98cfddcd071cbd3c1b9b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3fb533e9a1bb98cfddcd071cbd3c1b9b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "PARODI, JOSEPH"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0581.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/4b04899252d08c78f60cca4b.jpg",
+      "sha256": "f48b685bb1d8ab7bb9375f4ca8aae4bc1bf11813de2a1141772415e3a8a739c0",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.112549,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "24a0c17a4c0732217de8f20d7a4006e752f7b57eda4d6d0dc27d69e1ee54f10b",
+      "visual_hash": "210ad8ac643061dc48f77fe82755d534c7d8a6e03cc38f0fa415a380b70c6b22",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f48b685bb1d8ab7bb9375f4ca8aae4bc1bf11813de2a1141772415e3a8a739c0",
+    "bytes": 995999,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/7a985104a80fed76a6e20605.png",
+    "page_id": "7a985104a80fed76a6e20605",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/4b04899252d08c78f60cca4b.jpg",
+    "crop_sha256": "90bd4b8bf4e55988cb727da48fe2e4dafecffe9f2d2fef66037fe281075f513b"
+  }
+}

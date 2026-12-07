@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c3bcf0cb2c36dc0c7f56bf2853f56d5bfff096b5eb8158fadc824d0d1ef06ab3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3ccb9e42222dcb4420232adb",
+  "page_id": "c4fca2cd7c5ad0d273837698",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, page 52.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1858, detailing declarations by deceased individuals.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>52</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1368</Line>\n        <Line>Lambert</Line>\n        <Line>Segler</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <RecordEntry date=\"1858-12-10\">\n        <Paragraph>\n          <Line>L’an mil huit cent cinquante, le Dix Neuf</Line>\n          <Line>Décembre à neuf heures du matin, devant nous Pierre</Line>\n          <Line>Nicolas Edouard David, Adjoint délégué pour rem-</Line>\n          <Line>plir les fonctions de Maire et d’officier de l’Etat civil</Line>\n          <Line>de la Ville d’Oran, sont comparus les Sieurs Auguste</Line>\n          <Line>Désiré Sguroli, âgé de trente un ans, domicilié et de-</Line>\n          <Line>meurant à Oran, rue Philippe Jacques Léopold</Line>\n          <Line>Ferdinand Thiry, âgé de vingt sept ans, tous deux</Line>\n          <Line>Employés à l’hôpital civil d’Oran, le Second y demeu-</Line>\n          <Line>rant, lesquels nous ont déclaré que le nommé</Line>\n          <Line>Lambert Segler, belon, célibataire, de la Colonie</Line>\n          <Line>St. Louis, âgé de 40 et sept ans, Nativ de Hartmanns-</Line>\n          <Line>schwiler / Haut Rhin / fils de Jacques, et de Marie</Line>\n          <Line>Frantzen, est décédé le Dix huit Décembre courant à</Line>\n          <Line>trois heures du soir à l’hôpital civil Susdit. Et</Line>\n          <Line>lecture faite du présent acte de décès, les Comparants</Line>\n          <Line>ont Signé avec nous officier de l’Etat Civil.</Line>\n          <Line>L’adjoint délégué</Line>\n          <Line>P. A. Quinolé J. Thiry</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1369</Line>\n        <Line>Emmanuel</Line>\n        <Line>Guillon</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-10\">\n        <Paragraph>\n          <Line>L’an mil huit cent cinquante, le Dix neuf</Line>\n          <Line>Décembre à Dix heures du matin, devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et d’officier</Line>\n          <Line>de l’Etat civil de la Ville d’Oran, sont comparus</Line>\n          <Line>les Sieurs Auguste Désiré Sguroli, âgé de trente</Line>\n          <Line>un ans, Domicilié et demeurant à Oran, Rue</Line>\n          <Line>Philippe, de Jacques Léopold Ferdinand Thiry,</Line>\n          <Line>âgé de vingt sept ans, tous deux employés à</Line>\n          <Line>l’hôpital civil d’Oran, le Second y demeurant,</Line>\n          <Line>lesquels nous ont déclaré que le nommé Em-</Line>\n          <Line>manuel Guillon, célibataire, Garde Compétre,</Line>\n          <Line>âgé de treize un ans, Nativ de Plaimoiseau / Jura /</Line>\n          <Line>fils de Louis et Jeanne Bouget, est décédé ce</Line>\n          <Line>jour huit à huit heures du matin, à l’hôpital</Line>\n          <Line>Susdit. Et lecture faite du présent acte de décès</Line>\n          <Line>les Comparants ont Signé avec nous officier de</Line>\n          <Line>l’Etat civil.</Line>\n          <Line>L’adjoint délégué</Line>\n          <Line>P. A. Quinolé J. Thiry</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/c4fca2cd7c5ad0d273837698.png",
+    "sha256": "c3bcf0cb2c36dc0c7f56bf2853f56d5bfff096b5eb8158fadc824d0d1ef06ab3",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.131714,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "56593909469663ab1e5ed41d280f2bc9138ddce828a17f72d462042aa61a43a8",
+    "visual_hash": "624fd7498599b93534c3c7a8da46ff013f0b6e3c14581e331a85d103bb44d2cf",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.662508833000174,
+  "load_seconds": 2.0691161249997094,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2706767872,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1176,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8a6203d2b895f51bb50da569",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0009.jpg",
+    "canvas_id": "ark:/61561/cd23565e6419b97479bec7a87a9ea12d/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-cd23565e6419b97479bec7a87a9ea12d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-cd23565e6419b97479bec7a87a9ea12d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "MANGIN, HENRY"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0009.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/8a6203d2b895f51bb50da569.jpg",
+      "sha256": "094e693f41a52511dc897475e66842ec9e14e95af6d2fd45a7578f895b03b92a",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.150879,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "60ddfecc8c1831e8149dc626d498a3be408f187a559803b02b50f8852552a8b0",
+      "visual_hash": "a916009e182a41e343a9d68d5f527e14199d760e423c98be812871218e9c9e77",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "094e693f41a52511dc897475e66842ec9e14e95af6d2fd45a7578f895b03b92a",
+    "bytes": 1117116,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/c4fca2cd7c5ad0d273837698.png",
+    "page_id": "c4fca2cd7c5ad0d273837698",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/8a6203d2b895f51bb50da569.jpg",
+    "crop_sha256": "c3bcf0cb2c36dc0c7f56bf2853f56d5bfff096b5eb8158fadc824d0d1ef06ab3"
+  }
+}

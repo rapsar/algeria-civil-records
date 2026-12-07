@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "abeb1689daf65e3b669b2c660730250e7d42bb5eaf000adddaafcbf6651a331c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "178e2617554923d92058ae7f",
+  "page_id": "d1a767744f66c3d28da0eb6d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a notary's office.</PhysicalDescription>\n    <Description>Record of two declarations made before notary P. de Fleurus on February 7, 1852, concerning the birth of children.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>34</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>9° 132</Line>\n        <Line>Joachim Dorotheo</Line>\n        <Line>Antonio</Line>\n        <Line>Segura</Line>\n        <Line>Employé</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1852-02-07\">\n        <Paragraph>\n          <Line><Initial type=\"simple\">P</Initial>ar moi le dit jour trente et un fevrier deux heures du</Line>\n          <Line>soir devant monsieur Jean Baudeloup Maire de la ville</Line>\n          <Line>d'Oran (Algérie) officier de l'etat civil, chevalier de la Légion</Line>\n          <Line>d'honneur, est comparu le dit Joseph Segura, âgé de trente</Line>\n          <Line>quatre ans, Journalier, domicilié et demeurant à Oran rue de</Line>\n          <Line>Yagram et qui nous a déclaré qu'hier six fevrier à huit heures</Line>\n          <Line>du soir il est né dans son domicile un enfant du sexe masculin</Line>\n          <Line>qu'il nous présente de lui déclarant et de dame Manuela</Line>\n          <Line>Vera, âgée de trente six ans, sans profession, son épouse légitime</Line>\n          <Line>tenaient avec lui, il déclare vouloir donner à l'enfant les</Line>\n          <Line>prenoms de Joachim Dorotheo Antonio, la dite</Line>\n          <Line>présentation est d'après moi conforme à la loi</Line>\n          <Line>le dit Joachim Seguera da, âgé de vingt deux ans, condamné</Line>\n          <Line>domicilié et demeurant même maison que le déclarant et</Line>\n          <Line>francisco Vera, âgé de vingt cinq ans, Compère de tabac domicilié</Line>\n          <Line>et demeurant à Oran, Boulevard ordonnat, spiré de manuel</Line>\n          <Line>et entier fait du présent acte de naissance et le comparant</Line>\n          <Line>est digne savoir écrier, non officier de l'etat civil avant signé</Line>\n          <Line>avec le dit Joseph Segura interprète en cette Maison approuvé</Line>\n          <Line>la note d'un notaire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Albersch</Line>\n          <Line>Demar</Line>\n          <Line>Chabas</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>10° 133</Line>\n        <Line>Semha</Line>\n        <Line>Lerey</Line>\n        <Line>Prôlité</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1852-02-07\">\n        <Paragraph>\n          <Line><Initial type=\"simple\">P</Initial>ar moi le dit jour trente et un fevrier à deux heures et quart</Line>\n          <Line>du soir, devant monsieur Jean Baudeloup Maire de la ville</Line>\n          <Line>d'Oran (Algérie) officier de l'etat civil, et comparu le dit</Line>\n          <Line>Joseph Lerey, âgé de vingt trois ans, marchand de chevaux,</Line>\n          <Line>domicilié et demeurant à Oran, boulevard ordonnat, spiré de manuel</Line>\n          <Line>et entier fait du présent acte de naissance et le comparant</Line>\n          <Line>est digne savoir écrire, non officier de l'etat civil avant signé</Line>\n          <Line>avec le dit Joseph Lerey interprète en cette Maison approuvé</Line>\n          <Line>la note d'un notaire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Albersch</Line>\n          <Line>Demar</Line>\n          <Line>Chabas</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/d1a767744f66c3d28da0eb6d.png",
+    "sha256": "abeb1689daf65e3b669b2c660730250e7d42bb5eaf000adddaafcbf6651a331c",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.2099,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "dfdcf57cdea6ff12e05bd6e334d53e08abf3505690623776630117c6575a6adc",
+    "visual_hash": "34edf9de2bda0145f3df41c9b9726dcbcbe17d63336fef484220820fb7676561",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.83043416700093,
+  "load_seconds": 2.0636695840003085,
+  "peak_mlx_bytes": 6067194549,
+  "process_peak_rss_bytes": 2729951232,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1111,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "89dd855eee93f71cc89ffb08",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0619.jpg",
+    "canvas_id": "ark:/61561/0231f23c606b52996adb6246b5ac6ec0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0231f23c606b52996adb6246b5ac6ec0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0231f23c606b52996adb6246b5ac6ec0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "SANTA CRUZ, ANTONIA, AGUEDA"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0619.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/89dd855eee93f71cc89ffb08.jpg",
+      "sha256": "d17b16b225a60dae01fa852b336036cd28971896a912a25218caa22b624f09a2",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.180267,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "efeb1e83a09c453bc552dd5758f0f1c23e37a08bdc94f75fe27b43b4f474b7de",
+      "visual_hash": "d0ec0d1ff4ee5d79acaac1d228a39d7ff61c082c349ae737e75c5b5964189d91",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d17b16b225a60dae01fa852b336036cd28971896a912a25218caa22b624f09a2",
+    "bytes": 1411110,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/d1a767744f66c3d28da0eb6d.png",
+    "page_id": "d1a767744f66c3d28da0eb6d",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/89dd855eee93f71cc89ffb08.jpg",
+    "crop_sha256": "abeb1689daf65e3b669b2c660730250e7d42bb5eaf000adddaafcbf6651a331c"
+  }
+}

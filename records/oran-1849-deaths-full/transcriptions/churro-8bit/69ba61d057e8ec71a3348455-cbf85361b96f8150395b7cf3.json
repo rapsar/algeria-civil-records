@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4bf2b4621da4adfe6c58e9b8a937cde9389d2370c007890f1e8362132afc76ba",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "cbf85361b96f8150395b7cf3",
+  "page_id": "69ba61d057e8ec71a3348455",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated July 1859, recorded by Jean Felix Renard Lebon, Maire d'Oran.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 55.8</Line>\n        <Line>Falma</Line>\n        <Line>Négresse</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-07-02\">\n        <Paragraph>\n          <Line>En mil huit cent quatorze neuf le deux Juillet</Line>\n          <Line>a huit heures du matin devant nous Jean Felix</Line>\n          <Line>Renard Lebon, Maire de la ville d'Oran Algérie,</Line>\n          <Line>officier de l'état civil, Sont comparus, les Suivrs</Line>\n          <Line>Jose Mansanares, âgé de vingt six ans, Soudanger</Line>\n          <Line>domicilié et demeurant à Oran à la Calera placeau</Line>\n          <Line>de l'avenue et Mariano Perez, âgé de quarante</Line>\n          <Line>un ans, Journalier, domicilié et demeurant à Oran</Line>\n          <Line>même maison que le précédent, Lesquels nous aurions</Line>\n          <Line>que le premier, l'un évalué trente années le nommé</Line>\n          <Line>Juane Mansanares, né à Arribela, province</Line>\n          <Line>d'Alicante (Espagne) époux de Josea Franica Jonesa</Line>\n          <Line>et père du premier déclarant, âgé de soixante huit</Line>\n          <Line>ans, Journalier, est décédé dans l'habitation de son</Line>\n          <Line>fils. Et Sontre faits du présent acte de Doce et les Docteurs</Line>\n          <Line>ont dit ne l'avoir écrire Nous, officier de l'état civil</Line>\n          <Line>avons signé avec le sieur Joseph Delarinterpreté en</Line>\n          <Line>cette Maire.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1859-07-02\">\n        <Paragraph>\n          <Line>En mil huit cent quatorze neuf le deux Juillet à</Line>\n          <Line>une heure du soir, devant nous Jean Felix Renard Lebon,</Line>\n          <Line>maire de la ville d'Oran (algérie) officier de l'état</Line>\n          <Line>-civil, Sont Comparus, les Suivrs Mustapha ben</Line>\n          <Line>Moosol, âgé de trente cinq ans, propriétaire,</Line>\n          <Line>domicilié et demeurant à Oran rue de Vienne, et</Line>\n          <Line>Boudjma ben Kadour, âgé de trente-quatre ans,</Line>\n          <Line>propriétaire domicilié et demeurant même rue que</Line>\n          <Line>le précédent, Lesquels parlant français, nous ont déclaré</Line>\n          <Line>que hier premier Juillet à deux heures du soir la nommée</Line>\n          <Line>Falma, née au Soudan, célibataire fille de père et</Line>\n          <Line>mère inconnus; est décidée au domicile du premier</Line>\n          <Line>déclarant à l'âge de dix neuf ans. Et Lecture</Line>\n          <Line>faite du présent acte de dix le second déclarant</Line>\n          <Line>a dit ne savoir écrire nous officier de l'état</Line>\n          <Line>-civil avons signé avec le premier</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/69ba61d057e8ec71a3348455.png",
+    "sha256": "4bf2b4621da4adfe6c58e9b8a937cde9389d2370c007890f1e8362132afc76ba",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.143356,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5e5b4760841fcf37d5390f2cab740a0c5f5127f13c88cb855bcfe3b559c48f89",
+    "visual_hash": "6f505894e9fea723457d79f2fc03c8152f67376d7c16d0fb3a36d1d41ef48abb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.55260549997911,
+  "load_seconds": 2.1725066250073723,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1463189504,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1011,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5df06df80b223fc2de37e9c0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0555.jpg",
+    "canvas_id": "ark:/61561/54353716682724582cc66e32c17e8297/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-54353716682724582cc66e32c17e8297/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-54353716682724582cc66e32c17e8297",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "VIDAL, VALENTINE"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0555.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/5df06df80b223fc2de37e9c0.jpg",
+      "sha256": "af6a679554a97ba91821a62aa6a4f75dde45fb672e587bf438b104fb4b94aadd",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.132141,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0a4eb67605bec8a9c09e63c440da18ae026d6e2ce5f31b402267f9120e1049df",
+      "visual_hash": "50cf6fb685e5abe4dc5a3163399e4dc7d8ce6898cb4e54fde3fb3fd6e10f6455",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "af6a679554a97ba91821a62aa6a4f75dde45fb672e587bf438b104fb4b94aadd",
+    "bytes": 1013247,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/69ba61d057e8ec71a3348455.png",
+    "page_id": "69ba61d057e8ec71a3348455",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/5df06df80b223fc2de37e9c0.jpg",
+    "crop_sha256": "4bf2b4621da4adfe6c58e9b8a937cde9389d2370c007890f1e8362132afc76ba"
+  }
+}

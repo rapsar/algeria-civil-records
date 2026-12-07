@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8171e34ccdc6df00d7139894392eba84f23b82cb71c76bb3ccad1b8212e47169",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "cd9bab93178b17ed62e1811c",
+  "page_id": "7f8c0ad05f5d6186dcd88d4f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1846, detailing witness testimonies and declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>102</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 293.</Line>\n        <Line>Blaiquette</Line>\n        <Line>Bollon</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-05-15\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante six, le quinze Mai à</Line>\n          <Line>huit heures du matin, Devant Nous Charles Pascal</Line>\n          <Line>Leseps, Maire de la Ville d'Oran, (Algérie) officier de</Line>\n          <Line>l'état civil, sont comparus les sieurs, Claude Bollon,</Line>\n          <Line>natif des Semsur, département de la côte d'or, âgé de</Line>\n          <Line>trente cinq ans, propriétaires, domicilié et demeurant</Line>\n          <Line>à Kerganthal, banlieue d'Oran, et Jean</Line>\n          <Line>Joseph Chatail, âgé de trente trois ans, entrepreneur</Line>\n          <Line>de roulage, domicilié et demeurant à Oran, rue d'Or-</Line>\n          <Line>ans, lesquels nous ont déclaré qu'hier, quatorze Mai</Line>\n          <Line>présente année, à dix heures du matin, la nommie</Line>\n          <Line>Blaiquette, Veuve Bollon, native de Semsur, sans</Line>\n          <Line>profession, domiciliée et demeurant même maison que</Line>\n          <Line>son fils premier déclarant, est décédée à l'hospice</Line>\n          <Line>Civil rue Bonscoot, à l'âge de soixante et onze ans.</Line>\n          <Line>Et lecture faite du présent acte de Décès</Line>\n          <Line>les Comparans ont Signé avec nous Officiers</Line>\n          <Line>de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Blaiquette</Line>\n          <Line>Chatail</Line>\n          <Line>Bollon</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 294,</Line>\n        <Line>Salvadoro Lorenzo</Line>\n        <Line>ejnoue Garcia.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-05-17\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le quinze Mai, à</Line>\n          <Line>neuf heures du matin, Devant nous, Charles Pascal Leseps,</Line>\n          <Line>Maire de la ville d'Oran (Algérie) Officier de l'état civil, sont</Line>\n          <Line>comparus les sieurs Jose Mustaig, âgé de vingt neuf ans,</Line>\n          <Line>mineur, domicilié et demeurant à Oran rue Mont Thabor</Line>\n          <Line>et Lorenzo Carbon, âgé de vingt deux ans, mineur,</Line>\n          <Line>domicilié et demeurant au ravis rast banlieue d'Oran</Line>\n          <Line>lesquels nous ont déclaré qu'hier quatorze Mai pré-</Line>\n          <Line>sente année, à quatre heures du soir, la nommée Sal-</Line>\n          <Line>vadora Lorenzo, native de San Miguel de Salinas,</Line>\n          <Line>province d'Albacete (Espagne), journalière, épouse</Line>\n          <Line>légitime du sieur Francisco Garcia, natif du dit San</Line>\n          <Line>Miguel de Salinas, âgé de vingt huit ans, mineur</Line>\n          <Line>domicilié à Oran, y demeurant hors ville aux</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/7f8c0ad05f5d6186dcd88d4f.png",
+    "sha256": "8171e34ccdc6df00d7139894392eba84f23b82cb71c76bb3ccad1b8212e47169",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.178314,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a1073e78eb4d4c6b6aeedf1f4b2d202094a30ba9369fe8e13e479989ae9fc55b",
+    "visual_hash": "18bdb0b79248d4d45d382cf8fbc7eb8f90b2616e88a58519320a25ddfbe59880",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.341380458005005,
+  "load_seconds": 2.911681832978502,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 1141047296,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1079,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7cbb6bf27e2601d1a3bf87e2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0343.jpg",
+    "canvas_id": "ark:/61561/4aed1685fd3139354052ec85a3a11715/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4aed1685fd3139354052ec85a3a11715/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4aed1685fd3139354052ec85a3a11715",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "SELVA, JUAN, ANGEL"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0343.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/7cbb6bf27e2601d1a3bf87e2.jpg",
+      "sha256": "43c25638fea7441e9893fba4bed557663a66a9c29bffb0468ce698507e0fc375",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.19136,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2afbe87c040349c5428c1bbafb889dd60df98ea494f4f95fb32c85d10d2d545b",
+      "visual_hash": "ec71578b276ee43566b6d6fa258669862483ebc86dc11564ac6a6d13edf556bf",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "43c25638fea7441e9893fba4bed557663a66a9c29bffb0468ce698507e0fc375",
+    "bytes": 1194671,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/7f8c0ad05f5d6186dcd88d4f.png",
+    "page_id": "7f8c0ad05f5d6186dcd88d4f",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/7cbb6bf27e2601d1a3bf87e2.jpg",
+    "crop_sha256": "8171e34ccdc6df00d7139894392eba84f23b82cb71c76bb3ccad1b8212e47169"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c2b2c4b1a37f070b659297c1c78e73ea9be316ed5b2ef02b911eaf57685fe5da",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0ccb0a326185646d91687f56",
+  "page_id": "fef0a04c92614cb0b16fe5ca",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten notes on a single sheet of paper.</PhysicalDescription>\n    <Description>Index or table of contents for the year 1837, volume 1, mixed register (Registre mixte), covering entries 1 to 209.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Heading type=\"main\">\n        <Line>DRAN</Line>\n      </Heading>\n      <Heading type=\"sub\">\n        <Line>ANNEE 1837</Line>\n      </Heading>\n      <Heading type=\"sub\">\n        <Line>I TOME</Line>\n      </Heading>\n      <Heading type=\"sub\">\n        <Line>DECES</Line>\n      </Heading>\n      <Heading type=\"sub\">\n        <Line>(REGISTRE MIXTE)</Line>\n      </Heading>\n      <Heading type=\"sub\">\n        <Line>ALTES 1 à 209</Line>\n      </Heading>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 13.747330082998815,
+  "load_seconds": 2.887962290998985,
+  "peak_mlx_bytes": 5458220334,
+  "process_peak_rss_bytes": 1462747136,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 267,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "36667036ad454b53b6abd0e0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0604.jpg",
+    "canvas_id": "ark:/61561/da340aff8d242501f36fb952a5ed2fb7/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-da340aff8d242501f36fb952a5ed2fb7/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-da340aff8d242501f36fb952a5ed2fb7",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "EL KANOUI, MORDKAI"
+    },
+    "declared_width": 4317,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0604.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4317,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "01d8dd376c67aae134b51150ec76517992ce6af398bb959fef9a5fe3f4673f36",
+    "bytes": 545508,
+    "cached": true,
+    "resumed": false,
+    "path": "records/oran-1837-death-pilot/layout/kraken-spread-split/fef0a04c92614cb0b16fe5ca.png",
+    "page_id": "fef0a04c92614cb0b16fe5ca",
+    "side": "left",
+    "crop_box": [
+      1017,
+      415,
+      2007,
+      1499
+    ],
+    "crop_sha256": "c2b2c4b1a37f070b659297c1c78e73ea9be316ed5b2ef02b911eaf57685fe5da",
+    "original_path": "workspace/temporary/images/oran-1837-death-pilot/36667036ad454b53b6abd0e0.jpg",
+    "coordinate_system": "original image pixels",
+    "exif_orientation": 1,
+    "framing": {
+      "method": "kraken-fullscan-line-center-clusters-v1",
+      "padding_pixels": 120,
+      "parent_page_id": "bd0531e546018f77819e19c3",
+      "parent_sha256": "01d8dd376c67aae134b51150ec76517992ce6af398bb959fef9a5fe3f4673f36",
+      "box_in_parent": [
+        1017,
+        415,
+        2007,
+        1499
+      ],
+      "detection_sha256": "c85e2b961899374f095dafd1a1c1079749cdb38dd5bdafff2d5647166f33ef19",
+      "column_centers": [
+        1512.0,
+        3122.25
+      ],
+      "assignment_boundary": 2317.125,
+      "line_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "ambiguous_line_indices": [],
+      "baseline_page_id": "b4b78e9f5f31188dded49774"
+    },
+    "verification_status": "unverified"
+  }
+}

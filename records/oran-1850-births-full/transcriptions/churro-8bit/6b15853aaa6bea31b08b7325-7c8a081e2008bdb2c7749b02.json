@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "21bf25053d0bf3a8077ad4816ba46a8a27bd0c72a094e02f29efe43997325408",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "7c8a081e2008bdb2c7749b02",
+  "page_id": "6b15853aaa6bea31b08b7325",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of two declarations made before notary J. F. Blanquart in Oran, Algeria, on March 21, 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 217.</Line>\n        <Line>Maria Doloris</Line>\n        <Line>Blado,</Line>\n        <Line>Papagnole.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit mars à quatre heures</Line>\n          <Line>dix après midi, devant nous Jean Jules Bernard Lebon, chevalier</Line>\n          <Line>de la Légion d'honneur, maire de la ville d'Oran, algérie, officier</Line>\n          <Line>de l'état civil, est comparu le sieur Rafaël Blado,</Line>\n          <Line>jardinier, âgé de trente dix ans, domicilié à Oran</Line>\n          <Line>sur la route de la Senia, banlieue d'Oran, lequel nous</Line>\n          <Line>a déclaré que le jour d'hier à minuit, cinq mois courant, il</Line>\n          <Line>est né dans son habitation un enfant de sexe féminin,</Line>\n          <Line>que nous présenté de lui déclarant être Mariam</Line>\n          <Line>Ors, âgé de vingt huit ans, sans profession, sans</Line>\n          <Line>légitime ducument au delà, il déclare vouloir donner à l'enfant</Line>\n          <Line>les preuves de Maria Doloris, Co-prénantien</Line>\n          <Line>déclaration faites en présence du sieur Pedro Anton, journalier,</Line>\n          <Line>âgé de quarante sept ans, domicilié à Oran, rue Richy n° 2</Line>\n          <Line>et Battiste Héblis, marchand de fruits, âgé de trente un ans, à</Line>\n          <Line>Domicilié à Oran, rue Philippe, 8, le tout</Line>\n          <Line>faite en présence de nous présents, lequel nous a</Line>\n          <Line>écrit, nous officier de l'état civil avons signé avec le sieur Blado</Line>\n          <Line>notaire interprète en cette mairie</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Blanquart</Line>\n          <Line>Le notaire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 218.</Line>\n        <Line>José</Line>\n        <Line>Blasco.</Line>\n        <Line>Papagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit mars à neuf heures</Line>\n          <Line>du matin, devant nous Jean Jules Bernard Lebon, chevalier de la</Line>\n          <Line>Légion d'honneur, maire de la ville d'Oran, algérie, officier de l'état</Line>\n          <Line>civil, est comparu le sieur Bernardo Blasco, journalier, âgé</Line>\n          <Line>de trente sept ans, domicilié à Oran rue de medin</Line>\n          <Line>n° 8, lequel nous a déclaré que son mari courant à six heures</Line>\n          <Line>du matin, il est né dans son habitation un enfant de sexe</Line>\n          <Line>masculin, qu'il nous présente de lui déclarant, et de dame</Line>\n          <Line>inconnue, son épouse légitime de ses cinq mois, il a déclaré</Line>\n          <Line>devoir donner à l'enfant le prénom de José; en</Line>\n          <Line>présence de nous présents, faites en présence de nous</Line>\n          <Line>Ferrandez, maçon, âgé de quarante ans, domicilié à Oran</Line>\n          <Line>rue d'Orléans, n° 10, et Jose Bosella, maçon, âgé de</Line>\n          <Line>vingt deux ans, domicilié à Oran, même rue, qui</Line>\n          <Line>maison que le précédent déclarant, et l'ont écrits en présence</Line>\n          <Line>de nous faits, les comparants étant présents ont</Line>\n          <Line>écrit, nous officier de l'état civil avons signé</Line>\n          <Line>Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Blanquart</Line>\n          <Line>Le notaire</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/6b15853aaa6bea31b08b7325.png",
+    "sha256": "21bf25053d0bf3a8077ad4816ba46a8a27bd0c72a094e02f29efe43997325408",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.258408,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0e6380924f03e46dbf737a0ce47a4c865c8d3822c6be85a49da16b491ea4205f",
+    "visual_hash": "dca70b76a5f056fd3eb0197a64e161da9b0e92b3357669655b229899f612a1d5",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.51729416699891,
+  "load_seconds": 2.005667542001902,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 3081371648,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1243,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "25f6967c0fc2981f41fbdf20",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0644.jpg",
+    "canvas_id": "ark:/61561/d3b7eed1f1b9becbb69523b2d7167773/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d3b7eed1f1b9becbb69523b2d7167773/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d3b7eed1f1b9becbb69523b2d7167773",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "LLIEDO, MARIA, DOLORES"
+    },
+    "declared_width": 4315,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0644.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4315,
+    "info_height": 3168,
+    "width": 4315,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/25f6967c0fc2981f41fbdf20.jpg",
+      "sha256": "4bfec31133f1b12c3f5241bc9faf77e34a5bd0d9ceb41c09dc6b023fe387700b",
+      "width": 4315,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.152008,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9d4d2e292714ce51b067cbc365adeaf3986dcbecc6b7229d2a7ee1c802e58a5d",
+      "visual_hash": "b148e9c3e1b655ada434fc7c83ec1515793efddbeeaedde8a6eb1953b652ded5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4bfec31133f1b12c3f5241bc9faf77e34a5bd0d9ceb41c09dc6b023fe387700b",
+    "bytes": 1417140,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/6b15853aaa6bea31b08b7325.png",
+    "page_id": "6b15853aaa6bea31b08b7325",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/25f6967c0fc2981f41fbdf20.jpg",
+    "crop_sha256": "21bf25053d0bf3a8077ad4816ba46a8a27bd0c72a094e02f29efe43997325408"
+  }
+}

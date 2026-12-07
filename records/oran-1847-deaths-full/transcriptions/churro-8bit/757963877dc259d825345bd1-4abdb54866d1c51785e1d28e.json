@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "eb0f5370cd6639d63185fe474f85c094187a68a565904cc73c33371404ab8aa4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "4abdb54866d1c51785e1d28e",
+  "page_id": "757963877dc259d825345bd1",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations and entries from Oran, Algeria, dated 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>280</PageNumber>\n    </Header>\n    <Body>\n      <RecordEntry>\n        <Paragraph>\n          <Line>N°7 et Isaac Ben Aim israélite âgé de vingt <Deletion>et</Deletion> huit</Line>\n          <Line>ans domicilié et demeurant à Oran rue d'Austerlitz</Line>\n          <Line>N°7 marchand quincaillier lesquels nous ont</Line>\n          <Line>déclaré qu'hier neuf novembre présente année</Line>\n          <Line>à midi, la nommée Farisi Digchasse israélite</Line>\n          <Line>native d'Oran veuve de Elias Chouraqui,</Line>\n          <Line>israélite d'Oran domicilié et demeurant à Oran</Line>\n          <Line>impasse Wagram N°7 sans profession est décédé</Line>\n          <Line>dans son habitation à l'âge de quarante ans. Et,</Line>\n          <Line>lecture faite du présent acte de décès les com-</Line>\n          <Line>=parans parlant français ont signé avec nous</Line>\n          <Line>Officiers de l'état Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Signé: Matthouf Hascent, Isaac Ben Aim et</Line>\n          <Line>Lesseps Maire.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Pour Copie Conforme</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lesseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°788</Line>\n        <Line>Marie Josephine</Line>\n        <Line>Victoire</Line>\n        <Line>Fontaine</Line>\n        <Line>épouse</Line>\n        <Line>Dépruit</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-11-11\">\n        <DateLine>\n          <Line>En mil huit cent soixante neuf le</Line>\n          <Line>onze novembre à une heure de relevée devant</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>nous Charles Pascal Lesseps Maire de la Ville</Line>\n          <Line>d'Oran (Algérie) officier de l'état Civil</Line>\n          <Line>sont comparus les Sieurs Jean Baptiste Bornier</Line>\n          <Line>âgé de vingt six ans Sapeur Conducteur au</Line>\n          <Line>troisième régiment du Génie, en Garnison</Line>\n          <Line>à Oran, demeurant au Chateau Neuf, et</Line>\n          <Line>Charles Jean Baptiste Manriot âgé de vingt</Line>\n          <Line>trois ans deuxième soldat à la deuxième Com-</Line>\n          <Line>pagnie, du Bataillon des ouvriers d'Administration</Line>\n          <Line>en Garnison à Oran demeurant à la manutention</Line>\n          <Line>quai Sainte Marie lesquels nous ont déclaré</Line>\n          <Line>qu'hier dix novembre présente année à neuf</Line>\n          <Line>heures du soir la nommée Marie-Josephine-</Line>\n          <Line>Victoire Fontaine native d'Eppeville canton</Line>\n          <Line>de Ham département de la Somme âgée de</Line>\n          <Line>vingt six ans cantinière au troisième régiment</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/757963877dc259d825345bd1.png",
+    "sha256": "eb0f5370cd6639d63185fe474f85c094187a68a565904cc73c33371404ab8aa4",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.112427,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "fa784f7680c49ecaca1ac5ece282a1275e8c0373a3be92a71d4788e3be5f0828",
+    "visual_hash": "b50aeeaaaca4a0da219ac184f5dfb56576e5c2f79d6180e12ff85771eef55a76",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.654488749976736,
+  "load_seconds": 2.2204030410212,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2219556864,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 950,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d1e7b53dee9770fbc80df488",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0452.jpg",
+    "canvas_id": "ark:/61561/4b4836e1ca7273244a21b10f0cdd2d47/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4b4836e1ca7273244a21b10f0cdd2d47/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4b4836e1ca7273244a21b10f0cdd2d47",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "LECUYER, EMILE, ANTOINE, MARIUS"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0452.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/d1e7b53dee9770fbc80df488.jpg",
+      "sha256": "f59586cf3016182b3b8ba74cb7f060a960960024206603579d4312686663cfa5",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.107162,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d12f6d27192d48386a73c0f56e6ec3ba7d865be061d0debeda90c6407b63a34f",
+      "visual_hash": "6aaa048a09a04bfceffc6386c9ef65ad598345b3beb900f0e85acd3781ebc512",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f59586cf3016182b3b8ba74cb7f060a960960024206603579d4312686663cfa5",
+    "bytes": 873547,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/757963877dc259d825345bd1.png",
+    "page_id": "757963877dc259d825345bd1",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/d1e7b53dee9770fbc80df488.jpg",
+    "crop_sha256": "eb0f5370cd6639d63185fe474f85c094187a68a565904cc73c33371404ab8aa4"
+  }
+}

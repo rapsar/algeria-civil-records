@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "1517825d8ea812d91d61b5d29037642163ed3a00e2e5f2b42875b859031800c5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2d5d5b85a1f75560b62ff281",
+  "page_id": "65f4624fb5d91e2c9fe0e27f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from 19th-century France, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court (Labour Court) for the Textile Industry in Paris, dated December 24, 1872.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>58</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1392</Line>\n        <Line>Pierre Réigner</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1872-12-24\">\n        <Paragraph>\n          <Line>L'an mil huit cent vingt quatre Décembre à deux heures et demie après</Line>\n          <Line>midi, Devant nous Pierre Nicolas Edouard David,</Line>\n          <Line>Adjoint délégué pour remplir les fonctions de maire</Line>\n          <Line>et d'officier de l'Etat civil de la Ville d'Oran, sont</Line>\n          <Line>comparus les Sieurs Antoine Benmari, âgé de vingt</Line>\n          <Line>cinq ans, Sergent infirmier major à l'hôpital</Line>\n          <Line>militaire d'Oran, et Georges Victor Bonastre, âgé</Line>\n          <Line>de vingt quatre ans, Caporal infirmier major au</Line>\n          <Line>dit hôpital, tous deux y demeurant, lesquels nous</Line>\n          <Line>ont déclaré que le nommé Pierre Réigner, âgé</Line>\n          <Line>de vingt cinq ans, Native de St Jean Liguore, haute Savoie,</Line>\n          <Line>fils de Pierre, et de Marcelle Devouhas, Carabinier</Line>\n          <Line>au 2e Bataillon, premier déclaré hier à</Line>\n          <Line>vingt un courant à onze heures du matin, à l'hôpital</Line>\n          <Line>militaire d'Oran. Et l'autre faite du présent acte de</Line>\n          <Line>décès, les délégués ont signé avec nous officier</Line>\n          <Line>de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1393</Line>\n        <Line>Jean</Line>\n        <Line>Chalies</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1872-12-24\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante et le vingt cinq Décembre</Line>\n          <Line>à huit heures du matin, devant nous Pierre Nico-</Line>\n          <Line>las Edouard David, Adjoint délégué pour remplir</Line>\n          <Line>les fonctions de maire et officier de l'état civil</Line>\n          <Line>de la Ville d'Oran, sont comparus les Sieurs</Line>\n          <Line>Jacquelin François Marquis, âgé de quarante quatre ans,</Line>\n          <Line>hygiéniste, domicilié et demeurant à Oran, Rue</Line>\n          <Line>Philippe, et Arsène Joseph Girardin, âgé de trente</Line>\n          <Line>ans, Employé, domicilié et demeurant à Oran, Rue</Line>\n          <Line>de l'arsenal, lesquels nous ont déclaré que le</Line>\n          <Line>nommé Jean François Chalies, âgé de</Line>\n          <Line>vente six ans, natif de Modes (Aveyron) Litho-</Line>\n          <Line>graphe, fils d'Antoine et Rose Malet, est décédé</Line>\n          <Line>le vingt cinq courant, à quatre heures du matin</Line>\n          <Line>au domicile sus désigné du premier déclarant. Et</Line>\n          <Line>l'autre faite du présent acte de décès, les comparants</Line>\n          <Line>ont signé avec nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/65f4624fb5d91e2c9fe0e27f.png",
+    "sha256": "1517825d8ea812d91d61b5d29037642163ed3a00e2e5f2b42875b859031800c5",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.148392,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6f8284fc8bcb0164e5b1bdc2a05d2a43a67499e3d8840d99675428a7f3110588",
+    "visual_hash": "3c4727eb646c23f60a5998e305a68f22beec298b54cd4a8c0974b9f31931916f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.025981292000324,
+  "load_seconds": 2.040109625000696,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2775728128,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1134,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7f29e7bc440e6042a6d97a82",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0015.jpg",
+    "canvas_id": "ark:/61561/98097709d768d5d367ea5b90724f52b4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-98097709d768d5d367ea5b90724f52b4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-98097709d768d5d367ea5b90724f52b4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "REIGNER, PIERRE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0015.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/7f29e7bc440e6042a6d97a82.jpg",
+      "sha256": "4089f18eb8fe667351e17515e80c8566391172344387090b71df124d02f88127",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.150436,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "67368c677d3999fd68cb06d9f3f5b1b15774af572c80e3f0537ffa2c72d71d6d",
+      "visual_hash": "026aba9e5d7d1e5158e3675ff6675592c9a63d153ec1e18d7c974b64f5fc76ce",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4089f18eb8fe667351e17515e80c8566391172344387090b71df124d02f88127",
+    "bytes": 1121698,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/65f4624fb5d91e2c9fe0e27f.png",
+    "page_id": "65f4624fb5d91e2c9fe0e27f",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/7f29e7bc440e6042a6d97a82.jpg",
+    "crop_sha256": "1517825d8ea812d91d61b5d29037642163ed3a00e2e5f2b42875b859031800c5"
+  }
+}

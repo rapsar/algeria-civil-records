@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "1cbb02769815ad6cb3a521791106d893f4f0df1e5425c190f8caf38ca6e3f190",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "91bdfeac65ac4b02009e1231",
+  "page_id": "67ae02e7d2bfb582c4d461f9",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a 19th-century French register.</PhysicalDescription>\n    <Description>Record of a legal or administrative proceeding from the Prud'hommes Court (Labour Court) concerning a declaration by witnesses.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>29</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>âgée de quarante Deux ans, Marchande de Nouveauté,</Line>\n        <Line>Native de Lyon (Rhône).</Line>\n        <Line>Lesquels Comparans ont Signé avec nous le présent</Line>\n        <Line>acte de Décès, aprés lecture faite.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le maire</Line>\n        <Line>P. Lesseps</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 44.</Line>\n        <Line>Auguste-françois</Line>\n        <Line>Mestas.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L’an Mil huit Cent trente-sept, le premier</Line>\n        <Line>Avril, à trois heures de relevée, Devant nous, Charles-</Line>\n        <Line>Pascal Lesseps, Maire, officier de l’Etat Civil à Oran</Line>\n        <Line>(Afrique), Sont Comparus :</Line>\n        <Line>Les Sieurs Limas (antoine) âgé de Vingt-quatre ans,</Line>\n        <Line>marchand de Tabac, demeurant impasse quatre-bras, N°10;</Line>\n        <Line>et Amur Diego, âgé de trente ans, maçon, demeurant</Line>\n        <Line>dans la même maison ;</Line>\n        <Line>Lesquels nous ont déclaré que, dans la nuit du trente-</Line>\n        <Line>un Mars à ce jour, est décédé, au domicile de sa mère</Line>\n        <Line>Carlotta Mestas, âgée de Seize ans, ayant profession</Line>\n        <Line>de marchande de Cigarras, lequel domicile Six Rue</Line>\n        <Line>de Zurich, N° 6, un enfant du sexe masculin, Nommé Auguste</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 25.737883042002068,
+  "load_seconds": 1.5424143749987707,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2329018368,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 595,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "be68a0fc47c72cd4075e057e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0625.jpg",
+    "canvas_id": "ark:/61561/b4df30ae53c63eabb51cc3bbce51cbb2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b4df30ae53c63eabb51cc3bbce51cbb2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b4df30ae53c63eabb51cc3bbce51cbb2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "VERDUN, FRANCOISE"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0625.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "66793b9fb471ad39df226f82498030acb01585d5f6f650d5103b94b2aafdf236",
+    "bytes": 800921,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/67ae02e7d2bfb582c4d461f9.png",
+    "page_id": "67ae02e7d2bfb582c4d461f9",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/be68a0fc47c72cd4075e057e.jpg",
+    "crop_sha256": "1cbb02769815ad6cb3a521791106d893f4f0df1e5425c190f8caf38ca6e3f190"
+  }
+}

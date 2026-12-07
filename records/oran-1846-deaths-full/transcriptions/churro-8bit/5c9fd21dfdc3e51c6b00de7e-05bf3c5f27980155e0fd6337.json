@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "962b9db8710bfe623b4ea558a6894fd7ba9d8356940aefe6f25631ad1166d706",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "05bf3c5f27980155e0fd6337",
+  "page_id": "5c9fd21dfdc3e51c6b00de7e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration or similar legal act, dated September 15, 1846, in Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>219</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 641</Line>\n        <Line>Maria Mira</Line>\n        <Line>Epouse</Line>\n        <Line>Perez</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>du premier déclarant et de Maria Costes, naine débiante</Line>\n        <Line>âgée de trente trois ans, sans profession son épouse, est décédée</Line>\n        <Line>dans l'habitation de ses auteurs, à l'âge de deux ans</Line>\n        <Line>quatre mois. Et lecture faite du présent acte de décès</Line>\n        <Line>le jour de la défunté, à déclarer savoir écrire, Nous officiers de l'état</Line>\n        <Line>civil avons signé avec le second Comparant et le sieur</Line>\n        <Line>Hyppolite Dumain employé en cette Maison, lequel</Line>\n        <Line>ayant prêté serment, nous a servi d'interprète.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <RecordEntry date=\"1846-09-15\">\n        <DateLine>\n          <Line>L'an mil huit cent quarante Six, le Cinq Septembre</Line>\n          <Line>à deux heures du soir, devant nous Charles Pascal Lescop,</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil</Line>\n          <Line>sont comparus, les Suivs Enos, Welford, âgé de vingt</Line>\n          <Line>quatre ans, journalier, domicilié et demeurant à</Line>\n          <Line>Oran, rue d'Orléans, No 24 et Juan Perez, âgé de vingt</Line>\n          <Line>quatre ans, journalier, domicilié et demeurant à Oran,</Line>\n          <Line>rue de la Marine, lesquels nous ont déclaré qu'hier</Line>\n          <Line>quatre Septembre présente année, à neuf heures du matin</Line>\n          <Line>la nommée Maria Mira naine de l'agor</Line>\n          <Line>Ruerto, provenu d'Alcanti (Espagne) Sans profes-</Line>\n          <Line>sion épouse légitime du sieur Francisco Perez</Line>\n          <Line>notre de Aspe province d'Ardèche, âgé de vingt six</Line>\n          <Line>ans journalier, domicilié et demeurant à Oran</Line>\n          <Line>même rue que son frère, second déclaré, décédé</Line>\n          <Line>au domicile conjugal, à l'âge de vingt huit</Line>\n          <Line>ans, Et lecture faite du présent acte de décès</Line>\n          <Line>le second Comparant a déclaré ne savoir écrire</Line>\n          <Line>Nous officiers de l'état civil, avons signé avec</Line>\n          <Line>le second premier et le sieur Hyppolite Dumain</Line>\n          <Line>employé en cette Maison, lequel ayant prêté</Line>\n          <Line>Serment, entre nos mains, nous a servi d'interprète</Line>\n          <Line>approuvé trois mots rayés nuls.</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/5c9fd21dfdc3e51c6b00de7e.png",
+    "sha256": "962b9db8710bfe623b4ea558a6894fd7ba9d8356940aefe6f25631ad1166d706",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.143433,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "7fd22133d84e81add8868768a70a916c64e6fe73dd5e340f5da153161eac927e",
+    "visual_hash": "8ca9d8a8d7c2c57166fb11b0b6b88cd6a689d6a0c965120b5a9b9a3fd1b441b9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.70053212498897,
+  "load_seconds": 2.1377420829958282,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 2309423104,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 988,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "44146002edd1f452643acbe3",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0459.jpg",
+    "canvas_id": "ark:/61561/8413c427e61192f556b9c1e37562aef4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8413c427e61192f556b9c1e37562aef4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8413c427e61192f556b9c1e37562aef4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "MIRA, MARIA"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0459.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/44146002edd1f452643acbe3.jpg",
+      "sha256": "93f49cf30bc6f09985655511bd9cfce3f76a42e0dcf182b248397fadd3d7dcdc",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.1539,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3e19daccc24c83bebe058ba306d5bffbce2cd718a7b4624cee25c36e358000a3",
+      "visual_hash": "cebef9a6f55cf184e6fabf4c3c615ca5e66402dcad74022ea2f27f747f0f06d5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "93f49cf30bc6f09985655511bd9cfce3f76a42e0dcf182b248397fadd3d7dcdc",
+    "bytes": 1070654,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/5c9fd21dfdc3e51c6b00de7e.png",
+    "page_id": "5c9fd21dfdc3e51c6b00de7e",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/44146002edd1f452643acbe3.jpg",
+    "crop_sha256": "962b9db8710bfe623b4ea558a6894fd7ba9d8356940aefe6f25631ad1166d706"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ccf9e57f5797c395670d3fd9c054ef2d582360927daf58afbf7530cecdaae02d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "61f44ea9742ba92c481a8480",
+  "page_id": "411670eac83c18d6ceb3baad",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page from a French notarial register, likely from the 19th century, detailing declarations of parentage.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>22</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 87.</Line>\n        <Line>Nathan</Line>\n        <Line>Parmon</Line>\n        <Line>Présente</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>En mil huit cent cinquante le vingt-quatre Janvier à</Line>\n          <Line>neuf heures du matin, devant nous Jean Felix Renaud</Line>\n          <Line>(Lebon) maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>l'état-civil, Chevalier de la Légion d'honneur; est com-</Line>\n          <Line>paru le sieur Jacob Parmon, âgé de trente un ans Marchand</Line>\n          <Line>de Comestibles, domicilié et demeurant à Oran rue d'Aus-</Line>\n          <Line>terlitz; lequel nous a déclaré que le vingt deux Janvier courant</Line>\n          <Line>à cinq heures du soir, il est né dans son habitation un enfant</Line>\n          <Line>du Sexe masculin, qu'il nous présente de lui déclarant et</Line>\n          <Line>de dame Messacuda Hamo, âgée de vingt cinq ans, Sans</Line>\n          <Line>profession Son épouse légitime demeurant avec lui. Jl</Line>\n          <Line>déclare vouloir donner à l'enfant le prénom de Jean</Line>\n          <Line>Ces présentations et déclaration faites en présence des Sieurs</Line>\n          <Line>Mouchi Hamo, âgé de cinquante ans, Cordonnier, demeurant</Line>\n          <Line>à Oran rue de Naples, et Rafael Benita, âgé de quarante un</Line>\n          <Line>ans, Colporteur, demeurant à Oran rue de Naples; tous deux</Line>\n          <Line>domiciliés à Oran. Et lecture faite du présent acte de naissance</Line>\n          <Line>les témoins ont dit ne savoir écrire nous officier de l'état-civil avons</Line>\n          <Line>signé avec le déclarant père de l'enfant. Le premier témoin est grand</Line>\n          <Line>père de l'enfant tous parlent français.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 88.</Line>\n        <Line>François</Line>\n        <Line>Vaillant</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>En mil huit cent cinquante le vingt-quatre Janvier à</Line>\n          <Line>une heure du soir, devant nous Jean Felix Renaud (Lebon)</Line>\n          <Line>maire de la ville d'Oran (Algérie) officier de l'état-civil, che-</Line>\n          <Line>valier de la Légion d'honneur; est comparu le sieur Gage-</Line>\n          <Line>tano Moas, âgé de trente ans, Berger, domicilié et demeurant</Line>\n          <Line>à Oran rue honscaot; lequel nous a déclaré que cependant</Line>\n          <Line>vingt-quatre Janvier à trois heures du matin la nommée</Line>\n          <Line>Marin Elado, âgée de vingt sept ans, Sans profession, domiciliée</Line>\n          <Line>et demeurant à Oran rue honscaot, épouse légitime de</Line>\n          <Line>Mlle, François Vaillant, âgé de trente quatre ans, pro-</Line>\n          <Line>priétaire en ce moment en voyage, laquelle est accouchée en son</Line>\n          <Line>domicile d'un enfant du sexe masculin qui nous est présenté</Line>\n          <Line>et auquel on donne le prénom de françois. Ces présentations</Line>\n          <Line>et déclaration faites en présence des Sieurs Jean Pastor, âgé de</Line>\n          <Line>vingt-cinq ans, journalier, demeurant à Oran rue Napoléon et</Line>\n          <Line>Henri Palencio, âgé de vingt-un ans, journalier, demeurant</Line>\n          <Line>à Oran rue Napoléon; tous deux domiciliés à Oran. Et lecture faite du</Line>\n          <Line>présent acte de naissance des comparans parlant français ont</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/411670eac83c18d6ceb3baad.png",
+    "sha256": "ccf9e57f5797c395670d3fd9c054ef2d582360927daf58afbf7530cecdaae02d",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.185745,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f4c4d448cdd2270a064bbddece274c77296eeaaac6c34d8fd2a7cfbee0e0a64e",
+    "visual_hash": "30baa8e6fce8a430d770231d5fca2716cceb3ad5f0e214667ff12ce401deef8a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 53.24002462499993,
+  "load_seconds": 2.710546042000715,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 870236160,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1248,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7139a7f97b7bd7accedba7d3",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0606.jpg",
+    "canvas_id": "ark:/61561/fc453b5b0b6c3dce04441f18c1997b41/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-fc453b5b0b6c3dce04441f18c1997b41/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-fc453b5b0b6c3dce04441f18c1997b41",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "DARMON, VATHAN"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0606.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/7139a7f97b7bd7accedba7d3.jpg",
+      "sha256": "ebf614483069b3c4851fda2c1a905a431a59d9daa66808abee922a03ccb5d57e",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.182419,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2f5c1af09c1338dfd720b27237aa74dfeb66a5755c6b9f56006b29f74c736c47",
+      "visual_hash": "3622b7f70d5c22e8d208f48dd1cab08d21201994367a4cc495e656a1b62e2608",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ebf614483069b3c4851fda2c1a905a431a59d9daa66808abee922a03ccb5d57e",
+    "bytes": 1397047,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/411670eac83c18d6ceb3baad.png",
+    "page_id": "411670eac83c18d6ceb3baad",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/7139a7f97b7bd7accedba7d3.jpg",
+    "crop_sha256": "ccf9e57f5797c395670d3fd9c054ef2d582360927daf58afbf7530cecdaae02d"
+  }
+}

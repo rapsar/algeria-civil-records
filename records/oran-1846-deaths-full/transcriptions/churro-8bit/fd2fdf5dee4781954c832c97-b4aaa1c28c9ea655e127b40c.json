@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "729366ca2e650954fded4a0f9acbbc184eb310212d5af3e87ecabf794648e995",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b4aaa1c28c9ea655e127b40c",
+  "page_id": "fd2fdf5dee4781954c832c97",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial act concerning the death of Ramona Josefa Jover and the subsequent declaration of her will.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- No 330</Line>\n        <Line>Rosa Moya</Line>\n        <Line>Veuve de</Line>\n        <Line>Maximo Ros</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Ramona Josefa Jover, native de Novelda,</Line>\n        <Line>province d’Alicante (Espagne) fille légitime d’antonio</Line>\n        <Line>Jose. et de Pepa Lorence, épouse du sieur</Line>\n        <Line>Jayme Escolano, demeurant à Messerghin, sans</Line>\n        <Line>profession. entravait dit hospice le dix Mai présent</Line>\n        <Line>années, y est décédée le vingt six Mai courant, à</Line>\n        <Line>l’âge de vingt-sept ans. Acompagné des sieurs Joseph</Line>\n        <Line>Charles Kegin, âgé de trente sept ans, employé, domici-</Line>\n        <Line>li, et demeurant, à Merganthah, banlieue d’Oran,</Line>\n        <Line>et antoine Schacaluga, âgé de trente trois ans, concierge</Line>\n        <Line>de cette Maison y demeurant, domicilié à Oran, nous</Line>\n        <Line>nous sommes transportés au lieu ci-dessus indiqué, et</Line>\n        <Line>nous avons reconnu que la Dite Ramona Josefa</Line>\n        <Line>Jover, est veulement décédée. En conséquence nous avons</Line>\n        <Line>dressé le présent acte de décès, que les dits témoins</Line>\n        <Line>ont signé avec nous officier de l’état civil. après lecture</Line>\n        <Line>faite.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Joseph Charles Kegin</Line>\n        <Line>Antoine Schacaluga</Line>\n        <Line>L. Maire</Line>\n        <Line>P. Le Scribe</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L’an mil huit cent quarante six, le vingt huit</Line>\n        <Line>Mai, à une heure relevée, Devant nous Charles</Line>\n        <Line>Pascal Lesseps, Maire de la ville d’oran (algérie) officier</Line>\n        <Line>de l’état civil, Sont comparus les sieurs J. Kegin</Line>\n        <Line>natif d’Alicante, (Espagne) âgé de trente quatre ans,</Line>\n        <Line>Ordonnier, domicilié et demeurant à Oran, rue</Line>\n        <Line>Mont-Babor. et Jose Crevillo, âgé de trente trois</Line>\n        <Line>ans, militier, domicilié et demeurant à Oran, rue</Line>\n        <Line>de Dresden, lesquels nous ont déclaré, qu’ils, vingt sept</Line>\n        <Line>Mai présent année, à cinq heures du soir, la nommée</Line>\n        <Line>Rosa Moya native du dits Alicante, Sans profession</Line>\n        <Line>veuve de feu, Maximo Ros. Domiciliée et demeurant</Line>\n        <Line>à Oran rue Ponteta. est décédée dans son domicile</Line>\n        <Line>à l’âge de quatre vingt-onze ans. Et après lecture</Line>\n        <Line>du présent acte de décès les comparans ont déclaré</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/fd2fdf5dee4781954c832c97.png",
+    "sha256": "729366ca2e650954fded4a0f9acbbc184eb310212d5af3e87ecabf794648e995",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.162857,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "df62b936def9e4410e34222c18b3cd7ed956faf16dac7a1ed65436d4b2b311b4",
+    "visual_hash": "a2b39d02d409b81b2465b2e1b7459dee1ca11c5a155e9bb542474c0dc66e658b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.54622533300426,
+  "load_seconds": 2.1420402079820633,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2126938112,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 957,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ba63457bfb28858a6fa1596f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0357.jpg",
+    "canvas_id": "ark:/61561/d47750a574ad0cb59e2fdcf2a34ea025/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d47750a574ad0cb59e2fdcf2a34ea025/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d47750a574ad0cb59e2fdcf2a34ea025",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "MIRA, FRANCISCO"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0357.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/ba63457bfb28858a6fa1596f.jpg",
+      "sha256": "831bae09b768b88ef2a0b84a682c3ab792d40a6e1ff20f46588b0da703df7aed",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.159454,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0804be4189f446cdd3ead77b55d7de6242040571dd9e26451a884468aa6ac6b9",
+      "visual_hash": "910d95eeac392227cc710497eecb770c7abc9c29895b41cc215ff69943e19834",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "831bae09b768b88ef2a0b84a682c3ab792d40a6e1ff20f46588b0da703df7aed",
+    "bytes": 1090833,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/fd2fdf5dee4781954c832c97.png",
+    "page_id": "fd2fdf5dee4781954c832c97",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/ba63457bfb28858a6fa1596f.jpg",
+    "crop_sha256": "729366ca2e650954fded4a0f9acbbc184eb310212d5af3e87ecabf794648e995"
+  }
+}

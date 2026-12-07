@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "26853b167bba4bfc6dfc78f240b144c76426bfe7830ff548f2595439565876c6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ab74d015b9f1908876b6e363",
+  "page_id": "f55501062994a183ac0322a6",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 571</Line>\n        <Line>Ramon</Line>\n        <Line>Tullo</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>né à Douai département du Nord, le Vingt-huit Novem-</Line>\n          <Line>=bre mil huit cent quarante cinq, fils légitime du premier</Line>\n          <Line>déclarant et de Adèle Azélie Centurion, native</Line>\n          <Line>du dit lieu, âgé de trente deux ans, sans profession,</Line>\n          <Line>Son épouse est décédé dans l'habitation de ses auteurs</Line>\n          <Line>à l'âge de un an neuf mois quatorze jours. Et lecture</Line>\n          <Line>faite du présent acte de décès les comparans ont signé</Line>\n          <Line>avec nous officiers de l'état civil</Line>\n          <Line>Signé : Benard Marquis et P. Lesseps Maire</Line>\n          <Line>Pour copie conforme</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lesseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Du mil huit cent quarante sept le Douze</Line>\n          <Line>Septembre à huit heures du matin, devant nous</Line>\n          <Line>Charles Pascal Lesseps Maire de la Ville d'Oran</Line>\n          <Line>(Algérie) officiers de l'état civil sont comparus les</Line>\n          <Line>Sieurs Antonio Tollo âgé de trente huit ans mar-</Line>\n          <Line>=chand de fruits, domicilié et demeurant rue houscoot</Line>\n          <Line>et Nicente Peres âgé de quarante huit ans portefaix</Line>\n          <Line>domicilié et demeurant à Oran rue de Tresde,</Line>\n          <Line>lesquels nous ont déclaré qu'hier onze Septembre</Line>\n          <Line>présente année à quatre heures du soir le nommé</Line>\n          <Line>Ramon né à Oran, fils légitime du Sieur</Line>\n          <Line>José Tullo natif d'Elche province d'Alicante</Line>\n          <Line>(Espagne) et de Teresa Bin native du dit Elche</Line>\n          <Line>âgée de trente huit ans sans profession Son épouse</Line>\n          <Line>est décédé dans l'habitation de ses auteurs à l'âge de</Line>\n          <Line>trois ans. Et lecture faite du présent acte de décès</Line>\n          <Line>les comparans ont déclaré ne savoir écrire, Nous</Line>\n          <Line>officiers de l'état civil avons signé avec le Sieur</Line>\n          <Line>Salas, employé, lequel ayant prêté serment apposés</Line>\n          <Line>a Servi d'interprete, le premier déclarant oncle du</Line>\n          <Line>défunt.</Line>\n          <Line>Signé : Salas et P. Lesseps Maire</Line>\n          <Line>Pour copie conforme</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lesseps</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 582</Line>\n        <Line>Carlos</Line>\n        <Line>Jorge</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Du mil huit cent quarante sept le Douze</Line>\n          <Line>Septembre à huit heures et demie du matin devant</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/f55501062994a183ac0322a6.png",
+    "sha256": "26853b167bba4bfc6dfc78f240b144c76426bfe7830ff548f2595439565876c6",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.071793,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e20f09140863a4467f5ec68da507302e6fae2ea8d2fbe8f866e48eb499ab136a",
+    "visual_hash": "282590aead5b70455039e977e0b02ac1adc27bd2d8c461e5636c769c83c99240",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.62403445900418,
+  "load_seconds": 2.2472525410121307,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2582691840,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1017,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5f8b3808b70b8c2fd40a8164",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0381.jpg",
+    "canvas_id": "ark:/61561/85199853cdc6b2ec63debc287562536b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-85199853cdc6b2ec63debc287562536b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-85199853cdc6b2ec63debc287562536b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "JORGE, CARLOS"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0381.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/5f8b3808b70b8c2fd40a8164.jpg",
+      "sha256": "0620a287292c9ce5f64bae946b8e202e5169820cfadc241667a5ebd30ed34d84",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.051529,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "5eff2a6ee7b24e2cd22f64190be33a0f06471abb31ecdeb5bd91cbf57ba0553b",
+      "visual_hash": "8334480d1d42785b17adaaa0a7cd1cad5c50b836b5b5af85d04c0915b5175155",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "0620a287292c9ce5f64bae946b8e202e5169820cfadc241667a5ebd30ed34d84",
+    "bytes": 635179,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/f55501062994a183ac0322a6.png",
+    "page_id": "f55501062994a183ac0322a6",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/5f8b3808b70b8c2fd40a8164.jpg",
+    "crop_sha256": "26853b167bba4bfc6dfc78f240b144c76426bfe7830ff548f2595439565876c6"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "61d395aa6f54333a7270af6ffbc93a57fcb4fa0f2241fea8762cbc240fb72362",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "34ee322d40fe84a15298ccb3",
+  "page_id": "a77f9beb03537959183582f7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated October 1851.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1487</Line>\n        <Line>Antonio</Line>\n        <Line>Ortegossa</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1851-10-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt neuf</Line>\n          <Line>Octobre courant à dix heures cinquante du matin, Devri</Line>\n          <Line>Noux, Jean Felix Renaud (Lebon) Maire de la ville</Line>\n          <Line>d'Oran (Algérie) Officier de l'Etat Civil, sont</Line>\n          <Line>comparus, les Sieurs Pio Ortegossa, âgé de vingt un</Line>\n          <Line>ans et demi, Journalier domicilié et demeurant à Oran,</Line>\n          <Line>rue de la vieille Casbah et Francisco Fernandez,</Line>\n          <Line>âgé de vingt sept, journalier, domicilié et</Line>\n          <Line>demeurant à Oran rue de la vieille Casbah.</Line>\n          <Line>Lesquels nous ont déclaré que a jour d'hui à une heure</Line>\n          <Line>et demie du matin le nommé Antonio Ortegossa,</Line>\n          <Line>âgé de vingt six ans, natif de la <Deletion>Dazas</Deletion> (Espagne)</Line>\n          <Line>fils légitime de feu Antonio et de dame Maria</Line>\n          <Line>Jimenez célibataire, est décédé au domicile de ses</Line>\n          <Line>père Et mère ; Et lecture faite du présent acte de</Line>\n          <Line>décès les comparants par devant le present notaire</Line>\n          <Line>ont ressouvi avoir Nous officier de l'Etat Civil sous</Line>\n          <Line>signé. Maria. Approuvé en mot rappelé</Line>\n          <Line>Le Notaire</Line>\n          <Line>J F Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1488.</Line>\n        <Line>Angela Maria</Line>\n        <Line>Botella</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1851-10-29\">\n        <Paragraph>\n          <Line>L'An mil huit Cent quarante</Line>\n          <Line>Neuf et le Vingt neuf Octobre, à onze heures</Line>\n          <Line>du matin, Devri nous Jean Felix Renaud</Line>\n          <Line>Lebon, Maire de la Ville d'Oran / Algérie /</Line>\n          <Line>Officier de l'Etat civil, sont comparus,</Line>\n          <Line>les Sieurs Ginés Amoros, âgé de trente deux</Line>\n          <Line>ans, Journalier, demeurant à Oran, rue</Line>\n          <Line>Napoléon, et Lorenzo Ledo, âgé de quarante</Line>\n          <Line>seing ans, Journalier, demeurant à Oran</Line>\n          <Line>rue de la marine, lesquels ont déclaré</Line>\n          <Line>que la nommée Angela Maria Botella née</Line>\n          <Line>à Calbe / Espagne / Epouse de Juan Amoros</Line>\n          <Line>inconnus / Sans profession, demeurant à Oran,</Line>\n          <Line>est décédée dans son domicile à Oran, ce matin</Line>\n          <Line>à quatre heures, âgé de vingt six ans, Et lecture</Line>\n          <Line>faite du présent acte de décès, les Déclarants ont</Line>\n          <Line>dit ne savoir signer ; Nous, officier de l'Etat civil</Line>\n          <Line>avons signé.</Line>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/a77f9beb03537959183582f7.png",
+    "sha256": "61d395aa6f54333a7270af6ffbc93a57fcb4fa0f2241fea8762cbc240fb72362",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.20694,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a85504c2fec51ab1dddac7e8cb6c559f475e9d625118baa7b86aa47cabdfce02",
+    "visual_hash": "1e45787fefe360accf0d3516839bcad39a04fe8a2ca2b15991607a5bf72f4797",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.646184875047766,
+  "load_seconds": 2.166119166999124,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2263826432,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1079,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "45ab6adb0121385990d9c22e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0430.jpg",
+    "canvas_id": "ark:/61561/77ba3c131e01fe93b738fcafd385b0cf/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-77ba3c131e01fe93b738fcafd385b0cf/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-77ba3c131e01fe93b738fcafd385b0cf",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BOTELLA, ANGELA, MARIA"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0430.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/45ab6adb0121385990d9c22e.jpg",
+      "sha256": "802d41136cea64731083dd0cf93ce530eeb062b33c03ec99c8bf9e9d61ef66cf",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.169342,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6310b56789354cc82cc30e987631ad982cdbc01cb670d633e64bd46f8ce8149e",
+      "visual_hash": "450a57f6e993c22d86f8e42c2e87b008b1da6da5af4b73b7d7946c3a564da452",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "802d41136cea64731083dd0cf93ce530eeb062b33c03ec99c8bf9e9d61ef66cf",
+    "bytes": 1103597,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/a77f9beb03537959183582f7.png",
+    "page_id": "a77f9beb03537959183582f7",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/45ab6adb0121385990d9c22e.jpg",
+    "crop_sha256": "61d395aa6f54333a7270af6ffbc93a57fcb4fa0f2241fea8762cbc240fb72362"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0410dcbe254a88b0c580000598da215d81c17b703795e5759e4d29f4e2919288",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "42f646b76bdb49fb631774a1",
+  "page_id": "d5d138b802abce5e27a3fa09",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of testimony or legal proceeding, likely from the Prud'hommes Court, Paris, 19th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16° 390.</Line>\n        <Line>Roubin</Line>\n        <Line>Mariza</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Compaus les Suins Louis Cot, âgé d<Emphasis type=\"underline\">onnte</Emphasis> trois ans</Line>\n        <Line>propriétaire, domicilié et demeurant à Oran, Margar<Emphasis type=\"underline\">th</Emphasis></Line>\n        <Line>Thaz, boulanger d’Oran, et Antonin Baudet âgé</Line>\n        <Line>de vingt un ans, facturier, domicilié et demeurant</Line>\n        <Line>à Oran, rue d’Austerlitz, lesquels nous ont déclaré</Line>\n        <Line>qu’hier Six Juillet présente année à Six heures</Line>\n        <Line>du soir le nommé Louis natif d’Alger, Répar<Emphasis type=\"underline\">te</Emphasis></Line>\n        <Line>ment du Var, fils légitime de M<Emphasis type=\"underline\">r</Emphasis> Joseph Auguste</Line>\n        <Line>Dacostas, âgé de quarante Cinq ans, brigadier au</Line>\n        <Line>Quatrième régiment de Chasseurs a cheval d’Alger, en</Line>\n        <Line>garnison a Oran, momentanément a hésir lieu de</Line>\n        <Line>son père, domicilié et demeurant à Margar<Emphasis type=\"underline\">th</Emphasis> Thaz, même maison</Line>\n        <Line>maternel, âgé d’un an et un mois. Et après</Line>\n        <Line>lecture du présent acte de décès, les comparans ont</Line>\n        <Line>Signé avec Nous, Officiers de l’Etat Civil, et le Suiv<Emphasis type=\"underline\">t</Emphasis></Line>\n        <Line>Wippelgate Lemoine, employé de cette Maison, lequel</Line>\n        <Line>ayant prêté Serment nous a Lendroit interprété</Line>\n        <Line>Signé: Cot, A. Baudet, H. Baudet, et P. Camps, Marie</Line>\n        <Line>Four Copie Conforme.</Line>\n        <Line>Le Maire</Line>\n        <Line>D. Lispergue</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Par mil huit Cent quarante Sept, le Sept Juillet</Line>\n        <Line>à midi et demie Durant Nous Charles Pascal</Line>\n        <Line>Camps, Marie Dela Ville d’Oran (Algérie) Officiers</Line>\n        <Line>de l’Etat Civil, Sont Comparus les Suins Mouche</Line>\n        <Line>Mariza, niaitée âgé de vingt huit ans, bijoutier</Line>\n        <Line>domicilié et demeurant à Oran rue de Zurich No 3.</Line>\n        <Line>et hayem Kalfoum niaitée âgé de trente huit</Line>\n        <Line>ans, marchand boucher, domicilié et demeurant</Line>\n        <Line>a Oran même rue No 14, lesquels nous ont déclaré</Line>\n        <Line>qu’hier Six Juillet présente année à</Line>\n        <Line>quatre heures du soir le nommé Roubin</Line>\n        <Line>niaitif d’Oran, fils légitime de S<Emphasis type=\"underline\">r</Emphasis></Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d5d138b802abce5e27a3fa09.png",
+    "sha256": "0410dcbe254a88b0c580000598da215d81c17b703795e5759e4d29f4e2919288",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.189453,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9fd11f395fe2b3eb0198c427c95ab642919ea6bec7f04175dca2eb13141597c3",
+    "visual_hash": "b9d7cdb25ee7ed35cd7d7559e5f284aa16b14fbdc20cbda48a59821c0f9116f6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.932169834006345,
+  "load_seconds": 2.4239579169952776,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1270169600,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 974,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2eaefa185de4f9d698507ec8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0313.jpg",
+    "canvas_id": "ark:/61561/f86eef383832f2ef0f39104e26c378e2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f86eef383832f2ef0f39104e26c378e2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f86eef383832f2ef0f39104e26c378e2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "BRUNET, MARIUS, JEAN, BAPTISTE"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0313.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/2eaefa185de4f9d698507ec8.jpg",
+      "sha256": "375f4b3d374b762e8e86d5c02e186c111ae252fc30d4b435a83277970505e419",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.201782,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e46550d9260dc5265de25fef1166d07ef02f557822c511f8f291c845af8ce5e0",
+      "visual_hash": "8b5105a6e4d88188fc0a8a7ab7e6e9a15a250406a5f1f7847b60b74888e22934",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "375f4b3d374b762e8e86d5c02e186c111ae252fc30d4b435a83277970505e419",
+    "bytes": 1175743,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d5d138b802abce5e27a3fa09.png",
+    "page_id": "d5d138b802abce5e27a3fa09",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/2eaefa185de4f9d698507ec8.jpg",
+    "crop_sha256": "0410dcbe254a88b0c580000598da215d81c17b703795e5759e4d29f4e2919288"
+  }
+}

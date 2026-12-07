@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "93bc87b55f87cb6fb8506c14521459f2a14a24a3b18cffb1b7e047e7ad840e7b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b1bc7059c3e6602a52cf15a4",
+  "page_id": "d3e2f0654ccfd7a4be859b72",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a notarial or judicial record book.</PhysicalDescription>\n    <Description>Two court records from Oran, Algeria, dated March 1858, concerning Jose Antonio Esclapis and Vicente Antonio Garcia.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>18</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 219.</Line>\n        <Line>Jose Antonio</Line>\n        <Line>Esclapis</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit mars à huit heures trente minutes</Line>\n          <Line>d'une matin, devant nous François Renaud Lebon, chevalier de la Légion</Line>\n          <Line>d'honneur, maire de la ville d'Oran, algérie, officier de l'état civil, en</Line>\n          <Line>Comparu le sieur Géris Esclapis, journalier, âgé de vingt sept ans,</Line>\n          <Line>domicilié à demeurant à la maison de l'Argonne et faubourg d'Oran,</Line>\n          <Line>lequel nous a déclaré que le jour d'hier, sept heures, à cinq</Line>\n          <Line>heures du soir, il est venu faire habitation nue sans enfant ni sexe masculin</Line>\n          <Line>qu'il neveu présenté de lui déclarant être dame Juanita Mancenard,</Line>\n          <Line>âgée de vingt deux ans, sans profession, son épouse légitime demeurant</Line>\n          <Line>conclu, il déclare vouloir donner d'enfant les preuves de Jose</Line>\n          <Line>Antonio, ce présentement à déclarations faites en présence du sieur</Line>\n          <Line>Taques Selan, journalier, âgé de vingt cinq ans, domicilié à</Line>\n          <Line>demeurant à Oran, plastron de l'armée, et Jose Temperi, journalier</Line>\n          <Line>âgé de vingt cinq ans, domicilié à demeurant à Oran, plastron</Line>\n          <Line>d'Orléans, à la suite faire du présent Partie de maigreur, le comparant</Line>\n          <Line>en d'et ne savoir écrire, nous officier de l'état civil avons signé avec</Line>\n          <Line>le sieur Joseph Salas, interprète en cette maison.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. F. Travey (Delbou</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 220.</Line>\n        <Line>Vicente Antonio</Line>\n        <Line>Garcia</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit mars à neuf heures</Line>\n          <Line>d'une matin, devant nous Jean Jules Renaud Lebon, chevalier</Line>\n          <Line>de la Légion d'honneur, maire de la ville d'Oran, algérie, officier</Line>\n          <Line>de l'état civil, en Comparu le sieur Mariano Garcia, journalier,</Line>\n          <Line>âgé de trente cinq ans, domicilié à demeurant à Oran ville,</Line>\n          <Line>faites à lui déclaré que le jour d'hier</Line>\n          <Line>sept mars courant à deux heures trente d'après midi, il est</Line>\n          <Line>né dans une habitation nue enfant ni sexe masculin qu'il nous</Line>\n          <Line>présente à lui déclarant être dame Maria Perez, âgée dix huit</Line>\n          <Line>ans, sans profession, son épouse légitime, demeurant</Line>\n          <Line>conclu, il déclare vouloir donner d'enfant les preuves de Vicente</Line>\n          <Line>Antonio; Par présentement à déclarations faites en présence</Line>\n          <Line>de mes Carlos guilès, journalier, âgé de vingt deux ans,</Line>\n          <Line>domicilié à demeurant à Oran, quand Martin, et Jose</Line>\n          <Line>Perez, journalier, âgé de quarante six ans, domicilié à demeurant</Line>\n          <Line>maire seul par le président tenien, à la suite faire du présent</Line>\n          <Line>acte de maigreur, le Comparant en d'et ne savoir écrire, nous</Line>\n          <Line>officier de l'état civil avons signé avec le sieur Joseph Salas</Line>\n          <Line>interprète en cette maison.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. F. Travey (Delbou</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/d3e2f0654ccfd7a4be859b72.png",
+    "sha256": "93bc87b55f87cb6fb8506c14521459f2a14a24a3b18cffb1b7e047e7ad840e7b",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.15242,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a3c5ed9de4ab5d11d8a0f8d8435026b13242e00a4952cde28ef67f56e56ee1fd",
+    "visual_hash": "8c87d7479d490fec87c0227d24670896bf03a3454f5e6ff1a09aaf8f1ff6d9e6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.146981290999975,
+  "load_seconds": 2.005667542001902,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 3081371648,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1286,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "25f6967c0fc2981f41fbdf20",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0644.jpg",
+    "canvas_id": "ark:/61561/d3b7eed1f1b9becbb69523b2d7167773/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d3b7eed1f1b9becbb69523b2d7167773/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d3b7eed1f1b9becbb69523b2d7167773",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "LLIEDO, MARIA, DOLORES"
+    },
+    "declared_width": 4315,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0644.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4315,
+    "info_height": 3168,
+    "width": 4315,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/25f6967c0fc2981f41fbdf20.jpg",
+      "sha256": "4bfec31133f1b12c3f5241bc9faf77e34a5bd0d9ceb41c09dc6b023fe387700b",
+      "width": 4315,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.152008,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9d4d2e292714ce51b067cbc365adeaf3986dcbecc6b7229d2a7ee1c802e58a5d",
+      "visual_hash": "b148e9c3e1b655ada434fc7c83ec1515793efddbeeaedde8a6eb1953b652ded5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4bfec31133f1b12c3f5241bc9faf77e34a5bd0d9ceb41c09dc6b023fe387700b",
+    "bytes": 1417140,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/d3e2f0654ccfd7a4be859b72.png",
+    "page_id": "d3e2f0654ccfd7a4be859b72",
+    "side": "right",
+    "crop_box": [
+      2077,
+      0,
+      4315,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/25f6967c0fc2981f41fbdf20.jpg",
+    "crop_sha256": "93bc87b55f87cb6fb8506c14521459f2a14a24a3b18cffb1b7e047e7ad840e7b"
+  }
+}

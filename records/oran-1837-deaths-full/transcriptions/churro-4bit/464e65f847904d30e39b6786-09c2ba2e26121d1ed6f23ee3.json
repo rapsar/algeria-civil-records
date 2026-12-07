@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7a732fde3d08e43d2cc7d7fe9d268271639e72f5af3cbca06b3f1e64807a1593",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "09c2ba2e26121d1ed6f23ee3",
+  "page_id": "464e65f847904d30e39b6786",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Declaration of death and related administrative notes.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>48</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>loquel nous a déclaré que ce matin, à cinq heures,</Line>\n        <Line>il est décédé au domicile maternel, impasse</Line>\n        <Line>des quatre-bras, n°10, la nommée Amélie-</Line>\n        <Line>Josepho, âgée de quatre mois, sa fille</Line>\n        <Line>naturelle, qu'il a reconnue être de</Line>\n        <Line>Jeanette Monier, âgée de trente-cinq ans,</Line>\n        <Line>par sa déclaration reçue par nous, officier</Line>\n        <Line>de l'etat civil au registre des naissances,</Line>\n        <Line>le dix avril de la présente année.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Cette déclaration faite en présence des</Line>\n        <Line>Sieurs Bascour (Désiré César), Voltigeur au 1er</Line>\n        <Line>bataillon du 62e. de ligne, &amp; de Diego Amat, âgé</Line>\n        <Line>de trente ans, maçon, demeurant impasse</Line>\n        <Line>quatre-bras n°10.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le présent acte de décès signé par</Line>\n        <Line>nous, officier de l'etat civil, ainsi que par</Line>\n        <Line>les témoins, le déclarant ne saurait</Line>\n        <Line>par signer.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Bascour Diego amat</Line>\n        <Line>Le maire P. Lefebvre</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 103.</Line>\n        <Line>Blicaou</Line>\n        <Line>Etottali.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent trente-sept, le onze</Line>\n        <Line>août, à neuf heures &amp; demie du matin, devant</Line>\n        <Line>nous, Charles-Fascal Lesseps, maire, officier</Line>\n        <Line>de l'etat-civil à oran (afrigue), est</Line>\n        <Line>Comparu le sieur Braham Etottali,</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 34.05549254200014,
+  "load_seconds": 1.950905874997261,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2168307712,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 688,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8caff7609cd33bfa18b8b881",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0651.jpg",
+    "canvas_id": "ark:/61561/242e8f6a4f81a2838ad200226c642313/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-242e8f6a4f81a2838ad200226c642313/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-242e8f6a4f81a2838ad200226c642313",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "CRESPEL, AMELIE, JOSEPHE"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0651.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "7214962204c7d16020f3d97a3e361dec69b9e8d1a309dd9ca7e914013ef017ba",
+    "bytes": 903017,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/464e65f847904d30e39b6786.png",
+    "page_id": "464e65f847904d30e39b6786",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/8caff7609cd33bfa18b8b881.jpg",
+    "crop_sha256": "7a732fde3d08e43d2cc7d7fe9d268271639e72f5af3cbca06b3f1e64807a1593"
+  }
+}

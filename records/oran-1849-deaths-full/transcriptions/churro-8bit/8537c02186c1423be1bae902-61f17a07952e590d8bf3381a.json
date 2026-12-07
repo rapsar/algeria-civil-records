@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9e3dded243ad4349bfec931833bb19c68c9fd02b0585922ad866b2e7382129b5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "61f17a07952e590d8bf3381a",
+  "page_id": "8537c02186c1423be1bae902",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1849, detailing declarations by individuals regarding their patrimony.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N° 524</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Seconde</Line>\n        <Line>Marianne.</Line>\n        <Line>Serrano,</Line>\n        <Line>Espagnole -</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-01\">\n        <Paragraph>\n          <Line>L'an Mil huit Cent quarante Neuf le premier Novembre</Line>\n          <Line>à Neuf heures Vingt-Cinq Minutes du Matin Devant Monsieur Jean</Line>\n          <Line>Felise Renaud Lebon, Maire de la Ville d'Oran Officier de l'Etat-</Line>\n          <Line>Civil. Sont comparus les Sieurs Maurice Bernard agé de Soixante-</Line>\n          <Line>huit. Entrepreneurs des Inhumations de la Ville d'Oran domicilié et</Line>\n          <Line>demeurant à Oran rue Philippe et Jean Jacques Siacomoni</Line>\n          <Line>agé de Trente Cinq ans, contrôleur des revenus Municipaux.</Line>\n          <Line>Demeurant en domicilie à Oran rue de Mess-el-Kebir, les</Line>\n          <Line>quels Nous ont déclaré que la nommée Marianne Ferrand,</Line>\n          <Line>née a Etchel (Espagne) agée de Trente Quatre ans. Nous</Line>\n          <Line>patrimoniaux inconnus est décédée le Trente Un Octobre</Line>\n          <Line>à Onze heures du Matin à l'hôpital des Sœurs Trinitaires d'Oran</Line>\n          <Line>Et l'acte fut à du présent Acte de Vieux les déclarant</Line>\n          <Line>non Signé avec Nous Officiers de l'Etat Civil -</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. H. Bernard</Line>\n          <Line>Le Maire.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 528</Line>\n        <Line>5</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Juge</Line>\n        <Line>Jules</Line>\n        <Line>Sézard,</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-01\">\n        <Paragraph>\n          <Line>L'an Mil huit Cent quarante Neuf le premier Novembre</Line>\n          <Line>à Neuf heures Trente Minutes du Matin, Devant Monsieur Félix</Line>\n          <Line>Renaud Lebon, Maire de la Ville d'Oran (Algérie) Officier de l'Etat-Civil</Line>\n          <Line>Sont comparus les Sieurs Auguste Squiroli agé de Trente</Line>\n          <Line>Quatre, Employé domicilié à Oran Rue de Mess-el-Kebir</Line>\n          <Line>et Jacques Ferdinand Léopold Thiry, agé de Vingt Sept ans.</Line>\n          <Line>domicilié demeurant à Oran Employé à l'hôpital Civil -</Line>\n          <Line>Les quels Nous ont déclaré que hier Premiers Novembre à</Line>\n          <Line>Minuit 8 Demi, leur nommé Jules - Sézard, agé</Line>\n          <Line>de Trente Cinq ans Celui au Titre Natif de Saint-Aval et</Line>\n          <Line>Département de la Moselle Sans entre les renseignements est décédé à l'hôpital</Line>\n          <Line>Sur dis. en lecture Prise du présent Acte de Décès, les déclarants ont</Line>\n          <Line>Signé avec Nous Officiers de l'Etat Civil -</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. Squiroli</Line>\n          <Line>Le Maire.</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8537c02186c1423be1bae902.png",
+    "sha256": "9e3dded243ad4349bfec931833bb19c68c9fd02b0585922ad866b2e7382129b5",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.171265,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "7b65358f4611d47b813beaef70b339446814cfe41f1c8ea624348bdc7331a048",
+    "visual_hash": "b6b6d2f97cb496feb0625501b2375cdf6b368d1fba5177d44e3ec0c2bf2fa52b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.55790012498619,
+  "load_seconds": 2.0671644160174765,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2185641984,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1083,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "1b88039090535ee4c8b6d2db",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0181.jpg",
+    "canvas_id": "ark:/61561/0fec041cdd2087e83512d9817cf6686a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0fec041cdd2087e83512d9817cf6686a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0fec041cdd2087e83512d9817cf6686a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "SCHMITZ, JEAN"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0181.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/1b88039090535ee4c8b6d2db.jpg",
+      "sha256": "94b9c1f9dc36aec49738bfe7d4fb513f4114d8150552e4de86287a1dc0a2c555",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.156052,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4dc439cbde391b0531978221fa9a5982f1c8329a2db74a8090e91e431fb56d51",
+      "visual_hash": "d102b92a872d11ccb8272fd33b349ef09806129f47f21483725d8a729a1f040e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "94b9c1f9dc36aec49738bfe7d4fb513f4114d8150552e4de86287a1dc0a2c555",
+    "bytes": 1234699,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8537c02186c1423be1bae902.png",
+    "page_id": "8537c02186c1423be1bae902",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/1b88039090535ee4c8b6d2db.jpg",
+    "crop_sha256": "9e3dded243ad4349bfec931833bb19c68c9fd02b0585922ad866b2e7382129b5"
+  }
+}

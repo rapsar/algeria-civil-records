@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0384e6c2f1c4ac57d8dc579e6f1305720c50c87aebfb1ea695815a20dd51bec4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "bd3c5cd2208f62e69564d8c9",
+  "page_id": "a319f4c9aeb68b3cec267339",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book. Page 15.</PhysicalDescription>\n    <Description>Marriage records from Oran, Algeria, dated March 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>15</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 255</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Antonio Victoriano</Line>\n        <Line>Montesino</Line>\n        <Line>Epoux</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-03-23\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, levingt trois Mars</Line>\n          <Line>à huit heures trois quarts du matin, devant nous Jean Felix</Line>\n          <Line>Benaud Lebon, Maire de la ville d'Oran (Algérie) officier de l'état civil</Line>\n          <Line>a comparu le sieur Juan Antonio Montesino, Cordonnier, âgé de trente</Line>\n          <Line>cinq ans, domicilié et demeurant à Oran, Plateau de l'arsenal,</Line>\n          <Line>lequel nous a déclaré qu'ce jour lui, à Son heures du matin, y est</Line>\n          <Line>né en Son domicile, un enfant du sexe masculin, qu'il nous présente et</Line>\n          <Line>auquel il déclare vouloir donner les prénoms de Antonio</Line>\n          <Line>Victoriano, déclarant l'avoir eu de dame Cayetana Sambrana</Line>\n          <Line>Sans profession, âgée de trente cinq ans, Son épouse, demeurant avec</Line>\n          <Line>lui. les dites présentation et déclaration faite en présence des sieurs</Line>\n          <Line>Blas Palasol, âgé de vingt huit ans, Journalier, demeurant</Line>\n          <Line>plateau Sud dit, et Juan Fuentes, âgé de quarante six ans,</Line>\n          <Line>Journalier, demeurant au même lieu, tous deux domiciliés</Line>\n          <Line>à Oran. Et, lecture faite du present acte de naissance les conjuges</Line>\n          <Line>sont déclaré ne savoir cirier, Nous, Officiers de l'état</Line>\n          <Line>civil avons signé avec le sieur Joseph Salas, interprète en</Line>\n          <Line>Cette Mairie.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salas</Line>\n          <Line>J. Fuentes</Line>\n          <Line>Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 256</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Marie</Line>\n        <Line>Rambourg</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-03-24\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, levingt quatre Mars, à</Line>\n          <Line>deux heures du soir, devant nous, Jean Felix Benaud (Lebon, Maire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état civil, a comparu le sieur</Line>\n          <Line>Joseph Rambourg, ébéniste, âgé de trente huit ans, célibataire</Line>\n          <Line>domicilié et demeurant au Village St Louis, province d'Oran, lequel</Line>\n          <Line>nous a déclaré qu'il aé jeter d'hier, à quatre heures du soir, la nommée</Line>\n          <Line>Marie Harpes, Couturière, âgée de vingt deux ans,</Line>\n          <Line>domiciliée et demeurant au même lieu que le déclarant et</Line>\n          <Line>au môme, qu'il nous présente, Se reconnaissant pour en être le père</Line>\n          <Line>et auquel il donne le prénom de Marie. les dites présentation</Line>\n          <Line>et déclaration faite en présence des sieurs Paul Dominique</Line>\n          <Line>Estibot, âgé de trente Six ans, marchand d'équipement militaire</Line>\n          <Line>demeurant rue Philippe, et Charles Peltier, âgé de trente Six</Line>\n          <Line>ans, ébéniste, domicilié et demeurant à Brea, Colonie de St Louis</Line>\n          <Line>le present acte de naissance les comparant ont signé avec nous, Officiers</Line>\n          <Line>de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Rambourg Estibot</Line>\n          <Line>Peltier</Line>\n          <Line>Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/a319f4c9aeb68b3cec267339.png",
+    "sha256": "0384e6c2f1c4ac57d8dc579e6f1305720c50c87aebfb1ea695815a20dd51bec4",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.181854,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "041e9553396b5497c9fcbceb0dce7a2dbd8fc27e8c257a924d21321303dba416",
+    "visual_hash": "70fd2d2ee0f1b9a49bad016193af9d76fc243047634d28d0fe26ba63ca660cb9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.76782741700299,
+  "load_seconds": 2.2993477919953875,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 2285453312,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1292,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "490e46c7ea0143f15d7a0cd4",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0156.jpg",
+    "canvas_id": "ark:/61561/9e9f3c6c23520bb9f99eba47afed6f60/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9e9f3c6c23520bb9f99eba47afed6f60/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9e9f3c6c23520bb9f99eba47afed6f60",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "MONTESINO, ANTONIO, VICTORIANO"
+    },
+    "declared_width": 4482,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0156.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4482,
+    "info_height": 3104,
+    "width": 4482,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/490e46c7ea0143f15d7a0cd4.jpg",
+      "sha256": "7b92e52d1fb56c9bb9fb760fd22227b89ad60f8a611717e4426b6a3fb948b5bc",
+      "width": 4482,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.168793,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "017d4190274b2e517ea5126908f4b6fd3e36ed5c4e50e1fa439887f96e2bb944",
+      "visual_hash": "83cb13ee227662ba0923b6a3b22aeb366902451d550b544101c87ff7bf94b875",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7b92e52d1fb56c9bb9fb760fd22227b89ad60f8a611717e4426b6a3fb948b5bc",
+    "bytes": 1271695,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/a319f4c9aeb68b3cec267339.png",
+    "page_id": "a319f4c9aeb68b3cec267339",
+    "side": "right",
+    "crop_box": [
+      2161,
+      0,
+      4482,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/490e46c7ea0143f15d7a0cd4.jpg",
+    "crop_sha256": "0384e6c2f1c4ac57d8dc579e6f1305720c50c87aebfb1ea695815a20dd51bec4"
+  }
+}

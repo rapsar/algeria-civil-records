@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4d9133357a840c93466d43ce9a93aa2115ce7f1f534e6ebd0b310a078c674574",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "796c4bbbdbda599625504c03",
+  "page_id": "1eec3e57284af602046ef599",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book. Page 11.</PhysicalDescription>\n    <Description>Two marriage declarations recorded by notary Jean Félix Renaud Lebon in Oran, Algeria, on February 18, 1908.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>11</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 120</Line>\n        <Line>Muim Téboul</Line>\n        <Line>paroisse indigène</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <RecordEntry date=\"1908-02-18\">\n        <Paragraph>\n          <Line>En mil huit cent quarante neuf, le six Février, à neuf heures</Line>\n          <Line>du matin, devant nous, Jean Félix Renaud Lebon, Maire de</Line>\n          <Line>la ville d'Oran (Algérie) Greffier de l'état civil, en comparu</Line>\n          <Line>le sieur Toufek Téboul, âgé de vingt huit ans, marchand</Line>\n          <Line>d'étoffes, domicilié et demeurant à Oran, rue Batybonne No 5,</Line>\n          <Line>lequel nous a déclaré que le jour d'avant hier, à deux heures du</Line>\n          <Line>matin, la nommée Meriem Lashkar, âgée de dix huit ans sans</Line>\n          <Line>profession, sa légitime épouse, est accouulée dans son domicile</Line>\n          <Line>d'un enfant du sexe masculin, qu'il nous présente et auquel il</Line>\n          <Line>donne le prénom de Haim. Espérantation et déclaration</Line>\n          <Line>faite en présence des sieurs Salomon Darnon, âgé de vingt cinq</Line>\n          <Line>ans, menuisier, demeurant rue de Milan et Haare Bottaia, âgé de</Line>\n          <Line>Vingt quatre ans, marchand de grains, demeurant rue d'austrély,</Line>\n          <Line>l'un deux domiciliés à Oran. Et après lecture du présent acte de</Line>\n          <Line>renoncance, les témoins ont déclaré ne savoir ce qui, nous, Greffier de</Line>\n          <Line>l'état civil, avons signé avec le déclarant et le sieur Joseph</Line>\n          <Line>Salas, interprète en cette Mairie.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 121</Line>\n        <Line>Mohammed</Line>\n        <Line>Baba Ali</Line>\n        <Line>Coulouglis</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1908-02-18\">\n        <Paragraph>\n          <Line>En mil huit cent quarante neuf le six Février, à neuf heures et</Line>\n          <Line>demi du matin, devant nous, Jean Félix Renaud Lebon, Maire</Line>\n          <Line>de la ville d'Oran (Algérie) Greffier de l'état civil, en comparu le</Line>\n          <Line>sieur Mohammed Baba Ali, âgé de vingt cinq ans, barbier,</Line>\n          <Line>domicilié et demeurant à Oran rue d'austrély, lequel nous a déclaré</Line>\n          <Line>que le jour d'avant hier, à minuit, la nommée Aïcha Mustapha,</Line>\n          <Line>âgée de vingt deux ans, sans profession, sa légitime épouse, est accou-</Line>\n          <Line>chée dans son domicile du sexe masculin qu'il nous</Line>\n          <Line>prenait et donne le prénom de Mohammed.</Line>\n          <Line>Esprétentation et déclaration faite en présence des sieurs</Line>\n          <Line>Hamadi Aouda, âgé de trente ans jardinier, demeurant</Line>\n          <Line>rue Meurt Babes, et Hanen Omari, âgé de vingt quatre ans</Line>\n          <Line>sellier, demeurant, rue d'austrély, tous deux domiciliés</Line>\n          <Line>à Oran. Et après lecture du présent acte de renoncance le sieur</Line>\n          <Line>Hanen Omari a signé avec nous Greffier de l'état civil et le sieur</Line>\n          <Line>Joseph Salas interprète en cette Mairie. Les autres comparans ont</Line>\n          <Line>déclaré ne savoir ce qui</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/1eec3e57284af602046ef599.png",
+    "sha256": "4d9133357a840c93466d43ce9a93aa2115ce7f1f534e6ebd0b310a078c674574",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.139648,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "987ce15196ad2c06d0fa8d8851fcab7eb6d647db161f81fa64ea03961072c638",
+    "visual_hash": "d710ff22209e5133a1575401d36367459941ddb43ba5825e8a19b834895a162f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.066845041990746,
+  "load_seconds": 2.2437465409748256,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 2735210496,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1242,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "265520b55af85749ed19f164",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0121.jpg",
+    "canvas_id": "ark:/61561/8bf850d827da8f1833e94968d9f234a8/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8bf850d827da8f1833e94968d9f234a8/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8bf850d827da8f1833e94968d9f234a8",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "SARAL, LOUISE, THERESE, JOSEPHINE"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0121.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/265520b55af85749ed19f164.jpg",
+      "sha256": "5e43c1446e08620337430974fce466a5319bf9ebe2340a50fe75ecf6d2da6345",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.13707,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0c244c4b7fd375736dce899eb51253216a6bfef155bb5d5eeb6298257cc1b9d9",
+      "visual_hash": "54ff78fd2ffd279220284f423fe50cc23a7f34ae7ddc2c456505074dd7258470",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5e43c1446e08620337430974fce466a5319bf9ebe2340a50fe75ecf6d2da6345",
+    "bytes": 1183065,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/1eec3e57284af602046ef599.png",
+    "page_id": "1eec3e57284af602046ef599",
+    "side": "right",
+    "crop_box": [
+      2161,
+      0,
+      4483,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/265520b55af85749ed19f164.jpg",
+    "crop_sha256": "4d9133357a840c93466d43ce9a93aa2115ce7f1f534e6ebd0b310a078c674574"
+  }
+}

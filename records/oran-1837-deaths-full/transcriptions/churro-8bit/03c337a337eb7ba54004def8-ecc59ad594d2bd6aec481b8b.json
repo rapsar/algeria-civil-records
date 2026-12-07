@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7778aed188382a94d3c3e7f150a5bde1e345dcea3e2dcb1de57e34cf3005e907",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ecc59ad594d2bd6aec481b8b",
+  "page_id": "03c337a337eb7ba54004def8",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a death declaration and a subsequent entry concerning Josef Cohes.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>68</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>que hier, à huit heures du matin, il est décédé</Line>\n        <Line>au Suidit domicile, le nommé Haim Esmero,</Line>\n        <Line>son père, âgé de soixante ans.</Line>\n        <Line>Cette déclaration faite en présence des</Line>\n        <Line>Sieurs Joseph Bitton, âgé de vingt-sept ans,</Line>\n        <Line>négociant, demeurant à Oran, rue Napoléon,</Line>\n        <Line>&amp; Elias Darmon, âgé de quarante-six</Line>\n        <Line>ans, demeurant rue de Zurich, n° 2.</Line>\n        <Line>Eh ont le Comparant &amp; les</Line>\n        <Line>témoins signé avec nous, officier</Line>\n        <Line>de l'Etat-civil, le présent acte de</Line>\n        <Line>Décès, ainsi que le Sire Emanuel</Line>\n        <Line>Nation, Interprète de la Sous-Intendance</Line>\n        <Line>civile d'Oran, après lecture faite &amp;c.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Joseph Bitton</Line>\n        <Line>Le maire.</Line>\n        <Line>P. Lefsepag</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 137.</Line>\n        <Line>La femme</Line>\n        <Line>Ester</Line>\n        <Line>âgée de Cent</Line>\n        <Line>ans</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit Cent trente-sept, le</Line>\n          <Line>Vingt et un Septembre, à une heure après</Line>\n          <Line>midi, devant nous, Charles-Lazare Lefebvre,</Line>\n          <Line>maire, officier de l'Etat-civil à Oran (Algérie),</Line>\n          <Line>est comparu le Sire Josef Cohes, -</Line>\n          <Line>âgé de trente-six ans, fabricant de Savon,</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/03c337a337eb7ba54004def8.png",
+    "sha256": "7778aed188382a94d3c3e7f150a5bde1e345dcea3e2dcb1de57e34cf3005e907",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.120255,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ab3c398049cc93bd8620d3a55d10534e7bcdaa13d4334aa7a80ff2ff543823e5",
+    "visual_hash": "558213fabda12c124917db14b1e0e68072a1c0026fb832842c3b6a447992b2e6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 32.05814979200659,
+  "load_seconds": 2.3280951250053477,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2912419840,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 643,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "af5a4e515f8ced0f24cdff28",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0669.jpg",
+    "canvas_id": "ark:/61561/788dacd896d1c1cbd47743841c0580d0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-788dacd896d1c1cbd47743841c0580d0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-788dacd896d1c1cbd47743841c0580d0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "ESMERO, HAIM"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0669.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "8d8adf488422e6b20ea19a6fef70d040c789a1754604b786029051626e309f46",
+    "bytes": 858360,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/03c337a337eb7ba54004def8.png",
+    "page_id": "03c337a337eb7ba54004def8",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/af5a4e515f8ced0f24cdff28.jpg",
+    "crop_sha256": "7778aed188382a94d3c3e7f150a5bde1e345dcea3e2dcb1de57e34cf3005e907"
+  }
+}

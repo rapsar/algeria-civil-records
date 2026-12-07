@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8f60db654f9fe1f9c00b4d290b6a67a6edab1850b454b43607b9ac5d9712a07d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "24037727ae78691eeb5a39d0",
+  "page_id": "df64b4c2776b7a967db9f49d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Transcription of two marriage records from Orleans, dated November 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1271</Line>\n        <Line>Isabella Catharina</Line>\n        <Line>Serez</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-26\">\n        <Paragraph>\n          <Line>Adjouré Boivin. = Par entretail conforme, le Capitaine Commandant la</Line>\n          <Line>Place, faisant fonctions d'officier de l'Etat civil. Signé Boivin. Et de cette</Line>\n          <Line>transcription, nous avons dessé le présent acte que nous avons Signé</Line>\n          <Line>L'Adjoint délégué</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le Vingt Six Novembre à</Line>\n          <Line>quatre heures du Soir, devant nous Pierre Nicolas Edouard</Line>\n          <Line>David, Adjoint délégué pour remplir les fonctions de Maire et</Line>\n          <Line>d'officier de l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Pascal Monfort, âgé de trente ans</Line>\n          <Line>Nièce Pinera, âgé de trente ans, tous deux Journaliers,</Line>\n          <Line>domiciliés et demeurant à Marguentah Jaubourg d'Oran,</Line>\n          <Line>lesquels nous ont déclaré que la nommée Isabella Catharina</Line>\n          <Line>Suze, célibataire, âgée de trente ans, Nativé d'</Line>\n          <Line>Altea (Espagne) Domicilié, est d'un jour, Nativé</Line>\n          <Line>d'Oran, fille de Pierre incombe de Francisco Serez, célibataire, âgé</Line>\n          <Line>de trente ans, Nativé d'Altea (Espagne), Domicilié, âgé</Line>\n          <Line>dix heures du matin au domicile Maternel à Marguen-</Line>\n          <Line>tah. Lecture faite, les comparant et sachant Signer, Nous Offi-</Line>\n          <Line>cier de l'Etat civil avons Signé avec l'Interprète approuvant</Line>\n          <Line>la nature de Nous nuptes nuls. L'Adjoint délégué</Line>\n          <Line>M Valentin</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Edouard David</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1272</Line>\n        <Line>Nicolas</Line>\n        <Line>Bueda</Line>\n        <Line>Espagnole.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le Vingt Sept Novembre</Line>\n          <Line>à Sept heures du Matin, devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, Adjoint délégué pour remplir les fonctions</Line>\n          <Line>de Maire et d'officier de l'Etat civil de la Ville</Line>\n          <Line>d'Oran, sont comparus les Sieurs Antonio Bueda,</Line>\n          <Line>âgé de vingt sept ans, Journalier, domicilié et demeurant à</Line>\n          <Line>Oran, rue Mustapha, Manuel Martinez, Cantinier,</Line>\n          <Line>âgé de vingt trois ans, domicilié et demeurant à Oran</Line>\n          <Line>rue d'Austerlitz, lesquels nous ont déclaré que la nom-</Line>\n          <Line>mée Nicolas Bueda, âgée de vingt ans, née</Line>\n          <Line>à Murcia (Espagne) fille de Juan de Francisco</Line>\n          <Line>Sanchez, fille Voumise, sont du premier comparant,</Line>\n          <Line>est Décédé hier Vingt six courant, au Son domicile</Line>\n          <Line>Rue d'Austerlitz à cinq heures du matin. Et</Line>\n          <Line>Lecture faite, les comparants ayant dit ne Sa-</Line>\n          <Line>voir Signer, Nous officier de l'Etat civil avons</Line>\n          <Line>Signé avec l'Interprète.</Line>\n          <Line>L'Adjoint délégué</Line>\n          <Line>M Valentin</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Edouard David</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/df64b4c2776b7a967db9f49d.png",
+    "sha256": "8f60db654f9fe1f9c00b4d290b6a67a6edab1850b454b43607b9ac5d9712a07d",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.181946,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "fb118ca19474dbe3d31cd408a8093352e13014369357ea7e08546a071ff92327",
+    "visual_hash": "e567a442faaa6d97ada376cb6e3b9f8422dfb6dd18cb483d89d554ccee3620c6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.29661699999997,
+  "load_seconds": 1.9991795839998758,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2939076608,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1233,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "43e5c91197fda863f5c3e6ea",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0665.jpg",
+    "canvas_id": "ark:/61561/cec76bb8e40cbcb9a7592d1528714c06/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-cec76bb8e40cbcb9a7592d1528714c06/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-cec76bb8e40cbcb9a7592d1528714c06",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "RUEDA, NICOLASSA"
+    },
+    "declared_width": 4315,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0665.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4315,
+    "info_height": 3168,
+    "width": 4315,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/43e5c91197fda863f5c3e6ea.jpg",
+      "sha256": "2e1840d823da3f56f0893d1e332329ed98e9760105b72ee92368cb29f2c59740",
+      "width": 4315,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.179245,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "36dc93773cb3764f0722386059416805f281cec7dedb9a1372027ead62d9f111",
+      "visual_hash": "0f86c3e54fa6bc9db671a7c57afe0eca6c6ce6bf51a6da3d1c1f9c4a8a06f45b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2e1840d823da3f56f0893d1e332329ed98e9760105b72ee92368cb29f2c59740",
+    "bytes": 1165968,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/df64b4c2776b7a967db9f49d.png",
+    "page_id": "df64b4c2776b7a967db9f49d",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/43e5c91197fda863f5c3e6ea.jpg",
+    "crop_sha256": "8f60db654f9fe1f9c00b4d290b6a67a6edab1850b454b43607b9ac5d9712a07d"
+  }
+}

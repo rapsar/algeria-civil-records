@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e90c49a7819a1ea9721c8ce189cbcb1a155dd329d7ed188107812b6ac3e4c20a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5cf04db4d87276c6938cd12a",
+  "page_id": "7a5adbfd635ece9c1a1723a3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings or declarations from Oyonnax, dated November 1850.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>6</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1185</Line>\n        <Line>Jacques Baudry</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1850-11-18\">\n        <Paragraph>\n          <Line>L'An mil huit Cent cinquante, le dix neuf No-</Line>\n          <Line>vembre à neuf heures du Matin, devant nous Pierre</Line>\n          <Line>Nicolas Edouard David, Adjoint délégué pour rem-</Line>\n          <Line>plir les fonctions de Maire d'officier de l'Etat</Line>\n          <Line>civil de la Ville d'Oyon, sont comparus les Sieurs</Line>\n          <Line>Antoine Benoist, âgé de Vingt cinq Ans, Sergent</Line>\n          <Line>Infirmier major à l'hôpital militaire d'Oyon, et</Line>\n          <Line>Georges Victor Bonastre, âgé de Vingt quatre ans,</Line>\n          <Line>Caporal Infirmier major au dit hôpital, tous deux</Line>\n          <Line>y demeurant, lesquels nous ont déclaré que le nom-</Line>\n          <Line>mé Jacques Baudry, âgé de Vingt cinq ans,</Line>\n          <Line>Natif de Marche sur Rhone / Côte d'Or / fils de</Line>\n          <Line>feu François de feu Françoise Sauverney, Infirm-</Line>\n          <Line>ier soldat de Tousièmè Classe à l'hôpital Soudé,</Line>\n          <Line>y est décédé le dix Sept courant à Six heures</Line>\n          <Line>et demie du Soir. Lecture faite du présent acte de-</Line>\n          <Line>décès, les Comparants ont Signé avec nous of-</Line>\n          <Line>ficiers de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Pierre N. David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1186.</Line>\n        <Line>Jean Benoit</Line>\n        <Line>Gouillon</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1850-11-18\">\n        <Paragraph>\n          <Line>L'An mil huit Cent cinquante le dix neuf No-</Line>\n          <Line>vembre à neuf heures et un quart du Matin, devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, Adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire d'officier de l'Etat</Line>\n          <Line>civil de la Ville d'Oyon, sont comparus les nommés</Line>\n          <Line>Antoine Benoist, âgé de Vingt cinq ans, Sergent</Line>\n          <Line>Infirmier major à l'hôpital militaire d'Oyon,</Line>\n          <Line>et Georges Victor Bonastre, âgé de Vingt quatre</Line>\n          <Line>ans, Caporal Infirmier major au dit hôpital,</Line>\n          <Line>tous deux y demeurant; lesquels nous ont déclaré</Line>\n          <Line>que le nommé Jean Benoit Gouillon,</Line>\n          <Line>âgé de Vingt trois ans, Natif de Chambort sur Cha-</Line>\n          <Line>mefis / Rhône / fils de Clement de de Marthe</Line>\n          <Line>Gouillon, fusilier au Tousièmè huitième de ligne, 1er</Line>\n          <Line>Bataillon, est décédé le dix Sept</Line>\n          <Line>courant à huit heures du Soir, à l'hôpital mili-</Line>\n          <Line>taire Soudé. Et Lecture faite du présent acte de-</Line>\n          <Line>décès, les Comparants ont Signé avec nous officiers</Line>\n          <Line>de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Pierre N. David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/7a5adbfd635ece9c1a1723a3.png",
+    "sha256": "e90c49a7819a1ea9721c8ce189cbcb1a155dd329d7ed188107812b6ac3e4c20a",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.194946,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6f44a2aff79997cc664a3556ed7d69848dd0157ab4746652f339a78110cdf150",
+    "visual_hash": "8afd5261c9bc84b8cfda9ac7e548c1f02a9f426d66215a95fee29c75bcf51341",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.960627000022214,
+  "load_seconds": 2.254608666000422,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2994077696,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1173,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d4c08ab11428cf577e99594a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0643.jpg",
+    "canvas_id": "ark:/61561/88a9e94fb2558849d6bb5321d869f3a1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-88a9e94fb2558849d6bb5321d869f3a1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-88a9e94fb2558849d6bb5321d869f3a1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "BRESSON, FORTUNAT"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0643.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/d4c08ab11428cf577e99594a.jpg",
+      "sha256": "7025adb79f8fedef2fc006bb4595d9f3eaa7743b2905bae31adb7ea3a314ec5f",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.182632,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a531503cc9cf77298f321857e0d5aa3c8f0c796d0e044c5f17ed41ca4557e6c0",
+      "visual_hash": "9d00edf4cf9d72e4efe8c9b38a4d364dbed44bb5ee724a34e734b1f9818eb532",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7025adb79f8fedef2fc006bb4595d9f3eaa7743b2905bae31adb7ea3a314ec5f",
+    "bytes": 1208630,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/7a5adbfd635ece9c1a1723a3.png",
+    "page_id": "7a5adbfd635ece9c1a1723a3",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/d4c08ab11428cf577e99594a.jpg",
+    "crop_sha256": "e90c49a7819a1ea9721c8ce189cbcb1a155dd329d7ed188107812b6ac3e4c20a"
+  }
+}

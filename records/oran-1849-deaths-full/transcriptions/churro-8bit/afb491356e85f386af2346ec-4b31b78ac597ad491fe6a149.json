@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "133cfa64498ce7e3c9fbfc65e178c9e0b2ff6ff886304ed732da0effb874c0a0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "4b31b78ac597ad491fe6a149",
+  "page_id": "afb491356e85f386af2346ec",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from Oran, Algeria, dated October 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 991</Line>\n        <Line>Jose Garcia</Line>\n        <Line>Espegnol</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Mere Elkebir, et dame Menosneta Ortiz, âgée de</Line>\n          <Line>vente un ans, Sans profession, Son épouse, est dédée</Line>\n          <Line>au domicile de ses père et mère à l'âge de trois ans.</Line>\n          <Line>Et lecteur faite du juriste actuel de droit, les comparant</Line>\n          <Line>ont signé avec nous officier de stat civil</Line>\n          <Line>Jacques Aravena J. Antouil, Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1859-10-19\">\n        <DateLine>\n          <Line>L'an mil huit cent quarante neuf le seize octobre</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>à une heure trois quarts du soir, devant nous Jean</Line>\n          <Line>Felix Renaud (Lebon Maire de la ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état civil sont comparus les suive Joaquin</Line>\n          <Line>Pascual, âgé de quarante trois ans, journalier, domicilié</Line>\n          <Line>et demeurant à Oran, place Blanche, et Francisco</Line>\n          <Line>Garcia, âgé de quarante ans, tailleur, domicilié et</Line>\n          <Line>demeurant à Oran, rampe de Madrid; lesquels nous ont</Line>\n          <Line>déclaré qu'hier quinze octobre, à quatre heures du</Line>\n          <Line>soir le nommé Josep Garcia, natif d'Alcyon, province</Line>\n          <Line>d'Alhant Espagne, fils légitime des noms Rafael Garcia,</Line>\n          <Line>âgé de vingt deux ans, porteur d'écus domicilié et demeurant</Line>\n          <Line>à Oran, impasse quadio Bras, et de dame Mariana</Line>\n          <Line>Paç, âgée de huit ans, Sans profession, Son épouse, est</Line>\n          <Line>décédée au domicile de ses père et mère à l'âge de trois</Line>\n          <Line>ans. Et lecteur faite du juriste actuel de droit, le premier</Line>\n          <Line>relevant à dit ne savoir écrire, Nous officier de l'état</Line>\n          <Line>civil avons signé avec le second, et le suivi Joseph Salas</Line>\n          <Line>interprète en cette Maison. Approuvé la valeur d'un</Line>\n          <Line>mot nul.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud</Line>\n          <Line>Le Maire</Line>\n          <Line>D. J. Garcia</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 992</Line>\n        <Line>Ceresa Ecur</Line>\n        <Line>epouse</Line>\n        <Line>Jorro</Line>\n        <Line>Espegnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-19\">\n        <DateLine>\n          <Line>L'an mil huit cent quarante neuf le seize octobre</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>à deux heures du soir, devant nous, Jean Felix Renaud</Line>\n          <Line>(Lebon Maire de la ville d'Oran (Algérie) officier de l'état</Line>\n          <Line>civil, sont comparus les suive Cristobal Jorro, âgé de</Line>\n          <Line>trente six ans, journalier, domicilié et demeurant d'Oran,</Line>\n          <Line>plateau de l'arsenal, et Antonio Bolorinos, âgé de</Line>\n          <Line>Vingt quatre ans, journalier, domicilié et demeurant à</Line>\n          <Line>Oran rue de Moscou. lesquels nous ont déclaré qu'hier quinze</Line>\n          <Line>octobre, à neuf heures du soir, la nommée Ceresa Ecur</Line>\n          <Line>Natrice de Calpe, province d'Alhant (Espagne) épouse</Line>\n          <Line>légitime du premier déclarant, Sans profession, est décédée</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/afb491356e85f386af2346ec.png",
+    "sha256": "133cfa64498ce7e3c9fbfc65e178c9e0b2ff6ff886304ed732da0effb874c0a0",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.200867,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d990a11a906cb6dbf74a4490998baad657bd67fa512e536d59b6527c56715e13",
+    "visual_hash": "8dd503c17d53eee46b59e0256c67f1ad247cb0e7ac76283ee9236eb4cc084a6d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.85508250002749,
+  "load_seconds": 2.051854999968782,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2611838976,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1217,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "014e68a85bcb3b47e6ba11eb",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0304.jpg",
+    "canvas_id": "ark:/61561/06d335fd4eaf0260650c39415179a1b6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-06d335fd4eaf0260650c39415179a1b6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-06d335fd4eaf0260650c39415179a1b6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MIRANE, [SANS]"
+    },
+    "declared_width": 4315,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0304.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4315,
+    "info_height": 3168,
+    "width": 4315,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/014e68a85bcb3b47e6ba11eb.jpg",
+      "sha256": "1544a41e064a5495bd95a26f8288539a4046acd0a1ec74c315a17d3469fd2ec2",
+      "width": 4315,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.172073,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e91af7dac197ee11168dfd010291b1295404ca25f1616c58f572f9e548dedd30",
+      "visual_hash": "12db7fba23a49d0038266e8fc35098ef7ec7c0a2bf50bb7aa472d49200c83d34",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1544a41e064a5495bd95a26f8288539a4046acd0a1ec74c315a17d3469fd2ec2",
+    "bytes": 1221394,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/afb491356e85f386af2346ec.png",
+    "page_id": "afb491356e85f386af2346ec",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/014e68a85bcb3b47e6ba11eb.jpg",
+    "crop_sha256": "133cfa64498ce7e3c9fbfc65e178c9e0b2ff6ff886304ed732da0effb874c0a0"
+  }
+}

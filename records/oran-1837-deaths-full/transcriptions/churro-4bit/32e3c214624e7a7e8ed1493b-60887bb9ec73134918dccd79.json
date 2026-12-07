@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0ce5f5a20fafec459c0c0ca83e90f13eb20eab389506d99661a511cf0cbfa8cf",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "60887bb9ec73134918dccd79",
+  "page_id": "32e3c214624e7a7e8ed1493b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Declaration related to a declaration made by Abraham Achrine.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>40</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Ferahie Chich. âgée de dix-huit ans, demeurant dans</Line>\n        <Line>la même maison.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Cette déclaration faite en présence du Sieur Abraham</Line>\n        <Line>Achrine, âgé de vingt-quatre ans, Marchand de</Line>\n        <Line>comestibles, demeurant impasse Tarriss, N°7.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le présent acte de décès signé par nous, officier de</Line>\n        <Line>l'Etat-Civil, et le Sieur Jouvet abraham, sous-inspecteur</Line>\n        <Line>de police faisant fonctions d'interprète, les comparant</Line>\n        <Line>et témoin ayant déclaré me le Savoir, après lecture.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire,</Line>\n        <Line>P. Lefebvre</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 87.</Line>\n        <Line>Mouchi</Line>\n        <Line>Ben Zchou.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil neuf huit Cent trente-sept, le seize</Line>\n        <Line>Guillet, à neuf heures du matin, devant nous,</Line>\n        <Line>Charles-Fascal Lesbeys, maire, officier de</Line>\n        <Line>l'Etat-civil à oran (afrigue), est comparu:</Line>\n        <Line>Le Sieur Jacob ben Zchou, âgé de</Line>\n        <Line>Vingt ans, porteur d'eau, rue d'australitzy N°13,</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Lequel nous a déclaré que hier, à Dix</Line>\n        <Line>heures du matin, il est décédé, au domicile</Line>\n        <Line>paternel &amp; maternel, le nommé Mouchi,</Line>\n        <Line>âgé de deux ans, fils du dudit, &amp; Je</Line>\n        <Line>Segueda ben Zadoun, sa femme,</Line>\n        <Line>âgée de dix-huit ans, demeurant</Line>\n        <Line>à la même maison.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Cette déclaration faite en présence</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 35.25468187500519,
+  "load_seconds": 1.7825514169962844,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2896543744,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 719,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c3c556f57517c79d2512a09f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0643.jpg",
+    "canvas_id": "ark:/61561/7dea42d370ca2a64829c12d5fd4d0e7b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7dea42d370ca2a64829c12d5fd4d0e7b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7dea42d370ca2a64829c12d5fd4d0e7b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BEN ICHOU, MOUCHI"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0643.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "9de63483664f3c8883c8c75e28ab2b66681392816cd4ebcfa61f99fb9d2226da",
+    "bytes": 780700,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/32e3c214624e7a7e8ed1493b.png",
+    "page_id": "32e3c214624e7a7e8ed1493b",
+    "side": "right",
+    "crop_box": [
+      2077,
+      0,
+      4314,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/c3c556f57517c79d2512a09f.jpg",
+    "crop_sha256": "0ce5f5a20fafec459c0c0ca83e90f13eb20eab389506d99661a511cf0cbfa8cf"
+  }
+}

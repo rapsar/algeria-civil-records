@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b52fbe1182557e769974412160d6545d34c132200c7aa8fa5cf453ccbfa53065",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "78a00c5e2e5f811c314e0141",
+  "page_id": "bdddfa7aafb8a28da911e8fe",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 357</Line>\n        <Line>Mouchi</Line>\n        <Line>Koulfoun</Line>\n        <Line>Maëtite</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>ans, journalier, domicilié et demeurant à Oran impasse</Line>\n          <Line>Philippe, et Marcelo Ruis, âgé de quarante quatre</Line>\n          <Line>ans, journalier, domicilié et demeurant à Oran impasse</Line>\n          <Line>Philippe ; lesquels nous ont déclaré que hier</Line>\n          <Line>vingt-quatre avril à dix heures du soir, le nommé</Line>\n          <Line>Jines Audlo, né à Elche province d'Alicante (Espagne)</Line>\n          <Line>fils du premier Déclarant et de Vicenta Castel, âgée</Line>\n          <Line>de trente six ans, sans profession son épouse, est</Line>\n          <Line>décédé au domicile de ses père et mère à l'âge</Line>\n          <Line>de cinq ans. Et lecture faite du présent acte de</Line>\n          <Line>décès les déclarans ont dûs ne savoir écrire, nous</Line>\n          <Line>officiers de l'état civil avons signé avec le sieur</Line>\n          <Line>Joseph Salas Interprète en cette mairie. Approuvé</Line>\n          <Line>le mot d'ix surchargé</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Ph. Renaud (debon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>N</Line>\n        <Line>18</Line>\n        <Line>3</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 358</Line>\n        <Line>Antoine</Line>\n        <Line>Lavier</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt-cinq</Line>\n          <Line>avril, à deux heures du soir, devant nous Jean Félix</Line>\n          <Line>Renaud Lebon, maire de la ville d'Oran (Algérie), officier</Line>\n          <Line>de l'état civil, sont comparus, les sieurs Jacob Katan</Line>\n          <Line>âgé de quarante ans, Marchand Ambulant, domicilié</Line>\n          <Line>et demeurant à Oran Place, et Isaac Benhaim,</Line>\n          <Line>âgé de vingt-neuf ans, bijoutier, domicilié et demeurant</Line>\n          <Line>à Oran rue d'aristide N°7. lesquels parlant français</Line>\n          <Line>nous ont déclaré que hier à quatre heures du soir</Line>\n          <Line>le nommé Mouchi Koulfoun, né à Tetuan (Maroc)</Line>\n          <Line>fils de feu Isaac Koulfoun, et de Rahel Oriente,</Line>\n          <Line>âgée de quarante ans, domiciliée et demeurant à Tetuan ;</Line>\n          <Line>est décédé en son domicile à Oran rue de vienne à</Line>\n          <Line>l'âge de vingt-quatre ans. Et lecture faite du présent</Line>\n          <Line>acte de décès les déclarants ont signé avec nous</Line>\n          <Line>officiers de l'état civil. + blanche.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud (debon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>27 392</Line>\n        <Line>Le Maire</Line>\n        <Line>18</Line>\n        <Line>3</Line>\n        <Line>117157</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt-six</Line>\n          <Line>avril à huit heures du matin, devant nous Jean</Line>\n          <Line>Félix Renaud Lebon, maire de la ville d'Oran (Algérie)</Line>\n          <Line>officiers de l'état civil, sont comparus, les sieurs Adolphe</Line>\n          <Line>Crozet, âgé de vingt neuf ans, Elève d'administration</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>3</Line>\n        <Line>117158</Line>\n        <Line>Le Maire</Line>\n        <Line>18</Line>\n        <Line>3</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/bdddfa7aafb8a28da911e8fe.png",
+    "sha256": "b52fbe1182557e769974412160d6545d34c132200c7aa8fa5cf453ccbfa53065",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.119415,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "03feb182800c2b07d59d73871d45103e83c46f4ed19b6e46c3999572cf15c534",
+    "visual_hash": "db5099e9ee1ef4a049a5575d252c725aa65c7edfc5dd2138355201d53dc06a49",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.25300712499302,
+  "load_seconds": 2.0765386249986477,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1847443456,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1267,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f058a9c8fcf64018f59c6836",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0504.jpg",
+    "canvas_id": "ark:/61561/5d70da03043e9dfa549134a0dc576e0a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5d70da03043e9dfa549134a0dc576e0a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5d70da03043e9dfa549134a0dc576e0a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "KALFOUN, MOUCHI"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0504.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/f058a9c8fcf64018f59c6836.jpg",
+      "sha256": "30a7266bd735a843f8348f71b6ad6415b36ebb0bc5368581e3e1b3647332ddcc",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.114624,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "635ea2da096289652cae0a4ea373558180937f7b0a84a3a6e78b41d82953ceb3",
+      "visual_hash": "f5a9dcde09caec6115e98311729b32ad7e7c307ed59798738ad288f385880f84",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "30a7266bd735a843f8348f71b6ad6415b36ebb0bc5368581e3e1b3647332ddcc",
+    "bytes": 983028,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/bdddfa7aafb8a28da911e8fe.png",
+    "page_id": "bdddfa7aafb8a28da911e8fe",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/f058a9c8fcf64018f59c6836.jpg",
+    "crop_sha256": "b52fbe1182557e769974412160d6545d34c132200c7aa8fa5cf453ccbfa53065"
+  }
+}

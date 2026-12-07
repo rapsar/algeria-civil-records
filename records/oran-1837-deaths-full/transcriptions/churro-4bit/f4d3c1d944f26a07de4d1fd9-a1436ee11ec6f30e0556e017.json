@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "65f564ec638c73c90e5e2a1ecfc551b2a6491eb2ec329e85fe3b2ed6da7134f5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a1436ee11ec6f30e0556e017",
+  "page_id": "f4d3c1d944f26a07de4d1fd9",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Extract from a French administrative or legal record from the late 18th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>Sont Comparut; Les Sieurs Herbellot Jean Baptiste, âgé de</Line>\n        <Line>Vingt-quatre ans, Sergent au 47<Emphasis type=\"underline\">me</Emphasis> Régiment de ligne, en garnison</Line>\n        <Line>à Oran, et Guillaume Nicolas, âgé de Vingt-quatre ans,</Line>\n        <Line>Musicien au dix <Emphasis type=\"underline\">P</Emphasis>régim<Emphasis type=\"underline\">e</Emphasis>n<Emphasis type=\"underline\">t</Emphasis>, Lesquels Nous</Line>\n        <Line>ons Déclaré qu'aujourd'hui, à trois heures du matin, en</Line>\n        <Line>décidé au domicile Maternel, Sis rue Dreode N<Emphasis type=\"underline\">o</Emphasis> 16, le</Line>\n        <Line>Nommé Nicolas, né en Cette Ville, le dix Juin du</Line>\n        <Line>Courant Mois, fils de père inconnu, et de Demoiselle</Line>\n        <Line>Victoria Estrada, âgée de trente-six ans, Nativé de Monttarel</Line>\n        <Line>Departement de Barcelone (Espagne), demeurant rue de Dreode, N<Emphasis type=\"underline\">o</Emphasis> 16.</Line>\n        <Line>Comme les comparans, après lecture du présent acte de</Line>\n        <Line>Dece?, Signé avec nous, Officier de l'Etat-Civil.</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>province</Line>\n        <Line>rayé nul à la dipieuse</Line>\n        <Line>ligne</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lehepat</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Bonville</Line>\n        <Line>Guillaume</Line>\n        <Line>Le Maire.</Line>\n        <Line>P. Lehepat</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 77.</Line>\n        <Line>Jathma Bourricha.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an Mil huit Cent trente-sept, le Vingt-Cinq Juin à huit</Line>\n        <Line>heures du Matin, Devant nous Charles-Pascal Lesseps, Maire</Line>\n        <Line>Officier de l'Etat-Civil à Oran (Afrique), Sont Comparut</Line>\n        <Line>Les Sieurs Kaddour Bourricha, âgé de Quarante ans, Soldat</Line>\n        <Line>au Corps des Spahis Réguliers d'Oran, demeurant rue de Monttarel</Line>\n        <Line>Sans numéro, et Demouch ben-Kaïda, âgé de trente-Cinq ans</Line>\n        <Line>Marechal des Logis au Corps des Spahis Réguliers d'Oran, en</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 29.730036791999737,
+  "load_seconds": 1.3060091250008554,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 3257663488,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 849,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "33dadf959c1fd846332b2b2e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0639.jpg",
+    "canvas_id": "ark:/61561/fb702decd03bdd0a0e669f8f8265ad8f/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-fb702decd03bdd0a0e669f8f8265ad8f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-fb702decd03bdd0a0e669f8f8265ad8f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BEN KALIFA, STHER"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0639.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "1f06d2c2a5324a84c524c23a509c6c18ba4c151504382d811c61b670058bbda8",
+    "bytes": 902403,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/f4d3c1d944f26a07de4d1fd9.png",
+    "page_id": "f4d3c1d944f26a07de4d1fd9",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/33dadf959c1fd846332b2b2e.jpg",
+    "crop_sha256": "65f564ec638c73c90e5e2a1ecfc551b2a6491eb2ec329e85fe3b2ed6da7134f5"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "37b18581c4bfd903e0e91701c98c05fd1ed1b667a7db854a0d9a0bc068c28d30",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0a0ac99e7b08c72a7b75d072",
+  "page_id": "a0e5e0babb333cd691119737",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page on lined paper, with a fiscal stamp on the left margin.</PhysicalDescription>\n    <Description>Record of an inquiry by Edouard David, adjoint to the civil register of Dijon, concerning the death of Jean Castel, dated December 31, 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>65</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1420</Line>\n        <Line>Jean</Line>\n        <Line>Castel</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-31\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante et trente un</Line>\n          <Line>Décembre à une heure de relevée, Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, adjoint délégué pour</Line>\n          <Line>remplir les fonctions de maire et officier de l'Etat</Line>\n          <Line>civil de la Ville d'Oran, sont comparus les Sieurs An-</Line>\n          <Line>toine Bonneu, âgé de vingt cinq ans, Sergent</Line>\n          <Line>Inférieur Major à l'hôpital militaire d'Oran, et</Line>\n          <Line>Georges Victor Bonarthe, âgé de vingt quatre ans,</Line>\n          <Line>Caporal Inférieur Major au dit Hôpital, tous</Line>\n          <Line>deux y demeurant, lesquels nous ont déclaré que</Line>\n          <Line>le nommé Jean Castel âgé de trente trois ans,</Line>\n          <Line>natif de Cagnes (Var), fide de Michel Ange et de</Line>\n          <Line>Marie Lambert, ex Chasseur au troisième Bataillon</Line>\n          <Line>légier d'Afrique, est décédé le vingt six Novembre</Line>\n          <Line>dernier à quatre heures du matin, à l'hôpital</Line>\n          <Line>militaire susdit. Lecture faite, les comparants</Line>\n          <Line>ont signé avec nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>Le présent Registre des décès de l'année courante</Line>\n        <Line>contenant deux cent cinquante trois actes, commençant</Line>\n        <Line>par le numéro onze cent soixante sept, a été clos et</Line>\n        <Line>terminant par le numéro quatre cent vingt, a</Line>\n        <Line>été clos et arrêté par nous, adjoint délégué pour</Line>\n        <Line>remplir les fonctions de Maire et d'officier de</Line>\n        <Line>l'Etat civil, aujourd'hui trente un décembre mil</Line>\n        <Line>huit cent cinquante.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'adjoint délégué</Line>\n        <Line>Edouard David</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>documents requis</Line>\n        <Line>L'adjoint</Line>\n        <Line>Edouard David</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/a0e5e0babb333cd691119737.png",
+    "sha256": "37b18581c4bfd903e0e91701c98c05fd1ed1b667a7db854a0d9a0bc068c28d30",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.139069,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "596c67b7d85af0f337ea7e105a36cfba5aac199d5ab7c322631f722d323eb8b1",
+    "visual_hash": "9d68a315b9742f0d0d8ac72d498a98387386597e97ceb891be2fcd1b348d5996",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.88090129200009,
+  "load_seconds": 2.059569959000328,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2689744896,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 907,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "16f7c11957676923ae99ecb1",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0022.jpg",
+    "canvas_id": "ark:/61561/f64cc0069579609956aaa2731d7da40d/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f64cc0069579609956aaa2731d7da40d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f64cc0069579609956aaa2731d7da40d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "CASTEL, JEAN"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0022.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/16f7c11957676923ae99ecb1.jpg",
+      "sha256": "ae270528ef420f82e94c59eed56bc0b820b575cdd390f24cfbf0a725bee4686a",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.161972,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "62b6489f4dabdd0f9c2a4f935e2397874a1ee82241865df473b6d34cce7cc58c",
+      "visual_hash": "baa2cd969a86352b61a2c7e24c341ee0695bd2a223276c3402c2773ecda82026",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ae270528ef420f82e94c59eed56bc0b820b575cdd390f24cfbf0a725bee4686a",
+    "bytes": 1095722,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/a0e5e0babb333cd691119737.png",
+    "page_id": "a0e5e0babb333cd691119737",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4312,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/16f7c11957676923ae99ecb1.jpg",
+    "crop_sha256": "37b18581c4bfd903e0e91701c98c05fd1ed1b667a7db854a0d9a0bc068c28d30"
+  }
+}

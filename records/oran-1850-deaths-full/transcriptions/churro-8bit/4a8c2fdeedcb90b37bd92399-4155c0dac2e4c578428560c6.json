@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7c0e865459ff510855a1c95c90cdb0389620bcd48c24c33f99c961c721395c67",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "4155c0dac2e4c578428560c6",
+  "page_id": "4a8c2fdeedcb90b37bd92399",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of testimony from an 1858 French court, detailing witness statements.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1327</Line>\n        <Line>Joachim</Line>\n        <Line>Lebouhellec</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-08\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante, le neuf Dé-</Line>\n          <Line>cembre à neuf heures du matin devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire d'Officiel</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les Sieurs Antoine Benoist, âgé de vingt cinq</Line>\n          <Line>ans, sergent inférieur major à l'hôpital</Line>\n          <Line>militaire d'Oran, et Georges Victor Bonnette,</Line>\n          <Line>âgé de vingt quatre ans, Caporal inférieur</Line>\n          <Line>major au dit Hospital, tous deux y demeu-</Line>\n          <Line>rant, lesquels nous ont déclaré que le nom-</Line>\n          <Line>mé Joachim Lebouhellec, âgé de Cinquante</Line>\n          <Line>quatre ans, Nativé de Demingo, Canton de Pontivy</Line>\n          <Line>(Morbihan) /fils de Pierre inconnu et de Marguerite Lebouhellec</Line>\n          <Line>Sergeant major surveillant de 1<Emphasis type=\"underline\">ère</Emphasis> Classe à l'atelier n° 3</Line>\n          <Line>des condamnés aux travaux publics, est décédé le sept dé-</Line>\n          <Line>cembre courant à six heures du soir au dit Hospital. Il</Line>\n          <Line>lecture faite, les Comparants ont signé avec nous officier</Line>\n          <Line>de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>P. Martin</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1328</Line>\n        <Line>franisco</Line>\n        <Line>Rodrigues</Line>\n        <Line>=</Line>\n        <Line>Espagnol</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-08\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante, le neuf Décem-</Line>\n          <Line>bre, à une heure après midi devant nous Pierre</Line>\n          <Line>Nicolas Edouard David, adjoint délégué pour</Line>\n          <Line>remplir les fonctions de Maire à d'Officiel de</Line>\n          <Line>l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Juan Rodrigues, âgé de trente</Line>\n          <Line>huit ans, de Jaïme Rodrigues, âgé de trente</Line>\n          <Line>huit ans, tous deux Journaliers Domiciliés et</Line>\n          <Line>demeurant à Oran, rue Fontebba; lesquels</Line>\n          <Line>nous ont déclaré que le nommé Francisco</Line>\n          <Line>Rodrigues, âgé de six ans, Nativé d'Alger,</Line>\n          <Line>(Algérie) /fils du premier déclarant, et de son épouse</Line>\n          <Line>Antonia Terrano, Domicilant avec lui, est décédé</Line>\n          <Line>hier huit courant à Dix heures du matin, au</Line>\n          <Line>Domicile de ses Auteurs, rue Fontebba. Il</Line>\n          <Line>lecture faite du présent acte de décès, les comparants</Line>\n          <Line>ayant dit ne savoir signer, nous officier de l'Etat</Line>\n          <Line>civil avons signé avec l'Interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>P. Martin</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>W. Delmas</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/4a8c2fdeedcb90b37bd92399.png",
+    "sha256": "7c0e865459ff510855a1c95c90cdb0389620bcd48c24c33f99c961c721395c67",
+    "width": 2239,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.212189,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "17643b06239c61d6327a42dfb1c79c8064cc908ad3241b80d09cad969a86fd3b",
+    "visual_hash": "33746f64a545aef32704ccd8b8ae3eebdb29fb6f708c0907d2c758568484986d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.419420917000025,
+  "load_seconds": 2.0352117079996788,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2313404416,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1188,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5b2a1f991878f2e24d1b1c84",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0679.jpg",
+    "canvas_id": "ark:/61561/517d635ff1a76f8c830b9004e9f02a46/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-517d635ff1a76f8c830b9004e9f02a46/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-517d635ff1a76f8c830b9004e9f02a46",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "RODRIGUES, FRANCISCO"
+    },
+    "declared_width": 4319,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0679.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4319,
+    "info_height": 3168,
+    "width": 4319,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/5b2a1f991878f2e24d1b1c84.jpg",
+      "sha256": "e56857bf485b8b37ab8de13956b03c8df71e7101104c3be5241eafea11cfe709",
+      "width": 4319,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.218307,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2a41b805d01876855f39d546ff36944e046e994d63dc308dcd1fbda527757675",
+      "visual_hash": "67805a220fb6fc2c44c89f6b4a988a3f68fd5b8ddb7d87bb2c0b56de3858a1c9",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e56857bf485b8b37ab8de13956b03c8df71e7101104c3be5241eafea11cfe709",
+    "bytes": 1236608,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/4a8c2fdeedcb90b37bd92399.png",
+    "page_id": "4a8c2fdeedcb90b37bd92399",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2239,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/5b2a1f991878f2e24d1b1c84.jpg",
+    "crop_sha256": "7c0e865459ff510855a1c95c90cdb0389620bcd48c24c33f99c961c721395c67"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4b5170d500713318f42c22d5aacd8ddae8a2f9a24be0b4bb673e518612675d47",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "9e8b80d7ba6dc0bdd2b5bc69",
+  "page_id": "7cd54b61c2df9aa2f627de0f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a notary's book.</PhysicalDescription>\n    <Description>Record of a declaration made by Abdellah concerning his death, and a subsequent entry by Charles Pascal Temps regarding a marriage.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>16/97</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 861.</Line>\n        <Line>Catherine</Line>\n        <Line>Bastoule</Line>\n        <Line>veuve</Line>\n        <Line>Delapierre.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Oran, lesquels nous ont déclaré le</Line>\n        <Line>qu huit vingt-quatre novembre présente</Line>\n        <Line>année, à deux heures du soir, le nom-</Line>\n        <Line>mé Abdellah, natif de l'empire du Maroc,</Line>\n        <Line>sans profession, demeurant à la Grande</Line>\n        <Line>mosque rue Philippe a Oran et décédé</Line>\n        <Line>au dit lieu à l'âge de quarante ans, et</Line>\n        <Line>lecture faite du présent acte de décès signé</Line>\n        <Line>sous autres renseignemens, le premier con-</Line>\n        <Line>paraît et déclare ne savoir écrire. Nous</Line>\n        <Line>Officiers de l'état civil; avons signé le second</Line>\n        <Line>tous parleur français</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Mohamed</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Cézepel</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'avoué huit cent quarante sept, le vingt-cinq</Line>\n        <Line>Novembre à une heure de ce soir, devant nous</Line>\n        <Line>Charles Pascal Temps, Maire de la ville d'Oran</Line>\n        <Line>(Algérie) officier de l'état civil, Pont compains</Line>\n        <Line>les Sieurs Etienne Boucharel, âgé de cinquante</Line>\n        <Line>un ans, maçon, domicilié et demeurant</Line>\n        <Line>à Oran, rue Philippe; lesquels nous ont</Line>\n        <Line>déclaré qu'hier vingt quatre novembre</Line>\n        <Line>présente année, âgé trente heures du soir,</Line>\n        <Line>la nommée Catherine Bastoule, nataliste</Line>\n        <Line>de propinquité, et Symonis Oricatals,</Line>\n        <Line>veuve de Louis Delapierre, Sans autres renseignemens.</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/7cd54b61c2df9aa2f627de0f.png",
+    "sha256": "4b5170d500713318f42c22d5aacd8ddae8a2f9a24be0b4bb673e518612675d47",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.151978,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "7a244ad1cc9498fec6933f5e8cd11d67692938bf2a81aacc08d443b5b788841a",
+    "visual_hash": "f53a38228fe6cdf29ba9c1476268138e14a032482070dcb57d49337dedc0d4cb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 34.21737004202441,
+  "load_seconds": 2.1372028330224566,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 906641408,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 724,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0521288bb9ff3dc45b8c7300",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0165.jpg",
+    "canvas_id": "ark:/61561/3d746d450a5d35044c982b3bc56d2886/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3d746d450a5d35044c982b3bc56d2886/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3d746d450a5d35044c982b3bc56d2886",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "ABDELLAH, [SANS]",
+      "Nom secondaire": "[SANS], ABDELLAH"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0165.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/0521288bb9ff3dc45b8c7300.jpg",
+      "sha256": "d1796f0a6536fe963c80ff85bcd82e8e22eccf42d07112bd51c83d3321b6cf9c",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.149643,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "73a1c3c1e74a9d59cf0f2144952b9e5f55295aa58edc09f55f3d3d2a94d085fe",
+      "visual_hash": "5c0b0b64bd4052faf5b771773400447da0fccdf12ae337cf7657a5d646486389",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d1796f0a6536fe963c80ff85bcd82e8e22eccf42d07112bd51c83d3321b6cf9c",
+    "bytes": 1014392,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/7cd54b61c2df9aa2f627de0f.png",
+    "page_id": "7cd54b61c2df9aa2f627de0f",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4313,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/0521288bb9ff3dc45b8c7300.jpg",
+    "crop_sha256": "4b5170d500713318f42c22d5aacd8ddae8a2f9a24be0b4bb673e518612675d47"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "fa5409e3a1f29778b9e2652167de5b4386cda6c8146d8fba23f706559c5ddf38",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b8dd812b5a74c6ff2ed87a23",
+  "page_id": "28c1e27d884ed2d0d4af88e3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of marriage declarations from Oran, Algeria, dated June 1846.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N°. 357.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Henri</Line>\n        <Line>Muller</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-06-08\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le huit Juin,</Line>\n          <Line>à huit heures un quart du matin, Devant nous</Line>\n          <Line>Charles Pascal Lepespe, Maire de la Ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état civil, sont comparus</Line>\n          <Line>les Suivrs Jean Muller, natif de Naxau (alle-</Line>\n          <Line>magne), âgé de vingt quatre ans, Cordonnier domicilié</Line>\n          <Line>à Alger, demeurant à Oran rue Vieille Carbah</Line>\n          <Line>et Guillaume Schäfer, âgé de trente deux ans</Line>\n          <Line>Cordonnier, domicilié en cette Ville, y demeurant</Line>\n          <Line>rue d'Orléans, lesquels nous ont déclaré que le</Line>\n          <Line>sept juin courant à trois heures et demie du matin</Line>\n          <Line>le nommé Henri fils légitime du premier</Line>\n          <Line>déclarant et de Dame Catherine Bador</Line>\n          <Line>Native d'Alberovillers, Noyenne de Bavière</Line>\n          <Line>âgée de vingt quatre ans, sans profession</Line>\n          <Line>et Décédé au domicile de ses auteurs à l'âge</Line>\n          <Line>d'un an et quatorze jours, Et après lecture des</Line>\n          <Line>précédents actes du Président, les Compagnons ont signé</Line>\n          <Line>avec nous Officiers de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>\n            <Emphasis type=\"underline\">Muller Schäfer</Emphasis>\n          </Line>\n          <Line>\n            <Emphasis type=\"underline\">Le Maire</Emphasis>\n          </Line>\n          <Line>\n            <Emphasis type=\"underline\">P. Lepespe</Emphasis>\n          </Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 358.</Line>\n        <Line>Marie</Line>\n        <Line>Beliood</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-06-08\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le huit Juin</Line>\n          <Line>à huit heures trois quarts du matin, Devant</Line>\n          <Line>nous, Charles Pascal Lepespe, Maire de la Ville</Line>\n          <Line>d'Oran (Algérie) Officier de l'état civil, sont</Line>\n          <Line>comparus les Suivrs Antoine Beliood</Line>\n          <Line>natif de Draguignan, département du Var,</Line>\n          <Line>âgé de trente un ans, infirmier, sous lieutain</Line>\n          <Line>infirmer attaché à l'hôpital militaire d'Oran, y demeu-</Line>\n          <Line>rant lequel assisté du Suivr Jean Vidal, âgé de vingt neuf</Line>\n          <Line>ans, Caporal infirmier au dit hôpital, nous ont déclaré</Line>\n          <Line>que le sept juin courant, à cinq heures du soir la</Line>\n          <Line>nommée Marie fille du premier déclarant et de</Line>\n          <Line>Dame Françoise Darielle, native</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/28c1e27d884ed2d0d4af88e3.png",
+    "sha256": "fa5409e3a1f29778b9e2652167de5b4386cda6c8146d8fba23f706559c5ddf38",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.176193,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3f201ed76f1b1deea100bfec5f273a53eb83353b2eea8bd08e88d277e4a8a4ef",
+    "visual_hash": "780538b9ac0bdfe35c0f40070b1e1f4cd7bd27b49b242235fcd5541d21f293e2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.91740299999947,
+  "load_seconds": 2.085292000003392,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2098921472,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1036,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "9ab9b5bf2b7274770fe3e0c5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0367.jpg",
+    "canvas_id": "ark:/61561/3f8479b04604de158087b0b50cd73e91/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3f8479b04604de158087b0b50cd73e91/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3f8479b04604de158087b0b50cd73e91",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "LENHARD, LOUIS, JOSEPH"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0367.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/9ab9b5bf2b7274770fe3e0c5.jpg",
+      "sha256": "59fcaf9b0612d4ef504bca286751ceaddc9f075848a3b5167b8136d9a8cc8980",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.159454,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "57ebec87d7d913aa3e145b3f486ffc51a77af85bb91fc542c93e42a7e301a824",
+      "visual_hash": "cbd56d19f4d6bf35d09f6ffd0982d7d4dab6b7284c4a2c076baa8d69661ffbe9",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "59fcaf9b0612d4ef504bca286751ceaddc9f075848a3b5167b8136d9a8cc8980",
+    "bytes": 1077024,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/28c1e27d884ed2d0d4af88e3.png",
+    "page_id": "28c1e27d884ed2d0d4af88e3",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/9ab9b5bf2b7274770fe3e0c5.jpg",
+    "crop_sha256": "fa5409e3a1f29778b9e2652167de5b4386cda6c8146d8fba23f706559c5ddf38"
+  }
+}

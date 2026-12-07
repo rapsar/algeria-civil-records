@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ecb105642906279f06a36992cf0abd30d83cb9ceac1d22f9947bac3116ed2947",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "59c23f3b6602819cc3827d21",
+  "page_id": "4a1cadfdcbc189b5f87b5b14",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated December 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 2203.</Line>\n        <Line>=</Line>\n        <Line>Théodore</Line>\n        <Line>Viculle</Line>\n        <Line>=</Line>\n        <Line>Français</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le Dix Sept Décembre à huit</Line>\n          <Line>heures du matin, devant nous Jean Felix Lebon, Maire de la</Line>\n          <Line>Ville d'Oran, Algérie, officier de l'Etat civil, sont comparus les Sieurs Pierre</Line>\n          <Line>Théodore Viculle, tailleur de peine, âgé de quarante ans, domicilié et de-</Line>\n          <Line>meurant à la Mosquée de Kerguentah, faubourg d'Oran d'Alexandre</Line>\n          <Line>Bondoux, Journalier, âgé de trente sept ans, domicilié d'eme</Line>\n          <Line>même lieu que le précédent, lesquels nous ont déclaré, que le jour</Line>\n          <Line>du mois de Décembre Courant, à dix heures du soir, le nommé</Line>\n          <Line>Théodore Viculle, fils légitime du premier déclarant</Line>\n          <Line>et de Dame Anne Henri, née à Jozjac, (Charente inférieure)</Line>\n          <Line>est décédé à l'âge de neuf mois, au domicile de Ses Père et</Line>\n          <Line>mère à la mosquée de Kerguentah ; Et lecture faite du</Line>\n          <Line>présent acte de décès, les Comparants ont signé avec nous</Line>\n          <Line>officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Bondoux</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 2204</Line>\n        <Line>=</Line>\n        <Line>Ginés</Line>\n        <Line>Martinez</Line>\n        <Line>=</Line>\n        <Line>Espagnol</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le Dix Sept Décembre à</Line>\n          <Line>huit heures trente minutes du matin, devant nous Jean Felix</Line>\n          <Line>Lebon, Maire de la Ville d'Oran, Algérie, officier de l'Etat</Line>\n          <Line>civil, sont comparus les Sieurs Pierre Amoros, Journalier, âgé</Line>\n          <Line>de trente ans, domicilié et demeurant à Oran, Plaçan de l'arsenal,</Line>\n          <Line>et Jeanmico Agullo, condonnier, âgé de trente trois ans, domicilié et</Line>\n          <Line>demeurant au même lieu que le précédent, lesquels parlaient fran-</Line>\n          <Line>çais nous ont déclaré qu'hier Soir Décembre courant à cinq heures</Line>\n          <Line>du soir, le nommé Ginés Martinez, natif de Novela (Espagne)</Line>\n          <Line>Epoux légitime de Dame Antonia Jovet est décédé au</Line>\n          <Line>Domicile conjugal à l'âge de trente cinq ans, Et lecture faite</Line>\n          <Line>du présent acte de décès, le Second comparant a fait Signé</Line>\n          <Line>avec nous officier de l'Etat civil, le premier ayant</Line>\n          <Line>déclaré ne savoir le faire.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Lebon</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Lebon (Ldor)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/4a1cadfdcbc189b5f87b5b14.png",
+    "sha256": "ecb105642906279f06a36992cf0abd30d83cb9ceac1d22f9947bac3116ed2947",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.165558,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1a45f9e0839fd3b096976c4fd3afcd52034e1e1496acb36e1dfa5ce1c81bc2a4",
+    "visual_hash": "f69dcc21ca3be50cf6fe9d99d5e2f09a9b432bff60fa56f37ce27a418e5288e9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.32833012501942,
+  "load_seconds": 2.3046465409570374,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1119256576,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1125,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "761c604a8e43541b7335718f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0139.jpg",
+    "canvas_id": "ark:/61561/14955e601d1db62c6108c3673e2fca1a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-14955e601d1db62c6108c3673e2fca1a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-14955e601d1db62c6108c3673e2fca1a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "VICULLE, ISIDORE"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0139.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/761c604a8e43541b7335718f.jpg",
+      "sha256": "e7cd3b32feeb529c664f8726e313b48e6c200f61e3ca4f3d00131de092a13c69",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.145523,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "65a1a9cec298a8b56825ee0f9af32b66a32b65a1b03368d676b79c143fa6cf4f",
+      "visual_hash": "464097b73fd7905c52b53e0b4973946ab50af4814a8dbbae9502638405616fd1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e7cd3b32feeb529c664f8726e313b48e6c200f61e3ca4f3d00131de092a13c69",
+    "bytes": 947878,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/4a1cadfdcbc189b5f87b5b14.png",
+    "page_id": "4a1cadfdcbc189b5f87b5b14",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/761c604a8e43541b7335718f.jpg",
+    "crop_sha256": "ecb105642906279f06a36992cf0abd30d83cb9ceac1d22f9947bac3116ed2947"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "40323cf8b4069b4d44ffdb235c635924abeabf9f4a0a5c4942e81f48053cff11",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6dd5a2560b19f8ec20c79cb0",
+  "page_id": "20c91c644480b142273b550a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of paper, handwritten in ink.</PhysicalDescription>\n    <Description>Record of a death declaration and subsequent statements in Paris, dated June 2, 1839.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>Demeurant rue d'Austerlitz, N° 53; et Jacob Farruch, âgé de</Line>\n        <Line>Quarante-huit ans, Marchand, demeurant rue de la Paix, N°4.</Line>\n        <Line>Lesquels nous ont déclaré qu'aujourd'hui, à Sept heures du matin,</Line>\n        <Line>est Décédé en Son domicile, Sis rue d'Austerlitz N° 53, le nommé</Line>\n        <Line>Isaac Amsalem, âgé de quatre-Vingt-dix ans, Comme il</Line>\n        <Line>est Constaté d'après le Certificat de Mr le Docteur Cristiani.</Line>\n        <Line>Et ont les Comparans, après lecture du présent acte de</Line>\n        <Line>Décès, déclaré ne Savoir Signer; et le Sieur Joseph d'Bruton,</Line>\n        <Line>Sous-Inspecteur de police, faisant fonction d'Interprète,</Line>\n        <Line>a Signé avec nous, Officier de l'état-Civil.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire,</Line>\n        <Line>P. Lefessept</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 72.</Line>\n        <Line>Mariem Ben-aim</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1839-06-02\">\n        <DateLine>\n          <Line>L'an Mil huit Cent trente-sept, le deux Juin, à huit</Line>\n          <Line>heures du matin, Devant nous, Charles Pascal Lefessept,</Line>\n          <Line>Maire, Officier de l'état-Civil à Oran Afrique), Sont</Line>\n          <Line>Comparus: Les Sieurs Joseph Tchoubel, âgé de Vingt-sept</Line>\n          <Line>ans, Marchand, demeurant rue Napoléon, N° 108, et</Line>\n          <Line>Messaoud Hulo, âgé de trente-Cinq ans, Mécanicien,</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Lesquels nous ont déclaré qu'hier, à Six heures du Soir, est Décédé, et Son</Line>\n          <Line>Domicile, Sis en la succède rue Napoléon, N° 108, la nommée</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/20c91c644480b142273b550a.png",
+    "sha256": "40323cf8b4069b4d44ffdb235c635924abeabf9f4a0a5c4942e81f48053cff11",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.122742,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0b5ef53611e449d3ca40825e87bb36ab22111ffb7f3814290c61a874b9afbb3b",
+    "visual_hash": "eedd39d314bc9fe10fd009c0df90f3d54c42e6abd91921640f37b7387a28ab6e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 35.065277166999294,
+  "load_seconds": 36.26465341700532,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1401323520,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 726,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "09f38c15ed5cd32fe5c94e71",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0637.jpg",
+    "canvas_id": "ark:/61561/66592d00b8614c9e396c5885eaa7732b/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-66592d00b8614c9e396c5885eaa7732b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-66592d00b8614c9e396c5885eaa7732b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "AMSALEM, ISAAC"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0637.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "a5e6a3d2d4fa6013bd11cca6a391f0ec7f5470918faef89d690b66b1f4ebbcdb",
+    "bytes": 830710,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/20c91c644480b142273b550a.png",
+    "page_id": "20c91c644480b142273b550a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/09f38c15ed5cd32fe5c94e71.jpg",
+    "crop_sha256": "40323cf8b4069b4d44ffdb235c635924abeabf9f4a0a5c4942e81f48053cff11"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8f65e17a38a8cb97864e96e600b18c9e3aca18428f1439d7624bdfed3b1bec6c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8e8734f9780761ca2be39edc",
+  "page_id": "fec16a682cb040e484aeacec",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage ceremony from Oran, dated February 21, 1877, page 35.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>35</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>12° 89</Line>\n        <Line>Enregistré pour nous Signer</Line>\n        <Line>Joséph Barbloul</Line>\n        <Line>pour M. Hévéien</Line>\n        <Line>Cohen</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>veuve de Jacob Hennefsi, Domicilié et demeurant</Line>\n        <Line>à Oran, rue d'Austerlitz est décédée. Dans son</Line>\n        <Line>habitation à l'âge de soixante dix ans. Et après</Line>\n        <Line>lecture du présent acte de décès les comparans</Line>\n        <Line>ont signé avec Nous officier de l'état-civil,</Line>\n        <Line>tous deux, parlent Français.</Line>\n        <Line>Signé : Issac Haim, Messaoud Yjion, et</Line>\n        <Line>P. Lesepe, Maire.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Pour Copie Conforme</Line>\n        <Line>L. Maire</Line>\n        <Line>P. Lesepe</Line>\n      </Paragraph>\n      <RecordEntry date=\"1877-02-21\">\n        <DateLine>\n          <Line>L'an mil huit cent quarante-sept, le vingt</Line>\n          <Line>Hévéier à une heure de relevée, devant Nous Charles</Line>\n          <Line>Pascal Lesepe, Maire de la Ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état-civil, sont comparus les</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>seuls Isaac haim, âgé de vingt-sept ans, marchand</Line>\n          <Line>quincailleur, domicilié et demeurant à Oran,</Line>\n          <Line>rue d'Austerlitz n°7 et Pinhas Dahan, âgé</Line>\n          <Line>de vingt-huit ans, marchand de légumes domicilié</Line>\n          <Line>et demeurant à Oran, impasse quatre bras, les</Line>\n          <Line>quels nous ont déclaré qu'hier, dix neuf Hévéien</Line>\n          <Line>courant, à dix heures du soir, le nommé Joseph</Line>\n          <Line>Barbloul, israélite, natif de Magueraz (Maroc)</Line>\n          <Line>fils de Messaoud Cohen, israélite et de Rachel</Line>\n          <Line>Barck, épouse de Dame Hévéien Cohen,</Line>\n          <Line>israélite, native du dit Magueraz, âgée de</Line>\n          <Line>trente ans, sans profession, domiciliée et</Line>\n          <Line>demeurant rue de Haban n°3. est décédée</Line>\n          <Line>dans l'habitation conjuguale à l'âge de qua-</Line>\n          <Line>rante huit ans ; Et, après lecture du présent</Line>\n          <Line>acte de décès, les comparans ont déclaré ne</Line>\n          <Line>pas avoir vivre, à Cause de la solennité du jour</Line>\n          <Line>du Sabbat, nous officier de l'état-civil avons</Line>\n          <Line>approuvé au mot saisi nuls</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Signé : Chrysosth. Haim</Line>\n          <Line>pour copie conforme</Line>\n          <Line>L. Maire</Line>\n          <Line>P. Lesepe</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/fec16a682cb040e484aeacec.png",
+    "sha256": "8f65e17a38a8cb97864e96e600b18c9e3aca18428f1439d7624bdfed3b1bec6c",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.20462,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "dfc0e614193ddcbd560c96f9e1ad79c2a50ee592b5781bba41becd6d4611efdc",
+    "visual_hash": "856ec35bfe039563eb9dbe0d73104f35044232440303eb6384e6d7fce36e9b19",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.360400833014864,
+  "load_seconds": 2.1356185829790775,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 1368424448,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1013,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "de73b55294ef0bf69842f4ad",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0206.jpg",
+    "canvas_id": "ark:/61561/532c39b6bfe9f2fbc37526d856650543/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-532c39b6bfe9f2fbc37526d856650543/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-532c39b6bfe9f2fbc37526d856650543",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "ANDREU, JOSE, ANTONIO"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0206.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/de73b55294ef0bf69842f4ad.jpg",
+      "sha256": "e25e74cc16c73592815ff31e7e267f0371446c2621b69333cb564fb1de000ab8",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.173386,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8a33a3a00be2749e670fee51d976e3616cdf1b511ce96f76fa9bc75cd1ff2a1d",
+      "visual_hash": "e92004b85b12baa6e10dda767d282fa426f35490b514fd6c6eebb4b781326bbc",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e25e74cc16c73592815ff31e7e267f0371446c2621b69333cb564fb1de000ab8",
+    "bytes": 1104226,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/fec16a682cb040e484aeacec.png",
+    "page_id": "fec16a682cb040e484aeacec",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/de73b55294ef0bf69842f4ad.jpg",
+    "crop_sha256": "8f65e17a38a8cb97864e96e600b18c9e3aca18428f1439d7624bdfed3b1bec6c"
+  }
+}

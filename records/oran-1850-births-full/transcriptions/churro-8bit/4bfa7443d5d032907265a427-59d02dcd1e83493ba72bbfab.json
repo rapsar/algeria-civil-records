@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9d84718aaf7625da702cd7b8b6ec81d5202c7edd3ca5098a6501b1fb3c38d42b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "59d02dcd1e83493ba72bbfab",
+  "page_id": "4bfa7443d5d032907265a427",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of laid paper, handwritten in ink. Good condition.</PhysicalDescription>\n    <Description>Record of a hearing at the Tribunal Civil de Prud'hommes, Paris, concerning a dispute over the status of Paul-Joseph Marie, son of Charles Robade, and the payment of a sum of 45 francs due to him. Dated February 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>24</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Le Tribunal, au Maître Richard Fevrier</Line>\n        <Line>dejeunant de Paris, par le ministre pour l'instruction</Line>\n        <Line>et mensuel Pardillot, juge en appels ordonne que</Line>\n        <Line>sur le vœu des parties jugement, l'office de l'état civil</Line>\n        <Line>d'Oran, sera tenu d'inscrire la naissance de Charles</Line>\n        <Line>Paul-Joseph Marie, Comme fils naturel d<Above>o</Above></Line>\n        <Line>l'égitime de Joseph Marie et de Charlotte Carmen</Line>\n        <Line>Robade, renonçant au droit naturel. Etudant huit ans</Line>\n        <Line>seulement, une heure de l'après midi, et dit qu'il sera</Line>\n        <Line>fait mention de l'acte du naissances en marge du registre</Line>\n        <Line>de l'armée et au jour que y correspond pour y avoir recours</Line>\n        <Line>au besoin, et en particulier de l'entente qu'il appartiendra</Line>\n        <Line>ainsi à Eugé et Jeanne de la jeune mois et au jour</Line>\n        <Line>de sus par Monsieur Pardillot, Juge de Prud'hommes du</Line>\n        <Line>près dudit, le titulaire étant désigné, Armand de Fonds, Juge</Line>\n        <Line>en premier de la maison Barbera, substitut du procureur</Line>\n        <Line>de la République, assisté du greffier et de l'interprète</Line>\n        <Line>(Signé R. Pardillot et J. Focchi, se</Line>\n        <Line>créant Greffier.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Enregistré à Oran, le neuf février mil huit cent</Line>\n        <Line>cinquante huit cinq et trois, reçu deux francs cinquante centimes.</Line>\n        <Line>(Signé) Geoffroy</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Conseiller, les républicains mandés et</Line>\n        <Line>ordonnés à tous leurs serres reçus de vouloir le procureur</Line>\n        <Line>jugement d'écriture; aux procureurs généraux et aux procureurs</Line>\n        <Line>de la république priés de le faire publier dans les journaux</Line>\n        <Line>de la première instance dix heures la semaine à tous les commandes et officiers de la</Line>\n        <Line>Justice publique de province et de la police en général</Line>\n        <Line>et signé par le président et le greffier.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Enregistré à Oran</Line>\n        <Line>le neuf février mil huit cent cinquante huit</Line>\n        <Line>quatre, reçu quatre francs vingt cinq centimes</Line>\n        <Line>(Signé) Geoffroy</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Greffier</Line>\n        <Line>J. F. Renaud</Line>\n        <Line>(Labeau)</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/4bfa7443d5d032907265a427.png",
+    "sha256": "9d84718aaf7625da702cd7b8b6ec81d5202c7edd3ca5098a6501b1fb3c38d42b",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.156738,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0ee582fea0ffb740579b78b40d6149d4a9ab1a0e4b823ec3aea5535861d37124",
+    "visual_hash": "b3ef6ed17ccaa6c36dbb26d507ddd9c45cd1b004c96ecda84a4187934977412b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.92789191600059,
+  "load_seconds": 2.5304325409997546,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 3393454080,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 960,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "11665e48ac56c68f0483d0ef",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0630.jpg",
+    "canvas_id": "ark:/61561/d5f04decd17b26b8951a5a48e3c339ac/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d5f04decd17b26b8951a5a48e3c339ac/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d5f04decd17b26b8951a5a48e3c339ac",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "FACIO, CHARLES, PAUL, JOSEPH, MARIE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0630.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/11665e48ac56c68f0483d0ef.jpg",
+      "sha256": "9e5fcc05d01879a6f8d5776b538dcaed4ef78699911ac4d1c23f20fb29f8f5ae",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.182312,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "160c14288ae867795e1f60850f516f9317bc47d8ef9b0cbb1852dba217607a3f",
+      "visual_hash": "1dc2dc0689cec71bf4779929d03bfefcfa58543e48b9510530f8e1bf1bccfa57",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "9e5fcc05d01879a6f8d5776b538dcaed4ef78699911ac4d1c23f20fb29f8f5ae",
+    "bytes": 1347344,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/4bfa7443d5d032907265a427.png",
+    "page_id": "4bfa7443d5d032907265a427",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/11665e48ac56c68f0483d0ef.jpg",
+    "crop_sha256": "9d84718aaf7625da702cd7b8b6ec81d5202c7edd3ca5098a6501b1fb3c38d42b"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4c270b053eac1525998b03b0fe0e3054dcd2e5bd50ffb9638818e2bbd86bc980",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a86264686888398e109084be",
+  "page_id": "3cb227bd4afa7cdb66b30a78",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>156.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1473.</Line>\n        <Line>françois</Line>\n        <Line>Joseph</Line>\n        <Line>Allamassy</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-29\">\n        <Paragraph>\n          <Line>L’an mil huit cent quarante neuf le Vingt-</Line>\n          <Line>neuf Octobre à huit heures et demie du matin devant</Line>\n          <Line>nous Jean Felix Renaud (Selon) Maire de la ville d’Oran</Line>\n          <Line>(Algérie) officier de l’etat Civil sont comparus les</Line>\n          <Line>uns Joseph Martin, âgé de Quinze ans, Vais</Line>\n          <Line>de Long, domicilié et demeurant à Oran, Plateau de</Line>\n          <Line>l’Arenal; et l’hyppotrope Denais, âgé de Vingt</Line>\n          <Line>sept ans, employé, domicilié et demeurant à Oran</Line>\n          <Line>marié avec Philippe, lesquels nous ont déclaré, qu’ils</Line>\n          <Line>Vingt huit Octobre, à dix heures du matin, le nommé</Line>\n          <Line>françois Joseph Allamassy né à Melincour (Haute</Line>\n          <Line>Tarente), Venu de long domicile et demeurant à</Line>\n          <Line>Oran, panage Maures, époux légitime de dame</Line>\n          <Line>Jeanne Baptiste Glonot et décédé au domicile conju-</Line>\n          <Line>gal al âge tardif. Et lecture faite du présent</Line>\n          <Line>acte de décès les premier déclarant a dit ne savoir</Line>\n          <Line>rien, nous officier de l’etat Civil avons signé</Line>\n          <Line>avec le second. approuvé la surcharge de deux</Line>\n          <Line>mots.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J P Renaud (Selon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1474.</Line>\n        <Line>Clara</Line>\n        <Line>Vve Badan</Line>\n        <Line>Testé</Line>\n        <Line>Don</Line>\n        <Line>—</Line>\n        <Line>—</Line>\n        <Line>Espagnole</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-30\">\n        <Paragraph>\n          <Line>L’an mil huit cent quarante neuf, le Vingt</Line>\n          <Line>neuf Octobre, à huit heures trente cinq minutes du matin,</Line>\n          <Line>Devant nous Jean Felix Renaud Maire de la Ville</Line>\n          <Line>d’Oran (Algérie) officier de l’Etat civil, sont comparus, les</Line>\n          <Line>Sr Edouard Niaux, âgé de vingt un ans au plus, Commis</Line>\n          <Line>Coertin, domicilié et demeurant à Oran, Rue Mont Chabot,</Line>\n          <Line>et Lounain Wappolite, âgé de vingt sept ans, Pro-</Line>\n          <Line>priétaire, domicilié et demeurant Extremos, ferme du</Line>\n          <Line>Général Azie, Lesquels nous ont déclaré, que</Line>\n          <Line>la nommée Veuve Badan, Clara née Testé,</Line>\n          <Line>Native de Madrid Espagne, Veuve en Secondes</Line>\n          <Line>Noces du Général Espagnol Guerra Ventura,</Line>\n          <Line>est décédée ce jour lui à une heure du matin</Line>\n          <Line>au 10 avril de ses parents, à l’âge de</Line>\n          <Line>soixante dix sept ans. Et lecture faite</Line>\n          <Line>du présent acte de décès, les Déclarants ont</Line>\n          <Line>Signé avec nous officier de l’Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J P Renaud</Line>\n          <Line>J P Renaud (Selon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/3cb227bd4afa7cdb66b30a78.png",
+    "sha256": "4c270b053eac1525998b03b0fe0e3054dcd2e5bd50ffb9638818e2bbd86bc980",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.203049,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "758a10635e7965619f0459eb9f1f2458daadccf8ea604e47d047665583b080a5",
+    "visual_hash": "30099108068d1c098fd1b8fbb63b798cf1e07b01e563d48248dec9cce92d8b1d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.04669987503439,
+  "load_seconds": 2.1133162500336766,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2358788096,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1210,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "50968000f9fe38e2de84f6f5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0426.jpg",
+    "canvas_id": "ark:/61561/94decab8f32150145e4e7784ae849210/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-94decab8f32150145e4e7784ae849210/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-94decab8f32150145e4e7784ae849210",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "REYNAUD, ALFRED, LOUIS, MARIE"
+    },
+    "declared_width": 4299,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0426.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4299,
+    "info_height": 3168,
+    "width": 4299,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/50968000f9fe38e2de84f6f5.jpg",
+      "sha256": "4217056332ecaa58a43a667dfb4f9ee5821ec5b7c08e9f50b45feccbf847be58",
+      "width": 4299,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.215927,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "956dc08c6e4d97ba358ad07a5aff5df6336f9446f643dd340fdee7f1504ca0d4",
+      "visual_hash": "380297ce93fa62cd8b8806c3c0a987aaad7689a72b4f833b2b58de825ca59505",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4217056332ecaa58a43a667dfb4f9ee5821ec5b7c08e9f50b45feccbf847be58",
+    "bytes": 1307163,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/3cb227bd4afa7cdb66b30a78.png",
+    "page_id": "3cb227bd4afa7cdb66b30a78",
+    "side": "right",
+    "crop_box": [
+      2069,
+      0,
+      4299,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/50968000f9fe38e2de84f6f5.jpg",
+    "crop_sha256": "4c270b053eac1525998b03b0fe0e3054dcd2e5bd50ffb9638818e2bbd86bc980"
+  }
+}

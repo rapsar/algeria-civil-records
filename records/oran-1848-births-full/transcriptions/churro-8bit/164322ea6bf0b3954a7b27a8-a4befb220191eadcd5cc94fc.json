@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5af21b69d6f93025b0f249b5ac123797becbaa3f023c8f7c6c0195a7063e4db8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a4befb220191eadcd5cc94fc",
+  "page_id": "164322ea6bf0b3954a7b27a8",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a declaration made by Salomon Azoulaïs Israel concerning the birth of his son, Moïse, and the subsequent legal notification to the civil registry in Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 889</Line>\n        <Line>Auguste Félix</Line>\n        <Line>Escudier</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Salomon Azoulaïs Israel, natif de Estuan,</Line>\n          <Line>(Maroc) âgé d vingt six ans, propriétaire, domi-</Line>\n          <Line>cilié et demeurant à Oran, rue de Vienne, lequel</Line>\n          <Line>nous a déclaré qu le vingt deux Novembre courant</Line>\n          <Line>à quatre heures du soir, il est né dans son habi-</Line>\n          <Line>tation un enfant du sexe masculin qu'il nous</Line>\n          <Line>présente déclarant et de dame Eata Allal</Line>\n          <Line>Israel, native de Estuan (Maroc), âgée de seize</Line>\n          <Line>ans, sans profession, son épouse légitime. Il donne</Line>\n          <Line>à l'enfant le prénom de Moïse, la présentation</Line>\n          <Line>et déclaration faites en présence des Sires Antonio</Line>\n          <Line>Valenros, âgé de vingt huit ans, Charcutier, demeurant</Line>\n          <Line>place Kléber, et Joseph Rosé, âgé de vingt deux</Line>\n          <Line>ans, marchand de fruits, demeurant place Blanche</Line>\n          <Line>tous deux domiciliés à Oran. La lettre faite du</Line>\n          <Line>présent acte de naissance, les comparons ont signé</Line>\n          <Line>au nom, officier de l'Etat civil, tous trois</Line>\n          <Line>parlent français.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Antonio Valenros</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. J. Bernard (Rebouz</Line>\n        </Paragraph>\n      </RecordEntry>\n      <DateLine>\n        <Line>Isset xle 28 19-7 3011</Line>\n      </DateLine>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante huit, vingt-</Line>\n        <Line>trois Novembre, à trois heures un quart du soir,</Line>\n        <Line>devant nous Jean Félix Benoît, Maire</Line>\n        <Line>de la Ville d'Oran (Algérie) officier de l'état civil,</Line>\n        <Line>en comparant le Sire Félix Escudier, natif de C</Line>\n        <Line>Solis-Equus, arrondissement de Toulon, département</Line>\n        <Line>du Var, lequel nous a déclaré que aujourd'hui,</Line>\n        <Line>à deux heures du matin, il est né dans son habitation</Line>\n        <Line>place de Collyre, un enfant du sexe masculin</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1848-births-full/164322ea6bf0b3954a7b27a8.png",
+    "sha256": "5af21b69d6f93025b0f249b5ac123797becbaa3f023c8f7c6c0195a7063e4db8",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.153687,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "8b4f75e49faeea6e040be919a6a4a5022b3525cdc0108cacc7ec74955095b1b6",
+    "visual_hash": "5658207d32e905309bac78878db87a2ac94e52eac2a5ae2451e349bb1ae72f4d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.47782429197105,
+  "load_seconds": 2.2631950409850106,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 968310784,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 845,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0a4bc639bbb68fc0246f2396",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0372.jpg",
+    "canvas_id": "ark:/61561/b79e77919f62be09adcefa7fc94b3e38/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b79e77919f62be09adcefa7fc94b3e38/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b79e77919f62be09adcefa7fc94b3e38",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1848",
+      "Nom principal": "AZOULAI, MOISE"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0372.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1848-births-full/0a4bc639bbb68fc0246f2396.jpg",
+      "sha256": "1132b359e92e39d0c3806603c411f106adf3fcaa6824f78c07c8c5ebdad61c8b",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.139389,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7880bb8a35617d57654e9394fa9313509a218b4b204a768c589fca008003f5ef",
+      "visual_hash": "d41ca6ea982c2e895f7166841eddd4464357e85672d6c519fc22150458f15c8f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1132b359e92e39d0c3806603c411f106adf3fcaa6824f78c07c8c5ebdad61c8b",
+    "bytes": 1019761,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1848-births-full/164322ea6bf0b3954a7b27a8.png",
+    "page_id": "164322ea6bf0b3954a7b27a8",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2321,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1848-births-full/0a4bc639bbb68fc0246f2396.jpg",
+    "crop_sha256": "5af21b69d6f93025b0f249b5ac123797becbaa3f023c8f7c6c0195a7063e4db8"
+  }
+}

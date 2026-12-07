@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "102e60826434c74f8208b52f7e297eacb81a8fe1e3de315a8d7f70f379ac17f7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8cedd88e94651e32409a0b77",
+  "page_id": "8e435e2b6eb2548a0dfc5341",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Page 145.</PhysicalDescription>\n    <Description>Record of death declarations from Ouan, Algeria, dated November 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>145</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c F. 1859 OUIDE ST. CATHERINE\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 570</Line>\n        <Line>Secr.</Line>\n        <Line>Schmitt</Line>\n        <Line>Baroais-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-03\">\n        <Paragraph>\n          <Line>L'an Mil huit Cent quarante Neuf en le trois Novembre à huit heures Vingt-Quinze</Line>\n          <Line>du Matin, Devant Nous Jean Felix Renard lebon Maire de la Ville d'Ouan</Line>\n          <Line>(Algérie) Officier de l'Etat Civil; Sont Comparus les Sieurs Georges Victor Bouastre</Line>\n          <Line>âgé de Vingt-quatre ans Caporal Infirmier Major à l'hôpital Militaire d'Ouan</Line>\n          <Line>et Charles Robert agé de Vingt Cinq ans Caporal Infirmier Major au dit hôpital,</Line>\n          <Line>Tous deux y demeurant, lesquels Nous ont déclaré que le Nomme Jean Schmitt</Line>\n          <Line>ex Militaire au premier Régiment de la Légion Etrangère, fils de Jean et de</Line>\n          <Line>Marguerite Corison Né le deux Aout mil huit cent Vingt et Neuf (1859)</Line>\n          <Line>(Baroais) est décédé à l'hôpital Militaire d'Ouan le Jour d'hier deux</Line>\n          <Line>Novembre Courant à huit heures et demie du Soir &amp; Lecture faite</Line>\n          <Line>du présent acte de décès les Comparans ont Signé avec Nous Officier</Line>\n          <Line>de l'Etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Haurand Calbres</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 571</Line>\n        <Line>Secr.</Line>\n        <Line>Baptiste</Line>\n        <Line>Joseph.</Line>\n        <Line>Lion</Line>\n        <Line>François</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-03\">\n        <Paragraph>\n          <Line>L'an Mil huit Cent quarante Neuf en le trois Novembre à huit heures Vingt-</Line>\n          <Line>Cinq minutes du Matin Devant Nous Jean Felix Renard lebon Maire de la Ville d'Ouan.</Line>\n          <Line>(Algérie) Officier de l'Etat Civil; Sont Comparus les Sieurs Georges Victor Bouastre agé de</Line>\n          <Line>Vingt-quatre ans Caporal Infirmier Major à l'hôpital Militaire d'Ouan &amp; Charles</Line>\n          <Line>Robert Caporal Infirmier Major au dit hôpital Tous deux y demeurant, lesquels</Line>\n          <Line>Nous ont déclaré que le Nomme Jean Baptiste Joseph Lion, Premier</Line>\n          <Line>Cannonier Servant au Neuvième Régiment d'Artillerie Quinzième Bataillon, Fils de</Line>\n          <Line>Jean Baptiste et de Rousseelle Silvie, Né le dix Sept Juillet mil huit Cent</Line>\n          <Line>Cinquante deux à Humières Canton de St-Paul Département du Pas de Calais, est</Line>\n          <Line>décédé à l'hôpital Militaire d'Ouan, le Jour d'hui deux Novembre Courant à Une</Line>\n          <Line>Heure du Matin &amp; Lecture faite du présent acte de décès, les Comparans</Line>\n          <Line>ont Signé avec Nous Officier de l'Etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire.</Line>\n          <Line>J. F. Haurand Calbres,</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>Baptiste Robert</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8e435e2b6eb2548a0dfc5341.png",
+    "sha256": "102e60826434c74f8208b52f7e297eacb81a8fe1e3de315a8d7f70f379ac17f7",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.127258,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "587df0f0c03c1c2665500cac5164c6c622d54f80ac70bbdcdea95aeaf9143e17",
+    "visual_hash": "36e46cb27ab8531ed1f1f61503b9ee8e5ec0ea882f0512f2f87c1db8e7f8146b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.89607758296188,
+  "load_seconds": 2.0528805420035496,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2353430528,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1130,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b2da9e5b7aaa0755fc50db53",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0192.jpg",
+    "canvas_id": "ark:/61561/7b56fc62a9ab9f427e1ccb0f193e29c8/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7b56fc62a9ab9f427e1ccb0f193e29c8/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7b56fc62a9ab9f427e1ccb0f193e29c8",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "LION, JEAN, BAPTISTE, JOSEPH"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0192.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/b2da9e5b7aaa0755fc50db53.jpg",
+      "sha256": "68655a1c0cf7343a132cc735e81499e0fad1bacac6a801df779e2f496b78b3f0",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.110809,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8b5e437bde059025c6c241ca2c36bdad0e0e435ed1906d6acdabe2949565c8c2",
+      "visual_hash": "351dd02156f3095fe907152b6d5c29742e47a87e13fb11375d71e3663e0b7ded",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "68655a1c0cf7343a132cc735e81499e0fad1bacac6a801df779e2f496b78b3f0",
+    "bytes": 1112951,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8e435e2b6eb2548a0dfc5341.png",
+    "page_id": "8e435e2b6eb2548a0dfc5341",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/b2da9e5b7aaa0755fc50db53.jpg",
+    "crop_sha256": "102e60826434c74f8208b52f7e297eacb81a8fe1e3de315a8d7f70f379ac17f7"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "92b439fd0d78e1062e895c5f0f420c36421c29c1331b161a640b63c46af80e4a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c628cf4df3d1ba32d72ca5d4",
+  "page_id": "8792a91b8deb80105f562ea1",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Page from a handwritten register, paper, good condition.</PhysicalDescription>\n    <Description>Notarial deed from Oran, Algeria, dated March 25, 1858, concerning the declaration of guardianship for two children.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>74</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 1F 25c SAINTE VAUDEVILLE\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 282.</Line>\n        <Line>Antonio</Line>\n        <Line>Chenaut</Line>\n        <Line>Espegnat</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-25\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante et vingt Cinq mars à trois heures du soir,</Line>\n          <Line>devant nous François Chenuard Lebon, chevalier de la Légion d'honneur,</Line>\n          <Line>mairie de la ville d'Oran, algérie, officier de l'Etat civil, et comparut le sieur</Line>\n          <Line>Giabriel Chenaut, natif d'Elbeuf, province de la Seine, et</Line>\n          <Line>journalier, âgé de trente ans, domicilié à Oran, rue</Line>\n          <Line>de Berlin, lequel nous a déclaré que le vingt trois mars courant à</Line>\n          <Line>quinze heures de soir, il était dans son habitation avec ses enfants duquel</Line>\n          <Line>parmi eux, qu'il nous présenta celui d'Elie et de Josepha Vaut,</Line>\n          <Line>natifs d'Elbeuf (Epagne) âgés de trente cinq ans, sans profession, son père</Line>\n          <Line>de Antonio; Ces personnes et déclarations faites en présence du sieur</Line>\n          <Line>Miguel Marsille, journalier, âgé de quarante trois ans, domicilié à</Line>\n          <Line>Oran, rue Jeanville, et Antonio Boris, journalier, âgé de</Line>\n          <Line>quarante deux ans, domicilié à Oran, rue de la Présidence, et</Line>\n          <Line>par suite faites du présent acte de mariage, les comparant avec des</Line>\n          <Line>ressources écrites, nous affirme qu'il est bien signé et le sieur</Line>\n          <Line>Toupet, notaire interprète en cette mairie.</Line>\n          <Line>S A H D G</Line>\n          <Line>P. F. Reraux (Clerc)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 983.</Line>\n        <Line>Zara</Line>\n        <Line>Guenoun</Line>\n        <Line>Facilité</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-25\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante et vingt Cinq mars à trois</Line>\n          <Line>heures trente minutes du soir, devant nous François Chenuard</Line>\n          <Line>Lebon, chevalier de la Légion d'honneur, mairie de la ville d'Oran,</Line>\n          <Line>algérie, officier de l'Etat civil, et comparut le sieur Aaron</Line>\n          <Line>Guenoun, natif d'Oran, cordonnier, âgé de trente quatre ans,</Line>\n          <Line>domicilié à Oran rue d'Amsterdam, lequel nous a</Line>\n          <Line>déclaré que le vingt quatre mars courant à trois heures de soir,</Line>\n          <Line>il est né dans son habitation au faubourg de la Présidence</Line>\n          <Line>avec ses enfants et que nous avons signé et le sieur</Line>\n          <Line>Toupet, notaire interprète en cette mairie.</Line>\n          <Line>S A H D G</Line>\n          <Line>Le Maire</Line>\n          <Line>P. F. Reraux (Clerc)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/8792a91b8deb80105f562ea1.png",
+    "sha256": "92b439fd0d78e1062e895c5f0f420c36421c29c1331b161a640b63c46af80e4a",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.197784,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "8cc4fcb233019768a1849fb156047dfa00a2afca30d5fcb781af0b5866640f1d",
+    "visual_hash": "4235170b42b25312d07c67ec14ddb5d7b0847e3d9a16bc561c660b66e8fdaae4",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.024823042003845,
+  "load_seconds": 2.22525454100105,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1746321408,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1070,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "376566190693929f964a6ec3",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0659.jpg",
+    "canvas_id": "ark:/61561/97ee38e9eae474d8a9de88bd907d00da/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-97ee38e9eae474d8a9de88bd907d00da/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-97ee38e9eae474d8a9de88bd907d00da",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "NAVARRO, ISABELLA, MARIA"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0659.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/376566190693929f964a6ec3.jpg",
+      "sha256": "f99622fefb995c5cd0725b61470ed41d59c4ebeb989d5b96faa26fcbfad8a759",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.194092,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8ba30f23054ed8a4cc2510bb6ab3b7d5147f70f12ac70eb1d7d8f77e5ba5dc6a",
+      "visual_hash": "0dcc5d4688a36af835242905042e700945699d7f29e320f9c096dd707bbb5023",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f99622fefb995c5cd0725b61470ed41d59c4ebeb989d5b96faa26fcbfad8a759",
+    "bytes": 1484295,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/8792a91b8deb80105f562ea1.png",
+    "page_id": "8792a91b8deb80105f562ea1",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4312,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/376566190693929f964a6ec3.jpg",
+    "crop_sha256": "92b439fd0d78e1062e895c5f0f420c36421c29c1331b161a640b63c46af80e4a"
+  }
+}

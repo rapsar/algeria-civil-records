@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2945d3eca10d4d2080a62c18960c9b749d696eb831c69cdcf2c874c1dc922ffe",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d60b5a47fa1a90e4c76bac0c",
+  "page_id": "6792f3fea6e76f6e7d2dd901",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from Oran, Algeria, dated November 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>295</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 826</Line>\n        <Line>Isabel</Line>\n        <Line>Alarcon</Line>\n        <Line>pour</Line>\n        <Line>Vera</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-11-16\">\n        <Paragraph>\n          <Line>En mil huit cent quarante sept le seize</Line>\n          <Line>novembre, à huit heures du matin devant nous</Line>\n          <Line>Charles Pascal Lempy maire de la ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état civil sont comparus</Line>\n          <Line>les Sieurs Francisco Vera natif de Petrit province</Line>\n          <Line>d'Alicante (Espagne) âgé de Vingt deux ans,</Line>\n          <Line>Coupeur de tabac, domicilié et demeurant à</Line>\n          <Line>Oran rue napoléon, et Joaquin Pizarro</Line>\n          <Line>âgé de Vingt deux ans Condamné domicilié et</Line>\n          <Line>demeurant à Oran rue Mont Thabor lorsqu'ils</Line>\n          <Line>nous ont déclaré qu'hier quinze novembre pré-</Line>\n          <Line>sente année à deux heures du soir la nommée</Line>\n          <Line>Isabel Alarcon native de Petrit Susdit, —</Line>\n          <Line>épouse de Jose Vera natif de Villafranquesa</Line>\n          <Line>province Susdite âgé de Cinquante ans</Line>\n          <Line>ans marchand de tabac domicilié et demeurant</Line>\n          <Line>à Oran même maison que son fils premier</Line>\n          <Line>déclarant est décédée dans l'habitation Conjuguée</Line>\n          <Line>à l'age de cinquante ans. Et, l'entier fait du</Line>\n          <Line>présent acte de décès, les Comparans ont dé-</Line>\n          <Line>claré ne savoir écrire Nous officier de</Line>\n          <Line>l'état-civil avons signé avec le sieur Joryn</Line>\n          <Line>Salas, employé, lequel ayant prêté serment</Line>\n          <Line>nous a Servi d'interprète approuvé deux mots rayonnés</Line>\n          <Line>Signé: Salas et Joryn Maire</Line>\n          <Line>Pour Copie Conforme</Line>\n          <Line>Le maire</Line>\n          <Line>D. Lepesque</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 827</Line>\n        <Line>Casimir</Line>\n        <Line>Brum</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-11-16\">\n        <Paragraph>\n          <Line>Oran mil huit cent quarante sept le</Line>\n          <Line>Seize novembre, à huit heures et demie du</Line>\n          <Line>matin devant nous, Charles Pascal Lempy maire</Line>\n          <Line>de la Ville d'Oran (Algérie) officier de l'état civil</Line>\n          <Line>sont comparus les Sieurs henri hérault âgé de</Line>\n          <Line>quarante deux ans Commis, domicilié et demeurant</Line>\n          <Line>à Oran place napoléon, et Pierre Martin âgé</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/6792f3fea6e76f6e7d2dd901.png",
+    "sha256": "2945d3eca10d4d2080a62c18960c9b749d696eb831c69cdcf2c874c1dc922ffe",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.080536,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3b26ab15ead4a6dc4d4a308a063b670b6e7a8d06e0668bcd5d6d0f865550fe5c",
+    "visual_hash": "b81a39d94cb7ddc64fb198dc093e2dc9d20427324fdb16f8d9c4cd51c4027577",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.985908875009045,
+  "load_seconds": 2.2687674170010723,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 1709588480,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 979,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b78b1390719c2240fbff5e29",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0467.jpg",
+    "canvas_id": "ark:/61561/99930598ac5c7abd37ebb33fec8213cc/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-99930598ac5c7abd37ebb33fec8213cc/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-99930598ac5c7abd37ebb33fec8213cc",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "MULLER, JEAN, JACQUES"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0467.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/b78b1390719c2240fbff5e29.jpg",
+      "sha256": "c0ce27685d4699d04f3c008637edd7bf99ab23c4175cba0ec77ba471d9ede5ce",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.072357,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3db34b0952ab943e8db6fd65b9aa47ee9782d669a6a321b58b382c228e1284af",
+      "visual_hash": "527a7c10cc74a1375995c131949e6c5a96a8224f7878c8f0b2e7f3f7ee2567cd",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c0ce27685d4699d04f3c008637edd7bf99ab23c4175cba0ec77ba471d9ede5ce",
+    "bytes": 742272,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/6792f3fea6e76f6e7d2dd901.png",
+    "page_id": "6792f3fea6e76f6e7d2dd901",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/b78b1390719c2240fbff5e29.jpg",
+    "crop_sha256": "2945d3eca10d4d2080a62c18960c9b749d696eb831c69cdcf2c874c1dc922ffe"
+  }
+}

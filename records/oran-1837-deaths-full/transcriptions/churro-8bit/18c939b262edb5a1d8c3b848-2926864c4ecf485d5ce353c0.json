@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c0ffc5ca2453098fe41859f80d13a21aede0f3a0dfbd1d76fb756d0e38bda1de",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2926864c4ecf485d5ce353c0",
+  "page_id": "18c939b262edb5a1d8c3b848",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of two declarations made before Charles-Pascal Lesseps, Maire of Oran, on May 25, 1839.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>33</PageNumber>\n      <Heading type=\"other\">\n        <Line>33 V<Emphasis type=\"underline\">B</Emphasis></Line>\n      </Heading>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 70.</Line>\n        <Line>Mouchi Memram.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1839-05-25\">\n        <Paragraph>\n          <Line>L'an Mil huit Cent trente-sept, le Vingt-huit Mai, à</Line>\n          <Line>neuf heures du matin, Devant nous, Charles-Pascal Lesseps,</Line>\n          <Line>Maire, Officier de l'Etat-Civil à Oran (Afrique), Som comparut:</Line>\n          <Line>Les Sieurs Salomon Memram, âgé de trente-cinq ans,</Line>\n          <Line>Boucher, demeurant impasse Léoben, N<Emphasis type=\"underline\">o</Emphasis> 1; et Robin Ben-</Line>\n          <Line>Aliil, âgé de quarante ans, menuisier, demeurant rue</Line>\n          <Line>d'Austerlitz, N<Emphasis type=\"underline\">o</Emphasis> 21; Lesquels nous ont déclaré qu'hier,</Line>\n          <Line>à midi, est décédé, au domicile Paternel et Maternel,</Line>\n          <Line>le nommé Mouchi, né le douze du courant, fils de</Line>\n          <Line>Salomon Memram, et de Amera Sagdi, âgée de</Line>\n          <Line>Vingt-cinq ans, demeurant tous deux <Addition>en la</Addition> <Deletion>impasse</Deletion> Léoben, N<Emphasis type=\"underline\">o</Emphasis> 1.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Ce sont les comparans, après lecture du présent</Line>\n          <Line>acte de décès, déclaré ne savoir signer, et le sieur</Line>\n          <Line>Joseph Abraham, Sous-Inspecteur de police, faisant fonctions</Line>\n          <Line>d'Interprète, a Signé avec nous, officier de l'Etat-Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire.</Line>\n          <Line>C. Lesseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>trois mots rayés nuls</Line>\n        <Line>à la onzième ligne. /.</Line>\n        <Line>Le suivre</Line>\n        <Line>P. Lesseps</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 71.</Line>\n        <Line>Isaac Amsalem.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1839-05-25\">\n        <Paragraph>\n          <Line>L'an Mil huit Cent trente-sept, le trente Mai, à neuf</Line>\n          <Line>heures du matin; Devant nous, Charles-Pascal Lesseps,</Line>\n          <Line>Maire, Officier de l'Etat-Civil à Oran (Afrique), Som comparut:</Line>\n          <Line>Les Sieurs Ago Amsalem, âgé de Vingt-huit ans, Boucher</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/18c939b262edb5a1d8c3b848.png",
+    "sha256": "c0ffc5ca2453098fe41859f80d13a21aede0f3a0dfbd1d76fb756d0e38bda1de",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.117035,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "828c08a853e0b28a2491d21edf504a6d6470914f2f08034791475352f968a655",
+    "visual_hash": "007498dc1c5217dbdc5255fcd1643467796f41ca5282b98b0091a400cf6e4989",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.69128008300322,
+  "load_seconds": 6.056358167013968,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2860302336,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 960,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8f618c610585032a3bdb7899",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0636.jpg",
+    "canvas_id": "ark:/61561/66592d00b8614c9e396c5885eaa7732b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-66592d00b8614c9e396c5885eaa7732b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-66592d00b8614c9e396c5885eaa7732b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "AMSALEM, ISAAC"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0636.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "45728283bc98d69c5b991129ad67ec4e9db0b7e68aca2a071b352e5591945f3c",
+    "bytes": 854125,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/18c939b262edb5a1d8c3b848.png",
+    "page_id": "18c939b262edb5a1d8c3b848",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/8f618c610585032a3bdb7899.jpg",
+    "crop_sha256": "c0ffc5ca2453098fe41859f80d13a21aede0f3a0dfbd1d76fb756d0e38bda1de"
+  }
+}

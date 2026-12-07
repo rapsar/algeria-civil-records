@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "942c2b6482e78bf64b19ecc34ec5bed945ed2208e00c22275fb1df6f9ff32200",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "60dc20ac30d52e55135bd4de",
+  "page_id": "5b20f62f41da414b5ba643b4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with a fiscal stamp on the left margin.</PhysicalDescription>\n    <Description>Record of declarations or legal proceedings, page 29.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>29</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c REPUBLIQUE FRANCAISE\"/>\n      <Paragraph>\n        <Line>civil, chevalier de la Légion d'honneur; est comparu le</Line>\n        <Line>Sieur Laurent Gieu, âgé de vingt-huit ans, Confiseur, domi=</Line>\n        <Line>cilié et demeurant à Oran rue Napoléon; lequel nous a</Line>\n        <Line>déclaré que hier trente Janvier à onze heures du soir la</Line>\n        <Line>nommée Vicenta Sero, âgée de vingt trois ans, sans</Line>\n        <Line>profession, Célibataire et demeurant avec le</Line>\n        <Line>déclarant, est accouchée en son domicile d'un enfant du</Line>\n        <Line>sexe masculin, qu'il nous présente déclarant Se recon=</Line>\n        <Line>naissant en être le père. Il déclare vouloir donner</Line>\n        <Line>à l'enfant le prénom de Mathieu. Ces présentation</Line>\n        <Line>et déclaration faites en présence des Sieurs Jean Cas=</Line>\n        <Line>tagne, âgé de trente-un ans, barbier, demeurant à Oran</Line>\n        <Line>rue de la Marine et Adriano Vicente Pascual, âgé de vingt</Line>\n        <Line>un ans, tisserand, demeurant à Oran rue des Jardins; tous deux</Line>\n        <Line>domiciliés à Oran. Et lecture faite des témoins parlant français ont dit ne savoir</Line>\n        <Line>écrire nous affirmons de l'état civil avons signé avec le</Line>\n        <Line>déclarant. Approuvé la nature de trois mots.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Gelotie</Line>\n        <Line>P. G. Renaud Chibet</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 114.</Line>\n        <Line>Asuncion</Line>\n        <Line>Maria.</Line>\n        <Line>Ayda.</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'An mil huit Cent Cinquante, le premier février</Line>\n        <Line>à dix heures au soir, devant nous Jean Jules Renaud Gibot,</Line>\n        <Line>Maire de la ville d'Oran Algérie, Officier de la Légion</Line>\n        <Line>d'honneur; est comparu la dame Ventura</Line>\n        <Line>Giner, épouse de Pascual Simon, âgé de cinquante deux</Line>\n        <Line>ans, Page, femme, domicilié et demeurant à Oran, rue de</Line>\n        <Line>Jomilite; laquelle nous a déclaré que le trente Janvier</Line>\n        <Line>dernier, à quatre heures et demie du matin, la nommée</Line>\n        <Line>Maria Piquere, âgé de vingt quatre ans, épouse de</Line>\n        <Line>Pascual Ayda, en ce moment à Azere, marchande</Line>\n        <Line>de fruits, domicilié et demeurant en cette ville rue des</Line>\n        <Line>Abattoirs, en accouché en son domicile d'un enfant</Line>\n        <Line>du sexe féminin qui nous est présenté, déclarant</Line>\n        <Line>vouloir donner le prénom de Asuncion Maria,</Line>\n        <Line>Cette présentation et déclaration faite en présence des</Line>\n        <Line>Sieurs Antonio Boyer, âgé de trente quatre ans, Jour=</Line>\n        <Line>nalier, domicilié et demeurant à Ergantako faubourg d'Oran</Line>\n        <Line>et Quinte Lanicis, âgé de vingt huit ans, marchand</Line>\n        <Line>de fruits, domicilié et demeurant à Oran, rue des Abattoirs</Line>\n        <Line>Et lecture faite au présent acte de naissance, les</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/5b20f62f41da414b5ba643b4.png",
+    "sha256": "942c2b6482e78bf64b19ecc34ec5bed945ed2208e00c22275fb1df6f9ff32200",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.193665,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ccab0f1f98f38c2998c76485213aee2dd0170298632472f08c631583fc93d98c",
+    "visual_hash": "3cf8e0a8f97965ed6addca55a6a83604c74827eaeb101591a82622d03a6ed9bb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.3428868330011,
+  "load_seconds": 2.1367209169984562,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2221195264,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1118,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7509b5fb10d8f2fecab162f6",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0614.jpg",
+    "canvas_id": "ark:/61561/4f54c9a4548e48102dde3386e911cdf7/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4f54c9a4548e48102dde3386e911cdf7/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4f54c9a4548e48102dde3386e911cdf7",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "CASSAGNES, LEON, CHERUBIN"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0614.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/7509b5fb10d8f2fecab162f6.jpg",
+      "sha256": "04ffd195e1aa3a335c0f23d82d29463512d2e0e4fa156fdec79fba14a1540d57",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.176575,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "5b2a2e4acfd28d9ed00cee50dfbb1f10ac7f432f503aa4f089f3de0bc0f028f4",
+      "visual_hash": "5d5c06b0ad0fa16362b124444de3039158c26a29627183d40fac46494b7a6b65",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "04ffd195e1aa3a335c0f23d82d29463512d2e0e4fa156fdec79fba14a1540d57",
+    "bytes": 1378590,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/5b20f62f41da414b5ba643b4.png",
+    "page_id": "5b20f62f41da414b5ba643b4",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/7509b5fb10d8f2fecab162f6.jpg",
+    "crop_sha256": "942c2b6482e78bf64b19ecc34ec5bed945ed2208e00c22275fb1df6f9ff32200"
+  }
+}

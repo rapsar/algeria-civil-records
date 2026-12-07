@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d6d759124ccecf4e896b8483bd74ff3a4c866a6463696bc62390f2194e90383b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c502a5ab8de13f27b81f78f5",
+  "page_id": "7aa1b4a926d4df4c893008db",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from the Prud'hommes Court.</PhysicalDescription>\n    <Description>Record of testimony from a labor dispute concerning E. Jouinard Amédée Theuillier and Ben Aïssa ben Khalil, dated December 14, 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>140</PageNumber>\n      <FolioNumber>14</FolioNumber>\n      <Heading type=\"other\">\n        <Line>J. 44</Line>\n      </Heading>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2239</Line>\n        <Line>Edme Jouinard</Line>\n        <Line>Amédée</Line>\n        <Line>Theuillier</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2240</Line>\n        <Line>Ben aïssa</Line>\n        <Line>ben</Line>\n        <Line>Khalil</Line>\n        <Line>musulman</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L’an mil huit cent quarante neuf le vingt un decembre à quatre</Line>\n        <Line>heures de relevée, devant nous Jean felix Benard Lebon, maire de la Ville</Line>\n        <Line>d’Oran, Algérie, officier de l’Etat civil, sont comparus les Sieurs Leon</Line>\n        <Line>philéas Fauult infirmier Majeur, âgé de vingt cinq ans, domicilié et demeurant</Line>\n        <Line>à l’hôpital militaire d’Oran, et Louis Gauché, Soldat de première Classe, âgé de</Line>\n        <Line>vingt six ans, domicilié et demeurant au même lieu que le précédent, lesquels</Line>\n        <Line>nous ont déclaré, que le dix huit du mois d’octobre dernier, à quatre</Line>\n        <Line>heures du matin, le nommé Edme Jouinard Amédée Theuillier,</Line>\n        <Line>Dempièce soldat aux Infirmeries militaires de l’hôpital militaire</Line>\n        <Line>d’Oran, né à Chavance (Cantons d’Alger) fils de Pierre Antoine</Line>\n        <Line>et de Dame Marie Anne Bocard, et décédé à l’âge de vingt trois</Line>\n        <Line>ans à l’hôpital militaire d’Oran ; Et lecture faite du pre-</Line>\n        <Line>sent acte de décès, les Comparants ont signé avec</Line>\n        <Line>nous, officier de l’Etat civil. =</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Groult (Jean) <Emphasis type=\"other\">Le Maire</Emphasis></Line>\n        <Line>F. F. <Emphasis type=\"other\">J. Lebon</Emphasis></Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L’an mil huit cent quarante neuf, le vingt deux decembre à huit</Line>\n        <Line>heures du matin, devant Jean felix Benard Lebon, maire</Line>\n        <Line>de la Ville d’Oran, Algérie, officier de l’Etat civil, sont comparus</Line>\n        <Line>les Sieurs Jean maël Khalil, Journalier, âgé de quarante cinq ans,</Line>\n        <Line>domicilié et demeurant au Village Négra, banlieue d’Oran, et Ben</Line>\n        <Line>Hadallah Journalier, âgé de trente deux ans, domicilié et demeu-</Line>\n        <Line>rant au même lieu que le précédent, lesquels parlant fran-</Line>\n        <Line>çais, nous ont déclaré qu’hier vingt un decembre courant, à trois</Line>\n        <Line>heures de la nuit, le nommé Ben Aïssa ben Khalil, fils</Line>\n        <Line>légitime du premier déclarant et de Dame Alima Ben</Line>\n        <Line>Abdallah, est décédé à l’âge de treize mois au domicile de</Line>\n        <Line>ses Père et Mère, au Village Négra, banlieue d’Oran ; Et, leu-</Line>\n        <Line>res lecture du présent acte de décès, les Comparants ont dit</Line>\n        <Line>ne savoir écrire ; Nous officier de l’Etat civil, avons</Line>\n        <Line>leur signé. =</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>J. F. Benard (Lebon)</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/7aa1b4a926d4df4c893008db.png",
+    "sha256": "d6d759124ccecf4e896b8483bd74ff3a4c866a6463696bc62390f2194e90383b",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.16243,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "17b036603ffa05cad8c3990535938378ada332f663f9739462fc4752bfaeca9f",
+    "visual_hash": "1a3526c23f6575161e91d1e8e6cbd3033a3ee683078ea86ffe32716c6bd5da21",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.58580325002549,
+  "load_seconds": 2.32920458301669,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 2250326016,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1217,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "fd3a65af00bfe3a4b1b120f4",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0148.jpg",
+    "canvas_id": "ark:/61561/5ee9a7db04d4f4cabfd7950a10792209/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5ee9a7db04d4f4cabfd7950a10792209/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5ee9a7db04d4f4cabfd7950a10792209",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "LHUILLIER, EDME, FERDINAND, AMEDEE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0148.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/fd3a65af00bfe3a4b1b120f4.jpg",
+      "sha256": "bbbca2fec3b8d8ac72da1e07aab0fe25073094479f31bfd8ebfe11da205d0e4d",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.154144,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9f133edc9415bb15280297279ceb7c4e9c81215bba08afd6df574a28ae7ed6ec",
+      "visual_hash": "aad730bdfc4501dd05e5213c20895b2280116eb0ccaac7c678b74c289f0846fc",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "bbbca2fec3b8d8ac72da1e07aab0fe25073094479f31bfd8ebfe11da205d0e4d",
+    "bytes": 1017356,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/7aa1b4a926d4df4c893008db.png",
+    "page_id": "7aa1b4a926d4df4c893008db",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/fd3a65af00bfe3a4b1b120f4.jpg",
+    "crop_sha256": "d6d759124ccecf4e896b8483bd74ff3a4c866a6463696bc62390f2194e90383b"
+  }
+}

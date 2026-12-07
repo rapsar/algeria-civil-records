@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "addd7ca1a1a074c4b0c6d99a248160bb650fe011a09fea312d1189c73df949dc",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "bcef8a7393e2521100883d6a",
+  "page_id": "c0f39af7e12e974dcacb18aa",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, likely 19th century.</PhysicalDescription>\n    <Description>Notarial deed or record from the Prud'hommes Court (Labour Court) of Paris.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>37</PageNumber>\n      <Heading type=\"other\">\n        <Line>N° 80.</Line>\n      </Heading>\n      <Heading type=\"other\">\n        <Line>Léon Frache.</Line>\n      </Heading>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>+</Line>\n        <Line>Paternel et. f.</Line>\n        <Line>le maire</Line>\n        <Line>P. Lessep</Line>\n        <Line>12:22</Line>\n        <Line>- onze mots rayés nuls</Line>\n        <Line>à la Douzième ligne</Line>\n        <Line>le maire</Line>\n        <Line>P. Lessep</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L’an Mil huit Cent trente-sept, le premier Juillet, à trois</Line>\n        <Line>heures du Demie-dezèlèvée, Devant nous, Charles-Pascal Lessep,</Line>\n        <Line>Maire, officier de l’Etat civil à Oran (Afrique), Som Comparus:</Line>\n        <Line>La Dame Elizabeth Bertrand, Epouse Frache, âgée de Vingt</Line>\n        <Line>neuf ans, Limonadière, Native de Jouy (Moselle), Domiciliée en</Line>\n        <Line>Cette Ville, y demeurant impasse quatre-brus, N°16; et les Sieurs</Line>\n        <Line>Soubrebies (Denis), âgé de Vingt-Six ans, Boucher, demeurant</Line>\n        <Line>Place Kléber, N°19; et Guichard Guy, âgé de trente</Line>\n        <Line>ans, Menuisier, demeurant rue de Messine et Kléber N°15;</Line>\n        <Line>Lesquels nous ont Déclaré qu’aujourd’hui, à</Line>\n        <Line>neuf heures du matin, est Décédé au Domicile Maternel,</Line>\n        <Line>donc le Père est condamné à la peine de prison Civile, le</Line>\n        <Line>1er. Nommé Léon Frache, âgé de Dix-huit Mois, fils légitime</Line>\n        <Line>du Sieur Frache (Joseph), Menuisier, âgé de trente-Six</Line>\n        <Line>ans, et Dame Elizabeth Bertrand, Son épouse</Line>\n        <Line>légitime, et Déclarante</Line>\n        <Line>Le Sieur Soubrebies (Denis), témoin a signé avec nous;</Line>\n        <Line>et la Déclarante, ainsi que le témoin Guichard Guy, ont</Line>\n        <Line>après lecture du présent acte de Décret, Déclaré ne</Line>\n        <Line>savoir Signer.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L. Soubrebies</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lessep</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 40.69177462500011,
+  "load_seconds": 1.8221553330004099,
+  "peak_mlx_bytes": 4524351662,
+  "process_peak_rss_bytes": 2204254208,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 835,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "55295a9a1601c4f6b05b96c0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0640.jpg",
+    "canvas_id": "ark:/61561/5b8ee5d47bf49840baae2f0d3fd0fb14/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5b8ee5d47bf49840baae2f0d3fd0fb14/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5b8ee5d47bf49840baae2f0d3fd0fb14",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "HAMED, EYAMENA"
+    },
+    "declared_width": 4317,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0640.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4317,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "399374c6dc5191cda7b8a9b11788d9eb29b9b00b7996824d2fcce141ac43b2d8",
+    "bytes": 887753,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/c0f39af7e12e974dcacb18aa.png",
+    "page_id": "c0f39af7e12e974dcacb18aa",
+    "side": "right",
+    "crop_box": [
+      2078,
+      0,
+      4317,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/55295a9a1601c4f6b05b96c0.jpg",
+    "crop_sha256": "addd7ca1a1a074c4b0c6d99a248160bb650fe011a09fea312d1189c73df949dc"
+  }
+}

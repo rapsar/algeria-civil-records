@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6288d8e03c8cdc5fe5882b2d8027318d7e2247d8cf102b6db480f78606720a9c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d2d3295689f3aafe40bb0e4e",
+  "page_id": "21847b80a9545a106f886d55",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of two marriage declarations from a French marriage register, dated April 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14</PageNumber>\n      <FolioNumber>92</FolioNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 353</Line>\n        <Line>Marie Emelie</Line>\n        <Line>Louise</Line>\n        <Line>Corceay</Line>\n        <Line>française</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-22\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante et un avril à huit heures</Line>\n          <Line>dix minutes, devant nous François Renaud Libour, chevalier de la Légion</Line>\n          <Line>d'honneur, maire de la ville d'Oran, Algérie, officier de l'état civil, et</Line>\n          <Line>Comparu le sieur Claude Louis Corceay, natif de la commune (Alger)</Line>\n          <Line>Maitre d'atelier au deuxième régiment d'artillerie à Paris, âgé de trente</Line>\n          <Line>huit ans, domicilié et demeurant à la rue quinel à Alger, et sa femme</Line>\n          <Line>Laquelle a déclaré que le jour d'hier vingt deux avril courant à sept</Line>\n          <Line>heures du soir, il est né dans son habitation un enfant en naissant</Line>\n          <Line>qui il nous présente de lui déclarant être de race blanche et de sexe</Line>\n          <Line>féminin, âgé de vingt et un mois, sans profession, renvoyé par l'ignorance,</Line>\n          <Line>il refuse de lui donner le nom de Marie Emelie</Line>\n          <Line>Louise ; Ces présentations et déclarations furent reprises en présence de</Line>\n          <Line>jeune Jacques Jeanne David, marchand Coulissier, âgé de quarante ans, domicilié et</Line>\n          <Line>demeurant à Oran rue Philippe, et Albert Pouech, marchand sellier, âgé de trente quatre</Line>\n          <Line>ans, domiciliés et demeurant à Oran, numéro un, rue le président Pimier ;</Line>\n          <Line>Certes faute du premier d'être né sans profession, les Comparans ont</Line>\n          <Line>signé avec deux officiers de l'état civil.</Line>\n          <Line>Le Maire</Line>\n          <Line>Corceay</Line>\n          <Line>Renard (Libour)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 354.</Line>\n        <Line>José</Line>\n        <Line>Ramon</Line>\n        <Line>Conselmo</Line>\n        <Line>Clinda</Line>\n        <Line>Esquinet.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-25\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante et un avril à une heure et demie</Line>\n          <Line>du soir, nous François Renaud Libour, chevalier de la Légion d'honneur, maire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état civil, et comparu le sieur François</Line>\n          <Line>Clinda, natif de la commune, âgé de trente deux ans, domicilié et demeurant</Line>\n          <Line>à Oran rue de Paris, Lequel nous a déclaré que le jour d'hier vingt quatre</Line>\n          <Line>avril courant à quatre heures du soir, il est né dans son habitation un enfant</Line>\n          <Line>de sexe masculin, qu'il nous présente de lui déclarant être de race blanche</Line>\n          <Line>et de sexe masculin, sans profession, et nous a fait signer par lui</Line>\n          <Line>et déclaré vouloir donner l'enfant le nom de José Ramon</Line>\n          <Line>Conselmo ; Ces présentations et déclarations faites en présence</Line>\n          <Line>de jeunes José Oranadis, fourre faiseur, âgé de cinquante cinq ans,</Line>\n          <Line>domicilié et demeurant à Oran rue houssal, et José Cortesca,</Line>\n          <Line>porte peint, âgé de trente ans, domicilié et demeurant à Oran,</Line>\n          <Line>rue Saint André ; Et lesquels furent reçus en présence de nous</Line>\n          <Line>les Comparans ont déclaré ne savoir écrire, et nous affirmer de l'état</Line>\n          <Line>civil avoir signé avec le sieur Joseph Sadoski, leur prêteur</Line>\n          <Line>en cette matière.</Line>\n          <Line>Corceay</Line>\n          <Line>Renard (Libour)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/21847b80a9545a106f886d55.png",
+    "sha256": "6288d8e03c8cdc5fe5882b2d8027318d7e2247d8cf102b6db480f78606720a9c",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.195007,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d744515a2ec74beeebadd20117f044ae9b3bdc453ec561170b4429b8d039c85b",
+    "visual_hash": "b95adee9fcf7e8e50091b2509893996766a81e4192719c01ee18d1fedbfa1fee",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.82816266699956,
+  "load_seconds": 2.237320375003037,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1588985856,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1295,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c479312707cdbfbb71f9600d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0678.jpg",
+    "canvas_id": "ark:/61561/6e4d931cc7c6b62d5aa3b5b843627f48/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-6e4d931cc7c6b62d5aa3b5b843627f48/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-6e4d931cc7c6b62d5aa3b5b843627f48",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "ABAD, JOSE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0678.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/c479312707cdbfbb71f9600d.jpg",
+      "sha256": "ce42c4c6fdd2e6ff8be7b75ec66e8549b0d752f27521adeb2f39d66b7fe4594f",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.180923,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c38629b8a6ac2e81efe2e0aa751c65b30e8bfaddd61cc2af73a0ecf74242668e",
+      "visual_hash": "a02ca29ec059540fa3b7558f56f0ea9b7f3054a49413f4c3adc556c0a9b84137",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ce42c4c6fdd2e6ff8be7b75ec66e8549b0d752f27521adeb2f39d66b7fe4594f",
+    "bytes": 1482135,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/21847b80a9545a106f886d55.png",
+    "page_id": "21847b80a9545a106f886d55",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/c479312707cdbfbb71f9600d.jpg",
+    "crop_sha256": "6288d8e03c8cdc5fe5882b2d8027318d7e2247d8cf102b6db480f78606720a9c"
+  }
+}

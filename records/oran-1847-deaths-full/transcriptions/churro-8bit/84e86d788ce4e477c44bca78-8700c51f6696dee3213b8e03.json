@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e31af4d2d77ffcaded23968026212c20978f8c1967327bbdfa460319e4ee3a90",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8700c51f6696dee3213b8e03",
+  "page_id": "84e86d788ce4e477c44bca78",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>299</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 837</Line>\n        <Line>Manuel</Line>\n        <Line>Selles</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Signé avec nous officier de l'état civil.</Line>\n          <Line>Signé Gerard, leblond et Plessys Maire</Line>\n          <Line>Pour Copie Conforme</Line>\n          <Line>Le maire</Line>\n          <Line>P. Lestepan</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarente sept le</Line>\n          <Line>Dix huit novembre, à huit heures du matin,</Line>\n          <Line>Devant nous Charles Pascal Lissys Maire de la</Line>\n          <Line>Ville d'Oran (Algérie) officier de l'état civil sont</Line>\n          <Line>Comparus les Sieurs Felipe Gonzalez, agé de</Line>\n          <Line>Vingt neuf ans, journalier domicilié et demeurant</Line>\n          <Line>à Oran faubourg de Kergantnak et Manuel</Line>\n          <Line>Melende agé de Vingt quatre ans jardinier domici-</Line>\n          <Line>lié et demeurant à Oran route d'Oran à la</Line>\n          <Line>Senia, lesquels nous ont Déclaré qu'hier Dix</Line>\n          <Line>Sept novembre présente année à quatre heures</Line>\n          <Line>du Soir le nommé Manuel Selles natif</Line>\n          <Line>de Saint Jean d'Alicante province d'Alicante (Espagne)</Line>\n          <Line>âgé de Soixante Six ans jardinier domicilié et</Line>\n          <Line>demeurant même maison que le Second Déclarant</Line>\n          <Line>époux légitime de Marianne Gomez, native</Line>\n          <Line>de Campillo province Susdite, âgée de quarante</Line>\n          <Line>ans sans profession, est Divédi dans l'habitation</Line>\n          <Line>Conjugale à l'age Susdit. Et, Lecture faite</Line>\n          <Line>du présent acte de Désir les Comparant parlant</Line>\n          <Line>français ont Signé avec nous officier de l'état civil</Line>\n          <Line>Signé: Manuel Melende, Felipe Gonzalez et Plessys maire</Line>\n          <Line>Pour Copie Conforme</Line>\n          <Line>Le maire</Line>\n          <Line>P. Lestepan</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 838</Line>\n        <Line>Maria Diaz</Line>\n        <Line>épouse</Line>\n        <Line>Rigal</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarente sept le</Line>\n          <Line>Dix huit novembre, à huit heures et demie du</Line>\n          <Line>matin, Devant nous Charles Pascal Lissys Maire</Line>\n          <Line>de la Ville d'Oran (Algérie) officier de l'état civil</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/84e86d788ce4e477c44bca78.png",
+    "sha256": "e31af4d2d77ffcaded23968026212c20978f8c1967327bbdfa460319e4ee3a90",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.074966,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a0cd0cf317090b2ff29d510366688f6e1861fbed9c9adae2663e5bb0352b88fd",
+    "visual_hash": "50d033e31f1fcd85bc0394a88787f52131a173332dd7a5c5980d80061156b290",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.20777375000762,
+  "load_seconds": 2.1948914999957196,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 2083323904,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 905,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6611747acfb15be8b9503c09",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0471.jpg",
+    "canvas_id": "ark:/61561/7f98795cc24589e2cb314396676ad718/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7f98795cc24589e2cb314396676ad718/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7f98795cc24589e2cb314396676ad718",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "SELLES, MANUEL"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0471.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/6611747acfb15be8b9503c09.jpg",
+      "sha256": "91614e324a02c70aa2826e3a6dd2e0345e665530543f23c23a6cd2de5d4708f2",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.07338,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7f9b4702086bc101f31b487dc63a77444081b875eca4db0ff3298cf6d4777237",
+      "visual_hash": "09227d81b93223565f36c8dd3742dd56e4d403bfa27cde9c8605d8e5ce34a503",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "91614e324a02c70aa2826e3a6dd2e0345e665530543f23c23a6cd2de5d4708f2",
+    "bytes": 739796,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/84e86d788ce4e477c44bca78.png",
+    "page_id": "84e86d788ce4e477c44bca78",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/6611747acfb15be8b9503c09.jpg",
+    "crop_sha256": "e31af4d2d77ffcaded23968026212c20978f8c1967327bbdfa460319e4ee3a90"
+  }
+}

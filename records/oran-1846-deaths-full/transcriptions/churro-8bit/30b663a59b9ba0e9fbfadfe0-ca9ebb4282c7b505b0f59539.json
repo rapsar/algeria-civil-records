@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "767586dd52663eecb08091b4de493f1c7c0f530f91903ba9277ef43b15967b02",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ca9ebb4282c7b505b0f59539",
+  "page_id": "30b663a59b9ba0e9fbfadfe0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1856.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 579</Line>\n        <Line>enfant mort nés</Line>\n        <Line>de Cheloum Aim</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Dans l'habitation de ses auteurs, à l'age de cinq ans</Line>\n          <Line>onze mois, et lecture faite du présent acte de décès</Line>\n          <Line>le père de la défunte a déclaré ne savoir écrire, le second</Line>\n          <Line>comparant a signé avec nous officiers de l'état civil</Line>\n          <Line>tous parlant français, approuvé un mot rayé</Line>\n          <Line>nul. Nous désons Alaquillon</Line>\n          <Line>Le Maire</Line>\n          <Line>D. Lefsepy</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 580</Line>\n        <Line>Antoine</Line>\n        <Line>Alibert</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1856-08-09\">\n        <DateLine>\n          <Line>Du 9 Septembre</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le dixsept à</Line>\n          <Line>neuf heures et demie du matin, devant nous Charles Pascal</Line>\n          <Line>Leripe, Maire de la ville d'Oran (Algérie) officier de l'état</Line>\n          <Line>civil sont comparus les sujets Cheloum Aim,</Line>\n          <Line>Israélite, natif d'Oran, âgé de vingt trois ans, cordon</Line>\n          <Line>noir, domicilié et demeurant à Oran, rue de Flauves</Line>\n          <Line>n° 6, et Salomon Zinnan, Israélite, âgé de vingt</Line>\n          <Line>un ans, cagairus, domicilié et demeurant à Oran,</Line>\n          <Line>même maison, par le premier, lesquels nous ont</Line>\n          <Line>déclaré qu'ils quinze douteux, âgé de vingt</Line>\n          <Line>deux ans, la nommée, Elther Aim, Israélite, native</Line>\n          <Line>d'Oran, âgée de dix sept ans, épouse légitime du</Line>\n          <Line>premier déclarant, sans profession, et aucune au</Line>\n          <Line>domicile conjugal d'un enfant du sexe féminin qui</Line>\n          <Line>nous est présenté sans vie. Et lecture faite des present</Line>\n          <Line>actes, le second comparant a déclaré ne savoir écrire</Line>\n          <Line>Vous officier de l'état civil avons signé avec le premier,</Line>\n          <Line>Mesieur hippolite Dumain, employé dans</Line>\n          <Line>cette Mairie, lequel ayant prêté serment nous a</Line>\n          <Line>servi d'interprète</Line>\n          <Line>Le Maire</Line>\n          <Line>D. Lefsepy</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/30b663a59b9ba0e9fbfadfe0.png",
+    "sha256": "767586dd52663eecb08091b4de493f1c7c0f530f91903ba9277ef43b15967b02",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.169205,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d8a8fd1a955ea347c4d153b69bda059506f40f27c7b491933ed9bf364197a122",
+    "visual_hash": "9417fb2defbbf4e4407cef862c3e096ce66989dc4061fced24e2ecca95feb36c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.2137467499997,
+  "load_seconds": 2.237418290984351,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1032306688,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 900,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6e100c7c0b4d7d6fb2b2aa7a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0439.jpg",
+    "canvas_id": "ark:/61561/816e8b7ed2ccc034b389933984e2f8cf/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-816e8b7ed2ccc034b389933984e2f8cf/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-816e8b7ed2ccc034b389933984e2f8cf",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "MARTINEZ, JUAN, ANTONIO, VICENTE"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0439.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/6e100c7c0b4d7d6fb2b2aa7a.jpg",
+      "sha256": "440f303ff483bb80cd56df4f838d2add1998ec2fd270df952f25a5f195a76efa",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.155396,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "5b125ec2c6cae39657bcfe997caf610b20b399bec7af598d445ccd4d2f125607",
+      "visual_hash": "4ea959f50506eb04e118db7feba7ea42f916f908d3f6a3d90306e4003e93ff47",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "440f303ff483bb80cd56df4f838d2add1998ec2fd270df952f25a5f195a76efa",
+    "bytes": 1101277,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/30b663a59b9ba0e9fbfadfe0.png",
+    "page_id": "30b663a59b9ba0e9fbfadfe0",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/6e100c7c0b4d7d6fb2b2aa7a.jpg",
+    "crop_sha256": "767586dd52663eecb08091b4de493f1c7c0f530f91903ba9277ef43b15967b02"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "873bb4863f746f69b13cc794b1dc7c1ee42ba6f3d7eba791224afd780d567bd4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5579d4343e433fbe0a368d07",
+  "page_id": "331d850f304293cbe785a982",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of laid paper, handwritten in ink. Good condition with some minor foxing and a circular stamp in the upper right corner.</PhysicalDescription>\n    <Description>Record of a legal declaration made on September 12, 1857, concerning the death of Carlos Jorge, followed by a record of a subsequent declaration made on September 19, 1857, concerning the death of Charles Pascal Leroux.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Stamp description=\"TIMBRE\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 582.</Line>\n        <Line>Carlos</Line>\n        <Line>Jorge</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>natif d'Elche, province d'Alicante (Espagne), et de</Line>\n        <Line>Ceresa Bru, nèvre dudit Elche, âgé de trente huit</Line>\n        <Line>ans, Sonne profession d'espion, et Guillaume Ha-</Line>\n        <Line>bitant de ses antennes, à l'âge de trente ans. Et, leur</Line>\n        <Line>faite au présent acte de deuil, les comparans ont déclaré ne</Line>\n        <Line>savoir rien, Nous Officiers de l'Etat Civil avons déqué</Line>\n        <Line>avec le Sieur Joseph Delos, employé lequel ayant</Line>\n        <Line>prêté Serment, nous a donné l'interprète le premier</Line>\n        <Line>déclarant en ce qui concerne le défunt, approuvé la note suivante</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 583.</Line>\n        <Line>Catherine</Line>\n        <Line>Kicler</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante Sept le douze</Line>\n        <Line>Septembre à neuf heures et demie du matin, devant nous</Line>\n        <Line>Charles Pascal Leroux, Maire de la Ville d'Oran (Algérie)</Line>\n        <Line>Officier de l'Etat Civil pour comparus, les Sieurs Fran-</Line>\n        <Line>çois Jorge, natif de Oranula, province d'Alicante</Line>\n        <Line>(Espagne), âgé de trente neuf, timonier, domicilié</Line>\n        <Line>et demeurant à Oran, sinon Philippe, et Jose</Line>\n        <Line>Blanc, âgé de quarante Cinq ans, journalier, domicilié</Line>\n        <Line>et demeurant à Oran, mêmes maisons, lesquels, nous</Line>\n        <Line>ont déclaré qu'hier, onze Septembre présent année à</Line>\n        <Line>neuf heures du soir, le nommé Carlos, natif d'Oranula</Line>\n        <Line>surdit, fils légitime du premier déclarant et de Enamauion</Line>\n        <Line>Olefano, nèvre de Catharina, province du Menú (Espagne)</Line>\n        <Line>âgé de quarante ans, Sonne profession, Son épouse en</Line>\n        <Line>décédé dans l'habitation de ses antennes à l'âge de dix</Line>\n        <Line>mois. Et, leur note faite au présent acte de deuil, les compa-</Line>\n        <Line>rons en déclaré, ne savoir rien, al'exception du père</Line>\n        <Line>du défunt qui a déqué avec nous Officiers de l'Etat civil</Line>\n        <Line>et le Sieur Hippolyte Dommain, employé en cette maison</Line>\n        <Line>lequel ayant prêté Serment, nous a donné l'interprète</Line>\n        <Line>Fran<Emphasis type=\"underline\">co</Emphasis> Jorge</Line>\n        <Line>P. Lefébure</Line>\n        <Line>Le Maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante Sept le douze Sep-</Line>\n        <Line>tembre, à neuf heures du matin, Nous Charles Pascal</Line>\n        <Line>Leroux, Maire de la Ville d'Oran (Algérie) Officier de</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/331d850f304293cbe785a982.png",
+    "sha256": "873bb4863f746f69b13cc794b1dc7c1ee42ba6f3d7eba791224afd780d567bd4",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.238098,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "df6307f6785e555298971773b2f3e4534639a6ed9895205ac1efd5b289341764",
+    "visual_hash": "b8959075a349ee62ccf4be53c8dfd8712dbda7a89132a86ae0926557cd1bd69c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.61898712499533,
+  "load_seconds": 2.174555125006009,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2224979968,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1131,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "efdcf3aa04899b9910402af9",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0035.jpg",
+    "canvas_id": "ark:/61561/0695480fc85f8bf91a47d544b21e411c/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0695480fc85f8bf91a47d544b21e411c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0695480fc85f8bf91a47d544b21e411c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DELON, NICOLAS"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0035.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/efdcf3aa04899b9910402af9.jpg",
+      "sha256": "267991b6fc547b797026ff3e2360e98ed7a6859cd0506e37a3c31751c5f340af",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.249222,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7313e8f3e50163b8ec92b8dba474c236c1644f1d73564d7b643a7e7ac73e820e",
+      "visual_hash": "0fff35e128ed82dfab028650b78f2e3e0e91ee9cc51d3801bd83554261d1e268",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "267991b6fc547b797026ff3e2360e98ed7a6859cd0506e37a3c31751c5f340af",
+    "bytes": 1454486,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/331d850f304293cbe785a982.png",
+    "page_id": "331d850f304293cbe785a982",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/efdcf3aa04899b9910402af9.jpg",
+    "crop_sha256": "873bb4863f746f69b13cc794b1dc7c1ee42ba6f3d7eba791224afd780d567bd4"
+  }
+}

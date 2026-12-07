@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0457f3dcc6e8e60c04f9166269cbcfcc11d6cb703893b4f3a509c495b368e842",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8c38e96684a42855d463f9ff",
+  "page_id": "db23f07b76fabbe66fd8aeff",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single page from a handwritten register, ink on paper.</PhysicalDescription>\n    <Description>Record of two marriage declarations from the Prud'hommes Court, Paris, dated May 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 493.</Line>\n        <Line>Vicente</Line>\n        <Line>L Cleret.</Line>\n        <Line>Epagnon.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-05-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le onze mai à cinq heures du soir</Line>\n          <Line>devant vous Jean Jules Bernard-Lebon, chevalier de la Légion d'honneur,</Line>\n          <Line>maire de la ville d'Oran, Algérie, officier de l'Etat civil, en comparant</Line>\n          <Line>le sieur François Marfonges, natif du Beni Derrah (Espagne)</Line>\n          <Line>parquais, âgé de vingt quatre ans, domicilié et demeurant à Oran</Line>\n          <Line>rue de Paris, lequel vient de déclarer que le jour d'hier à dix</Line>\n          <Line>heures du soir, la nommée Josefa Cleret, natrice de</Line>\n          <Line>Finestral (Espagne), âgée de vingt huit ans, sans profession, épouse</Line>\n          <Line>légitime de Miguel Cleret, natif de Villa Joyosa (</Line>\n          <Line>Espagne) journalier, âgé de trente ans, domicilié et demeurant à</Line>\n          <Line>Oran rue Sainte marie, est apparue au domicile conjugal</Line>\n          <Line>d'un enfant du sexe masculin, qui nous est présenté et auquel</Line>\n          <Line>en déclare avoir donné le premier nom Vicente ; en</Line>\n          <Line>présence de la déclaration faite en présence du sieur Comas</Line>\n          <Line>Clatone, journalier, âgé de soixante ans, domicilié et demeurant à Oran</Line>\n          <Line>rue de Berlin, et de l'écritature de l'assesseur, à l'acte de naissance, la comparant</Line>\n          <Line>par lui fait et signé en son nom officiel</Line>\n          <Line>de l'Etat civil à l'inscription du sieur Laroue, greffier de l'arrondissement</Line>\n          <Line>de l'arrondissement de Paris.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>François Marfonges</Line>\n          <Line>Josefa Cleret</Line>\n          <Line>Marre</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 494.</Line>\n        <Line>Marie</Line>\n        <Line>Dupuy</Line>\n        <Line>français.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-05-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le treize mai à trois heures du</Line>\n          <Line>soir, devant nous Jean Jules Bernard-Lebon, chevalier de la Légion</Line>\n          <Line>d'honneur, maire de la ville d'Oran, officier de l'Etat civil en</Line>\n          <Line>comparant le sieur Jean Pierre Dupuy, natif de Toulouse (Haute</Line>\n          <Line>garonne) âgé de trente ans, actuellement domicilié et demeurant dans</Line>\n          <Line>la ville de la Réunion (Candiene d'Alger) lequel nous a</Line>\n          <Line>déclaré que aujourd'hui Présenté en présence de moi</Line>\n          <Line>et de la dame Marie Marguerite Ferran, natrice de</Line>\n          <Line>Genisien (Andalousie) de dix-neuf ans, sans profession, mariée depuis</Line>\n          <Line>un an et demi, et qui est demeurant à Paris rue de</Line>\n          <Line>Marie ; en présence desdits témoins et en présence du sieur</Line>\n          <Line>Jean Léonard Philippe, greffier de l'arrondissement de Paris et</Line>\n          <Line>d'une partie du conseil, la comparant ont signé en son nom officiel</Line>\n          <Line>de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. J. Bernard-Lebon</Line>\n          <Line>Marre</Line>\n          <Line>Marre</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/db23f07b76fabbe66fd8aeff.png",
+    "sha256": "0457f3dcc6e8e60c04f9166269cbcfcc11d6cb703893b4f3a509c495b368e842",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.195404,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "69e71bea5b46c7b058ddcf78588e2bcfb97d08d259b41ad6322241ef03ba10d8",
+    "visual_hash": "dd367eecd5edde60914fe9e0f0f3c4d8ce2b60f05bc75a3dac20d9c8806e9642",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.67213529199944,
+  "load_seconds": 2.0904030409983534,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1984413696,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1206,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ff9c39ab0f05781999b32a6e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0698.jpg",
+    "canvas_id": "ark:/61561/72ed10590ab5ab26b59dd82fc29177bf/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-72ed10590ab5ab26b59dd82fc29177bf/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-72ed10590ab5ab26b59dd82fc29177bf",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "LLORET, VICENTE"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0698.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/ff9c39ab0f05781999b32a6e.jpg",
+      "sha256": "5204af210ec44058e7996cc8622aeb5ff327934cea66bd6d537260110d1a1789",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.19133,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "dbdfe2fc51167b0e0ba2f7209012693dc6d890aa481820e2b60545571432001b",
+      "visual_hash": "3a5ca59f1850cc6be0882d21bddf298997508df25d37dc3ba7abd3506fb3899b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5204af210ec44058e7996cc8622aeb5ff327934cea66bd6d537260110d1a1789",
+    "bytes": 1443061,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/db23f07b76fabbe66fd8aeff.png",
+    "page_id": "db23f07b76fabbe66fd8aeff",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/ff9c39ab0f05781999b32a6e.jpg",
+    "crop_sha256": "0457f3dcc6e8e60c04f9166269cbcfcc11d6cb703893b4f3a509c495b368e842"
+  }
+}

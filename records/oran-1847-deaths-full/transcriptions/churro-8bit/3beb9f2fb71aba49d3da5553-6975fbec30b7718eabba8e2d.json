@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8a13f955b2d3e436ba087336cddc22c83b10f415572a6cbfa559d8ba34580d3a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6975fbec30b7718eabba8e2d",
+  "page_id": "3beb9f2fb71aba49d3da5553",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 307.</Line>\n        <Line>Baroukh</Line>\n        <Line>Korventi.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-06-09\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante Sept, 12</Line>\n          <Line>le neuf Juin à une heure dix huit, Devant nous</Line>\n          <Line>Charles Pascal Lepespe, Maire de la Ville d'Oran</Line>\n          <Line>(Algérie) Officier de l'état Civil, Sont comparus</Line>\n          <Line>les Suivs Messaoud Djian, maître, âgé de vingt</Line>\n          <Line>trois ans, Cordonnier domicilié et demeurant à Oran</Line>\n          <Line>rue d'Antibes N° 30, et Mordekai Azraf, maître</Line>\n          <Line>âgé de trente huit ans, Cordonnier domicilié et demeu-</Line>\n          <Line>rant à Oran, place Blanche, lesquels nous ont</Line>\n          <Line>déclaré qu'hier huit Juin présente Aumé à</Line>\n          <Line>quatre heures du soir, le nommé Baroukh, maître</Line>\n          <Line>natif d'Oran, fils légitime du sieur Aaron Korventi</Line>\n          <Line>maître notaire d'Oran, âgé de vingt sept ans</Line>\n          <Line>marchand d'etoffes, domicilié et demeurant</Line>\n          <Line>à Oran rue Wagram momentanément à Mascara</Line>\n          <Line>et de Bacha Medioni, maître notaire d'Oran</Line>\n          <Line>âgé de dix huit ans Sans profession Son épouse</Line>\n          <Line>est décédé dans l'habitation de Ses auteurs à l'âge</Line>\n          <Line>de onze mois Et lecture faite du présent acte de</Line>\n          <Line>deces le premier Comparant a Signé avec nous</Line>\n          <Line>Officier de l'état Civil et le sieur Korventi demain</Line>\n          <Line>employé en cette Maison, lequel ayant prêté Serment</Line>\n          <Line>nous a Luré d'interroger le Second comparant</Line>\n          <Line>a dit ne Savoir rien</Line>\n          <Line>Seign M. Djian H. Demara, et J. Lepespe, Maire.</Line>\n          <Line>Pour copie conforme.</Line>\n          <Line>Le Maire.</Line>\n          <Line>D. Lefebvre.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 308.</Line>\n        <Line>Manuel</Line>\n        <Line>Hernandez.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-06-09\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante Sept le neuf</Line>\n          <Line>Juin à une heure dix huit Devant</Line>\n          <Line>nous Charles Pascal Lepespe, Maire de la Ville</Line>\n          <Line>d'Oran (Algérie) Officier de l'état Civil Sont</Line>\n          <Line>comparus les Suivs Batista Garcia, âgé de trente</Line>\n          <Line>sept ans, carrefour de la porte Rouge et Francisco</Line>\n          <Line>Garcia, âgé de trente huit ans, journalier</Line>\n          <Line>domicilié et demeurant à Oran, rue Mont</Line>\n          <Line>Cabor, lesquels nous ont déclaré qu'ils</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/3beb9f2fb71aba49d3da5553.png",
+    "sha256": "8a13f955b2d3e436ba087336cddc22c83b10f415572a6cbfa559d8ba34580d3a",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.177612,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "cc136d01d318b6e6d26cb562b9cb60f4dd767bf9455b34eaa404f618fc101772",
+    "visual_hash": "c9773771ebc2d8f6e275bc71d9da6b597759acc5671fb4a094319f248142874f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.083957708993694,
+  "load_seconds": 2.131037542014383,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2083405824,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1035,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "09f501a61ae433e1ef0d6eb0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0283.jpg",
+    "canvas_id": "ark:/61561/32463b038c37711b8703a061c28e5a5e/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-32463b038c37711b8703a061c28e5a5e/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-32463b038c37711b8703a061c28e5a5e",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "BRUN, MATHILDE"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0283.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/09f501a61ae433e1ef0d6eb0.jpg",
+      "sha256": "d443ad9d1dab0083c67376deb45c40408407a5d1fe280e106a813ae90e5eb093",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.150833,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "409541af8270b48c9df7c34000ef9b040b9e65da21dfe77fdb6d264c04a2c5e8",
+      "visual_hash": "e06329054b872d53e48943781a5e388a5962a7aab7a896b04554a01eb7300ca2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d443ad9d1dab0083c67376deb45c40408407a5d1fe280e106a813ae90e5eb093",
+    "bytes": 1075830,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/3beb9f2fb71aba49d3da5553.png",
+    "page_id": "3beb9f2fb71aba49d3da5553",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/09f501a61ae433e1ef0d6eb0.jpg",
+    "crop_sha256": "8a13f955b2d3e436ba087336cddc22c83b10f415572a6cbfa559d8ba34580d3a"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f5ce856d0ace513b79139fbea997574ee07e806c6ad9522d7bdd6222e6ec8986",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6b928531255d9257561f9dce",
+  "page_id": "a61f6a30ff6da7383ea314f4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, dated October 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>195</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 762.</Line>\n        <Line>Judex</Line>\n        <Line>Ahiko</Line>\n        <Line>Prud'hom</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-10-03\">\n        <Paragraph>\n          <Line>L'an mil huit cent soixante quatre le trois octobre à sept heures du matin,</Line>\n          <Line>devant nous Pierre Nicolas Edouard David, adjoint au maire de la</Line>\n          <Line>ville d'Oran (Algérie) délégué pour remplir les fonctions d'officier de</Line>\n          <Line>l'Etat civil, par empruntement d'audience, et comparut hier Israël</Line>\n          <Line>Ben Ohiah, natif du maroc, âgé de vingt cinq ans, maquignon, domicilié</Line>\n          <Line>beaucoup à la mairie de l'Evangile de Janbourg à Oran, légent sans</Line>\n          <Line>déclaré quinze jours à huit deux octobre courant, à partir de ce matin,</Line>\n          <Line>il est né dans son habitation un enfant de son ménage, qu'il nous</Line>\n          <Line>présenta de lui déclarant être dame Merime Dahâ, native</Line>\n          <Line>d'Oran, âgé de dix huit ans, sans profession, sans déclaration d'anciens</Line>\n          <Line>avocats, il donna l'enfant le prénom de Folas, en présentation.</Line>\n          <Line>Declarations faites en présence du sieurs Alexandre Lanson, âgé</Line>\n          <Line>de trente cinq ans, marchand d'effets, domicilié à Oran, rue</Line>\n          <Line>Estournes, 3, et Daniel Athar, âgé de trente deux ans,</Line>\n          <Line>marchand ambulant, domicilié à Oran, avenue</Line>\n          <Line>du quai Ferdinand Faidherbe, 18, et toutes leurs déclarations faites en</Line>\n          <Line>présence de nous, les comparants, et en présence de l'enfant, nous</Line>\n          <Line>avons signé avec le sieur Maurice Kalendes, notre greffier</Line>\n          <Line>maire.</Line>\n          <Line>Adjoints Delignes</Line>\n          <Line>Delignes</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 763.</Line>\n        <Line>Angelo</Line>\n        <Line>Maria</Line>\n        <Line>Broens.</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-10-04\">\n        <Paragraph>\n          <Line>Le mille huit cent cinquante le quatre octobre à huit heures du</Line>\n          <Line>matin, devant nous Pierre Nicolas Edouard David, adjoint au</Line>\n          <Line>maire de la ville d'Oran (Algérie) délégué pour remplir les fonctions</Line>\n          <Line>d'officier de l'Etat civil, par empruntement d'audience, et comparut</Line>\n          <Line>hier Juan Broens, natif d'Elche (Espagne) âgé de soixante</Line>\n          <Line>huit ans, domicilié à la mairie de l'Evangile de Janbourg</Line>\n          <Line>d'Oran, âgé de vingt neuf ans, journalier, demeurant</Line>\n          <Line>dans son habitation un enfant de son ménage qu'il nous</Line>\n          <Line>déclara déclarer à dame Costia Massia, née de</Line>\n          <Line>l'Angelo Maria, en présence de deux témoins qui furent</Line>\n          <Line>de Pierre Bore Gonzales, journalier, âgé de quarante quatre ans, et Pierre</Line>\n          <Line>Lopez, âgé de quarante trois ans, journalier, tous les deux à</Line>\n          <Line>Damville, demeurant même rue qu'elle déclare, et toutes leurs</Line>\n          <Line>déclarations faites en présence de nous, les comparants, et en présence de l'enfant, nous</Line>\n          <Line>avons signé avec le sieur Maurice Kalendes,</Line>\n          <Line>interprète et greffier maire. Adjoints Delignes</Line>\n          <Line>Delignes</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/a61f6a30ff6da7383ea314f4.png",
+    "sha256": "f5ce856d0ace513b79139fbea997574ee07e806c6ad9522d7bdd6222e6ec8986",
+    "width": 2319,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.053329,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "316557c47dc37cb9322ad20b671d972de171d6ef7f5321feb8ab525ab4887bd1",
+    "visual_hash": "f1a066e43a8f537501732bb02f9cf008d9f5fe785f287fec83706454537be1c0",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.2797456660046,
+  "load_seconds": 2.142392292000295,
+  "peak_mlx_bytes": 6116197857,
+  "process_peak_rss_bytes": 2672525312,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1248,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e76a5c12b1467727a2144912",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0073.jpg",
+    "canvas_id": "ark:/61561/16a6855f39e956cf6c4331df8d6d7f99/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-16a6855f39e956cf6c4331df8d6d7f99/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-16a6855f39e956cf6c4331df8d6d7f99",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "LOREILLE, MARCELINE, EUGENIE"
+    },
+    "declared_width": 4477,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0073.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4477,
+    "info_height": 3104,
+    "width": 4477,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/e76a5c12b1467727a2144912.jpg",
+      "sha256": "10487efd3ffc31eac1af09c8f06ae4be8f0f76f871dd9d79935e51559e7d21e0",
+      "width": 4477,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.054779,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c6da212e332cc95d5422bee6812f031b94840243c153a189ad7a8dd62c5b9937",
+      "visual_hash": "75c4cda4c60018e423a053e1f0eb81c1159582ed553671838db4b1791e255237",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "10487efd3ffc31eac1af09c8f06ae4be8f0f76f871dd9d79935e51559e7d21e0",
+    "bytes": 667718,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/a61f6a30ff6da7383ea314f4.png",
+    "page_id": "a61f6a30ff6da7383ea314f4",
+    "side": "right",
+    "crop_box": [
+      2158,
+      0,
+      4477,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/e76a5c12b1467727a2144912.jpg",
+    "crop_sha256": "f5ce856d0ace513b79139fbea997574ee07e806c6ad9522d7bdd6222e6ec8986"
+  }
+}

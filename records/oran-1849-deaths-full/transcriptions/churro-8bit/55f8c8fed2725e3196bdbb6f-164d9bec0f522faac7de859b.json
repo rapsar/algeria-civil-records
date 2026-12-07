@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "adc5da635910330bce44016123309961d91ae425b0183a9d37f6bd79ff479488",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "164d9bec0f522faac7de859b",
+  "page_id": "55f8c8fed2725e3196bdbb6f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage declaration records from Oran, Algeria, dated June 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 517</Line>\n        <Line>Dolores</Line>\n        <Line>Martinez</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-06-20\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt juin à</Line>\n          <Line>neuf heures du matin, devant nous Jean Félix Renaud -</Line>\n          <Line>Lebon, maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>L'état-civil, Sont comparus, les sieurs Rafaël</Line>\n          <Line>Martinez, âgé de vingt trois ans, Cordonnier, domicilié</Line>\n          <Line>et demeurant à Oran rue de vienne, et Mariano -</Line>\n          <Line>Beldas, âgé de vingt-cinq ans, garçon de Café, domicilié</Line>\n          <Line>et demeurant à Oran Place blanche; lesquels parlant</Line>\n          <Line>français nous ont déclaré que hier dix-neuf juin à</Line>\n          <Line>Cinq heures du soir la nommée Dolores Martinez, née</Line>\n          <Line>à Oran, fille légitime du premier déclarant et</Line>\n          <Line>de Dame Maria Jimenez, âgée de vingt cinq ans,</Line>\n          <Line>Couturière, son épouse; est décédée au domicile de</Line>\n          <Line>ses père et mère à l'âge de deux ans. Et lecture</Line>\n          <Line>faite du présent acte de décès, les déclarans ont dit</Line>\n          <Line>ne savoir écrire nous officier de l'état-civil avons</Line>\n          <Line>signé. Approuvé le mot Rafaël surchargé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 518</Line>\n        <Line>Mohamed</Line>\n        <Line>El youldache</Line>\n        <Line>époux de</Line>\n        <Line>Yamina bent Moha=</Line>\n        <Line>=med</Line>\n        <Line>Manne</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-06-20\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt juin</Line>\n          <Line>à une heure du soir, devant nous Jean Félix Renaud</Line>\n          <Line>Lebon, maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>L'état-civil, Sont comparus les sieurs Brahim</Line>\n          <Line>Slambouli, âgé de vingt un ans, Agent de Police</Line>\n          <Line>domicilié et demeurant à Oran rue de Moscou, et</Line>\n          <Line>Bou medil Bou Taleb, âgé de vingt huit ans, Jour=</Line>\n          <Line>nalis domicilié et demeurant à Oran Impasse</Line>\n          <Line>Sédiman; lesquels parlant français, nous ont déclaré</Line>\n          <Line>que hier dix-juin à cinq heures du soir le nommé</Line>\n          <Line>Mohamed El youldache, né à Oran, sans profession</Line>\n          <Line>domicilié et demeurant à Oran rue de Moscou, époux</Line>\n          <Line>de Yamina bent Mohamed, âgée de trente cinq ans</Line>\n          <Line>sans profession son épouse; est décédé à son domicile à</Line>\n          <Line>l'âge de quarante ans. Et lecture faite du présent</Line>\n          <Line>acte de décès les déclarans ont dit ne savoir écrire,</Line>\n          <Line>nous officier de l'état-civil avons signé. Approuvé</Line>\n          <Line>le mot youldache surchargé en marge</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/55f8c8fed2725e3196bdbb6f.png",
+    "sha256": "adc5da635910330bce44016123309961d91ae425b0183a9d37f6bd79ff479488",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.132278,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "42a997d32d7d970f9e5ad54b0429dc3e3e5383f2f6c2e036dae6e7dda0ec50ac",
+    "visual_hash": "77f5800ab8f418ce796bcfcaee7d31b608cf73658e6da9c63c9436788e1f56fd",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.959592500003055,
+  "load_seconds": 2.235969291999936,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1567768576,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1164,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "4af538a6d947eaafe0a68d01",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0545.jpg",
+    "canvas_id": "ark:/61561/e68cb58600ad8d79454cfe059a0181d4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e68cb58600ad8d79454cfe059a0181d4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e68cb58600ad8d79454cfe059a0181d4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MARTINEZ, DOLORES"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0545.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/4af538a6d947eaafe0a68d01.jpg",
+      "sha256": "706fe2517fa96f317170c0056439e777059a8ea94bdba7f579ed0eba75ad122f",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.118011,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "974d9839a19278663d36384bb85542898ca55484e448064f99719a74ede5fc2c",
+      "visual_hash": "61136a8979ce6eaa62aef837624cbfd6df69849a6becffa9dac6c93fbd4ea2fc",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "706fe2517fa96f317170c0056439e777059a8ea94bdba7f579ed0eba75ad122f",
+    "bytes": 1017721,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/55f8c8fed2725e3196bdbb6f.png",
+    "page_id": "55f8c8fed2725e3196bdbb6f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/4af538a6d947eaafe0a68d01.jpg",
+    "crop_sha256": "adc5da635910330bce44016123309961d91ae425b0183a9d37f6bd79ff479488"
+  }
+}

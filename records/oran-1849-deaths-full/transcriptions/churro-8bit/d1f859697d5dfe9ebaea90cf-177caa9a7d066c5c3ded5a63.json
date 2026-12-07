@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c92962ed5179e39a155a522f981aff7570af6b58b9890468d13914efecd0b1f5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "177caa9a7d066c5c3ded5a63",
+  "page_id": "d1f859697d5dfe9ebaea90cf",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from October 1849, detailing the parties involved and the date of the marriage ceremony.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 342</Line>\n        <Line>Barthelmy</Line>\n        <Line>Guidicelli.</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf &amp; le Vingt Sept octobre</Line>\n          <Line>a huit heures cinq minutes du matin, devant nous</Line>\n          <Line>Jean Felix Renaud Lebon, maire de la Ville d'Oran, Algérie</Line>\n          <Line>officiers de l'état civil, sont comparus les sieurs Antoine</Line>\n          <Line>Renucci agé de Vingt cinq ans Sergent infirmier major</Line>\n          <Line>à l'hôpital militaire d'Oran, &amp; Georges Victor Bonattre</Line>\n          <Line>âgé de Vingt quatre ans Caporal infirmier major au</Line>\n          <Line>dit hôpital, tous deux y domiciliés &amp; demeurant les</Line>\n          <Line>quels nous avons déclaré qu'hier Vingt Sept octobre</Line>\n          <Line>a cinq heures du soir, le nommé Barthelmy Guidicelli</Line>\n          <Line>né à Clarito (Corse), fils de saint mathieu &amp; de Marie Isabelle</Line>\n          <Line>1er Cavalier au 2<Emphasis type=\"underline\">eme</Emphasis> Escadron d'Utrai des équipages militaires</Line>\n          <Line>2<Emphasis type=\"underline\">eme</Emphasis> &amp; 1<Emphasis type=\"underline\">re</Emphasis> temporaire, est décidé à l'hôpital militaire d'Oran</Line>\n          <Line>à l'âge de Vingt huit ans. Et Lecture faite du présent acte</Line>\n          <Line>deceux les déclarants ont signé avec nous officier de</Line>\n          <Line>l'état civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Jean Renaud Lebon</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 343.</Line>\n        <Line>Pierre Claude</Line>\n        <Line>P<Emphasis type=\"underline\">ost</Emphasis>.</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf &amp; le Vingt huit octobre</Line>\n          <Line>a huit heures dix minutes du matin. Devant nous Jean</Line>\n          <Line>Felix Renaud Lebon, maire de la Ville d'Oran (Algérie) officier</Line>\n          <Line>de l'état civil, sont comparus les sieurs Antoine Renucci, agé</Line>\n          <Line>de Vingt Caporal infirmier major à l'hôpital militaire</Line>\n          <Line>d'Oran &amp; Georges Victor Bonattre, agé de Vingt quatre ans Caporal</Line>\n          <Line>infirmier major au dit hôpital et tous y domiciliés &amp; demeurant</Line>\n          <Line>lesquels nous avons déclaré qu'hier Vingt Sept octobre à midi le</Line>\n          <Line>nommé Pierre Claude P<Emphasis type=\"underline\">ost</Emphasis> né à Nantes sous l'annee 1825</Line>\n          <Line>fils de Claude Ignace &amp; de Jeanne monnet, Caporal</Line>\n          <Line>fourrier au 1<Emphasis type=\"underline\">er</Emphasis> Regiment de l'algérie 1<Emphasis type=\"underline\">er</Emphasis> 8<Emphasis type=\"underline\">bre</Emphasis> 1<Emphasis type=\"underline\">re</Emphasis> 18<Emphasis type=\"underline\">e</Emphasis> et</Line>\n          <Line>est décidé à l'hôpital militaire d'Oran à l'âge de Vingt deux ans Et</Line>\n          <Line>Lecture faite du présent acte de deces les déclarants ont signé avec</Line>\n          <Line>nous officier de l'état civil <Emphasis type=\"underline\">et</Emphasis> approuvé en mot nul</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Jean Renaud Lebon</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/d1f859697d5dfe9ebaea90cf.png",
+    "sha256": "c92962ed5179e39a155a522f981aff7570af6b58b9890468d13914efecd0b1f5",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.153687,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9f4e309057873a3b66ebcebe763b969128afb0dbc4026c8a23a9ed26a7fb4916",
+    "visual_hash": "cf002779fb19e7b5c11aec983de68f9990d469bdbeab9dc81dc45ff89bcfc8ad",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.139649750024546,
+  "load_seconds": 1.9685789160430431,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 903921664,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1225,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8fd4bc988ba43451f5a885a1",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0135.jpg",
+    "canvas_id": "ark:/61561/84b4cb0c2fe84ab18e6d668b1ec1bd32/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-84b4cb0c2fe84ab18e6d668b1ec1bd32/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-84b4cb0c2fe84ab18e6d668b1ec1bd32",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "GUIDICELLI, BARTHELEMY"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0135.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/8fd4bc988ba43451f5a885a1.jpg",
+      "sha256": "dcad32440c895ee0233d423674d01bdf49aa8a3f27a97fe71bfd136db10c5c8a",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.13765,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d14c85a12fee20b7f62e0b0ecc6002f62e60f6730353923a274199d95bad1fc7",
+      "visual_hash": "294ec8db2c1266ad590dcff8f0603e76dd7c736e9d20d0aa9d9dbfffac4e5924",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "dcad32440c895ee0233d423674d01bdf49aa8a3f27a97fe71bfd136db10c5c8a",
+    "bytes": 1209576,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/d1f859697d5dfe9ebaea90cf.png",
+    "page_id": "d1f859697d5dfe9ebaea90cf",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/8fd4bc988ba43451f5a885a1.jpg",
+    "crop_sha256": "c92962ed5179e39a155a522f981aff7570af6b58b9890468d13914efecd0b1f5"
+  }
+}

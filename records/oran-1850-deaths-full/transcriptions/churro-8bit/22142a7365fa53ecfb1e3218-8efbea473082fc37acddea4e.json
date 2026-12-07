@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8a8c7364e2b6759e8c86eb5be1390a28d45b31112541b6cca9a2b0c6ebdc4a0e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8efbea473082fc37acddea4e",
+  "page_id": "22142a7365fa53ecfb1e3218",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with official stamps.</PhysicalDescription>\n    <Description>Record of declarations made before notary Edouard David in Oran, Algeria, on November 21, 1855, concerning the death of Achille Boucher and Henry Brivand.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>13</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"Circular stamp: TIMBRE with a central figure, 1F25\"/>\n      <Stamp description=\"Faint circular stamp, partially legible, possibly 'TIMBRE'\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 121.9</Line>\n        <Line>Achille</Line>\n        <Line>Martial</Line>\n        <Line>Boucher</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1855-11-21\">\n        <Paragraph>\n          <Line>L'un mil huit Cent cinquante, le Vingt un Novembre</Line>\n          <Line>à Onze heures et demie du matin, devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, Adjoint délégué pour remplir les fonctions</Line>\n          <Line>de Maire d'Officier de l'Etat civil de la Ville d'Oran</Line>\n          <Line>Sont comparus les Sieurs Antoine Renaui, âgé de</Line>\n          <Line>Vingt cinq ans, Sergent Infirmier Major à l'hôpital</Line>\n          <Line>Militaire d'Oran, et Georges Victor Bonarre, âgé de</Line>\n          <Line>Vingt quatre ans, Caporal Infirmier Major à l'hôpital</Line>\n          <Line>militaire Sardit, tous deux y demeurant, lesquels nous</Line>\n          <Line>ont déclaré que le nommé Achille Martial Boucher</Line>\n          <Line>âgé de trente deux ans, natif d'Amiens / Somme /</Line>\n          <Line>fils de Jean Baptiste et de Constance Albertine</Line>\n          <Line>Miguignon, Chasseur au 12e Régiment de</Line>\n          <Line>Chasseurs d'Afrique, est décédé hier Vingt courant</Line>\n          <Line>à trois heures du matin au dit Hôpital mili-</Line>\n          <Line>taire. Et Lecture faite du présent acte de décès,</Line>\n          <Line>les Comparants ont Signé avec nous officier</Line>\n          <Line>de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1214</Line>\n        <Line>Henry</Line>\n        <Line>Brivand</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1855-11-21\">\n        <Paragraph>\n          <Line>L'un mil huit Cent cinquante le Vingt un No-</Line>\n          <Line>vembre à midi ; Devant nous Pierre Nicolas Edouard</Line>\n          <Line>David, Adjoint délégué pour remplir les fonctions</Line>\n          <Line>de Maire et Officier de l'Etat civil de la Ville d'Oran,</Line>\n          <Line>Sont comparus les nommés Antoine Renaui, âgé</Line>\n          <Line>de Vingt cinq ans, Sergent Infirmier major à</Line>\n          <Line>l'hôpital militaire d'Oran, et Georges Victor</Line>\n          <Line>Victor Bonarre, âgé de Vingt quatre ans, Caporal</Line>\n          <Line>Infirmier major au dit hôpital, tous deux y</Line>\n          <Line>demeurant ; Lesquels nous ont déclaré que le</Line>\n          <Line>nommé Henry Brivand, âgé de Vingt cinq</Line>\n          <Line>ans, natif de Baraup (Isère) fils d'Antoine</Line>\n          <Line>et de Marie Saturn, est décédé hier Vingt courant</Line>\n          <Line>à trois heures du matin au dit Hôpital, sans</Line>\n          <Line>l'ausilier au Soixante huitième Régiment d'Infan-</Line>\n          <Line>terie de ligne, troisième Bataillon, dixième Compagnie.</Line>\n          <Line>Et Lecture faite du présent acte décès les comparants</Line>\n          <Line>ont Signé avec nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>Brivand</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Antoine</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/22142a7365fa53ecfb1e3218.png",
+    "sha256": "8a8c7364e2b6759e8c86eb5be1390a28d45b31112541b6cca9a2b0c6ebdc4a0e",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.166367,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9e224c4a79028beda755cc1fdcd1aa71accb286c72ac9d66319934a7a6e632cf",
+    "visual_hash": "b6bb6f360c3bdc57e03ed50aa2536820970c333ee1ddc9a6a246bb6eda01cf36",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.52797866699984,
+  "load_seconds": 2.197525625000708,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2303541248,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1260,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "bb9384e769385775107bbfda",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0650.jpg",
+    "canvas_id": "ark:/61561/d73c450d5e9346d43d222b925edd06b3/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d73c450d5e9346d43d222b925edd06b3/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d73c450d5e9346d43d222b925edd06b3",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "ARGUDO, MARIA"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0650.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/bb9384e769385775107bbfda.jpg",
+      "sha256": "fc577eefe4353af652acff23af45659e7b2b9e57f0feb382a81e66a80e7b16ea",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.158157,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3274e07cdff1ad950906b0b1f74ba0e05e9aecf913ef2ae9999659cd19a4a566",
+      "visual_hash": "ea23a9cd171299a5d1b60db40d3a842cd95b4f52e7e258fd417c130d8449965d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fc577eefe4353af652acff23af45659e7b2b9e57f0feb382a81e66a80e7b16ea",
+    "bytes": 1218530,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/22142a7365fa53ecfb1e3218.png",
+    "page_id": "22142a7365fa53ecfb1e3218",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/bb9384e769385775107bbfda.jpg",
+    "crop_sha256": "8a8c7364e2b6759e8c86eb5be1390a28d45b31112541b6cca9a2b0c6ebdc4a0e"
+  }
+}

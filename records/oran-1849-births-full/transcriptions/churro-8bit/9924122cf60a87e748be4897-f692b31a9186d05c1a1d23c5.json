@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ab32d02b46237c77bf9b4fa5c43de35aa45380ef5d530bd50df0bec88d002342",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f692b31a9186d05c1a1d23c5",
+  "page_id": "9924122cf60a87e748be4897",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 492</Line>\n        <Line>Louis Victoire</Line>\n        <Line>Boure</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-06-11\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le dix neuf Juin</Line>\n          <Line>à une heure après midi devant nous, Jean Felix Renaud</Line>\n          <Line>Rebon, Maire de la ville d'Oran (Algérie) officier de l'état</Line>\n          <Line>civil, a comparu le sieur Joseph Bouré, colon à</Line>\n          <Line>Fleurus, province d'Oran, y domicilié et demeurant, âgé</Line>\n          <Line>de vingt cinq ans, lequel nous a déclaré qu'avant hier dix</Line>\n          <Line>sept Juin courant, à cinq heures du matin, la nommée</Line>\n          <Line>Louise Victoire Erbucket, sans profession, âgée de trente ans</Line>\n          <Line>son épouse légitime, demeurant avec lui, est accouchée rue</Line>\n          <Line>Honcourt, à l'hospice civil, d'un enfant du sexe féminin qu'il</Line>\n          <Line>nous présente et auquel il déclare vouloir donner les prénoms</Line>\n          <Line>de Louise-Victoire, les dites présentation et déclaration</Line>\n          <Line>faits en présence des sieurs Joseph Alexandre Dervieux</Line>\n          <Line>âgé de vingt un ans, négociant, demeurant à Oran, place</Line>\n          <Line>d'Orleans, et Bruno Victor Meisredy, âgé de trente deux</Line>\n          <Line>ans, artiste peintre, demeurant à Oran, rue de la Marine</Line>\n          <Line>pas deux domiciliés en cette Ville. Et, lecture faite du présent</Line>\n          <Line>acte de naissance les comparans ont signé avec nous, officier</Line>\n          <Line>de l'état civil.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 493</Line>\n        <Line>Leopold</Line>\n        <Line>Hurault</Line>\n        <Line>Francis</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-06-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante <Gap reason=\"illegible\" extent=\"ca. 1 word\"/> neuf Juin</Line>\n          <Line>à une heure et demie après midi, devant nous Jean Felix Renaud</Line>\n          <Line>Rebon, Maire de la ville d'Oran (Algérie) officier de l'état civil</Line>\n          <Line>a comparu le sieur Jean Pierre Hurault, colon à</Line>\n          <Line>Fleurus, province d'Oran, y domicilié et demeurant, âgé nous</Line>\n          <Line>a déclaré qu'hier dix huit Juin, à midi, la nommée Suzanne</Line>\n          <Line>Serres, couturière, âgée de vingt sept ans, son épouse légitime</Line>\n          <Line>demeurant avec lui, est accouchée rue Honcourt, à l'hospice civil</Line>\n          <Line>d'un enfant du sexe masculin, qu'il nous présente et auquel il</Line>\n          <Line>déclare vouloir donner le prénom de Leopold, les dites présentation</Line>\n          <Line>et déclaration faits en présence des sieurs Joseph Bouré, âgé de vingt</Line>\n          <Line>cinq ans, colon, domicilié et demeurant à Fleurus, province d'Oran,</Line>\n          <Line>et Joseph Alexandre Dervieux, âgé de vingt un ans, négociant</Line>\n          <Line>domicilié et demeurant à Oran place d'Orleans. Et, lecture faite</Line>\n          <Line>du présent acte de naissance, les comparans ont signé avec Nous</Line>\n          <Line>officier de l'état civil, âgé de trente deux ans.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>Boure</Line>\n        <Line>Joseph Alexandre Dervieux</Line>\n        <Line>LePain</Line>\n        <Line>J F Renaud (dacty)</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/9924122cf60a87e748be4897.png",
+    "sha256": "ab32d02b46237c77bf9b4fa5c43de35aa45380ef5d530bd50df0bec88d002342",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.213165,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f62696a8fa6ca225052351084f79fda828d12a621cecc7d3b6f487ce268e1288",
+    "visual_hash": "f59f53c3c9fa8f9c811116438bac41e2fa0721537f886c2f76101d94b0f95102",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.6304424169939,
+  "load_seconds": 2.2374630829435773,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2551300096,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1205,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "db1d7436e7998ab75c8053bb",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0218.jpg",
+    "canvas_id": "ark:/61561/ef2a3e9ac0a2d80517b2bcedec44237b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ef2a3e9ac0a2d80517b2bcedec44237b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ef2a3e9ac0a2d80517b2bcedec44237b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "BOURE, LOUISE, VICTOIRE"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0218.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/db1d7436e7998ab75c8053bb.jpg",
+      "sha256": "385f02dd0c8d1693c07b65e6dc823d58100e88ad49624bbff9c87cc43366b59b",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.168732,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "cb3cea061d7bc5579337a5053cffc99e222cec301fe4d164cd2d36310af7b62b",
+      "visual_hash": "c047c076a03bd49b10d69613439c075457858fc9881342b9350ff1817a371112",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "385f02dd0c8d1693c07b65e6dc823d58100e88ad49624bbff9c87cc43366b59b",
+    "bytes": 1284749,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/9924122cf60a87e748be4897.png",
+    "page_id": "9924122cf60a87e748be4897",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2321,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/db1d7436e7998ab75c8053bb.jpg",
+    "crop_sha256": "ab32d02b46237c77bf9b4fa5c43de35aa45380ef5d530bd50df0bec88d002342"
+  }
+}

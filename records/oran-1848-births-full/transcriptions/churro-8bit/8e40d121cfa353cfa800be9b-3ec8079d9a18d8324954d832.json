@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e03eb262aa35e53daf0604b1f4efc60af605f387d3e38e1c75b283819743356a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3ec8079d9a18d8324954d832",
+  "page_id": "8e40d121cfa353cfa800be9b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a declaration made before notary Louis-Renard (Libour) in Oran, Algeria, concerning the birth of a child.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 924.</Line>\n        <Line>Djiohar</Line>\n        <Line>Amouzir</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>faites en présence des sieurs Louis-Gabriel Fortin,</Line>\n        <Line>âgé de cinquante-cinq ans, comptable, domicilié</Line>\n        <Line>à Paris ; et Joseph-Félix Lagogué, âgé de</Line>\n        <Line>vingt neuf ans, doreur sur bois, domicilié au</Line>\n        <Line>dit Paris, demeurant rue Vieille Carbat.</Line>\n        <Line>Et, après lecture du présent acte de naissance,</Line>\n        <Line>les comparans ont signé avec Nous, Officiers</Line>\n        <Line>de L'Etat Civil.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Louis Fortin</Line>\n        <Line>Joseph Lagogué</Line>\n        <Line>Le Maire</Line>\n        <Line>L. F. Renard (Libour)</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line><Initial type=\"simple\">L</Initial>'an mil huit cent quarante huit, le cinq</Line>\n        <Line>Décembre, à trois heures de relevée, devant Nous, Jean-</Line>\n        <Line>Félix Renaud (Libour) Maire de la ville d'Oran (Algérie)</Line>\n        <Line>Officier de L'Etat civil, est comparu le sieur Jouma</Line>\n        <Line>Levi, âgé de quarante ans, marchand de blé, domicilié</Line>\n        <Line>à Oran, y demeurant rue Wagram, n° 1; lequel nous</Line>\n        <Line>a déclaré que le quatre Décembre courant, à cinq heures</Line>\n        <Line>du soir, la nommée Habiba Fredj, israëlite, native de</Line>\n        <Line>cette ville, âgée de vingt deux ans, sans profession,</Line>\n        <Line>épouse du sieur Merzaoui Amouzir, aussi natif</Line>\n        <Line>d'Oran, âgé de vingt six ans, marchand colporteur,</Line>\n        <Line>domicilié en cette ville, y demeurant sur dite rue, n° 6,</Line>\n        <Line>en ce moment en voyage, est accouchée, dans l'habitation</Line>\n        <Line>conjugué, d'un enfant du sexe féminin, qui nous</Line>\n        <Line>est présenté, et auquel on donne le prénom de Djiohar.</Line>\n        <Line>Ces présentation et déclarations faites en présence des</Line>\n        <Line>sieurs Israël Reboul, âgé de vingt trois ans,</Line>\n        <Line>fabriquant de casquettes, demeurant rue</Line>\n        <Line>d'Austerlitz; et Mordhai Nouimi, âgé de</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1848-births-full/8e40d121cfa353cfa800be9b.png",
+    "sha256": "e03eb262aa35e53daf0604b1f4efc60af605f387d3e38e1c75b283819743356a",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.144562,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a268d3371c7e3f941934249dd66a0cf2ac8b834dee672ac33af3a13cdf354835",
+    "visual_hash": "4f2f7e7aed6647e36c6f8e4a5d301991aae1c849cf522a5f21f692a0e245c943",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 37.23498287500115,
+  "load_seconds": 2.1554786250344478,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1089617920,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 845,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "bfdc0a5f69cee85d955cb959",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0392.jpg",
+    "canvas_id": "ark:/61561/a8911b1096a2a9c0bc48628a8e37f941/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a8911b1096a2a9c0bc48628a8e37f941/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a8911b1096a2a9c0bc48628a8e37f941",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1848",
+      "Nom principal": "AMOUZIR, DJIOHAR"
+    },
+    "declared_width": 4485,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0392.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4485,
+    "info_height": 3104,
+    "width": 4485,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1848-births-full/bfdc0a5f69cee85d955cb959.jpg",
+      "sha256": "e8a40a962862b7f2ac0b119d80cfe6283284d4cafd66be0ef680293e676f6436",
+      "width": 4485,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.139938,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f544fff05af0908a5adc7949f66e69aebed5d82574bff8d260e4da1ae8833008",
+      "visual_hash": "b4ba206bd02ef3014b8dd525b29501debbed6acecea912778c17e33d6d63916c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e8a40a962862b7f2ac0b119d80cfe6283284d4cafd66be0ef680293e676f6436",
+    "bytes": 954460,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1848-births-full/8e40d121cfa353cfa800be9b.png",
+    "page_id": "8e40d121cfa353cfa800be9b",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2322,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1848-births-full/bfdc0a5f69cee85d955cb959.jpg",
+    "crop_sha256": "e03eb262aa35e53daf0604b1f4efc60af605f387d3e38e1c75b283819743356a"
+  }
+}

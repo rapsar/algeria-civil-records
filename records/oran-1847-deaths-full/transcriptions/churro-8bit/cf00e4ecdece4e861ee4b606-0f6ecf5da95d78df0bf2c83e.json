@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6a60047b7b3296bbe8a427737e59d142ec9a572ac425990657b8b6a9d92713a3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0f6ecf5da95d78df0bf2c83e",
+  "page_id": "cf00e4ecdece4e861ee4b606",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration from Oran, Algeria, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>106</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 879</Line>\n        <Line>Raçon</Line>\n        <Line>Costa</Line>\n        <Line>epouse de</Line>\n        <Line>Maria Llor.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>D'An mil huit cent quarante huit</Line>\n        <Line>le vingt huit novembre, à deux heures et demie</Line>\n        <Line>perlevée, devant nous, Charles Pascal Lemp,</Line>\n        <Line>Marie Delaville &amp; Oran (Algérie), Officier</Line>\n        <Line>de l'état civil, Sont comparus les Sieurs</Line>\n        <Line>Manuel Carasco, âgé de trente huit ans,</Line>\n        <Line>maçon, domicilié et demeurant, à Oran,</Line>\n        <Line>plateau de l'armal, et Manuel Gonzalez,</Line>\n        <Line>âgé de trente huit ans, menuisier, domicilié</Line>\n        <Line>et demeurant à Oran, place Nemours</Line>\n        <Line>N° 14; lesquels nous ont déclaré qu'hier</Line>\n        <Line>vingt Sept novembre présent année à</Line>\n        <Line>vingt heures du Soir, le nommé Ramon</Line>\n        <Line>Costa, natal de Teneriffa, nommé d'alcantara</Line>\n        <Line>(Espagne), journalier, domicilié et demeu-</Line>\n        <Line>rant à Oran, même maison, que le</Line>\n        <Line>premier comparant, épouse légitime</Line>\n        <Line>de Maria Llor, native de Teneriffa, âgée</Line>\n        <Line>de trente trois ans, sans profession, Son</Line>\n        <Line>épouse, est décédé dans l'habitation</Line>\n        <Line>conjugele âgé de quarante ans. Il</Line>\n        <Line>l'ecture faite du présent acte de Deuil,</Line>\n        <Line>les comparans ont déclaré ne Savoir rien</Line>\n        <Line>al'exception du Second, qui a signé avec</Line>\n        <Line>Nous Officier de l'état civil, et le Sieur Hippolyte</Line>\n        <Line>Demain, employé en cette Maison lequel ayant</Line>\n        <Line>prêté Serment nous a Servi d'interprete.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Manuel Gonzalez</Line>\n        <Line>G. Dauvare</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>D. Lepesant</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/cf00e4ecdece4e861ee4b606.png",
+    "sha256": "6a60047b7b3296bbe8a427737e59d142ec9a572ac425990657b8b6a9d92713a3",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.184082,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b2ae4abf96d843f7c579a201f491ec2cc85c4f90347006f944babded3c954c21",
+    "visual_hash": "5354a65a0d1322ffaac835b5e6cc662ba6277b3e6c6688ff53ec29efaaa267d3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 37.408380749984644,
+  "load_seconds": 2.2287726249778643,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 933347328,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 793,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b317e045bc7990056f4fb548",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0174.jpg",
+    "canvas_id": "ark:/61561/cdab12bb9dd2e594d796f4464f0478d5/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-cdab12bb9dd2e594d796f4464f0478d5/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-cdab12bb9dd2e594d796f4464f0478d5",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "COSTA, RAMON"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0174.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/b317e045bc7990056f4fb548.jpg",
+      "sha256": "4770db426d2abcd14696a1761b42e11e773cbc0813239f3449971378fb663140",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.180405,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "14fc57b05b1d68d7345676155f4cb079cd36332d5cc71f68e8353557b15e6cf2",
+      "visual_hash": "597fb9821bd85f5856040f1eb3c8a070bebba5d67dc9c51a6bd05ddf0d182dac",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4770db426d2abcd14696a1761b42e11e773cbc0813239f3449971378fb663140",
+    "bytes": 1138178,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/cf00e4ecdece4e861ee4b606.png",
+    "page_id": "cf00e4ecdece4e861ee4b606",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/b317e045bc7990056f4fb548.jpg",
+    "crop_sha256": "6a60047b7b3296bbe8a427737e59d142ec9a572ac425990657b8b6a9d92713a3"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9736d89b1364bad1b1b57eef0114a02821de35fb2d9cc9564bfffc6b9f236955",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8b544d070e8e0e87924daad4",
+  "page_id": "a0f29b67b6e219bdd894598b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Excerpt from a French historical register, likely from the late 19th century, detailing entries related to deaths and individuals.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>&amp; francisco S<Above>r</Above>-martin, âgé de trente-neuf</Line>\n        <Line>ans, fabricant de cigares, demeurant</Line>\n        <Line>rue de Zurich, n<Above>o</Above> 23.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et à le témoin P<Above>erey</Above> signé avec nous,</Line>\n        <Line>officier de l'etat civil, le présent acte de décès,</Line>\n        <Line>le Comparant &amp; le témoin S<Above>r</Above>-martin</Line>\n        <Line>ayant déclaré ne savoir signer, après</Line>\n        <Line>lecture faite J.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Antonio P<Above>erey</Above></Line>\n        <Line>Le maire</Line>\n        <Line>P. Lesseps</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Above>o</Above> 132.</Line>\n        <Line>francois</Line>\n        <Line>Boussaint</Line>\n        <Line>Paille.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent trente sept, le treize</Line>\n        <Line>septembre, à neuf heures du matin, devant</Line>\n        <Line>nous, charles-pascal Lesseps, maire, officier</Line>\n        <Line>de l'etat-civil à Oran (afrigue), est comparu</Line>\n        <Line>le sieur Marius Lazare, âgé de vingt</Line>\n        <Line>sept ans, maître Boulanger, demeurant</Line>\n        <Line>rue Napoléon n<Above>o</Above> 122; lequel a déclaré</Line>\n        <Line>que hier, à six heures du soir, il est décédé,</Line>\n        <Line>au domicile paternel &amp; maternel, le nommé</Line>\n        <Line>francois-Boussaint Paille, âgé de trois</Line>\n        <Line>ans, fils de francois Paille, âgé de trente</Line>\n        <Line>huit ans, &amp; maître Boulanger, &amp; de feue</Line>\n        <Line>Nanette arnault, Décédée à marseille</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 36.83934383399901,
+  "load_seconds": 1.8445379580007284,
+  "peak_mlx_bytes": 4524034741,
+  "process_peak_rss_bytes": 2143469568,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 708,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "fe849a6c3543d05abc243cc0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0667.jpg",
+    "canvas_id": "ark:/61561/5a981dadc22b2ba04d8585b7ab2c85f4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5a981dadc22b2ba04d8585b7ab2c85f4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5a981dadc22b2ba04d8585b7ab2c85f4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BORDENAVE, LAURENCE"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0667.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "f6e0b40b171a894619fe23bdd2ced48293e0c1b49452e92acb62cf75f58fcf27",
+    "bytes": 819658,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/a0f29b67b6e219bdd894598b.png",
+    "page_id": "a0f29b67b6e219bdd894598b",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/fe849a6c3543d05abc243cc0.jpg",
+    "crop_sha256": "9736d89b1364bad1b1b57eef0114a02821de35fb2d9cc9564bfffc6b9f236955"
+  }
+}

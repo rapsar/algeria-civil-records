@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c03d41b9153054998c706066512651bf46bdc4fabc0523f0cf6e9ab3d3e7cd47",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "74c4e7efa250a284831af370",
+  "page_id": "eb81cd4cca5f048f631c883a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oron, dated 1747, detailing the banns and the marriage ceremony.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 311</Line>\n        <Line>Caroline</Line>\n        <Line>Schenhart.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1747-07-18\">\n        <Paragraph>\n          <Line>Signé: G. Doucet, J. Salas et D. Lepage Maire</Line>\n          <Line>Tour copie conforme</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line><Initial type=\"simple\">L</Initial>'An mil huit Cent quarante Sept, le</Line>\n          <Line>onze Juin à midi et demi, Devant nous</Line>\n          <Line>Charles Pascal Lepage, Maire de la Ville</Line>\n          <Line>(alpine) Officier de l'Etat Civil, Sous Comparu</Line>\n          <Line>les Sieurs Balthazar Schenhart, natif de</Line>\n          <Line>Franenthal, Grand Duché du Bade, âgé de</Line>\n          <Line>Trente ans Cordonnier domicilié au dit Fran=</Line>\n          <Line>=enthal, Demeurant à Oron, rue Mont Vatter</Line>\n          <Line>et Jann Miller, âgé de Vingt Cinq ans</Line>\n          <Line>Cordonnier domicilié et demeurant a Oron</Line>\n          <Line>rue Trobriand, lesquels nous ont Déclaré qu'hier</Line>\n          <Line>Dimanche à huit heures du</Line>\n          <Line>Soir, la nommée Caroline, native de</Line>\n          <Line>Franenthal Tendre, fille légitime du premier</Line>\n          <Line>Déclarant et de Genoveva Ulrich, native de</Line>\n          <Line>Silberty Grand Duché du Bade âgée de</Line>\n          <Line>Trente Cinq ans Sans profession Son épouse</Line>\n          <Line>est décédée dans l'absentéation de Ses auteurs</Line>\n          <Line>à l'âge de un an. Et étant faite du pre=</Line>\n          <Line>sent acte de décès, les comparans ont Signé</Line>\n          <Line>avec nous Officier de l'Etat Civil.</Line>\n          <Line>Signé: B. Schenhart, J. Miller et D. Lepage Maires</Line>\n          <Line>Tour copie Conforme</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 312.</Line>\n        <Line>Josefa.</Line>\n        <Line>Egio.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1747-07-18\">\n        <Paragraph>\n          <Line>Signé: P. Lepage</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line><Initial type=\"simple\">L</Initial>'An mil huit Cent quarante Sept le</Line>\n          <Line>douze Juin, à huit heures du matin Devant</Line>\n          <Line>nous Charles Pascal Lepage, Maire de la Ville</Line>\n          <Line>d'Oron (alpine) Officier de l'Etat Civil Sous</Line>\n          <Line>comparu les Sieurs Diego Egio, natif de</Line>\n          <Line>Caldes de Malacca province d'Alicante (Espagne)</Line>\n          <Line>âgé de Vingt ans boulanger, domicilié</Line>\n          <Line>et demeurant à Raz et son boulanger</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/eb81cd4cca5f048f631c883a.png",
+    "sha256": "c03d41b9153054998c706066512651bf46bdc4fabc0523f0cf6e9ab3d3e7cd47",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.188843,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "176fd2582dbfa1dddc88c6c1c903412352b01e72afb06b99acda86224ed29ade",
+    "visual_hash": "b1b4f71a20d72cd89e098c7b5179ff9adc9735a5098f4407d313cc2be85631f0",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.40214937500423,
+  "load_seconds": 2.308968458994059,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1867907072,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1008,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "332ea501f56e54c79aff2001",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0285.jpg",
+    "canvas_id": "ark:/61561/e3d32b2b9d93582d731c74c5bd230ae9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e3d32b2b9d93582d731c74c5bd230ae9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e3d32b2b9d93582d731c74c5bd230ae9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "CARRASCO, MARIA"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0285.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/332ea501f56e54c79aff2001.jpg",
+      "sha256": "7560b931201918e4a7079934672af4c66289c7427b2c00c1e9ce7a7e4bb32e2f",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.190552,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e4709e5ae3358d7f860182fec90e68216350ff980173e7acc2c069b7c0ccf3d5",
+      "visual_hash": "fa8b345d0c18134918b8dd6785ba3ccfbeb19c82201a87e12ae4b56a66380ff9",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7560b931201918e4a7079934672af4c66289c7427b2c00c1e9ce7a7e4bb32e2f",
+    "bytes": 1161843,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/eb81cd4cca5f048f631c883a.png",
+    "page_id": "eb81cd4cca5f048f631c883a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/332ea501f56e54c79aff2001.jpg",
+    "crop_sha256": "c03d41b9153054998c706066512651bf46bdc4fabc0523f0cf6e9ab3d3e7cd47"
+  }
+}

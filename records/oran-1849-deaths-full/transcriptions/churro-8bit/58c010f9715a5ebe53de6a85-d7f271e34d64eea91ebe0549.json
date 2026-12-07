@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e99506da0ef57d13c6ba084ee2d528099fdd2db84beb81b3942f6f7f027df6f9",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d7f271e34d64eea91ebe0549",
+  "page_id": "58c010f9715a5ebe53de6a85",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound volume, likely a register. Ink on paper.</PhysicalDescription>\n    <Description>Page from a register of civil records from Oran, Algeria, dated 1842, detailing declarations and deaths.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>Al 50.</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"Circular seal with a seated figure (possibly Justice) holding scales and a sword, surrounded by text 'TIMBRE IMPERIAL'.\"/>\n      <Paragraph>\n        <Line>Lebon, maire de la ville d'Oran (Algérie) officier de l'état civil</Line>\n        <Line>sont comparus les sieurs Pierre Buffeteau, âgé de trente-trois ans, t</Line>\n        <Line>Elève d'administration à l'hôpital militaire d'Oran y demeu=</Line>\n        <Line>=rant, et Pierre Augustin Leraux, âgé de vingt sept ans, —</Line>\n        <Line>Sergent infirmier Major à l'hôpital militaire d'Oran</Line>\n        <Line>y demeurant; lesquels nous ont déclaré que le vingt mars —</Line>\n        <Line>Courant à midi le nommé Jean Ducoin, né à Saint</Line>\n        <Line>Barthelemy Canton de Bussiere-Badil, Département</Line>\n        <Line>de la Bovogne; chasseur au sixième Escadron du</Line>\n        <Line>Quatrième Régiment de Chasseurs d'Afrique, fils de</Line>\n        <Line>Pierre et de Jeanne Gery; est décédé à l'hôpital</Line>\n        <Line>militaire d'Oran; à l'âge de trente quatre ans. Et</Line>\n        <Line>lecture faite du présent acte de décès les déclarans</Line>\n        <Line>ont signé avec nous officier de l'état civil.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>P. Buffeteau</Line>\n        <Line>P. G. Leraux</Line>\n        <Line>Lebon</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 263</Line>\n        <Line>David</Line>\n        <Line>Oziel</Line>\n        <Line>veuf de</Line>\n        <Line>Zara Hanen</Line>\n        <Line>Prêchite</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante neuf le vingt-trois</Line>\n        <Line>mars, à neuf heures du matin, devant nous Jean Felix</Line>\n        <Line>Renard, lebon, maire de la ville d'Oran (Algérie)</Line>\n        <Line>officier de l'état civil, sont comparus les sieurs</Line>\n        <Line>Nathan Oziel, âgé de trente huit ans, barbier, domi=</Line>\n        <Line>=cilié et demeurant à Oran Place Blanche; et Isaac</Line>\n        <Line>Benhaim, âgé de vingt neuf ans, bijoutier, domicilié</Line>\n        <Line>et demeurant à Oran rue d'Austerlitz n°1; lesquels</Line>\n        <Line>nous ont déclaré que le vingt deux mars courant</Line>\n        <Line>à onze heures du matin le nommé David Oziel</Line>\n        <Line>né à Nbat (Maroc) veuf de Zara Hanen; est décédé</Line>\n        <Line>au Domicile de son frère premier déclarant; Et lecture</Line>\n        <Line>faite du présent acte de décès le premier déclarant</Line>\n        <Line>a dit ne savoir écrire nous officier de l'état civil</Line>\n        <Line>avons signé avec le second: tous deux parlent français.</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>à l'age de quatre</Line>\n        <Line>vingt seize ans</Line>\n        <Line>le Maire</Line>\n        <Line>Y. Renard</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Y. Renard</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 264</Line>\n        <Line>Cornil</Line>\n        <Line>Dereudeer</Line>\n        <Line>Hollandais</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante neuf le vingt-trois mars</Line>\n        <Line>à midi, devant nous Jean Felix Renard, lebon, maire</Line>\n        <Line>de la ville d'Oran (Algérie) officier de l'état civil, sont</Line>\n        <Line>Comparus, les sieurs Pierre Buffeteau, âgé de trente</Line>\n        <Line>trois ans, Elève d'administration à l'hôpital militaire d'Oran)</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/58c010f9715a5ebe53de6a85.png",
+    "sha256": "e99506da0ef57d13c6ba084ee2d528099fdd2db84beb81b3942f6f7f027df6f9",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.167297,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "969ed6775e8f6a81e893f3b7eef403b539207b87ea58e5e77af6f88b28e4e3fe",
+    "visual_hash": "9829fae73ff631c07399236ff6c2b41d91d5a00574e641751ff7e4f448860119",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.62662466597976,
+  "load_seconds": 2.3446298749768175,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1537523712,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1269,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d8ddda2582666ff523947e3b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0480.jpg",
+    "canvas_id": "ark:/61561/36dd9640094d6fdf71db9824534da8c4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-36dd9640094d6fdf71db9824534da8c4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-36dd9640094d6fdf71db9824534da8c4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "CHAMINADAS, LEONARD"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0480.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/d8ddda2582666ff523947e3b.jpg",
+      "sha256": "f1bf1cb4c3ff2630d1c052101f0fb642be445cd978761d179b5ae2bf1c1461c5",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.140091,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ca6d1a6d42e2ba96d97fd13ac18736e2ed1c787d0d06b027baa8226ef0350c02",
+      "visual_hash": "be27c8d368089e3eb9ac25609aafbcbe731e36052f3a3cd01c9bad0535069db7",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f1bf1cb4c3ff2630d1c052101f0fb642be445cd978761d179b5ae2bf1c1461c5",
+    "bytes": 1092268,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/58c010f9715a5ebe53de6a85.png",
+    "page_id": "58c010f9715a5ebe53de6a85",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/d8ddda2582666ff523947e3b.jpg",
+    "crop_sha256": "e99506da0ef57d13c6ba084ee2d528099fdd2db84beb81b3942f6f7f027df6f9"
+  }
+}

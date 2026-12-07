@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "939c4546bb95f0e5477f8b41c93b632e2d51f015b4f93f9373de4de2b5569a1c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "edcecac65e42cb92a4da6b55",
+  "page_id": "a1066511c4fe8ced5748b3e0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a death declaration for Jean Bo, dated October 8, 1837, from a Parisian municipal register.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>1694</PageNumber>\n    </Header>\n    <Body>\n      <RecordEntry date=\"1837-10-08\">\n        <Paragraph>\n          <Line>Jean Bo, âgé de vingt-un ans, tailleur,</Line>\n          <Line>demeurant rue Philippe, n°54; lequel</Line>\n          <Line>nous a déclaré, ainsi qu'il résulte du</Line>\n          <Line>certificat de m. le Docteur Hennequin,</Line>\n          <Line>que hier, à neuf heures et demie du</Line>\n          <Line>soir, est décédé au domicile Paternel</Line>\n          <Line>et maternel, rue des Furs, n°3, sa</Line>\n          <Line>veuve, Madelaine</Line>\n          <Line>Boetti, âgée de quatre mois, fille de</Line>\n          <Line>David Boetti, et de Barbara Pous,</Line>\n          <Line>son épouse légitime, lui Génois, et elle</Line>\n          <Line>Espagnole.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>La Dite déclaration faite en</Line>\n          <Line>présence des Sires Laurent Pous</Line>\n          <Line>âgé de vingt-trois ans, menuisier,</Line>\n          <Line>demeurant rue Monthayer, n°20, et</Line>\n          <Line>oncle de la Défunte ; et Ferrer,</Line>\n          <Line>(Julian) âgé de vingt-un ans, tonnelier,</Line>\n          <Line>demeurant rue d'Austerlitz, n°8, lesquels</Line>\n          <Line>ont signé le présent acte de décès,</Line>\n          <Line>ainsi que le dit déclarant, avec nous,</Line>\n          <Line>officiers de l'Etat-civil, après</Line>\n          <Line>lecture faite.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L. Pous</Line>\n          <Line>Julian Ferrer</Line>\n          <Line>Le maire</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>av<Emphasis type=\"underline\">d</Emphasis> 156.</Line>\n        <Line>Enfant mort né</Line>\n        <Line>de françois</Line>\n        <Line>Baratciath.</Line>\n      </MarginalNote>\n      <DateLine>\n        <Line>l'an mil huit cent trente-sept le huit</Line>\n        <Line>octobre, à midi, Devant nous, Charles Pascal</Line>\n      </DateLine>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/a1066511c4fe8ced5748b3e0.png",
+    "sha256": "939c4546bb95f0e5477f8b41c93b632e2d51f015b4f93f9373de4de2b5569a1c",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.128464,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "15c2e998a8d8a0e807e4e350f77e0d62a32e9229f9e21816dff058e82b39ad70",
+    "visual_hash": "bbc26b7f55f0565cb722850cf8e26b77ab27257c759a4cfbfd3b09d131487897",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.091899958002614,
+  "load_seconds": 2.087783249997301,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2586247168,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 764,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "377180f8b1f7efa155d6dc2e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0679.jpg",
+    "canvas_id": "ark:/61561/94488287e6b2806816e8f6e182aec78a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-94488287e6b2806816e8f6e182aec78a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-94488287e6b2806816e8f6e182aec78a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "BARATRIART, [SANS]"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0679.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "193d9161801163b0863242e0132ebc9dde404e37ac7664e078bbc72de17c1a01",
+    "bytes": 915052,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/a1066511c4fe8ced5748b3e0.png",
+    "page_id": "a1066511c4fe8ced5748b3e0",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/377180f8b1f7efa155d6dc2e.jpg",
+    "crop_sha256": "939c4546bb95f0e5477f8b41c93b632e2d51f015b4f93f9373de4de2b5569a1c"
+  }
+}

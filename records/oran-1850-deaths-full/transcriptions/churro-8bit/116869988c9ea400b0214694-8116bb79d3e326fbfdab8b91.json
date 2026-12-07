@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "cbb0c677ff11d77849309e39e6f941a350215c09d21b41e0550c9ded7c1395c3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8116bb79d3e326fbfdab8b91",
+  "page_id": "116869988c9ea400b0214694",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from Oran, dated November 25, 1857, concerning Antoine Vourpe and Francisco Minios.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>24</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1257.</Line>\n        <Line>Antoine</Line>\n        <Line>Vourpe</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <RecordEntry date=\"1857-11-25\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le Vingt cinq</Line>\n          <Line>Novembre, à deux heures de relevé, Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué pour</Line>\n          <Line>remplir les fonctions de Maire et d'officier de</Line>\n          <Line>l'Etat civil de la Ville d'Oran, sont comparus les</Line>\n          <Line>sieurs Antoine Venuie, âgé de Vingt cinq ans,</Line>\n          <Line>Sergeant Infirmer Major à l'hôpital militaire</Line>\n          <Line>d'Oran, et Georges Victor Bonarthe, âgé de</Line>\n          <Line>Vingt quatre ans, Caporal Infirmer major</Line>\n          <Line>au dit Hospital; tous deux y demeurant, lesquels</Line>\n          <Line>nous ont déclaré que le nommé Antoine Vourpe</Line>\n          <Line>âgé de Vingt cinq ans, natif de Lyon (Rhône) fils de</Line>\n          <Line>jeu Georges, et de Jeanne Vignon, fusilier au Soixante</Line>\n          <Line>huitième de ligne, 3me Baton 2eme Compagnie</Line>\n          <Line>décédé le Vingt trois courant au dit Hospital</Line>\n          <Line>à sept heures du matin. Lecture faite, les compa-</Line>\n          <Line>rants ont signé avec nous officier de l'Etat civil.</Line>\n          <Line>L'adjoint délégué</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L. Bonarthe</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1258.</Line>\n        <Line>Francisco</Line>\n        <Line>Minios</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-11-25\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le Vingt cinq</Line>\n          <Line>Novembre à deux heures 2 demie de relevé,</Line>\n          <Line>Devant nous Pierre Nicolas Edouard David,</Line>\n          <Line>Adjoint délégué pour remplir les fonctions</Line>\n          <Line>de Maire et d'officier de l'Etat civil de la Ville</Line>\n          <Line>d'Oran, sont comparus les Srs Antoine Venuie</Line>\n          <Line>âgé de Vingt cinq ans, Sergent Infirmer Major</Line>\n          <Line>à l'hôpital militaire d'Oran, et Georges Victor</Line>\n          <Line>Bonarthe, âgé de Vingt quatre ans, Caporal Infirmer</Line>\n          <Line>major au dit Hospital, tous deux y</Line>\n          <Line>demeurant, lesquels nous ont déclaré que le nommé</Line>\n          <Line>Francisco Minios, âgé de Vingt quatre ans,</Line>\n          <Line>natif de Valladolid (Espagne), fils de Pierre, 2demarie</Line>\n          <Line>Amee Domingo, fusilier au 1er Régiment de la</Line>\n          <Line>Légion Etrangère, 1er Baton 4eme Compagnie, est</Line>\n          <Line>décédé le Vingt trois Novembre courant à huit heures</Line>\n          <Line>du matin, à l'hospital Soudit. Lecture faite, les</Line>\n          <Line>comparants ont signé avec nous officier de</Line>\n          <Line>l'Etat civil.</Line>\n          <Line>L'adjoint délégué</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L. Bonarthe</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/116869988c9ea400b0214694.png",
+    "sha256": "cbb0c677ff11d77849309e39e6f941a350215c09d21b41e0550c9ded7c1395c3",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.193069,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a17c98afd87e63cbc6a80f3d12856905b8e34e546b484f8f6556138d7c1e8bd0",
+    "visual_hash": "45ac86a86ce6b91e8fe8beae9cf81cc7497d5eb9b9619dca0807d69a8a553f79",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.25298500000008,
+  "load_seconds": 2.1994357500000206,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2916073472,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1178,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "be3537d13e6130dc21158d3a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0661.jpg",
+    "canvas_id": "ark:/61561/ee779dd06a902fb9d61dfc40b92e81f8/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ee779dd06a902fb9d61dfc40b92e81f8/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ee779dd06a902fb9d61dfc40b92e81f8",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "SAMPERE, JOSE"
+    },
+    "declared_width": 4316,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0661.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4316,
+    "info_height": 3168,
+    "width": 4316,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/be3537d13e6130dc21158d3a.jpg",
+      "sha256": "e0ef05d81b6164481c55af2688c3b6153337ed32f6bf4fa0359c31277bcbe1b8",
+      "width": 4316,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.156097,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7d02dc248396356e9765778167b1dc54d3a0fa7eb1653d78d73d955b3ebaaeec",
+      "visual_hash": "d091f20b35e88b9cf4cd1c2e5e1e409c8d789905eb43467a0bc86ac2fdf5de0a",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e0ef05d81b6164481c55af2688c3b6153337ed32f6bf4fa0359c31277bcbe1b8",
+    "bytes": 1213834,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/116869988c9ea400b0214694.png",
+    "page_id": "116869988c9ea400b0214694",
+    "side": "right",
+    "crop_box": [
+      2078,
+      0,
+      4316,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/be3537d13e6130dc21158d3a.jpg",
+    "crop_sha256": "cbb0c677ff11d77849309e39e6f941a350215c09d21b41e0550c9ded7c1395c3"
+  }
+}

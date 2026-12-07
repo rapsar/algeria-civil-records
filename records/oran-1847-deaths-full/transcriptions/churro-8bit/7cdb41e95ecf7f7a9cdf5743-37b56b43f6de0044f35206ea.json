@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "59b5eed8818e505f3b736ada0c69ef6d3c0b6a3aa80a19418cfdd98fe33e4f57",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "37b56b43f6de0044f35206ea",
+  "page_id": "7cdb41e95ecf7f7a9cdf5743",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a marriage ceremony or related administrative note from Oran, Algeria, dated 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 964.</Line>\n        <Line>Moise</Line>\n        <Line>Boumendil.</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>du matin à l'age de Vingt quatre ans, <Addition>accusé 147</Addition></Line>\n        <Line>page des Sieurs Gustave Poutolier, agé de Vingt</Line>\n        <Line>trois ans employé domicilié et demeurant</Line>\n        <Line>à Oran rue de Joseph Salas agé</Line>\n        <Line>de Vingt quatre ans employé Domicilié et demeu-</Line>\n        <Line>rant à Oran rue Philippe, Nous nous sommes</Line>\n        <Line>transporté au lieu ci dessus indiqué et il nous</Line>\n        <Line>a été déclaré que le dit Alexis Maner</Line>\n        <Line>est reellement Décédé de quoi nous avons</Line>\n        <Line>reféré le présent acte de Décès que les Dits témoins</Line>\n        <Line>ont Signé avec nous Officiers de l'Etat Civil après</Line>\n        <Line>lecture faite. <Emphasis type=\"other\">Goutalier</Emphasis> <Emphasis type=\"other\">P.Lefsemp</Emphasis></Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante Sept le Vingt</Line>\n        <Line>Décembre à huit heures du matin, Devant Nous</Line>\n        <Line>Charles Pascal Lesseps, Maire de la Ville d'Oran</Line>\n        <Line>(Algérie) Officier de l'Etat Civil, Sous Commissaire</Line>\n        <Line>Les Sieurs Raphaël Boumendil, Israélite, agé</Line>\n        <Line>de Vingt quatre ans, Marchand d'Etoffes, domici-</Line>\n        <Line>lié et demeurant impasse Wagram N°6 à Oran</Line>\n        <Line>et Isaac Ben Aïm, Israélite, agé de Vingt Sept</Line>\n        <Line>ans Marchand Ambulant domicilié et demeurant</Line>\n        <Line>à Oran rue d'Austerlitz. N°7, lesquels nous ont</Line>\n        <Line>déclaré qu'hier dix huit Décembre présentés</Line>\n        <Line>à onze heures du matin, le nommé Moïse</Line>\n        <Line>Boumendil, Israélite, Motif de l'union, province d'Oran</Line>\n        <Line>Marchand d'Etoffes, domicilié et demeurant à Oran</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/7cdb41e95ecf7f7a9cdf5743.png",
+    "sha256": "59b5eed8818e505f3b736ada0c69ef6d3c0b6a3aa80a19418cfdd98fe33e4f57",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.093079,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5da87063e9b9d5918e52e61e725596805e1ab17ff6fe8688497ad0d4d9fe7895",
+    "visual_hash": "b021dfb824646c57eaf210559dfbeee4e3e32e66d6fa531cddd4976c7b402e36",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.16242887498811,
+  "load_seconds": 2.0603497910196893,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 916062208,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 781,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "25d01894401a8529c1782aad",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0214.jpg",
+    "canvas_id": "ark:/61561/c4a0a933b301482510bd41057348d67a/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-c4a0a933b301482510bd41057348d67a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-c4a0a933b301482510bd41057348d67a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "SAYMAN, CHELOUM"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0214.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/25d01894401a8529c1782aad.jpg",
+      "sha256": "d7f2afca7c6d96447187b17796920ef16a9265e3108834e3634db0f42d237379",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.101837,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "290ca6948742e98fd693c3504e6e8565f20b726f5a500ce147e5b366ded8fadf",
+      "visual_hash": "3b141821250c33f0952e48437f65ecf8920fab8e9988c4eaf1533e624a2a65e8",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d7f2afca7c6d96447187b17796920ef16a9265e3108834e3634db0f42d237379",
+    "bytes": 857669,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/7cdb41e95ecf7f7a9cdf5743.png",
+    "page_id": "7cdb41e95ecf7f7a9cdf5743",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4312,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/25d01894401a8529c1782aad.jpg",
+    "crop_sha256": "59b5eed8818e505f3b736ada0c69ef6d3c0b6a3aa80a19418cfdd98fe33e4f57"
+  }
+}

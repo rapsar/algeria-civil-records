@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "15fecc6364a48776d06bba0e7300b60311369e3f1f3045fa6f8e45b2855d9346",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "932496e877a902ed4ef53284",
+  "page_id": "b272cc32cd7426e5a4d9738f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <Language>Spanish</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before notary J. F. Reunès in Oran, Algeria, dated October 31, 1848, concerning the death of Mariano Iboleón and the publication of a notice.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1691.</Line>\n        <Line>Jean Baptiste</Line>\n        <Line>Pruniaux</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-10-31\">\n        <Paragraph>\n          <Line>L’an Mil huit cent quarante neuf, le trente</Line>\n          <Line>un Octobre, à neuf heures vingt minutes du soir, devant</Line>\n          <Line>Nous Jean Felix Prunaux, Etude Civile</Line>\n          <Line>d’Oran, Algérie, officier de l’Etat Civil, sont comparus</Line>\n          <Line>les Sieurs Auguste Pruniaux, âgé de quarante huit</Line>\n          <Line>ans, domicilié et demeurant à Oran, faubourg de</Line>\n          <Line>Vergantahy; et François Pruniaux, âgé de vingt sept</Line>\n          <Line>ans. Cordonnier, domicilié et demeurant à Oran, rue</Line>\n          <Line>Trobriant; lesquels nous ont déclaré que le jour d’hier</Line>\n          <Line>à onze heures et demie du soir le nommé Jean Baptiste</Line>\n          <Line>Pruniaux, né à Oran, fils du premier déclarant et de première</Line>\n          <Line>Loth, est décédé au domicile de ses auteurs à l’âge</Line>\n          <Line>de deux ans, et lecture faite du présent acte de décès</Line>\n          <Line>les déclarons ont dit ne savoir écrire, Nous, officier</Line>\n          <Line>de l’Etat Civil, avons signé le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1692.</Line>\n        <Line>Mariana</Line>\n        <Line>Iboleón</Line>\n        <Line>Espagnol</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-10-31\">\n        <Paragraph>\n          <Line>J. F. Reunès (Cher)</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’an mil huit cent quarante neuf, le trente un</Line>\n          <Line>Octobre courant à une heure quarante minutes le déclaré.</Line>\n          <Line>Devant nous Jean Felix Prunaux (Algerie) Maire</Line>\n          <Line>de la ville d’Oran (Algérie) sont comparus, les Sieurs</Line>\n          <Line>José Soler, âgé de trente ans, journalier, domicilié</Line>\n          <Line>et demeurant à Oran rue de Lodi, et Martin</Line>\n          <Line>Guerra, menuisier, domicilié et demeurant à Oran</Line>\n          <Line>rue de Lisbonne, Lesquels nous ont déclaré que le</Line>\n          <Line>nommé Mariano Iboleón, âgé de dix huit</Line>\n          <Line>ans, né à Cathayène (province de Murcie Espagne)</Line>\n          <Line>tailleur d’habits, fils légitime de Mariano et de dame</Line>\n          <Line>Trasquilu Gomez, est décédé ce jour d’hui à onze heures</Line>\n          <Line>du matin au domicile de ses parents. Et lecture</Line>\n          <Line>faite du présent acte de décès les déclarants,</Line>\n          <Line>parlant français, ont dit ne savoir écrire Nous officier</Line>\n          <Line>de l’Etat Civil avons signé.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>J. F. Reunès (Cher)</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/b272cc32cd7426e5a4d9738f.png",
+    "sha256": "15fecc6364a48776d06bba0e7300b60311369e3f1f3045fa6f8e45b2855d9346",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.158844,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "96eb51a085e217f4c3c7e75e1bfcd0f33cd4b1d3f4d2707cae675d5d854d8aff",
+    "visual_hash": "536bb9f2847a75af77399fb814d0dd2a80ded661a12bc3322e20a50515b49e88",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.01442820800003,
+  "load_seconds": 2.11570533295162,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 900874240,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1073,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "4b3ff7f221803c6b3fcd50ba",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0685.jpg",
+    "canvas_id": "ark:/61561/91d708293cda1364e40eb574839dd21a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-91d708293cda1364e40eb574839dd21a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-91d708293cda1364e40eb574839dd21a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "PRUNIAUX, JEAN, BAPTISTE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0685.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/4b3ff7f221803c6b3fcd50ba.jpg",
+      "sha256": "d576abf1051fefd46b0ba7ca04d17cded7ef93ca189509b0d896bd78b961c0a2",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.141342,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "15ccba5e3af2ecd7a91ff55f0bd118254246eadb8288aafe60826970f64de279",
+      "visual_hash": "97ea121addb84f11de6a91e2da3ef932e8c6f26bbc78e31650c11bf322ac227b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d576abf1051fefd46b0ba7ca04d17cded7ef93ca189509b0d896bd78b961c0a2",
+    "bytes": 1053865,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/b272cc32cd7426e5a4d9738f.png",
+    "page_id": "b272cc32cd7426e5a4d9738f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/4b3ff7f221803c6b3fcd50ba.jpg",
+    "crop_sha256": "15fecc6364a48776d06bba0e7300b60311369e3f1f3045fa6f8e45b2855d9346"
+  }
+}

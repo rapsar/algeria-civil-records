@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e76d2141a3d2c2bd26ddebc029835ec479f813fc46c5923ee97edd176ed8a934",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "06e9c6d3515a2c8d738680c9",
+  "page_id": "e44ed8fd801783ea21815c37",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 102.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Sept Février Courant, à trois heures après midi, le</Line>\n          <Line>nommé Antonio Pozio, né en Savoie, royaume</Line>\n          <Line>de Sardaigne, lieu de naissance (inconnu) maçon</Line>\n          <Line>époux de Madelina Vidal, sans profession, est</Line>\n          <Line>décédé dans l'habitation conjuguale, emprise</Line>\n          <Line>Lodi, à l'âge de quarante un ans. Et, après</Line>\n          <Line>lecture du présent acte de décès, le Sieur Joseph</Line>\n          <Line>Parmentier à Signé avec nous, Officier d'Etat-</Line>\n          <Line>civil, tous les dénommés domiciliés à Oran.</Line>\n          <Line>Carmentier</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Djéchar</Line>\n        <Line>Darmose</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante Sept, le premier</Line>\n          <Line>Mars, à huit heures du matin, devant Nous, Charles</Line>\n          <Line>Pascal Lefébure, Naisre de la ville d'Oran Algérie Offi-</Line>\n          <Line>cier d'Etat-civil, sont comparus les sieurs Baroukh</Line>\n          <Line>Arby, israélite, âgé de vingt un ans, marchand d'étoffes</Line>\n          <Line>domicilié et demeurant à Oran, rue de Fleuries N° 2. et</Line>\n          <Line>Mosd Hai Yroud, israélite, âgé de vingt un ans, mar-</Line>\n          <Line>chand d'étoffes, domicilié et demeurant à Oran, même</Line>\n          <Line>maison, lesquels nous ont déclaré que le vingt Sept février</Line>\n          <Line>présente année à quatre heures du soir la nommée Djéchar</Line>\n          <Line>Charmon, israélite, native d'Oran, fille légitime du sieur</Line>\n          <Line>Joseph Charmon, israélite, natif d'Oran, âgé de vingt</Line>\n          <Line>de sept ans, Interprète, domicilié et demeurant à Oran</Line>\n          <Line>rue de fleuries, même maison que les déclarant, et de</Line>\n          <Line>Benina Laskar, israélite, native d'Oran, âgée de</Line>\n          <Line>vingt deux ans, sans profession, son épouse, est décédée</Line>\n          <Line>dans l'habitation desdits auteurs à l'âge de deux ans, et demi.</Line>\n          <Line>Et, lecture faite du présent acte de décès, les comparans ont</Line>\n          <Line>Signé avec nous, Officier d'Etat-civil, à l'exception du second</Line>\n          <Line>déclarant qui a et ne Savoir écrive tous parlent français.</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 103</Line>\n        <Line>Marie-Pose</Line>\n        <Line>Financière Guell</Line>\n        <Line>Epouse Reynal.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante Sept, le premier Mars</Line>\n          <Line>à huit heures un quart du matin, devant Nous Charles</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/e44ed8fd801783ea21815c37.png",
+    "sha256": "e76d2141a3d2c2bd26ddebc029835ec479f813fc46c5923ee97edd176ed8a934",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.158417,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "794f626440fc0c73b315352269490a1eb88f3e191e8f4a6d0b96e74e4ffcbb43",
+    "visual_hash": "707baddfaaf9ad3ff2bcac1009fcfc3922f22a0357a05a4c1a9940a47fb90835",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.528485916991485,
+  "load_seconds": 2.023923290980747,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 888291328,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1076,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "adb308226925713d7019efc9",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0580.jpg",
+    "canvas_id": "ark:/61561/83a6c454482e46441c2444adb15e44ff/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-83a6c454482e46441c2444adb15e44ff/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-83a6c454482e46441c2444adb15e44ff",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "DARMON, DJIOHAR"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0580.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/adb308226925713d7019efc9.jpg",
+      "sha256": "fdfb1f6c3ae91c5ac49c5ea984d974a021cd99afd4d41eb9ac8a1691c6410be7",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.153046,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "13df5e4a723271bc13dc2d8ed39b6fbcb49a9c8bc9f7f7823c232fbb9585ed03",
+      "visual_hash": "7066eef064743760cd2f54ebb1ec68bc95532eaa6fab96fe4dd1f6f9586e95f9",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fdfb1f6c3ae91c5ac49c5ea984d974a021cd99afd4d41eb9ac8a1691c6410be7",
+    "bytes": 1058945,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/e44ed8fd801783ea21815c37.png",
+    "page_id": "e44ed8fd801783ea21815c37",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/adb308226925713d7019efc9.jpg",
+    "crop_sha256": "e76d2141a3d2c2bd26ddebc029835ec479f813fc46c5923ee97edd176ed8a934"
+  }
+}

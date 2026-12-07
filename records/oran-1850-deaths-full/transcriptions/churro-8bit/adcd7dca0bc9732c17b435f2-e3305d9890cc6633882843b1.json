@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e71053723b00bdb4674369c596093467505e2af9a3d83fa59cbc40fa2dbddb09",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e3305d9890cc6633882843b1",
+  "page_id": "adcd7dca0bc9732c17b435f2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or proceedings from Oran, dated November 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>7</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1189</Line>\n        <Line>Jacques Stoltz</Line>\n        <Line>=</Line>\n        <Line>Bavarbie</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le dix neuf Novembre</Line>\n          <Line>à Dix heures du Matin, devant nous Pierre Nicolas Edouard</Line>\n          <Line>David, Adjoint délégué pour remplir les fonctions de maire</Line>\n          <Line>d'officier de l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Antoine Benoist, âgé de Vingt cinq Ans, Ser-</Line>\n          <Line>gent Infirmier Major à l'hôpital militaire d'Oran, et</Line>\n          <Line>Georges Victor Doncker âgé de Vingt quatre ans, Expert</Line>\n          <Line>Infirmier Major au dit hôpital, tous deux y demeurant,</Line>\n          <Line>lesquels nous ont déclaré que le nommé Jacques Stoltz</Line>\n          <Line>âgé de trente quatre ans, Natif de Bothenburg</Line>\n          <Line>l'Allemagne / fils de feu Jean et de feu Marie</Line>\n          <Line>Kremes, fusilier au premier Régiment de la</Line>\n          <Line>Légion Etrangère, troisième Bataillon, 2<Emphasis type=\"underline\">ème</Emphasis> Comp<Emphasis type=\"underline\">e</Emphasis></Line>\n          <Line>est décédé au dit hôpital militaire, hier Dix</Line>\n          <Line>huit Courant à quatre heures et demie du</Line>\n          <Line>Matin. Et lecture faite du présent acte de</Line>\n          <Line>décès, les Comparants ont signé avec nous</Line>\n          <Line>Officier de l'Etat civil. L'adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Edouard David</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1190</Line>\n        <Line>Benoit Lion</Line>\n        <Line>=</Line>\n        <Line>françoi</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-19\">\n        <Paragraph>\n          <Line>L'An mil huit cent Cinquante le dix neuf</Line>\n          <Line>Novembre, à onze heures du matin, devant nous Pierre</Line>\n          <Line>Nicolas Edouard David, Adjoint délégué pour remplir</Line>\n          <Line>les fonctions de maire d'officier de l'Etat civil de la</Line>\n          <Line>Ville d'Oran, sont comparus les nommés Auguste Désiré</Line>\n          <Line>Squiroli, âgé de trente un ans, domicilié et demeurant</Line>\n          <Line>à Oran, Rue Philippe, et Jacques Léopold Ferdinand</Line>\n          <Line>Thiers âgé de Vingt sept ans, tous deux employés</Line>\n          <Line>à l'hôpital civil d'Oran, lesquels nous ont déclaré</Line>\n          <Line>que le nommé Benoit Lion, âgé de quarante</Line>\n          <Line>sept ans, Colon de la Colonie agricole de S<Emphasis type=\"underline\">t</Emphasis> Louis,</Line>\n          <Line>Marie, fille de Claude et de Françoise Burtin,</Line>\n          <Line>Natif de S<Emphasis type=\"underline\">t</Emphasis> Julien de Livré / Saône et Loire /</Line>\n          <Line>est décédé en l'hôpital susdit, hier dix huit</Line>\n          <Line>courant à dix heures du soir. Et lecture faite</Line>\n          <Line>du présent acte de décès, les Comparants ont</Line>\n          <Line>signé avec nous officier de l'Etat civil, le second</Line>\n          <Line>y demeurant.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Edouard David</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>A Squiroli</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>J. Thiers</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/adcd7dca0bc9732c17b435f2.png",
+    "sha256": "e71053723b00bdb4674369c596093467505e2af9a3d83fa59cbc40fa2dbddb09",
+    "width": 2239,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.177032,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1e91dc6657005a7806ca5a6f86abb001e6541dfa68a0548ba6d0e75d2b81b534",
+    "visual_hash": "8325eb860ef24f7b0ea08bf96bc469d84e566f5e257d8eab4eb32f3838e245a4",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.91174362500897,
+  "load_seconds": 2.315941292035859,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2509340672,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1266,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8b9102344007eaca48aaa348",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0644.jpg",
+    "canvas_id": "ark:/61561/1615ed478a6aaa0f94eee9aa19930567/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1615ed478a6aaa0f94eee9aa19930567/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1615ed478a6aaa0f94eee9aa19930567",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "SENECHAL, FELIX, AUGUSTIN"
+    },
+    "declared_width": 4317,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0644.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4317,
+    "info_height": 3168,
+    "width": 4317,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/8b9102344007eaca48aaa348.jpg",
+      "sha256": "74d51e9e907c6b7e9302c0f31e8bc0fbabd4344b67d0c2e997786628adc7d988",
+      "width": 4317,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.163727,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e8d9774513c8fdb159b32e4f33164711cbd8457d92043a60c2d9ad9da6cc0daa",
+      "visual_hash": "6aa7d33e5f143d266762a1b5f0dadb7bfc73cfaaa47ccabdf23d404ac8faf097",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "74d51e9e907c6b7e9302c0f31e8bc0fbabd4344b67d0c2e997786628adc7d988",
+    "bytes": 1151605,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/adcd7dca0bc9732c17b435f2.png",
+    "page_id": "adcd7dca0bc9732c17b435f2",
+    "side": "right",
+    "crop_box": [
+      2078,
+      0,
+      4317,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/8b9102344007eaca48aaa348.jpg",
+    "crop_sha256": "e71053723b00bdb4674369c596093467505e2af9a3d83fa59cbc40fa2dbddb09"
+  }
+}

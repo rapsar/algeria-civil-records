@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "04563a383630af71f688733e5910ae81b913f6027a801b5f916ba33df5f3d44d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "75cd18dede490827f75a709c",
+  "page_id": "dedd4510d6ff063c2d0186ea",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial deed from 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>ev= 190.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>vicenta-maria</Line>\n        <Line>de los Dolores-</Line>\n        <Line>Eugenia Zaragosa</Line>\n        <Line>omn.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L’an mil huit cents trente-sept, le <Emphasis type=\"underline\">9e</Emphasis> et</Line>\n        <Line>six Décembre, à neuf heures et demie du</Line>\n        <Line>matin, Devant nous, Charles-Pascal Lefébure</Line>\n        <Line>Maire, officier de l’Etat-civil à oran</Line>\n        <Line>(afrique), sont comparus les sieurs</Line>\n        <Line>Jean-antoine Suarez, âgé de trente</Line>\n        <Line>Deux ans, Barbier, demeurant en</Line>\n        <Line>cette ville, rue de la marine, n° 6; et</Line>\n        <Line>antoine Gacho, âgé de trente-un</Line>\n        <Line>ans, fabricant, de cigares, demeurant</Line>\n        <Line>aussi à oran impasse quatre bras</Line>\n        <Line>n° 9; lesquels nous ont déclaré en</Line>\n        <Line>nous rapportant un certificat de m.</Line>\n        <Line>le Docteur Blanc, que hier, à quatre</Line>\n        <Line>heures du soir, est décédée, au domicile</Line>\n        <Line>de sa mere, la Demoiselle <Emphasis type=\"underline\">vicenta</Emphasis>-</Line>\n        <Line><Emphasis type=\"underline\">maria</Emphasis> de los Dolores-Eugenia</Line>\n        <Line>Zaragosa, âgée de trente ans, fille</Line>\n        <Line>majeure, nous disons, née à Malaga</Line>\n        <Line>le six septembre mil huit cents sept, —</Line>\n        <Line>fille légitime et majeure de feu françois</Line>\n        <Line>Zaragosa, mort à Gibraltar, en mil</Line>\n        <Line>huit cents vingt trois, et de Josefa —</Line>\n        <Line>cartes, demeurant à oran rue de Vienne, n°22.</Line>\n        <Line>Et le dit sieur Jean-antoine Suarez</Line>\n        <Line>a signé avec nous, officier de l’Etat-civil</Line>\n        <Line>le présent acte de décès; et le sieur antoine</Line>\n        <Line>Gacho, deuxième comparant, requis de signer,</Line>\n        <Line>après lecture faite, a déclaré ne savoir</Line>\n        <Line>Jean Ant<Emphasis type=\"underline\">o</Emphasis> Suarez</Line>\n        <Line>P. Lefébure</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 28.98503958299989,
+  "load_seconds": 1.5771070000046166,
+  "peak_mlx_bytes": 4558807262,
+  "process_peak_rss_bytes": 2081734656,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 802,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2f26bee2206026d22e55bc11",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0014.jpg",
+    "canvas_id": "ark:/61561/afc6924694f49898e18d1e6ff22b365c/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-afc6924694f49898e18d1e6ff22b365c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-afc6924694f49898e18d1e6ff22b365c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "CABANA, ANTOINE"
+    },
+    "declared_width": 4338,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0014.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4338,
+    "height": 3136,
+    "format": "JPEG",
+    "sha256": "4083b8f21ab01dbb6985bc42cbdf716f065331be7579dac0955a42abeacb6aa1",
+    "bytes": 1014595,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/dedd4510d6ff063c2d0186ea.png",
+    "page_id": "dedd4510d6ff063c2d0186ea",
+    "side": "right",
+    "crop_box": [
+      2089,
+      0,
+      4338,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/2f26bee2206026d22e55bc11.jpg",
+    "crop_sha256": "04563a383630af71f688733e5910ae81b913f6027a801b5f916ba33df5f3d44d"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a126de839ec2bf3bb60443e2d3776432a536d1c2049f350593e17365853c8b4d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "451940fd7e97e7028ab2f9af",
+  "page_id": "dfb4e90f5aafde7f7d684cdb",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a birth registration or similar official act in Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>45</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 651</Line>\n        <Line>Sakina</Line>\n        <Line>Miloud</Line>\n        <Line>Maur</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>faites en présence des sieurs Francisco Garcia,</Line>\n        <Line>âgé de quarante ans, tailleur demeurant à</Line>\n        <Line>Oran, rampe de Madrid et François</Line>\n        <Line>Aravena, âgé de vingt sept ans, Convoqués</Line>\n        <Line>de la Milice, demeurant à Oran, rue des</Line>\n        <Line>Fleurs, tous deux domiciliés en cette ville.</Line>\n        <Line>Et lecture faite du présent acte de naissance</Line>\n        <Line>les comparant, parlant français ont signé avec</Line>\n        <Line>nous, Officiers de l'état civil.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>J<Emphasis type=\"underline\">e</Emphasis> François Garcia</Line>\n        <Line>F<Emphasis type=\"underline\">r</Emphasis> Aravena</Line>\n        <Line>L<Emphasis type=\"underline\">e</Emphasis> Maire</Line>\n        <Line>F<Emphasis type=\"underline\">r</Emphasis> Renaud Chebouy</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent cinquante neuf</Line>\n        <Line>le vingt trois Août, à trois heures un</Line>\n        <Line>quart du soir, devant Nous, Jean</Line>\n        <Line>Fulcré Renaud (Lebon) Maire de la</Line>\n        <Line>Ville d'Oran (Algérie) Officier de l'état</Line>\n        <Line>civil, a comparu le sieur Hadj Mohammed</Line>\n        <Line>Miloud, Maire jardinier, âgé de soixante</Line>\n        <Line>ans, domicilié et demeurant à Oran.</Line>\n        <Line>Impasse Sediman, lequel nous a déclaré</Line>\n        <Line>que le vingt un Août courant, à quatre</Line>\n        <Line>heures du soir, il est né en son domicile, un</Line>\n        <Line>enfant du sexe féminin, qu'il nous présente</Line>\n        <Line>et auquel il déclare vouloir donner le</Line>\n        <Line>prenom de Sakina, déclarant l'avoir</Line>\n        <Line>cueillie de dame Hadidja Dervich Sans</Line>\n        <Line>profession, âgée de vingt cinq ans, son</Line>\n        <Line>épouse, demeurant à Oran, les dites</Line>\n        <Line>présentation et déclaration faite en</Line>\n        <Line>présence des sieurs Hadj Abdelkader ben</Line>\n        <Line>Abdelhac, âgé de quarante quatre ans,</Line>\n        <Line>sa fille tannier, demeurant à Oran, rue</Line>\n        <Line>de la Milice, et le second témoin</Line>\n        <Line>est le sieur Joseph Salas, Interprète en cette</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/dfb4e90f5aafde7f7d684cdb.png",
+    "sha256": "a126de839ec2bf3bb60443e2d3776432a536d1c2049f350593e17365853c8b4d",
+    "width": 2319,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.123764,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "2b86d869a6c2914ab58968ae46749727731158801af68c6da9c477cd322a9760",
+    "visual_hash": "64c2327df0ec9ce30cf1ec1f111a1b3c280655eb38bb697a3495a1e04a850eba",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.61649341695011,
+  "load_seconds": 2.38182341697393,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 936689664,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 904,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "75abf82f7bc7a78da3546fd8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0260.jpg",
+    "canvas_id": "ark:/61561/75f8a760e5e8bd60fc022789c36c11ad/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-75f8a760e5e8bd60fc022789c36c11ad/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-75f8a760e5e8bd60fc022789c36c11ad",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "MILOUD, SAKINA"
+    },
+    "declared_width": 4479,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0260.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4479,
+    "info_height": 3104,
+    "width": 4479,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/75abf82f7bc7a78da3546fd8.jpg",
+      "sha256": "ee4b18ee68f3437b0f8deb31e8133e821f41a003e5b210870b690792051bd415",
+      "width": 4479,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.129074,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2e03053c0f2ffcb19ffb84fefb205f21f0cc82be2eaeb5bde6da910bb65f6e06",
+      "visual_hash": "c4d77fb1ab32bf1ad75d2be0c52f61637e17c00bf8b158ad8dd3579a5d494360",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ee4b18ee68f3437b0f8deb31e8133e821f41a003e5b210870b690792051bd415",
+    "bytes": 1145207,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/dfb4e90f5aafde7f7d684cdb.png",
+    "page_id": "dfb4e90f5aafde7f7d684cdb",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2319,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/75abf82f7bc7a78da3546fd8.jpg",
+    "crop_sha256": "a126de839ec2bf3bb60443e2d3776432a536d1c2049f350593e17365853c8b4d"
+  }
+}

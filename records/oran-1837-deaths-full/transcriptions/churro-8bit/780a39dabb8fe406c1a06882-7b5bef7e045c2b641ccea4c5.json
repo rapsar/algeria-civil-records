@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5f6f12bd72059d1bbc74db74672035ecfc72876255ff6700746ebdda1309355c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "7b5bef7e045c2b641ccea4c5",
+  "page_id": "780a39dabb8fe406c1a06882",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a declaration regarding the death of a child, Pedro Guesada, and the birth of another child, Pedro, in Oran, Algeria, dated September 10, 1837.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>62</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Agitcowich a signé avec nous, après</Line>\n        <Line>lecture faite.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>N. Agitcowich</Line>\n        <Line>P. Lebasque</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 129.</Line>\n        <Line>Enfant mort</Line>\n        <Line>en naissant, fille</Line>\n        <Line>de Pedro guesada.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1837-09-10\">\n        <Paragraph>\n          <Line>L'an mil huit cent trente-sept, le dix</Line>\n          <Line>septembre, à neuf heures &amp; demie du matin,</Line>\n          <Line>devant nous, Charles-Lascal LesbeJos, maire,</Line>\n          <Line>officier de l'Etat-civil à Oran (algerie), est</Line>\n          <Line>Comparu le sieur Pedro guesada, âgé de</Line>\n          <Line>trente ans, Porte fais à la marine, &amp;</Line>\n          <Line>demeurant rue de la marine, n° 20; lequel</Line>\n          <Line>a déclaré que hier, à sept heures du</Line>\n          <Line>soir, il est décédé, au domicile paternel &amp;</Line>\n          <Line>maternel, un Enfant du sexe féminin,</Line>\n          <Line>mort une heure après sa naissance, fille</Line>\n          <Line>du déclarant, &amp; de Josefa Bertran,</Line>\n          <Line>âgée de Vingt-huit ans, sa femme</Line>\n          <Line>légitime.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>La présente déclaration faite en</Line>\n          <Line>présence de Sieurs Antonio Pastor,</Line>\n          <Line>âgé de vingt &amp; un ans, Commis au Café</Line>\n          <Line>du Commerce, &amp; demeurant rue de la marine;</Line>\n          <Line>&amp; Pedro alberola, âgé de vingt &amp; huit</Line>\n          <Line>ans, marin, demeurant rue de la marine, n° 20.</Line>\n          <Line>lequel a déclaré ne savoir signer, ainsi</Line>\n          <Line>que le témoin Pastor signé.</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/780a39dabb8fe406c1a06882.png",
+    "sha256": "5f6f12bd72059d1bbc74db74672035ecfc72876255ff6700746ebdda1309355c",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.128906,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3751f2d0fef2b8124a1e5e47c3adae083ee4e357bd073570c9e24202ee7bed3c",
+    "visual_hash": "34e16d7ecd06dc0225eb3b7f0b3ddece08c97191904af83fe17af408dc0a9a71",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.94729749999533,
+  "load_seconds": 2.5893379580084,
+  "peak_mlx_bytes": 6041051310,
+  "process_peak_rss_bytes": 3064233984,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 746,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b9696c241c6fd9442ee7ed19",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0665.jpg",
+    "canvas_id": "ark:/61561/51f6c426c34098d06b1e9afd4e6e23a9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-51f6c426c34098d06b1e9afd4e6e23a9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-51f6c426c34098d06b1e9afd4e6e23a9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "QUESADA, [SANS]"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0665.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "1d4abd20b51ec2700f592ee8acd2130dbae13d7273ffb43c0481d1d0d3ec2b4e",
+    "bytes": 866669,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/780a39dabb8fe406c1a06882.png",
+    "page_id": "780a39dabb8fe406c1a06882",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/b9696c241c6fd9442ee7ed19.jpg",
+    "crop_sha256": "5f6f12bd72059d1bbc74db74672035ecfc72876255ff6700746ebdda1309355c"
+  }
+}

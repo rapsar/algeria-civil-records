@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a9697fdb3db0ac3a0bf0e04a174b83f4133839da070fd8033e0644c09038e66e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "57e9ba68d9173cbb9ee634fa",
+  "page_id": "3d28a32db4d6b30d7fdc476f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two marriage declaration entries from a French civil register, dated May 28, 1856.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 446.</Line>\n        <Line>Meriem</Line>\n        <Line>Cich.</Line>\n        <Line>Israëlite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1856-05-28\">\n        <Paragraph>\n          <Line>Demit huit Cend Cinquante le vingt huit mai à huit heures</Line>\n          <Line>du matin, devant nous Jean Jélin Bernard-Libon, chevalier</Line>\n          <Line>de la légion d'honneur, maire de la ville d'Oran, algérie, officier</Line>\n          <Line>de l'etat civil, et Comparut devant Salomon Cich, notaire</Line>\n          <Line>à Oran, province d'Oran, marchand de bricobras, agé de vingt</Line>\n          <Line>huit ans, domicilié et demeurant à Oran, plan Wagram,</Line>\n          <Line>lequel nous a déclaré que le jour d'hier vingt deux mai courant</Line>\n          <Line>à quatre heures du soir, il est né dans son habitation en casaque</Line>\n          <Line>de son femme, qui nous présente Delia Dilarant Bé du nom</Line>\n          <Line>hogha Atha, nataire du même bourg laudit, agée de vingt</Line>\n          <Line>et un ans, sans profession, son épouse légitime demeurant</Line>\n          <Line>avec lui, et déclare vouloir donner à l'enfant le prénom de Meriem.</Line>\n          <Line>ces présentations et déclarations faites en présence du sieur Israël</Line>\n          <Line>Yehou, sattur d'habits, agé de trente ans, domicilié et demeurant</Line>\n          <Line>à Oran rue Mustapha, et Jacob Jouden, marchand d'étoffes,</Line>\n          <Line>agé de Cinquante ans, domicilié et demeurant à Oran en napoléon</Line>\n          <Line>B. En leur faute du présent acte de naissance, les dits deux parleurs</Line>\n          <Line>français, ont signé avec nous officier de l'état civil, à l'engagement</Line>\n          <Line>du père de l'enfant qui a dit ne savoir écrire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. Bernard-Libon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 447.</Line>\n        <Line>Isabelle</Line>\n        <Line>Moreau</Line>\n        <Line>française</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1856-05-28\">\n        <Paragraph>\n          <Line>Demit huit Cend Cinquante le vingt huit mai à huit</Line>\n          <Line>heures trente minutes du matin, devant nous Jean Jélin Bernard-Libon,</Line>\n          <Line>chevalier de la légion d'honneur, maire de la ville d'Oran, algérie, officier de</Line>\n          <Line>l'etat civil et Comparut devant Martial Moreau, notaire</Line>\n          <Line>à Oran, (hauts-vienne) maréchal ferrand, agé de vingt neuf ans,</Line>\n          <Line>domicilié et demeurant à Oran, plan d'Orléans, lequel nous a déclaré</Line>\n          <Line>que le jour d'hier, vingt deux mai courant à quatre heures du soir,</Line>\n          <Line>il est né dans son habitation en casaque de son femme nommée</Line>\n          <Line>louise, son épouse légitime demeurant avec lui, et déclare vouloir donner à</Line>\n          <Line>l'enfant le prénom de Isabelle, ces présentations et déclarations</Line>\n          <Line>faits en présence du sieur Angé Aravena, bourrelier, agé de</Line>\n          <Line>vingt deux ans, domicilié et demeurant même bourg le laudit, et mère</Line>\n          <Line>Isorel, maréchal ferrand, agé de trente ans, domicilié et demeurant</Line>\n          <Line>à Oran, même bourg les précédents, et l'entente faite du présent</Line>\n          <Line>acte de naissance, les comparans ont signé avec nous officier de l'état</Line>\n          <Line>civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Maurand</Line>\n          <Line>Moreau</Line>\n          <Line>Isorel</Line>\n          <Line>Angé Aravena</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/3d28a32db4d6b30d7fdc476f.png",
+    "sha256": "a9697fdb3db0ac3a0bf0e04a174b83f4133839da070fd8033e0644c09038e66e",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.162704,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "36a973a0f2ee44833ac4e433b829fbd5ec6f5deb4db8d7c7826a77594425b835",
+    "visual_hash": "f0f53e80cebe6bc8daf6d849e89c0a53b961fd7ffea50a8db996616d00951720",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 112.84714012499899,
+  "load_seconds": 2.145302124998125,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2295283712,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1284,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7dabbf91436fdff2f955a421",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0705.jpg",
+    "canvas_id": "ark:/61561/4ac0f3962330c3fbf1febc600334ebb3/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4ac0f3962330c3fbf1febc600334ebb3/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4ac0f3962330c3fbf1febc600334ebb3",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "AICH, MERIEM"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0705.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/7dabbf91436fdff2f955a421.jpg",
+      "sha256": "f4df180742a2cd05654b06a87d438ba5d4b141db144b5ed9c9d142dc0b429306",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.175293,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "cfa6b73e116e572479c2d21cc8aaa4defdeca63a8d968a3e8a19a4987eb55bfa",
+      "visual_hash": "6c5b702ff6938d21b49eebcd4ba0b6e267f69b07ec3671c8a6ac9676008f79ad",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f4df180742a2cd05654b06a87d438ba5d4b141db144b5ed9c9d142dc0b429306",
+    "bytes": 1394662,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/3d28a32db4d6b30d7fdc476f.png",
+    "page_id": "3d28a32db4d6b30d7fdc476f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/7dabbf91436fdff2f955a421.jpg",
+    "crop_sha256": "a9697fdb3db0ac3a0bf0e04a174b83f4133839da070fd8033e0644c09038e66e"
+  }
+}

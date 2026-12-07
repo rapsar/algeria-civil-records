@@ -1,0 +1,125 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ec5c56b9d840d950edd3a3044383257fa751096b0536c54c5f3938e2c0643c25",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5d38c400dc85826fa0340476",
+  "page_id": "995070db9b9e2f66fe994d42",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a death declaration and related events, likely from a French municipal or notarial register from the 19th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Lledo, âgé de vingt-trois ans, fiseur de</Line>\n          <Line>Chaises, demeurant rue de la marine, n° 29;</Line>\n          <Line>et Joseph Gilabert, âgé de vingt-quatre</Line>\n          <Line>ans, maison, demeurant également en</Line>\n          <Line>cette ville impasse 4-Bras 17e n° 10 ; lesquels</Line>\n          <Line>nous ont déclaré, en rapportant un</Line>\n          <Line>certificat de M. le Docteur Blanc, que-</Line>\n          <Line>aujourd'hui, à quatre heures du matin,</Line>\n          <Line>est décédé au domicile Paternel et maternel</Line>\n          <Line>un enfant du sexe féminin nommé</Line>\n          <Line>Isabelle Carbonel, âgée d'un Jour, fille</Line>\n          <Line>mineure et légitime du Sieur Vincent Carbonel, âgé</Line>\n          <Line>de vingt-quatre ans, charpentier, natif</Line>\n          <Line>d'Alicante (Espagne), demeurant à</Line>\n          <Line>Oran rue Philippe 24e n° 45; et de Dame</Line>\n          <Line>Antonia Vidal, Son épouse légitime,</Line>\n          <Line>âgée de vingt-cinq ans, fabricante</Line>\n          <Line>de Cigares, originaire de la Dite</Line>\n          <Line>Ville d'Alicante, demeurant avec lui.</Line>\n          <Line>Et ont les Dits comparans signé</Line>\n          <Line>avec nous, officier de l'Etat-civil, après</Line>\n          <Line>lecture faite, le présent acte de décès.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>François Lledo</Line>\n          <Line>Le maire</Line>\n          <Line>P. Le Besnerais</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 186.</Line>\n        <Line>Judas Sabbat.</Line>\n        <Line>1840</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1840-12-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent trente-sept le trois</Line>\n          <Line>Décembre, à neuf heures du matin ; devant nous,</Line>\n          <Line>Charles-Pascal Lefébvre, Maire, officier de</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/995070db9b9e2f66fe994d42.png",
+    "sha256": "ec5c56b9d840d950edd3a3044383257fa751096b0536c54c5f3938e2c0643c25",
+    "width": 2253,
+    "height": 3136,
+    "format": "PNG",
+    "ink_fraction": 0.144592,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "75d836656b8990783118a97d072f174ad4fc0c55ace7baddc659b57e9a76cc34",
+    "visual_hash": "24491e085a6622bb371e93c0ccd6906dc3b81c44813d1698209db04a6f499ba7",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 35.981965291983215,
+  "load_seconds": 2.3686906670045573,
+  "peak_mlx_bytes": 6101339375,
+  "process_peak_rss_bytes": 1906360320,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 751,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "4f2e8be435576e6963a2389d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0012.jpg",
+    "canvas_id": "ark:/61561/19a0c28765aae777fa390fda57aec066/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-19a0c28765aae777fa390fda57aec066/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-19a0c28765aae777fa390fda57aec066",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "SABBAH, JUDAS"
+    },
+    "declared_width": 4347,
+    "declared_height": 3136,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S231/DAFANCAOM02_ALGEC00S231_0012.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4347,
+    "height": 3136,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1837-deaths-full/4f2e8be435576e6963a2389d.jpg",
+      "sha256": "8af676428bb0533da734882d96535b9a62c2c2639bb231e4f4357f90e4aa841f",
+      "width": 4347,
+      "height": 3136,
+      "format": "JPEG",
+      "ink_fraction": 0.132248,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2fe4f7aa65fe49cdb07e183292439b2a1e6b39e90516bec0941b7b7fc532dfbd",
+      "visual_hash": "c4b9b7a35ab5383a77c73bb38d94191902b7481d9cc9b020fe53b55e92e8a91e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "8af676428bb0533da734882d96535b9a62c2c2639bb231e4f4357f90e4aa841f",
+    "bytes": 985900,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/995070db9b9e2f66fe994d42.png",
+    "page_id": "995070db9b9e2f66fe994d42",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2253,
+      3136
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/4f2e8be435576e6963a2389d.jpg",
+    "crop_sha256": "ec5c56b9d840d950edd3a3044383257fa751096b0536c54c5f3938e2c0643c25"
+  }
+}

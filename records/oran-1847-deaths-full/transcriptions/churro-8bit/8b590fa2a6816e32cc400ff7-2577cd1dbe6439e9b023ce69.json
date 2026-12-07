@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ad8bffdd25b85a409c7a3655989e0fc13b4508ce0eec89376aa406d85db261fc",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2577cd1dbe6439e9b023ce69",
+  "page_id": "8b590fa2a6816e32cc400ff7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a declaration made by Manuel Pomares and Jose Navarro regarding the death of Sébastien, dated January 1, 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>Comparus les sieurs Manuel Pomares, âgé</Line>\n        <Line>de Vingt cinq ans, journalier, Domicilié et demeu-</Line>\n        <Line>=rant à Oran rue de Lodi, et Jose Navarro,</Line>\n        <Line>âgé de quarante deux ans, Matelot, domicilié et</Line>\n        <Line>demeurant à Oran rue de Lisbonne, lesquels</Line>\n        <Line>nous ont déclaré que ce jour d'hui quatre</Line>\n        <Line>Décembre présente année à six heures du</Line>\n        <Line>matin, le nommé Sébastien, né à Oran le</Line>\n        <Line>dix sept février mil huit cent sept</Line>\n        <Line>fils légitime de Jean Joseph Leubard,</Line>\n        <Line>natif de Lanschied, Landgraveau de Hesse-</Line>\n        <Line>Romberg Confédération germanique, âgé de</Line>\n        <Line>trente sept ans Commiss Négociant Domicilié</Line>\n        <Line>et demeurant à Oran place Nemours et</Line>\n        <Line>de Madalena Pierre, native de Mahon</Line>\n        <Line>Ile Minorque (Espagne) âgée de trente six</Line>\n        <Line>ans sans profession, son épouse, est décédé</Line>\n        <Line>dans l'habitation de ses auteurs à l'âge de</Line>\n        <Line>neuf mois seize jours. Et lecture faite du</Line>\n        <Line>présent acte de décès, les Comparans parlant</Line>\n        <Line>français ont Signé avec nous Officiers de</Line>\n        <Line>l'état Civil.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Signé: Jose Navarro, Manuel Pomares et Plessip</Line>\n        <Line>Maire.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Pour Copye Conforme</Line>\n        <Line>Le maire</Line>\n        <Line>P. Lestp</Line>\n      </Paragraph>\n      <DateLine>\n        <Line>L'an mil huit cent sept</Line>\n      </DateLine>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 919</Line>\n        <Line>Marie-Louise</Line>\n        <Line>malartie</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/8b590fa2a6816e32cc400ff7.png",
+    "sha256": "ad8bffdd25b85a409c7a3655989e0fc13b4508ce0eec89376aa406d85db261fc",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.087479,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ae0a55dfc3d684941cf0393d46b4740c34db58d66ee499e47132a9e5b17b8e9b",
+    "visual_hash": "5c3d6f5a4960440c0681fd92181e6803aa0a6d38f84f9afe39e0414ecb92b252",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 34.35517650001566,
+  "load_seconds": 2.1297082919918466,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 2199633920,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 703,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "05d9f6207893ca3dab5de135",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0504.jpg",
+    "canvas_id": "ark:/61561/8dcdaeaab4ed25b2b8c8d4ff815eeb54/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8dcdaeaab4ed25b2b8c8d4ff815eeb54/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8dcdaeaab4ed25b2b8c8d4ff815eeb54",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "MALARTIC, MARIE, LOUISE"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0504.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/05d9f6207893ca3dab5de135.jpg",
+      "sha256": "7b9cb156226f4ebe51fc27f3a586aa2047bd7dd77c7409660bfcebf829d4aa86",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.066147,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "57e10d5b07691fcd7fc4e5e8b2400b535fab595a085c416c66fe2e2e6a9a2014",
+      "visual_hash": "8ac3d12c1aa550f167f42cb0167f4ec3e211a8e25477b70d8b3ef38d403c9423",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7b9cb156226f4ebe51fc27f3a586aa2047bd7dd77c7409660bfcebf829d4aa86",
+    "bytes": 622132,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/8b590fa2a6816e32cc400ff7.png",
+    "page_id": "8b590fa2a6816e32cc400ff7",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/05d9f6207893ca3dab5de135.jpg",
+    "crop_sha256": "ad8bffdd25b85a409c7a3655989e0fc13b4508ce0eec89376aa406d85db261fc"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0afc4e042d3bff102191f9fc902642d6bd5756b58745d376018edc7f3c21ee59",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "18bd78583155eda2de4b4448",
+  "page_id": "4d8a6fc78334bc34e8c2de14",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from Orléans, dated 1851.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1217</Line>\n        <Line>Louis Paumard</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1851-11-20\">\n        <Paragraph>\n          <Line>L’an mil huit Cent cinquante et dix Vingt un</Line>\n          <Line>Novembre, à une heure et demie de l’après midi, devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, adjoint délégué pour</Line>\n          <Line>remplir les fonctions de Maire et d’officier de l’Etat</Line>\n          <Line>civil de la Ville d’Oran, sont comparus les nommés</Line>\n          <Line>Antoine Renucci, âgé de Vingt cinq Ans, sergent</Line>\n          <Line>Infirmier major à l’hôpital militaire d’Oran et</Line>\n          <Line>Georges Victor Bonastre, âgé de Vingt quatre Ans,</Line>\n          <Line>Caporal Infirmier major au dit Hospital, tous</Line>\n          <Line>deux y demeurant, lesquels nous ont déclaré que</Line>\n          <Line>le nommé <Emphasis type=\"bold\">Paumard Louis</Emphasis>, âgé de Vingt huit</Line>\n          <Line>Ans, <Deletion>Naiss</Deletion><Addition>natif</Addition> de Val / Département de la Mayenne /</Line>\n          <Line>fils de feu Michel et de feu <Emphasis type=\"underline\">H</Emphasis>ubert, soldat au</Line>\n          <Line>premier Régiment de la Légion Etrangère, est décédé</Line>\n          <Line>le Dix neuf Novembre courant à Neuf heures et trois</Line>\n          <Line>quarts du soir à l’hospital Soudé. Lecture faite, les</Line>\n          <Line>comparants ont signé avec nous officier de l’Etat civil,</Line>\n          <Line>l’approuvant en mot naturel.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’adjoint délégué</Line>\n          <Line>P. Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1218</Line>\n        <Line>Jean Baptiste</Line>\n        <Line>Lefévre</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1851-11-20\">\n        <Paragraph>\n          <Line>L’an mil huit Cent Cinquante, Vingt un no-</Line>\n          <Line>vembre à deux heures après midi, devant nous Pierre</Line>\n          <Line>Nicolas Edouard David, adjoint délégué pour remplir</Line>\n          <Line>les fonctions de Maire et d’officier de l’Etat civil de la</Line>\n          <Line>Ville d’Oran, sont comparus les nommés Antoine</Line>\n          <Line>Renucci, âgé de Vingt cinq Ans, sergent Infirmier</Line>\n          <Line>major à l’hôpital militaire d’Oran, et Georges Victor</Line>\n          <Line>Bonastre, âgé de Vingt quatre Ans, Caporal Infirmier</Line>\n          <Line>major au dit Hospital, tous deux y demeurant; lesquels</Line>\n          <Line>nous ont déclaré que le nommé Jean Baptiste</Line>\n          <Line><Emphasis type=\"bold\">Lefévre</Emphasis>, âgé de Vingt Ans, natif de Bouxelles les</Line>\n          <Line>Mosnay / Marne / fils de Antoine, et de Marie</Line>\n          <Line>Gravey, Chasseur au 126e Régiment d’In-</Line>\n          <Line>fantrie Ligne, premier Bataillon première compa-</Line>\n          <Line>gnie, est décédé le Dix neuf courant à Dix heures</Line>\n          <Line>du Matin à l’hospital militaire Soudé. Lecture faite</Line>\n          <Line>du présent acte de décès, les comparants ont signé</Line>\n          <Line>avec nous officier de l’Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’adjoint délégué</Line>\n          <Line>P. Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/4d8a6fc78334bc34e8c2de14.png",
+    "sha256": "0afc4e042d3bff102191f9fc902642d6bd5756b58745d376018edc7f3c21ee59",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.187881,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "44abdf4ad31c855a110f9edb16e66f2f3f6b8cf3604bca8a058575e9b34e51aa",
+    "visual_hash": "2d587aae29223a5e77e50d0b4699929478368f7ca84f7b51733ec3e58b5c51a8",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.32288783299737,
+  "load_seconds": 2.2677323750103824,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 3112943616,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1220,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "73b5c06fe9eafb70e574889f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0651.jpg",
+    "canvas_id": "ark:/61561/de74e79b38af21a7f66477d45ae1cd8c/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-de74e79b38af21a7f66477d45ae1cd8c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-de74e79b38af21a7f66477d45ae1cd8c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "SCHLUTZ, JEAN, GEORGES"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0651.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/73b5c06fe9eafb70e574889f.jpg",
+      "sha256": "060568e518103ba8f82a808ad6d3eb5608e752d765ce79fb9bde7190534d17c0",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.188446,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d75655e85264795a13e5f3b2e67d0ff200471086e9a0f924d2977770f681c22e",
+      "visual_hash": "d1fdb20df54721f7d34e94f9ac5c6b5feb81742841e0465d9012812c5972a3c1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "060568e518103ba8f82a808ad6d3eb5608e752d765ce79fb9bde7190534d17c0",
+    "bytes": 1240885,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/4d8a6fc78334bc34e8c2de14.png",
+    "page_id": "4d8a6fc78334bc34e8c2de14",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/73b5c06fe9eafb70e574889f.jpg",
+    "crop_sha256": "0afc4e042d3bff102191f9fc902642d6bd5756b58745d376018edc7f3c21ee59"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "36668b912e81f54623fecf18de3fd2f268cb00066681077115f3dd4f62c8c0b8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f8520f3ed8f0f9485354dcea",
+  "page_id": "9832b02a407d2cbc414bd895",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of paper, handwritten entries in ink. Official stamp present.</PhysicalDescription>\n    <Description>Record of declarations made before Jean-Bernard Lebon, mayor of Cherbourg, regarding the paternity of children. The first entry is dated February 13, 1849, and the second is dated February 14, 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 149</Line>\n        <Line>Cortrudis</Line>\n        <Line>Martinez</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-02-13\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit jours treize février à deux</Line>\n          <Line>heures de l'après midi, Devant nous Jean-Bernard Lebon</Line>\n          <Line>maire de la Ville d'Cherbourg, Algérie, officier de l'Etat civil, chevalier</Line>\n          <Line>de la Légion d'honneur est comparu le sieur Jose Martinez,</Line>\n          <Line>parfaiur, âgé de trente ans, domicilié à Dinemart, place</Line>\n          <Line>de l'armée d'Oran, lequel nous a déclaré que le enfant</Line>\n          <Line>exerçant à onze heures du matin, et est né dans son habitation</Line>\n          <Line>un enfant de deux semaines, qu'il nous présente de lui déclarer</Line>\n          <Line>le dit sieur Josefa Alisse, sans profession, sans époque</Line>\n          <Line>législative, âgé de vingt sept ans, domicilié à Dinemart, le</Line>\n          <Line>dit enfant le premier de Francisco.</Line>\n          <Line>En présence de déclarations faites en présence du sieur</Line>\n          <Line>Jose Mendes, cordeurier, âgé de trente trois ans, domicilié</Line>\n          <Line>à Oran, rameur de madid, et Francisco Euan,</Line>\n          <Line>cordnier, âgé de trente ans, domicilié à Dinemart, on</Line>\n          <Line>connaissant que le sieur Jose Martinez, a fait</Line>\n          <Line>un parent acte de naissance le déclarant le tuteur en</Line>\n          <Line>cas de son avis écrire, nous officier de l'état civil avons signé</Line>\n          <Line>avec le sieur Josefa Solas interprète en cette occasion.</Line>\n          <Line>Salas</Line>\n          <Line>Le Maire</Line>\n          <Line>J. B. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 150</Line>\n        <Line>Francisco</Line>\n        <Line>Mendès</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-02-14\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit jours quatorze février à deux heures</Line>\n          <Line>treize minutes du soir, devant nous Jean-Bernard Lebon, maire</Line>\n          <Line>de la Ville d'Cherbourg, Algérie, officier de l'état civil, chevalier de la Légion</Line>\n          <Line>d'honneur, est comparu le sieur Jose Mendes, cordeur, âgé de</Line>\n          <Line>trente trois ans, domicilié à Dinemart, place de l'armée d'Oran,</Line>\n          <Line>lequel nous a déclaré qu'il a né un enfant du matin, il est né</Line>\n          <Line>dans son habitation par enfant de deux mois, que le</Line>\n          <Line>prétendu déclarant est de dame Odessa Asenii, sans</Line>\n          <Line>profession, sans époque législative, âgé de trente deux ans, domicilié</Line>\n          <Line>à Dinemart avec lui, et déclare donner le premier</Line>\n          <Line>de Francisco, en présence de déclarations faites en</Line>\n          <Line>présence du sieur Jose Martinez, parfaiur, âgé de trente</Line>\n          <Line>un ans, domicilié à Dinemart, place de l'armée</Line>\n          <Line>d'Oran, et Jose Mendès, cordeurier, âgé</Line>\n          <Line>de trente six ans, domicilié à Dinemart, par enfant</Line>\n          <Line>de deux mois, le déclarant tuteur en présence</Line>\n          <Line>des déclarations de ses parents, et de l'officier de l'état civil avons signé</Line>\n          <Line>avec le sieur Solas interprète en cette occasion, approuvé la</Line>\n          <Line>notion de deux mois exacts.</Line>\n          <Line>Salas</Line>\n          <Line>Le Maire</Line>\n          <Line>J. B. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/9832b02a407d2cbc414bd895.png",
+    "sha256": "36668b912e81f54623fecf18de3fd2f268cb00066681077115f3dd4f62c8c0b8",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.227783,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e2362e55a19d5da5931e3db29ef24f0e52dacfba5831b70d6f29d6e55440762a",
+    "visual_hash": "dbbdedc03963ced33218a59fb52847a59ccf03d313aa43e52510daf9ec26cdb3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 61.51327791699987,
+  "load_seconds": 2.4153900839992275,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1592360960,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1308,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "44acfd219df90490e9b38c3e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0624.jpg",
+    "canvas_id": "ark:/61561/93995de3a0fb08531c54cb725d75d951/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-93995de3a0fb08531c54cb725d75d951/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-93995de3a0fb08531c54cb725d75d951",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "MARTINES, GERTRUDES"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0624.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/44acfd219df90490e9b38c3e.jpg",
+      "sha256": "1812d6734c513c922043496f7068cef7ab6c5c2e92c6eae4a240091377b8c40d",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.17659,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4e1b97d510476bed96ed700f36847da913de1fe822ba82ad8612c2f3b7408185",
+      "visual_hash": "eb866a07d0834535e84e6bf8c498e6824644623efc151c4c11fe550481c0634e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1812d6734c513c922043496f7068cef7ab6c5c2e92c6eae4a240091377b8c40d",
+    "bytes": 1377408,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/9832b02a407d2cbc414bd895.png",
+    "page_id": "9832b02a407d2cbc414bd895",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/44acfd219df90490e9b38c3e.jpg",
+    "crop_sha256": "36668b912e81f54623fecf18de3fd2f268cb00066681077115f3dd4f62c8c0b8"
+  }
+}

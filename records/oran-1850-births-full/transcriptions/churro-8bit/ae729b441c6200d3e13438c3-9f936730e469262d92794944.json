@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3452258afe8bd559e66f0ba471c4af98947d64c9022b8a9ddc99846cb297c283",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "9f936730e469262d92794944",
+  "page_id": "ae729b441c6200d3e13438c3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Page from a handwritten register, paper, good condition.</PhysicalDescription>\n    <Description>Notarial deed from Paris, dated 1858, concerning property and legal declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>134</PageNumber>\n      <FolioNumber>12</FolioNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c. P. 100 CENTIMES ET SAUVEES\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 519.</Line>\n        <Line>Marianna</Line>\n        <Line>Mas.</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit Cent Cinquante huit Et un, devant nous André Freixe, premier adjoint au maire de Paris, agé, et</Line>\n        <Line>siégeant parmi les huissiers pour remplir les fonctions d'officier d'Etat civil, en comparant le sieur Ramiro</Line>\n        <Line>Corregoso, journalier, âgé de cinquante ans, domicilié 5, rue des Petits-Champs, et la veuve de Ruyguerot, soeur</Line>\n        <Line>de Orang, qui nous a déclaré qu'elle était veuve de Marianna, célibataire, domiciliée, rue de Courtille (Espagne)</Line>\n        <Line>âgée de vingt huit ans, demeurant à Paris, et demeurant en son domicile à Paris, et en ses possessions, qui</Line>\n        <Line>nous est présenté ci-jac, depuis le mois de novembre. Et auquel on envoie la copie du permis de Marianna,</Line>\n        <Line>en présence duquel, en déclarant faire en présence des sieurs Victorino Mialaret, journalier, âgé de quarante</Line>\n        <Line>et un ans, domicilié 5, rue des Petits-Champs, et Domingo Salas, journalier, âgé de cinquante trois ans, domicilié</Line>\n        <Line>5, rue des Petits-Champs, et de la veuve de Marianna, qui nous est présenté ci-jac depuis le mois de novembre.</Line>\n        <Line>Et auquel on envoie la copie du permis de Marianna, en présence de l'huissier et de l'interprète de la maison</Line>\n        <Line>Alban, interprète espagnol.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Alban</Line>\n        <Line>L'adjoint Deligee</Line>\n        <Line>A Freixe</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>W. G.V.</Line>\n        <Line>Juandori</Line>\n        <Line>Rodrigues</Line>\n        <Line>Espraval</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit Cent Cinquante huit, quatrième et dernier jour de novembre, devant nous André Freixe, premier</Line>\n        <Line>adjoint au maire de Paris, et comparant parmi les huissiers pour remplir les fonctions d'officier d'Etat civil,</Line>\n        <Line>en comparant le sieur Leoncio Rodriguez, célibataire, âgé de quarante et un ans, domicilié 5, rue des Petits-Champs,</Line>\n        <Line>et la veuve de Marianna, domiciliée à Paris, et en ses possessions, qui nous est présenté ci-jac depuis le mois de</Line>\n        <Line>novembre. Et auquel on envoie la copie du permis de Marianna, en présence de Victorino Mialaret, journalier,</Line>\n        <Line>âgé de cinquante trois ans, domicilié 5, rue des Petits-Champs, et de Domingo Salas, journalier, âgé de cinquante</Line>\n        <Line>et un ans, domicilié 5, rue des Petits-Champs, et de la veuve de Marianna, qui nous est présenté ci-jac depuis le</Line>\n        <Line>mois de novembre. Et auquel on envoie la copie du permis de Marianna, en présence de l'huissier et de l'interprète</Line>\n        <Line>de la maison Alban, interprète espagnol.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Alban</Line>\n        <Line>L'adjoint Deligee</Line>\n        <Line>A Freixe</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/ae729b441c6200d3e13438c3.png",
+    "sha256": "3452258afe8bd559e66f0ba471c4af98947d64c9022b8a9ddc99846cb297c283",
+    "width": 2317,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.068542,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "4a97e1ceb78e048baa96f257a1e28b66199f1acd804c32f68f2eeb8075f81a54",
+    "visual_hash": "4a5009fbd6259fb9c2599f18ffa196f0828c20f793ff1c70d016267dd5229696",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.79817849999745,
+  "load_seconds": 2.046130875001836,
+  "peak_mlx_bytes": 6090605971,
+  "process_peak_rss_bytes": 2962604032,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1137,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "9d853e434bc738325cf1affe",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0009.jpg",
+    "canvas_id": "ark:/61561/f35e33ebde2a6e7438d6f4486aa35992/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f35e33ebde2a6e7438d6f4486aa35992/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f35e33ebde2a6e7438d6f4486aa35992",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "LILOUS, SCHALUM"
+    },
+    "declared_width": 4474,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0009.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4474,
+    "info_height": 3104,
+    "width": 4474,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/9d853e434bc738325cf1affe.jpg",
+      "sha256": "1d4f3187acbaa408a2f665d440d32ec3146650d4f97b3cb45d747d3322e17239",
+      "width": 4474,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.067566,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "1c8a36cd67e03512bd0faf699fb4d30944f60686221497c77e3d8e69443f599c",
+      "visual_hash": "26bd1bb3cef2341d979398b7f9308cf504040db1a19bbf16375d61d18ab330dc",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1d4f3187acbaa408a2f665d440d32ec3146650d4f97b3cb45d747d3322e17239",
+    "bytes": 812058,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/ae729b441c6200d3e13438c3.png",
+    "page_id": "ae729b441c6200d3e13438c3",
+    "side": "right",
+    "crop_box": [
+      2157,
+      0,
+      4474,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/9d853e434bc738325cf1affe.jpg",
+    "crop_sha256": "3452258afe8bd559e66f0ba471c4af98947d64c9022b8a9ddc99846cb297c283"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "359375379b3916bb498446e7d4336202dbb0ed695ffdf583b4306664685f95e7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "66882bd407bc853d24fbc5a2",
+  "page_id": "1efa86b41832463da0732b5c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a birth declaration or similar official act, dated 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 936</Line>\n        <Line>Renra</Line>\n        <Line>Daïan</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>le premier domicilié en cette ville, le second a Guardamar</Line>\n        <Line>province d’Alicante. Et, après lecture du présent acte de</Line>\n        <Line>naissance, les comparans ont déclaré ne savoir écrire, à</Line>\n        <Line>l’exception du sieur Matheo Mavarro qui a signé avec</Line>\n        <Line>Nous, Officiers de l’Etat-civil, et le sieur Charles Tumains</Line>\n        <Line>secrétaire de cette Maison, lequel, ayant prêté</Line>\n        <Line>serment, nous a servi d’interprète.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Mateo Mavarro</Line>\n        <Line>Charles Tumains</Line>\n        <Line>P. Renaud</Line>\n        <Line>Le Maire</Line>\n        <Line>Lebouy</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>En Mai huit cent quarante huit, le douze</Line>\n        <Line>Décembre, à midi, devant Nous, Jean Félix Renaud</Line>\n        <Line>(Lebon) Maire de la ville d’Oran (Algérie), officier</Line>\n        <Line>de l’Etat-civil, est comparu le sieur Joseph Daïan,</Line>\n        <Line>israélite, natif de cette ville, âgé de vingt ans,</Line>\n        <Line>porte faux, domicilié à Oran, y demeurant rue</Line>\n        <Line>Mont-Labor, n° 13; lequel nous a déclaré que</Line>\n        <Line>le onze Décembre courant, à huit heures du matin,</Line>\n        <Line>il est né, dans son habitation, un enfant du</Line>\n        <Line>sexe féminin, qu’il Nous présente, de lui déclarant,</Line>\n        <Line>et de dame Semha Amsellem, israélite, native de</Line>\n        <Line>cette ville, âgée de dix sept ans, sans profession, son</Line>\n        <Line>épouse légitime. Il donne à l’enfant le prénom de <Deletion>Renra</Deletion></Line>\n        <Line>Ces présentations et déclarations faites en présence des</Line>\n        <Line>sieurs Isaac Baïm, âgé de vingt ans, mar-</Line>\n        <Line>chand bijoutier, demeurant rue d’Austerlitz,</Line>\n        <Line>n° 17; et Messaoud Welloal, âgé de quarante</Line>\n        <Line>huit ans, professeur, demeurant même rue, n° 8;</Line>\n        <Line>L’un et l’autre domiciliés à Oran. Et, après</Line>\n        <Line>lecture du présent acte de naissance, les comparans</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1848-births-full/1efa86b41832463da0732b5c.png",
+    "sha256": "359375379b3916bb498446e7d4336202dbb0ed695ffdf583b4306664685f95e7",
+    "width": 2318,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.139114,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "34691253800e7a1b37b25959a9046199d831dfdee2a708bf51120abc51a5fdda",
+    "visual_hash": "6ef52369615ec5790ca87bbc73828f16fc6ec842ee2f488afb652b41721f238d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 37.586299083021004,
+  "load_seconds": 2.071563208999578,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1270743040,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 857,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c99019b64ad1839bedf0a60c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0398.jpg",
+    "canvas_id": "ark:/61561/1c79d60b5f9d468af5d4a764e84179e4/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1c79d60b5f9d468af5d4a764e84179e4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1c79d60b5f9d468af5d4a764e84179e4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1848",
+      "Nom principal": "GARCIA, JOSE"
+    },
+    "declared_width": 4477,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0398.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4477,
+    "info_height": 3104,
+    "width": 4477,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1848-births-full/c99019b64ad1839bedf0a60c.jpg",
+      "sha256": "732ce95500420926599ea859373e4a33c3e33f20a6feba3ad2b847e8063903f4",
+      "width": 4477,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.140167,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "29f69c054049ec8659b1a25967ef7e788db27e1ac50e1586d26e2097ebd117b6",
+      "visual_hash": "8680b4893808182fd3fabf5f7cb4316152833004abc95493aed8166f6b718ede",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "732ce95500420926599ea859373e4a33c3e33f20a6feba3ad2b847e8063903f4",
+    "bytes": 1001579,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1848-births-full/1efa86b41832463da0732b5c.png",
+    "page_id": "1efa86b41832463da0732b5c",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2318,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1848-births-full/c99019b64ad1839bedf0a60c.jpg",
+    "crop_sha256": "359375379b3916bb498446e7d4336202dbb0ed695ffdf583b4306664685f95e7"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "05edc6979a942419108f57bb7b991316e88ab71edce9f83194d73f58bc837457",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1ccebb92ab26d7e70107b2e6",
+  "page_id": "e46bed07f958ecec05a27ff0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Page from a French notarial register, likely from Oran, Algeria, dated 1859. Contains entries related to marriage declarations and other civil acts.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>86.</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c P. F. TIMBRE ET MARQUES\"/>\n      <Paragraph>\n        <Line>(algérie) officier de l'état civil sont comparus les sieurs</Line>\n        <Line>Jean Sever Lautrec, âgé de trente-six ans, tailleur</Line>\n        <Line>d'habits, domicilié et demeurant à Oran rue</Line>\n        <Line>Philippe, et François Lauret, âgé de trente cinq</Line>\n        <Line>ans, Limonadier, domicilié et demeurant à Oran</Line>\n        <Line>place Napoléon; lesquels nous ont déclaré que</Line>\n        <Line>hier dix-huit mai à huit heures du soir, le nommé</Line>\n        <Line>Alfred François Lautrec, né à Oran fils du premier</Line>\n        <Line>déclarant et de Marie Pouget âgée de vingt-deux</Line>\n        <Line>ans sans profession son épouse légitime; est décédé</Line>\n        <Line>au domicile de ses père et mère ayant avoir</Line>\n        <Line>véçu une heure; Et lecture faite du présent</Line>\n        <Line>acte de décès les déclarans ont signé avec nous</Line>\n        <Line>officiers de l'état civil</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Lautrec Lauret</Line>\n        <Line>Le Maire</Line>\n        <Line>J. P. Menard (Lecuyer)</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 407</Line>\n        <Line>Joussif</Line>\n        <Line>Saïd</Line>\n        <Line>époux de</Line>\n        <Line>Concha Saïd</Line>\n        <Line>—</Line>\n        <Line>Maëlite</Line>\n        <Line>barbier, domicilié</Line>\n        <Line>et demeurant à</Line>\n        <Line>Oran rue Wagram</Line>\n        <Line>Le Maire</Line>\n        <Line>J. P. Menard (Lecuyer)</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante neuf le dix-neuf</Line>\n        <Line>mai à deux heures du soir, devant nous Jean Felix</Line>\n        <Line>Renard, Maire de la ville d'Oran (Algérie)</Line>\n        <Line>officier de l'état civil, sont comparus les sieurs Joussif</Line>\n        <Line>Wraï, âgé de quarante ans, Rabbin, domicilié et</Line>\n        <Line>demeurant à Oran rue Wagram, et Liaou Alcon,</Line>\n        <Line>âgé de trente ans, musicien, domicilié et demeurant</Line>\n        <Line>à Oran rue de Fleurs n°4. lesquels, parlant</Line>\n        <Line>français, nous ont déclaré que lejour d'hui dix-neuf</Line>\n        <Line>mai à quatre heures du matin le nommé Joussif</Line>\n        <Line>Saïd, né à Oran, époux de Concha Saïd, âgée de</Line>\n        <Line>quarante quatre ans sans profession son épouse, beau</Line>\n        <Line>père du premier déclarant et oncle du second; est décédé</Line>\n        <Line>au domicile conjugal à l'age de soixante ans. Et</Line>\n        <Line>lecture faite du présent acte de décès, les déclarans ont</Line>\n        <Line>dit ne pouvoir signer à cause de la solennité du jour</Line>\n        <Line>du sabbat, Nous officier de l'état civil avons signé</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>J. P. Menard (Lecuyer)</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 408</Line>\n        <Line>Serafina</Line>\n        <Line>Torres</Line>\n        <Line>espagnole</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante neuf le vingt-mai</Line>\n        <Line>à neuf heures du matin, devant nous Jean Felix</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/e46bed07f958ecec05a27ff0.png",
+    "sha256": "05edc6979a942419108f57bb7b991316e88ab71edce9f83194d73f58bc837457",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.164886,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e1ebd7c0e7dba06eb8b4bf2ed48f4c3252f13def1a30206891a422d6e1557f57",
+    "visual_hash": "7da817e2cdcec266da3c73ca2d40c4b7cf5a0c9ef2a0d96462e9b61a11a19472",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.45577995799249,
+  "load_seconds": 2.2866622919682413,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1926971392,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1211,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a07c192fee2d3c639bb3c11f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0516.jpg",
+    "canvas_id": "ark:/61561/5b7d152dba19fc32a279407a89a5e4c0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5b7d152dba19fc32a279407a89a5e4c0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5b7d152dba19fc32a279407a89a5e4c0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BEDRA BENT HAMEDOUCHE, [SANS]"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0516.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/a07c192fee2d3c639bb3c11f.jpg",
+      "sha256": "40e94bf1dce9560c89a1614cf3a8e1e4ce620bb0be475c7919a8997d4adef5d6",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.165329,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0942106443f175224cfdd0da7dfc2a4cb7e69b018d1c91ee996e55ddcb32cddd",
+      "visual_hash": "5ddaa5505d25058ad65833d46cc9a64d96dbf0c1cfb3f910525c13ee8b7211c7",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "40e94bf1dce9560c89a1614cf3a8e1e4ce620bb0be475c7919a8997d4adef5d6",
+    "bytes": 1089420,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/e46bed07f958ecec05a27ff0.png",
+    "page_id": "e46bed07f958ecec05a27ff0",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/a07c192fee2d3c639bb3c11f.jpg",
+    "crop_sha256": "05edc6979a942419108f57bb7b991316e88ab71edce9f83194d73f58bc837457"
+  }
+}

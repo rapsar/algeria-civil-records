@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "02780f3fa35971d0f246ba05a8ab99b22fa1f729207c2d049295264631b4841c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a59a0d87ae0feaa09e98a3b0",
+  "page_id": "a3995ef0a2a19e78e7b0c774",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated July 31, 1849, concerning Véresa Navarro and Albert Lembrechts.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 670</Line>\n        <Line>Veresa</Line>\n        <Line>Navarro</Line>\n        <Line>espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-07-31\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le trente un Juillet</Line>\n          <Line>à neuf heures du matin, devant nous Jean Felix</Line>\n          <Line>Renaud (Lebon) maire de la ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état-civil sont comparus, les sieurs</Line>\n          <Line>Vicente Navarro, âgé de vingt neuf ans, meunier</Line>\n          <Line>domicilié et demeurant à Oran rue de Moers-el-Kebir</Line>\n          <Line>et Vicente Astor, âgé de trente ans, meunier domi=</Line>\n          <Line>cilié et demeurant à Oran plateau de l'arsenal,</Line>\n          <Line>Lesquels parlant français nous ont déclaré que hier</Line>\n          <Line>trente juillet à quatre heures du soir la nommée</Line>\n          <Line>Veresa Navarro, née à Novelda province d'alicante</Line>\n          <Line>(Espagne) fille légitime du premier déclarant, et</Line>\n          <Line>de dame Mariana Lopez, âgée de trente ans, sans</Line>\n          <Line>profession son épouse; est décédée au domicile de</Line>\n          <Line>ses père et mère à l'âge de un an. Et lecture</Line>\n          <Line>faite du présent acte de décès, les déclarans ont</Line>\n          <Line>dit ne savoir écrire nous officier de l'état-civil</Line>\n          <Line>avons signé. Approuvé le mot Navarro surchargé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 671</Line>\n        <Line>Albert</Line>\n        <Line>Lembrechts</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-07-31\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le trente un Juillet</Line>\n          <Line>à neuf heures et demie du matin, devant nous Jean Felix</Line>\n          <Line>Renaud (Lebon) maire de la ville d'Oran (Algérie) officier</Line>\n          <Line>de l'état civil, sont comparus, les sieurs Antoine Sisaca=</Line>\n          <Line>luga, âgé de trente cinq ans, Entrepreneur des Inhumations</Line>\n          <Line>domicilié à Oran demeurant hors ville au ravin vert,</Line>\n          <Line>et Juan Diez âgé de quarante cinq ans, fortoyeur, domi=</Line>\n          <Line>cilié et demeurant à Oran rue de la Moscovia, Lesquels</Line>\n          <Line>parlant français nous ont déclaré que ce jour d'hui</Line>\n          <Line>trente un juillet à cinq heures du matin le nommé Albert</Line>\n          <Line>Lembrechts, né à Paris douzième arrondissement dépar=</Line>\n          <Line>tement de la seine, fils de père inconnu et de Louise</Line>\n          <Line>Lembrechts âgée de vingt-cinq ans, Célibataire, domiciliée</Line>\n          <Line>et demeurant à la colonie agricole de Saint Louis province</Line>\n          <Line>d'Oran; est décédé à l'hospice civil à l'âge de Dix mois. Et</Line>\n          <Line>lecture faite du présent acte de décès le second déclarant</Line>\n          <Line>a dit ne savoir écrire nous officier de l'état civil avons signé</Line>\n          <Line>avec le premier</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/a3995ef0a2a19e78e7b0c774.png",
+    "sha256": "02780f3fa35971d0f246ba05a8ab99b22fa1f729207c2d049295264631b4841c",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.141052,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "73fc4ae9dac282cd4529ff79a611b66bc516cc508f73942a7e2a4b439eb9b2d3",
+    "visual_hash": "e86bbc93abff300fe139f14e38fc16ad1f4417cd29df416e7abbe7f7cf8ba05a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.43835658300668,
+  "load_seconds": 2.2521768329897895,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2748252160,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1176,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f8505dce82fa30b0b4d5f084",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0583.jpg",
+    "canvas_id": "ark:/61561/85a8cf83a4426ba2d758b7b8e61696e5/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-85a8cf83a4426ba2d758b7b8e61696e5/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-85a8cf83a4426ba2d758b7b8e61696e5",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "CARION, JOSEPHINE"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0583.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/f8505dce82fa30b0b4d5f084.jpg",
+      "sha256": "930cc886f0578439a0e4474f1cbd75964dd3a4d0638bb919ec1ad74514fb470f",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.135056,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f62cfb4c283733df2b8d7e0602f9648ae51c400cb5d0b938d4061aeb74c93059",
+      "visual_hash": "51474d385b3133fa5d14f17473761b18a1d3cf8a4f39976d2f9f16329c0493b7",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "930cc886f0578439a0e4474f1cbd75964dd3a4d0638bb919ec1ad74514fb470f",
+    "bytes": 1052043,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/a3995ef0a2a19e78e7b0c774.png",
+    "page_id": "a3995ef0a2a19e78e7b0c774",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/f8505dce82fa30b0b4d5f084.jpg",
+    "crop_sha256": "02780f3fa35971d0f246ba05a8ab99b22fa1f729207c2d049295264631b4841c"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c4b09e7716219e13a0e88878e00d5bacf4d58998160954170b799ab120d8b322",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d5b11c37b4426940a916ccbb",
+  "page_id": "75b58ad8e25535b350f8f6bc",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with official stamps and signatures.</PhysicalDescription>\n    <Description>Record of legal declarations or proceedings from a notary's repertoire.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14</PageNumber>\n      <FolioNumber>160</FolioNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c REPUBLIQUE FRANCAISE\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 622</Line>\n        <Line>Radonja</Line>\n        <Line>Cabessa</Line>\n        <Line>Joëlle</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante douze mois à quatre heures</Line>\n          <Line>du soir, devant nous Jean Jules Renard Lebon, chevalier de la Légion</Line>\n          <Line>d'honneur, maire de la ville d'Oran, (chef d'office de la Légion d'honneur,</Line>\n          <Line>en comparution le sieur Salomon Cabessa, âgé de vingt huit ans,</Line>\n          <Line>rejouissant, domicilié 83, avenue de France, lequel</Line>\n          <Line>nous a déclaré que le dit acte évoluant à neuf heures du matin</Line>\n          <Line>il n'a eu pour fin habitation un enfant du sieur Fernand, qu'il</Line>\n          <Line>nous présente celui désirant 83, de dame Anna Giza,</Line>\n          <Line>âgée de vingt 8, ans, sans profession, non épouse, légitime</Line>\n          <Line>Recevant avec lui, il estime donner d'un enfant le prénom</Line>\n          <Line>de Radonja, en présentation de déclarations faite</Line>\n          <Line>en présence du sieur Lebon, propriétaire,</Line>\n          <Line>âgé de trente quatre ans, domicilié 83, avenue de France, et</Line>\n          <Line>de Mme, 83, Joseph Luy, âgé de trente huit ans, commis</Line>\n          <Line>rejouissant, domicilié 83, avenue de France, et de Mme, 83,</Line>\n          <Line>Blaton, fuite en présence de nos juges, la comparant</Line>\n          <Line>par la note française en reprise avec son officier de Police.</Line>\n          <Line>Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>h. Bosnichon</Line>\n          <Line>Joseph Luy</Line>\n          <Line>Radonja</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 623.</Line>\n        <Line>Jean Baptiste</Line>\n        <Line>Philippe</Line>\n        <Line>Martin.</Line>\n        <Line>Joëlle</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante douze</Line>\n          <Line>mois à Cinquante dehors, devant nous Jean Jules Renard Lebon,</Line>\n          <Line>chevalier de la Légion d'honneur, maire de la ville d'Oran (Algérie)</Line>\n          <Line>chef d'office de la Légion d'honneur, en comparution le sieur Jean Baptiste Martin</Line>\n          <Line>âgé de trente ans, domicilié 83, avenue de France, et de Mme, 83, Jeanne</Line>\n          <Line>Recevant avec lui, il estime donner d'un enfant le prénom</Line>\n          <Line>de Jean Baptiste Philippe, en présentation de déclarations faite</Line>\n          <Line>en présence du sieur Lebon, propriétaire, âgé de vingt huit ans,</Line>\n          <Line>maire de la ville d'Oran, et de Mme, 83, Marie, domiciliée 83, avenue de France,</Line>\n          <Line>et de Mme, 83, Blaton, fuite en présence de nos juges, la comparant</Line>\n          <Line>par la note française en reprise avec son officier de Police.</Line>\n          <Line>Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Signé</Line>\n          <Line>Jean Baptiste</Line>\n          <Line>Martin</Line>\n          <Line>Jean Baptiste</Line>\n          <Line>Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/75b58ad8e25535b350f8f6bc.png",
+    "sha256": "c4b09e7716219e13a0e88878e00d5bacf4d58998160954170b799ab120d8b322",
+    "width": 2319,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.072983,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "4b2c208aff9075fee83bbf949fdd803755b6f19931b58fe505c3e557adc5c8e5",
+    "visual_hash": "5a79b58a6f51d229a649f3eb0e8d7c974a26bd694d68953eacaf98757b21025a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.782852791999176,
+  "load_seconds": 2.061492500004533,
+  "peak_mlx_bytes": 6090606049,
+  "process_peak_rss_bytes": 1461534720,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1175,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "62229e70640193b790be442b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0037.jpg",
+    "canvas_id": "ark:/61561/874c0294512802156c628e007a6cb1bb/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-874c0294512802156c628e007a6cb1bb/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-874c0294512802156c628e007a6cb1bb",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "PLAIRE, LAURENT, LEONIDE, MARIE"
+    },
+    "declared_width": 4478,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0037.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4478,
+    "info_height": 3104,
+    "width": 4478,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/62229e70640193b790be442b.jpg",
+      "sha256": "b701d45fccd1a4605659f4ea4341cea709da8d88868757f44adaa63b577a8f08",
+      "width": 4478,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.073227,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2cfe097ed8d57900f2f4152b26baa94bc47b09dc196a24b95d8bc96af15ae667",
+      "visual_hash": "c5f6b7f33c38a0e344380b3fca3c79579dd82b67ee0fb90d60dd482a60587e81",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b701d45fccd1a4605659f4ea4341cea709da8d88868757f44adaa63b577a8f08",
+    "bytes": 804731,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/75b58ad8e25535b350f8f6bc.png",
+    "page_id": "75b58ad8e25535b350f8f6bc",
+    "side": "right",
+    "crop_box": [
+      2159,
+      0,
+      4478,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/62229e70640193b790be442b.jpg",
+    "crop_sha256": "c4b09e7716219e13a0e88878e00d5bacf4d58998160954170b799ab120d8b322"
+  }
+}

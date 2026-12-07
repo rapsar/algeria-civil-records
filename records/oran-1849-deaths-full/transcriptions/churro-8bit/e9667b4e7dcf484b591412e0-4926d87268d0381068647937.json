@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "35e8da4da78f363698a2d5c6082a96875f14ac211e060e1ebfaa25241a99565c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "4926d87268d0381068647937",
+  "page_id": "e9667b4e7dcf484b591412e0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Record of death declarations and related administrative entries from Oran, Algeria, dated 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 816</Line>\n        <Line>Jacques (Laron)</Line>\n        <Line>Atès,</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-30\">\n        <Paragraph>\n          <Line><Initial type=\"simple\">L</Initial>an mil huit cent quarante neuf, le trente Novembre à huit</Line>\n          <Line>heures du matin: Devant nous. Jean Felix Renaud Lebon, Maire de</Line>\n          <Line>la ville d'oran, Algérie, officier de l'Etat civil, sont comparus, les Sieurs,</Line>\n          <Line>Georges Victor Bonastre, âgé de vingt quatre ans, Caporal Infirmier Major</Line>\n          <Line>à l'hôpital militaire d'oran, et Charles Robert, âgé de vingt Cinq ans</Line>\n          <Line>Caporal Infirmier Major audit hôpital, tous deux y demeurant, lesquels nous</Line>\n          <Line>ont déclaré que le nommé Atès, Jacques, Chasseur de deuxième</Line>\n          <Line>Classe, au deuxième Escadron du deuxième Régiment de Chasseurs d'Afrique</Line>\n          <Line>fils de Pierre et de feue Marie Pons, né le quatre mars, mil huit cent</Line>\n          <Line>Vingt six, à Cuzaret, Canton de St. Léger, Département de L'Oranie, est</Line>\n          <Line>décédé à l'hôpital militaire d'oran, le jour d'hier, vingt neuf novembre con-</Line>\n          <Line>rant à dix heures du soir. Et lecture faite du présent acte de</Line>\n          <Line>décès, les comparants ont Signé avec nous, officier de</Line>\n          <Line>l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Georges Victor Bonastre</Line>\n          <Line>Charles Robert</Line>\n          <Line>Jean Felix Renaud Lebon</Line>\n          <Line>Le Maire.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 817</Line>\n        <Line>Charles Guislain</Line>\n        <Line>Marechal</Line>\n        <Line>Français.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-12-01\">\n        <Paragraph>\n          <Line><Initial type=\"simple\">L</Initial>an mil huit cent quarante neuf, le premier décembre, à</Line>\n          <Line>huit heures du matin: Devant nous Jean Felix Renaud Lebon, Maire</Line>\n          <Line>de la ville d'oran, Algérie, officier de l'Etat civil, sont comparus, les</Line>\n          <Line>lieux, Georges Victor Bonastre, âgé de vingt quatre ans, Caporal Infirmier</Line>\n          <Line>Major à l'hôpital militaire d'oran, et Charles Robert, âgé de vingt</Line>\n          <Line>Cinq ans, Caporal Infirmier Major audit hôpital, tous deux y demeurant</Line>\n          <Line>Lesquels nous ont déclaré que le nommé Marechal, Charles, Guislain</Line>\n          <Line>Chasseur de deuxième Classe au troisième Escadron, du deuxième Régiment de</Line>\n          <Line>Chasseurs d'Afrique, fils de Jean Baptiste et d'Adele Hollin, né le deux</Line>\n          <Line>mars, mil huit cent vingt six à Raimbeaucourt Canton de Douar, départe-</Line>\n          <Line>ment du Nord, est décédé à l'hôpital militaire d'oran, le jour d'hier trente</Line>\n          <Line>novembre courant, à une heure du matin. Et lecture faite du présent acte de décès,</Line>\n          <Line>les comparants ont Signé avec nous, officier de l'Etat civil, approuvons un mot rayé nul.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Georges Victor Bonastre</Line>\n          <Line>Charles Robert</Line>\n          <Line>Jean Felix Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/e9667b4e7dcf484b591412e0.png",
+    "sha256": "35e8da4da78f363698a2d5c6082a96875f14ac211e060e1ebfaa25241a99565c",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.125,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f21609e8658d93c486a8b9b18daa8a1de44830b1969203e0eff73b911ca1137d",
+    "visual_hash": "c2a11f3888d826389210caaf535cc11e12002f7733e0d4006b506f7c63018c68",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.25063279195456,
+  "load_seconds": 2.0526505829766393,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2265399296,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1162,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ef65c86a0f116821772a394f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0254.jpg",
+    "canvas_id": "ark:/61561/2a663b9032c66013cc1e79a3ae35a80c/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2a663b9032c66013cc1e79a3ae35a80c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2a663b9032c66013cc1e79a3ae35a80c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "COTTON, JEAN"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0254.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/ef65c86a0f116821772a394f.jpg",
+      "sha256": "dc7cb84b110e1fc5e760d9e9ff6b9509c783bae63a137c2994720607c65276b5",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.108215,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c463a9e92bce6e3745d4e0aed4c8bbc29a32946b6da54dc33a06267cb49abb3c",
+      "visual_hash": "a74116d3beb09c06b820b3b9c69f5c39bf63e8366534cfdf7ceb71675e3ac9bb",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "dc7cb84b110e1fc5e760d9e9ff6b9509c783bae63a137c2994720607c65276b5",
+    "bytes": 1026162,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/e9667b4e7dcf484b591412e0.png",
+    "page_id": "e9667b4e7dcf484b591412e0",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/ef65c86a0f116821772a394f.jpg",
+    "crop_sha256": "35e8da4da78f363698a2d5c6082a96875f14ac211e060e1ebfaa25241a99565c"
+  }
+}

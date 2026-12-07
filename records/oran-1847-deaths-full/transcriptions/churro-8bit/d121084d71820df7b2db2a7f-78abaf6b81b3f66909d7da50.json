@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d5e710ca59d590e3d71819ab77e2ddd41d07d1f4a4d3cebc5c65aea98b83c64a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "78abaf6b81b3f66909d7da50",
+  "page_id": "d121084d71820df7b2db2a7f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a death declaration and a related entry from an Oran notarial or administrative register.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry>\n        <Paragraph>\n          <Line>de Roman Département de la Drome fille de</Line>\n          <Line>Joseph et de Marie Marguerite Beautin, célibataire</Line>\n          <Line>domicilié demeurant à Oran rue de l'Arsenal,</Line>\n          <Line>entrée au dit hôpital le cinq août présente année</Line>\n          <Line>y est décédée le huit Septembre Courant à neuf</Line>\n          <Line>heures du matin à l'âge de trente cinq ans. Acco-</Line>\n          <Line>pagné des Sieurs Gustave Pourtalès âgé de trente</Line>\n          <Line>trois ans, employé, domicilié et demeurant à Oran rue</Line>\n          <Line>de Presles et Joseph Salas, âgé de vingt trois ans</Line>\n          <Line>employé, domicilié et demeurant à Oran rue de Madrid</Line>\n          <Line>nous nous sommes transportés au dit lieu et il</Line>\n          <Line>nous a été déclaré que la dite Marthe Jeanon est</Line>\n          <Line>réellement décédée. D'equoi nous avons dressé</Line>\n          <Line>le présent acte de décès que les Dits témoins ont</Line>\n          <Line>signé avec nous officier de l'état civil après</Line>\n          <Line>lecture faite.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Signé: G Pourtalès, Salas et Plessys Maire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Pour Copie Conforme</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 600</Line>\n        <Line>Nicolas</Line>\n        <Line>Dumoutin</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-09-16\">\n        <DateLine>\n          <Line>Bien mil huit cent quarante Sept le seize</Line>\n          <Line>Septembre à trois heures du soir,</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Nous, Charles</Line>\n          <Line>Pascal Lesseps, Maire de la Ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état civil sur l'avis qui nous</Line>\n          <Line>a été donné par Me Oder officier d'administra-</Line>\n          <Line>tion Comptable de l'hôpital Militaire d'Oran</Line>\n          <Line>que le nommé Nicolas Dumoutin natif de</Line>\n          <Line>Notzing commune de Neussewiller - les -</Line>\n          <Line>Pattesanges, Canton de Sarreguemines Dépar-</Line>\n          <Line>tement de la Moselle fils de Michel et de</Line>\n          <Line>Marguerite Klein, maçon demeurant à Henquin-</Line>\n          <Line>thah entré au dit hôpital le seize Août prés-</Line>\n          <Line>ente année y est décédé le huit Septembre</Line>\n          <Line>Courant à une heure et demie du matin, à</Line>\n          <Line>l'âge de Vingt neuf ans, accompagné des</Line>\n          <Line>Sieurs Gustave Pourtalès, âgé de trente trois</Line>\n          <Line>ans, employé domicilié et demeurant à Oran rue</Line>\n          <Line>de Madrid et Joseph Salas âgé</Line>\n          <Line>de vingt trois ans employé, domicilié et demeurant à</Line>\n          <Line>Oran rue de Madrid, nous sommes trans-</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d121084d71820df7b2db2a7f.png",
+    "sha256": "d5e710ca59d590e3d71819ab77e2ddd41d07d1f4a4d3cebc5c65aea98b83c64a",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.08316,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a6d4824c99c7d5cf89d75bd1b4c6a60d46fb88b80638e4b638cf8d319804559a",
+    "visual_hash": "e86b7ad9f7c141d3762060252c906b61311b3b473b5a288c4848d2f722f5f91d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.56083141601994,
+  "load_seconds": 2.137932790996274,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2165473280,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1017,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "dd0c6bdc674e05d6842d9f9c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0387.jpg",
+    "canvas_id": "ark:/61561/1cb5e4e8791e2be0f1974306b1bc31e1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1cb5e4e8791e2be0f1974306b1bc31e1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1cb5e4e8791e2be0f1974306b1bc31e1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "HADJ AMAR, [SANS]"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0387.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/dd0c6bdc674e05d6842d9f9c.jpg",
+      "sha256": "dcbd0f20284e2489bf0d895facc69aa0e4652488175b7392539b24c63f65f3b9",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.061951,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2a57e4308b0b5edc43634f43f8ac8f2c75b539a669344cbab78d7af6dfa29394",
+      "visual_hash": "be1437da8e77dad80540770ed6cd400feeea2f83f1e0049d458598b041da99e7",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "dcbd0f20284e2489bf0d895facc69aa0e4652488175b7392539b24c63f65f3b9",
+    "bytes": 702708,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d121084d71820df7b2db2a7f.png",
+    "page_id": "d121084d71820df7b2db2a7f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/dd0c6bdc674e05d6842d9f9c.jpg",
+    "crop_sha256": "d5e710ca59d590e3d71819ab77e2ddd41d07d1f4a4d3cebc5c65aea98b83c64a"
+  }
+}

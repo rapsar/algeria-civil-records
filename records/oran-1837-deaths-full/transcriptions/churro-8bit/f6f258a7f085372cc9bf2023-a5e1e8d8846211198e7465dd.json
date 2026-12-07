@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "12e3777674ac1b19e2c174718b2ae5fc647f53ee471a5e2e32a5eacaef43f263",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a5e1e8d8846211198e7465dd",
+  "page_id": "f6f258a7f085372cc9bf2023",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before a notary or official in Paris, dated 1839.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>3198</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 83.</Line>\n        <Line>Aycha Seban</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Les Sieurs Cherif Ben Zerique, âgé de quarante ans, Arabe,</Line>\n          <Line>manœuvre, demeurant rue de Monthabor, Sans numéro, et</Line>\n          <Line>Lakmi Ben Guenaim, âgé de quarante ans, Arabe, manœuvre,</Line>\n          <Line>demeurant en la Sûdite Rue Monthabor, Sans numéro. Lesquels</Line>\n          <Line>nous ont déclaré qu'hier, à heure de midi, est décédé, au domicile</Line>\n          <Line>paternel et maternel, la nommée Mazoza Zerique, âgée</Line>\n          <Line>de onze jours, fille du dit Sieur Cherif Ben Zerique, et de</Line>\n          <Line>Dame Barha, nègresse, âgée de trente ans.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Et Comme Comparant, après lecture du présent acte de</Line>\n          <Line>décès, déclaré ne savoir signer, et le Sieur Joseph</Line>\n          <Line>Abraham, Sous-Inspecteur de police, faisant fonction</Line>\n          <Line>d'Interprète, a Signé avec nous, officier de l'Etat-Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Lesseps</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1839-09-12\">\n        <DateLine>\n          <Line>L'an Mil huit Cent trente-neuf, le douze Juillet, à</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>neuf heures du matin, Devant nous, Charles Pascal</Line>\n          <Line>Lesseps, Maire, officier de l'Etat-civil à Oran (Afrique),</Line>\n          <Line>Vous Comparut: Les Sieurs Amihor Arfi, âgé de</Line>\n          <Line>quarante ans, Israélite, Cordonnier, demeurant rue</Line>\n          <Line>de Vienne, N° 16; et Eliho Levi, âgé de quarante-cinq</Line>\n          <Line>ans, Jardinier, demeurant Impasse d'Ulm, N° 11;</Line>\n          <Line>Lesquels nous ont déclaré qu'hier, à Sept heures du</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/f6f258a7f085372cc9bf2023.png",
+    "sha256": "12e3777674ac1b19e2c174718b2ae5fc647f53ee471a5e2e32a5eacaef43f263",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.117813,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "eabacec0703b42717da4025897763b307008a72a3f7f54a1842149cd887af429",
+    "visual_hash": "8ba554c6dfa8ce99d2b22e3d9ee28fdff0ff2cde4b743ae17c3b3082db4192cb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 35.34798595799657,
+  "load_seconds": 4.115851958995336,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 3083059200,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 760,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f5f27e88824175770c84e0f7",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0641.jpg",
+    "canvas_id": "ark:/61561/af70377bef91eee5a115175e0ff5395d/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-af70377bef91eee5a115175e0ff5395d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-af70377bef91eee5a115175e0ff5395d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "SEBAN, AYCHA"
+    },
+    "declared_width": 4300,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0641.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4300,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "f518018684a90b16313078444f3cf0d7d6396990eecc9cd72863789710e51699",
+    "bytes": 892759,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/f6f258a7f085372cc9bf2023.png",
+    "page_id": "f6f258a7f085372cc9bf2023",
+    "side": "right",
+    "crop_box": [
+      2070,
+      0,
+      4300,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/f5f27e88824175770c84e0f7.jpg",
+    "crop_sha256": "12e3777674ac1b19e2c174718b2ae5fc647f53ee471a5e2e32a5eacaef43f263"
+  }
+}

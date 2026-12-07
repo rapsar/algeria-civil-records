@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "47a05401a4195ba6368b3240498ded1e6ab982851ac71176a4bd8459b0b5a4c7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "44f9639b4eabc6e2f792dbf6",
+  "page_id": "f13a14eb3bf04b92de72eb4e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a notarial record book.</PhysicalDescription>\n    <Description>Record of a marriage declaration by Francisca delos Angeles Moxia and Clementine Jacquot, dated December 21, 1858, in Oren.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 984,</Line>\n        <Line>Francisca delos</Line>\n        <Line>Angelas</Line>\n        <Line>Moxia.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-21\">\n        <Paragraph>\n          <Line>Liaou Medioni, notaire d'Oren, israélite, fils légitime</Line>\n          <Line>des sieurs Jacob Medioni, rabbin, et de dame Hagipa</Line>\n          <Line>Saërs, Saërs, profession, est Décédé au domicile de ses</Line>\n          <Line>parents, rue de Zurich, n° 8, à l'âge de soixante dix</Line>\n          <Line>jours. Et, après lecture du présent acte de décès, le sieur</Line>\n          <Line>Mathieu Moty a déclaré ne pas écrire ; le sieur</Line>\n          <Line>Anton Semmedj a signé avec Moux, Officiers de</Line>\n          <Line>l'état-civil. Les comparant par leurs procès-verbal.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le vingt-un Décembre,</Line>\n          <Line>à une heure du soir ; devant nous, Charles Pascal Lesseyes,</Line>\n          <Line>Maire de la ville d'Oren (Algerie) Officiers de l'état-civil,</Line>\n          <Line>sont comparus, les sieurs, Jean Lacañina, âgé de trente-</Line>\n          <Line>huit ans, Commis de Commerce, domicilié et demeurant</Line>\n          <Line>à Oren, rue de Ratisbonne, et Jose Gonzalez, âgé de</Line>\n          <Line>vingt-neuf ans, cigarettier, domicilié et demeurant à</Line>\n          <Line>Oren rue du Cave, lesquels nous ont déclaré qu'hier</Line>\n          <Line>vingt Décembre présenté âncéé, à une heure du soir,</Line>\n          <Line>la nommée Francisca delos Angeles, née de Maria Moxia</Line>\n          <Line>fille naturelle de père inconnu et de Maria Moxia</Line>\n          <Line>nature d'Elche, province d'Alicante (Espagne), âgée</Line>\n          <Line>de dix-neuf ans, Couturière, domiciliée et demeurant</Line>\n          <Line>à Oren même maison que le premier déclarant, et, le-</Line>\n          <Line>ture faite du présent acte de décès, les comparant par leur</Line>\n          <Line>procès-verbal, et signé avec nous, Officiers de l'état-civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Jean La Cañina Jose Gonzalez Le Maire</Line>\n          <Line>P. Lefébure</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>b: 985.</Line>\n        <Line>Clementine</Line>\n        <Line>Jacquot</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-22\">\n        <Paragraph>\n          <Line>A l'an mil huit cent quarante six, le vingt</Line>\n          <Line>Deux Décembre, à huit heures du matin</Line>\n          <Line>Devant nous Charles Pascal Lesseyes, Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/f13a14eb3bf04b92de72eb4e.png",
+    "sha256": "47a05401a4195ba6368b3240498ded1e6ab982851ac71176a4bd8459b0b5a4c7",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.201813,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3885a0121fc64f415cf90d72e09cacc52c8fa48329a057d545bee3ddd561b231",
+    "visual_hash": "3c405b154b991dce0ba74e5263638efc05dd3934760a21ded5a3b5bba4608e3a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.91622054198524,
+  "load_seconds": 2.2416355829918757,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1337016320,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1013,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2acd6b83a14bfa16c0f4cfb3",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0590.jpg",
+    "canvas_id": "ark:/61561/7baf08361b9b98a79ac46a2173e0f99b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7baf08361b9b98a79ac46a2173e0f99b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7baf08361b9b98a79ac46a2173e0f99b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "ROSSI, LUIGIA"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0590.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/2acd6b83a14bfa16c0f4cfb3.jpg",
+      "sha256": "63cc30dd9abba5f940d3f39cfbe87fd15bd7d586dc8e14c254be01e28fcb9649",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.193436,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f68a391ec3d7267df32aec158541cc0565c827af361dd3aa0a6620bc35a123a1",
+      "visual_hash": "306da3f18e3fff5de2a9d6815be05e6b9c8283821f656d1ddc735e2de986c84f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "63cc30dd9abba5f940d3f39cfbe87fd15bd7d586dc8e14c254be01e28fcb9649",
+    "bytes": 1239681,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/f13a14eb3bf04b92de72eb4e.png",
+    "page_id": "f13a14eb3bf04b92de72eb4e",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/2acd6b83a14bfa16c0f4cfb3.jpg",
+    "crop_sha256": "47a05401a4195ba6368b3240498ded1e6ab982851ac71176a4bd8459b0b5a4c7"
+  }
+}

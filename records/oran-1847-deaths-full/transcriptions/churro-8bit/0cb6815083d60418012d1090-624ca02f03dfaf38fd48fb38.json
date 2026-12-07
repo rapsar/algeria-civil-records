@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d3c92c519622f1abb03f9be1e229c2ea362cff6574127eedbce77191b55f97d6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "624ca02f03dfaf38fd48fb38",
+  "page_id": "0cb6815083d60418012d1090",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration in Oran, Algeria, dated June 18, 1847, concerning Charles Pascal and Marie Thérèse Calinot.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>87</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 352.</Line>\n        <Line>Marie Thérèse</Line>\n        <Line>Calinot</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>arabe de la tribu de Gemala demeurant rue</Line>\n        <Line>Ville Carbaz et Gustave Fontates nègre de</Line>\n        <Line>Trente trois ans, employé demeurant rue de Dieu</Line>\n        <Line>L'un et l'autre domiciliés à Oran, lesquels nous ont</Line>\n        <Line>déclaré que le Vingt deux Juin courant à deux heures</Line>\n        <Line>après midi l'un nommé Habite fils du premier décla-</Line>\n        <Line>rant et de dame Fatma Messad arabe de la même</Line>\n        <Line>tribu âgé de vingt ans son épouse, est décédé dans</Line>\n        <Line>l'habitation de ses parents à l'âge de six mois Et</Line>\n        <Line>après lecture du présent acte le sieur Mohamed</Line>\n        <Line>Chamela a déclaré ne savoir rien, nous officier de l'Etat</Line>\n        <Line>Civil avons signé avec le sieur Gustave Fontates et</Line>\n        <Line>le sieur Joseph Salas qui ayant prête serment nous</Line>\n        <Line>à ouvré d'interprète approuvé, un mot rayé en lettres</Line>\n        <Line>grecques nous cèdons Hamla, —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>D. Lissepax</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le vingt huit Juin mil quatre cent sept, le Vingt trois</Line>\n        <Line>juin à neuf heures trois quarts du matin devant nous</Line>\n        <Line>Charles Pascal dessus, Maire de la Ville d'Oran (Algérie)</Line>\n        <Line>Officier de l'état civil sont comparus les Sieurs François</Line>\n        <Line>Calinot natif de Molaise arrondissement du baume Dépar-</Line>\n        <Line>tement de la Côte d'Or, âgé de vingt neuf ans bourreiller</Line>\n        <Line>demeurant rue d'Olians et Jaÿmé Juan âgé de</Line>\n        <Line>l'un et l'autre domiciliés à Oran lesquels nous ont</Line>\n        <Line>déclaré que le Vingt deux Juin courant à midi</Line>\n        <Line>la nommée Marie Thérèse fille legitime du premier</Line>\n        <Line>déclarant et de dame Françoise Garcia, native</Line>\n        <Line>d'Elche province d'Alicante Espagne, âgée de</Line>\n        <Line>soixante huit ans sans profession est décédée dans</Line>\n        <Line>l'habitation de ses parents à l'âge de neuf mois</Line>\n        <Line>Et après lecture du présent acte de décès les</Line>\n        <Line>Comparans ont signé avec nous officier</Line>\n        <Line>de l'état civil et le sieur Charles Deman</Line>\n        <Line>secrétaire de cette Mairie lequel ayant</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/0cb6815083d60418012d1090.png",
+    "sha256": "d3c92c519622f1abb03f9be1e229c2ea362cff6574127eedbce77191b55f97d6",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.19841,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "61a93e22174e4d33aeb3cc6dc8f8b3c8672a40743f6ed871f8cc005eb90cc3df",
+    "visual_hash": "114b13e5b07f304243ee6cfab2f78861f919c1eab2cfa88c98e804f919534c6c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.96468258401728,
+  "load_seconds": 2.25163449998945,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2283274240,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 951,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3fbc9f7b6dada9448cd737dc",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0658.jpg",
+    "canvas_id": "ark:/61561/d1657d3902d9abc9682ab13d7334bc0e/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d1657d3902d9abc9682ab13d7334bc0e/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d1657d3902d9abc9682ab13d7334bc0e",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "BRU, JOSE"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0658.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/3fbc9f7b6dada9448cd737dc.jpg",
+      "sha256": "e515df2fa20b3bf2d57dc2be7071c142ea6a02715494dec30bd3fe3456e89487",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.196884,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c45510d5fe13a1e10377f3c4ba2eb818ea01acdc76ff77bcbca7513b303c7fee",
+      "visual_hash": "fa15ad6036f38752234ba757df83c36b59327d8016bd84a5c2f071a1f75d95d4",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e515df2fa20b3bf2d57dc2be7071c142ea6a02715494dec30bd3fe3456e89487",
+    "bytes": 1177825,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/0cb6815083d60418012d1090.png",
+    "page_id": "0cb6815083d60418012d1090",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4313,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/3fbc9f7b6dada9448cd737dc.jpg",
+    "crop_sha256": "d3c92c519622f1abb03f9be1e229c2ea362cff6574127eedbce77191b55f97d6"
+  }
+}

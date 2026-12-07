@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ea2a1fbb5fb2105ca890eafacdb835bb84bfa1d29c8f4e898c4fffec87ad2a63",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ad61ba5f36186f687c0be9ca",
+  "page_id": "768d93aec7736784fff5f340",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Page from a French notarial register, likely from Oran, Algeria, dated around 1868. Contains entries related to marriage or birth records.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>116</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>-N° 33</Line>\n        <Line>Francisco</Line>\n        <Line>Moira</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>de savoir écrire, Nous Officier de l'état civil, avons signé</Line>\n        <Line>avec le sieur Hippolite Dumain son employé en cette</Line>\n        <Line>Mairie lequel ayant prêté serment nous a tenu d'inter</Line>\n        <Line>prété le premier déclaré et fils légitime de la défunte.</Line>\n        <Line>approuvé un mot vu je nul.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Lefébvre</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante six le vingt huit Mai à</Line>\n        <Line>une heure un quart de relevé, Devant nous, Charles</Line>\n        <Line>Pascal Lefébvr, Maire de la ville d'Oran (Algérie) officier</Line>\n        <Line>de l'état civil, sont comparus les suivrs, Pasqual</Line>\n        <Line>Moira, natif de Novelda, province d'Alicante (Espagne)</Line>\n        <Line>âgé quarante six ans, Journalis, Domicilié et demeu</Line>\n        <Line>rant à Oran, platin de l'armal, et Manuel</Line>\n        <Line>Hurtado, âgé de vingt sept ans, barbier, Domicilié</Line>\n        <Line>et demeurant à Oran, rue Bazano. Lesquels nous</Line>\n        <Line>ont déclaré que aujourd'hui, vingt huit Mai présent</Line>\n        <Line>année, à sept heures du matin, le nommé Francisco,</Line>\n        <Line>Natif du dit Novelda, fils légitime du premier déclarant</Line>\n        <Line>et de Dame, Rosa Segura, native de Novelda,</Line>\n        <Line>âgée de quarante quatre ans, sans profession son</Line>\n        <Line>épouse, est décédé dans l'habitation de ses parents</Line>\n        <Line>à l'âge de Deux ans, six mois. et l'heure faite du</Line>\n        <Line>présent acte de décès, le père du défunt a déclaré</Line>\n        <Line>ne savoir écrire, Nous Officiers de l'état civil avons</Line>\n        <Line>signé avec le second comparant, et le sieur hippolite</Line>\n        <Line>Dumain, employé en cette Mairie, lequel ayant</Line>\n        <Line>prêté serment nous a tenu d'interprété.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Manuel Hurtado</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lefébvr</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>-N° 33</Line>\n        <Line>Henri</Line>\n        <Line>Margeride</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit Cent quarante six, le vingt huit</Line>\n        <Line>Mai, à une heure et demie de relevé, Devant nous</Line>\n        <Line>Charles Pascal Lefébvr, Maire de la ville d'Oran</Line>\n        <Line>(Algérie) officier de l'état civil, sont comparus les</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/768d93aec7736784fff5f340.png",
+    "sha256": "ea2a1fbb5fb2105ca890eafacdb835bb84bfa1d29c8f4e898c4fffec87ad2a63",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.164185,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c70b849ddadc8ab9d20cfe9eb5403f24b696f084829e88bca3c777f815a1dad6",
+    "visual_hash": "112d4bc53b0456be337a8007547aa7510a1b7522541ad5d159ba05f8400bbf6e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.937784374982584,
+  "load_seconds": 2.1420402079820633,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2126938112,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1005,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ba63457bfb28858a6fa1596f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0357.jpg",
+    "canvas_id": "ark:/61561/d47750a574ad0cb59e2fdcf2a34ea025/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d47750a574ad0cb59e2fdcf2a34ea025/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d47750a574ad0cb59e2fdcf2a34ea025",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "MIRA, FRANCISCO"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0357.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/ba63457bfb28858a6fa1596f.jpg",
+      "sha256": "831bae09b768b88ef2a0b84a682c3ab792d40a6e1ff20f46588b0da703df7aed",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.159454,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0804be4189f446cdd3ead77b55d7de6242040571dd9e26451a884468aa6ac6b9",
+      "visual_hash": "910d95eeac392227cc710497eecb770c7abc9c29895b41cc215ff69943e19834",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "831bae09b768b88ef2a0b84a682c3ab792d40a6e1ff20f46588b0da703df7aed",
+    "bytes": 1090833,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/768d93aec7736784fff5f340.png",
+    "page_id": "768d93aec7736784fff5f340",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/ba63457bfb28858a6fa1596f.jpg",
+    "crop_sha256": "ea2a1fbb5fb2105ca890eafacdb835bb84bfa1d29c8f4e898c4fffec87ad2a63"
+  }
+}

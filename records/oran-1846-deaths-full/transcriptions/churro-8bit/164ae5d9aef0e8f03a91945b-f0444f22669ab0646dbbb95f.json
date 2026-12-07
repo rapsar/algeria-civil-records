@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d7137bd97588108155423ac0e66331a6745eb32289d8bd24dd4230fa3416d9a1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f0444f22669ab0646dbbb95f",
+  "page_id": "164ae5d9aef0e8f03a91945b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page from a French marriage register, likely from the 19th century, detailing entries for February 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N° 99.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-02-18\">\n        <Paragraph>\n          <Line>Signé avec nous officier de l'Etat civil, après lecture</Line>\n          <Line>faite. approuvé un mot rayé nul.</Line>\n          <Line>H. Meghin</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante huit, le dix-</Line>\n          <Line>huit février, à huit heures et quart du matin, Devant nous,</Line>\n          <Line>Charles Pascal Lempo, Maire de la ville d'Oran (Algérie)</Line>\n          <Line>officier de l'Etat civil, sont comparus les Suivrs Français</Line>\n          <Line>Perrand, natal de Rojales, province d'Alicante</Line>\n          <Line>(Espagne) âgé de vingt cinq ans, journalier, domicilié et</Line>\n          <Line>demeurant à Oran, rue de Madrid N° 1 et Françoise</Line>\n          <Line>Magro, âgé de vingt cinq ans, Tailleur d'habits</Line>\n          <Line>domicilié et demeurant à Oran, même maison que</Line>\n          <Line>le précédent, lesquels nous ont déclaré, qu'hier, dix Sept</Line>\n          <Line>février présente année, à l'heure du midi, la nommée</Line>\n          <Line>Josefa, native de Rojales, fille légitime du Suivrs</Line>\n          <Line>Francisco Ferrandes, ducie et de Françoise Quesada</Line>\n          <Line>Native de Rojales, âgée de quarante ans, blanchisseuse</Line>\n          <Line>Domiciliée et demeurant à Oran même maison</Line>\n          <Line>que son fils premier déclarant, et ducie au domicile</Line>\n          <Line>Maternel à l'âge de quatre ans et six mois. Et lecture</Line>\n          <Line>faite du présent acte de ducés, les Comparans ont déclaré</Line>\n          <Line>ne savoir écrire, Neous, officier de l'Etat civil, avons léglisé</Line>\n          <Line>avec le Sais, Hypothète Dumacq, employé en Cité</Line>\n          <Line>Mairie, lequel nous a Servi d'interprète, après avoir</Line>\n          <Line>fait écrire entre nos mains. Approuvé le mot</Line>\n          <Line>Ferrandez, sur Margix.</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N° 100</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-02-18\">\n        <Paragraph>\n          <Line>Marie</Line>\n          <Line>Camperos</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante huit, le dix huit</Line>\n          <Line>février, à neuf heures du matin, Devant nous, Charles</Line>\n          <Line>Pascal Lempo, Maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>l'Etat civil, sont comparus les Suivrs Bernard Camperos,</Line>\n          <Line>Natal de Montignac Lantan, ondorminons de figeac</Line>\n          <Line>département du Lot, âgé de trente trois ans, activauteur</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/164ae5d9aef0e8f03a91945b.png",
+    "sha256": "d7137bd97588108155423ac0e66331a6745eb32289d8bd24dd4230fa3416d9a1",
+    "width": 2239,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.180435,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e78e8112d7fa23027544bb7438f151a14cd5b77277b16f1157581e398f9e4a90",
+    "visual_hash": "4a0fb928aeefab4415e8f0acfeb39042aba59c0cf6de6f8299e79a5f77cacad3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.25060791699798,
+  "load_seconds": 2.29047354098293,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1715929088,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1040,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "1971d92667668d8ea71f9679",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0276.jpg",
+    "canvas_id": "ark:/61561/2e5ad8b09be6f61cf1cbc3f8e5417603/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2e5ad8b09be6f61cf1cbc3f8e5417603/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2e5ad8b09be6f61cf1cbc3f8e5417603",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "BOUNIN, ANTOINE"
+    },
+    "declared_width": 4318,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0276.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4318,
+    "info_height": 3168,
+    "width": 4318,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/1971d92667668d8ea71f9679.jpg",
+      "sha256": "3c408102333b9b0a25695b0d156b3262b49c635eab2eb08e4aab6f358737901f",
+      "width": 4318,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.15657,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0166ebe9c198be7b76c2bdfed9b3b145c89b4bd1f303445792a9dc805794b811",
+      "visual_hash": "81cd685d7e4a2315975079157d1c56889216613afcc04591def0aa64c7a0e991",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "3c408102333b9b0a25695b0d156b3262b49c635eab2eb08e4aab6f358737901f",
+    "bytes": 1082286,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/164ae5d9aef0e8f03a91945b.png",
+    "page_id": "164ae5d9aef0e8f03a91945b",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2239,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/1971d92667668d8ea71f9679.jpg",
+    "crop_sha256": "d7137bd97588108155423ac0e66331a6745eb32289d8bd24dd4230fa3416d9a1"
+  }
+}

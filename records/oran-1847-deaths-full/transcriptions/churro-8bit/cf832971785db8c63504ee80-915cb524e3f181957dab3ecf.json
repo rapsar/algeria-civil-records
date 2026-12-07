@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b2a5bcb6567bc59a6d3d0c9f384a248ae461dac9e31a0fae5507b87c02c32916",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "915cb524e3f181957dab3ecf",
+  "page_id": "cf832971785db8c63504ee80",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register or logbook.</PhysicalDescription>\n    <Description>Two entries from a notarial or administrative record book from Oran, Algeria, dated October 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 730</Line>\n        <Line>Andres</Line>\n        <Line>Cuelha</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-10-25\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante sept le</Line>\n          <Line>Vingt Cinq Octobre, à huit heures du matin</Line>\n          <Line>devant Nous Charles Pascal Lessys Maire de</Line>\n          <Line>la Ville d'Oran (Algérie) officier de l'état</Line>\n          <Line>Civil sont comparus les Sieurs Antonio</Line>\n          <Line>Baldera, âgé de trente sept ans manœuvre</Line>\n          <Line>Domicilié et demeurant à Oran, plateau de</Line>\n          <Line>l'Arsenal, et Antonio Soriano âgé de Vingt Six</Line>\n          <Line>ans journalier domicilié et demeurant à Oran</Line>\n          <Line>au dit lieu lesquels nous ont déclaré qu'hier</Line>\n          <Line>Vingt quatre Octobre présente année, à huit</Line>\n          <Line>heures du matin, le nommé Andres Cuelha</Line>\n          <Line>natif de Madrid (royaume d'Espagne) —</Line>\n          <Line>manœuvre veuf de Luisa Bordeos domicilié</Line>\n          <Line>et demeurant à Oran, plateau de l'Arsenal</Line>\n          <Line>est décédé dans son habitation à l'âge</Line>\n          <Line>de cinquante deux ans; Et lecture faite</Line>\n          <Line>du présent acte de décès le second comparant</Line>\n          <Line>à déclaré ne savoir écrire Nous officier</Line>\n          <Line>de l'état Civil avons signé avec le premier</Line>\n          <Line>et le sieur hyppolite Dumain, employé en</Line>\n          <Line>Cette mairie, lequel ayant prêté serment</Line>\n          <Line>nous a servi d'interpretes.</Line>\n          <Line>Signé: Antonio Baldaura et H Dumain et P. Lessys</Line>\n          <Line>maire.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Pour copie conforme</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lessys</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 731</Line>\n        <Line>Judas</Line>\n        <Line>ben Haïm</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-10-25\">\n        <Paragraph>\n          <Line>Etan mil huit cent quarante sept —</Line>\n          <Line>le Vingt Cinq Octobre à midi, devant</Line>\n          <Line>nos Charles Pascal Lessys, Maire</Line>\n          <Line>de la Ville d'Oran (Algérie) officier de</Line>\n          <Line>l'état Civil, sont comparus, les Sieurs —</Line>\n          <Line>Jouset Abraham, israelite âgé de quarante</Line>\n          <Line>trois ans, propriétaire domicilié et demeurant</Line>\n          <Line>à Oran rue Wagram N°2 et Jouda ben</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/cf832971785db8c63504ee80.png",
+    "sha256": "b2a5bcb6567bc59a6d3d0c9f384a248ae461dac9e31a0fae5507b87c02c32916",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.114151,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e8874e2ea9c2da49fc1577511d124e1b96f324ab9926cdcba63e84f91632244d",
+    "visual_hash": "20c076b9ec6bbbb0ae51ab3a2ccf70d0db9f8b1c61d16f3240cc5c28a58635b0",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.837330209003994,
+  "load_seconds": 2.0452688749937806,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 2531573760,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 942,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "90500e146049867a66411fa3",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0430.jpg",
+    "canvas_id": "ark:/61561/9c1d41f0298eed310219df4b1ab2d358/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9c1d41f0298eed310219df4b1ab2d358/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9c1d41f0298eed310219df4b1ab2d358",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "CUELLA, ANDRES"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0430.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/90500e146049867a66411fa3.jpg",
+      "sha256": "dbdb66244c54742c975c5f32439af1bd242b4d53f1b7ff01d887dd3dc521eb22",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.090363,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d836f4fa684e32067a3bfa7cc7d3fb1e17378610555c9d1d84bb174652692773",
+      "visual_hash": "1f8fded815dceb0ee7eb7cc9360819fcc184c1d36a156c436b919e63c8e6eac3",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "dbdb66244c54742c975c5f32439af1bd242b4d53f1b7ff01d887dd3dc521eb22",
+    "bytes": 789069,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/cf832971785db8c63504ee80.png",
+    "page_id": "cf832971785db8c63504ee80",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/90500e146049867a66411fa3.jpg",
+    "crop_sha256": "b2a5bcb6567bc59a6d3d0c9f384a248ae461dac9e31a0fae5507b87c02c32916"
+  }
+}

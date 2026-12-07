@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2b64b83a0339912750b9ccdf3e055a44803a39d733c8111139e46d70103d9c9b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "73b887121e1cfcf69575b1f5",
+  "page_id": "05230467695daf372b33605c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration and a subsequent entry concerning a building matter in Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>143</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Fleury; et François Laurié, âgé de trente trois ans</Line>\n        <Line>cu fistier limonadier, Demeurant à oran, place Nap=</Line>\n        <Line>leon; lesquels nous ont déclaré qu’ils viugt trois</Line>\n        <Line>Juin, présente année, à onze heures trois quarts</Line>\n        <Line>du soir, la nommée Marie Josephte Catherine</Line>\n        <Line>fille naturelle des pères inconnu; et de Luigia Geronima</Line>\n        <Line>Pastorino, native de Gibraltar, possession anglaise, âgée</Line>\n        <Line>de vingt un ans, célibataire, sans profession, domiciliée</Line>\n        <Line>et demeurant même maison que son père premier</Line>\n        <Line>déclarant, est décidée au domicile maternel</Line>\n        <Line>à l’âge d’un an et deux mois trois jours. elle est</Line>\n        <Line>née à oran le vingt mars mil huit cent quarante cinq.</Line>\n        <Line>Et lecture faite du présent acte de Décès, le</Line>\n        <Line>grand père de la Défunte ne savoir</Line>\n        <Line>avoir écrit. nous officier de l’état civil avons signé</Line>\n        <Line>avec le dit signé français laures: les comparans parleut français.</Line>\n        <Line>J. Laurié Le Maire P. Lepeux</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 408.</Line>\n        <Line>Jean</Line>\n        <Line>Beyou</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L’an mil huit cent quarante six, le vingt quatre</Line>\n          <Line>Juin à deux heures de relevée, nous Charles Pascal</Line>\n          <Line>Lesseps, Maire de la ville d’oran (algérie) officier de</Line>\n          <Line>l’état civil, avons reçu l’extract mortuaire dont la tenue</Line>\n          <Line>suit: „ Aujourd’hui mercredi treize mai, à sept</Line>\n          <Line>heures du matin; Par devant nous Henri Bernard</Line>\n          <Line>chef d’escadron, commandant la place de Fleurance</Line>\n          <Line>faissant fonctions de commissaire civil et de truqueur</Line>\n          <Line>de paup, en l’absence de l’autorité civile, est comparu,</Line>\n          <Line>le sieur Duret Francois, maître maçon, entrepreneur</Line>\n          <Line>de bâtiments à Fleurance, lequel nous a déclaré que le sieur</Line>\n          <Line>Beyou, Jean, aussi maître maçon, né le vingt trois juin</Line>\n          <Line>mil huit cent huit à Libourne, canton du dit</Line>\n          <Line>département de la Gironde, fils de françois et de Rose</Line>\n          <Line>Calandre, est décédé aujourd’hui à une heure du matin,</Line>\n          <Line>en son domicile à blenacue rue porte d’asfar, suivant</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/05230467695daf372b33605c.png",
+    "sha256": "2b64b83a0339912750b9ccdf3e055a44803a39d733c8111139e46d70103d9c9b",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.192963,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "7a4c0043c768c01117e90405e4bcd2928c010908959dfd450a7e2f2a2a8a0db2",
+    "visual_hash": "a5a11e5a6614222084c1a60a04b18c911aa97bde53dc638fe5f7739943d5ab00",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.448396207997575,
+  "load_seconds": 2.203049583011307,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 915472384,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 921,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "38d1c6f93bb6cf8b0c37ee54",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0384.jpg",
+    "canvas_id": "ark:/61561/e11f9aabf781a7caf4a39046c798ad9a/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e11f9aabf781a7caf4a39046c798ad9a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e11f9aabf781a7caf4a39046c798ad9a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "CAUSSADE, ROSALIE, ANTOINETTE"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0384.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/38d1c6f93bb6cf8b0c37ee54.jpg",
+      "sha256": "aebbff9555df278a48e175bf52eb2717128d0207d471e91bee8286421931b637",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.186462,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "97daa39765fba1628587a9a1cd494fae2479dd9f38bbd463eb95a321d43fc618",
+      "visual_hash": "6691c26d8afa887160ef12be0760b01553c893133a2f11320f107f7e8c0ffdf6",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "aebbff9555df278a48e175bf52eb2717128d0207d471e91bee8286421931b637",
+    "bytes": 1174178,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/05230467695daf372b33605c.png",
+    "page_id": "05230467695daf372b33605c",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/38d1c6f93bb6cf8b0c37ee54.jpg",
+    "crop_sha256": "2b64b83a0339912750b9ccdf3e055a44803a39d733c8111139e46d70103d9c9b"
+  }
+}

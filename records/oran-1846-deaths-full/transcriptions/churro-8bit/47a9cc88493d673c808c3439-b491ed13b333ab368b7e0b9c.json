@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8fd53e5c42bd71c7a67a2163e097b542f30c13da0155679446cff0fefe726b47",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b491ed13b333ab368b7e0b9c",
+  "page_id": "47a9cc88493d673c808c3439",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration in Oran, Algeria, dated June 6, 1848, concerning Segunda Valero and Francisco Galindo.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 952</Line>\n        <Line>Segunda</Line>\n        <Line>Valero</Line>\n        <Line>Epouse de</Line>\n        <Line>Jayme Galindo</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>domicilié et demeurant à Oran, rue de Sines, et</Line>\n        <Line>Jose Mulio, âgé de vingt deux ans, boucher,</Line>\n        <Line>domicilié et demeurant à Oran, rue d'australie n°63.</Line>\n        <Line>lesquels nous ont Déclaré, que aujourd'hui, Cinq</Line>\n        <Line>Juin, présente année à une heure du soir, la nommée</Line>\n        <Line>Rafaela, native d'Oran, fille légitime du premier</Line>\n        <Line>déclarant et de dame Josefa Alonzo, native</Line>\n        <Line>d'Alche, province d'Alhanc Espagne, âgée de Dix</Line>\n        <Line>neuf ans, Sans profession Son épouse, est décidée</Line>\n        <Line>au domicile de Ses aucteurs à l'âge de un an et</Line>\n        <Line>Neuf mois. Et ledit fait du présent acte de cérémonie</Line>\n        <Line>les comparans ont déclaré ne Savoir écrire, Nous</Line>\n        <Line>officiers de l'état civil avons signé avec le feuir</Line>\n        <Line>Hippolite Dumain, employé en cette Mairie.</Line>\n        <Line>Le Maire. —</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>P. Lejeupé</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante Six Juin</Line>\n        <Line>à deux heures après midi, Devant nous, Charles</Line>\n        <Line>Pascal Lepesps, Maire de la Ville d'Oran (algérie)</Line>\n        <Line>officier de l'état civil, Sont Comparus les Suivrs</Line>\n        <Line>Francisco Galindo, natif de Corne Vija</Line>\n        <Line>province d'Alhanc (Espagne) âgé de quarante</Line>\n        <Line>ans, muletier, domicilié à CorneViija, demeurant</Line>\n        <Line>à Oran, rue de Lodi, et Gregorio Alcaraz, âgé de</Line>\n        <Line>cinquante ans, journalis, demeurant à Oran même</Line>\n        <Line>ville, et Ses Président, y domicilié. lesquels nous ont</Line>\n        <Line>déclaré que aujourd'hui Six Juin présente année</Line>\n        <Line>à huit heures du matin la nommée Segunda</Line>\n        <Line>Valero, Native du dit CorneViija, épouse légitime</Line>\n        <Line>du Suier Jayme Galindo, natif de CorneViija</Line>\n        <Line>âgé de Soixante ans, Journalis, Domicilié et demeurant</Line>\n        <Line>au dit CorneViija. Est décidée dans l'habitation</Line>\n        <Line>de Son fils premier déclarant, à l'âge de Soixante</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/47a9cc88493d673c808c3439.png",
+    "sha256": "8fd53e5c42bd71c7a67a2163e097b542f30c13da0155679446cff0fefe726b47",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.17865,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "be6137347b2094e113013f23e79eef49b941c641f27e5be79dac472203e07ac4",
+    "visual_hash": "991457304e9f4224a6952672d6a04220151e6b61aa5abd1ef4eadbc92d412bfc",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.820485042000655,
+  "load_seconds": 2.2113184170157183,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 1455112192,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 933,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c9fc97530445d5604139d02d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0365.jpg",
+    "canvas_id": "ark:/61561/a17b9114eab3bbd8d027f871b59ead34/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a17b9114eab3bbd8d027f871b59ead34/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a17b9114eab3bbd8d027f871b59ead34",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "PASTOR, RAFAELA"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0365.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/c9fc97530445d5604139d02d.jpg",
+      "sha256": "c98906954334db35978b171487ca1778b2b1ab0ab955c4cca845643282c2bf44",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.159271,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f59fb05c3e62c31acecb30938392cf8ee8d9c567d72f7fd9c7770598a3588999",
+      "visual_hash": "aacec54fa2523e42b899bac42dc410a7427b1f121ebedf534cfe2dee2bb486af",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c98906954334db35978b171487ca1778b2b1ab0ab955c4cca845643282c2bf44",
+    "bytes": 1080275,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/47a9cc88493d673c808c3439.png",
+    "page_id": "47a9cc88493d673c808c3439",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/c9fc97530445d5604139d02d.jpg",
+    "crop_sha256": "8fd53e5c42bd71c7a67a2163e097b542f30c13da0155679446cff0fefe726b47"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8460f6a54beedc1722f7c25eab976372deed632c8181f1007be519bc3d74abc4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ce1095ab75ac802ddae6785a",
+  "page_id": "8214ca38c08b83803c7be589",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Page from a notarial register.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1846. Includes entries for Charles Pascal Lescos and Francisco Hernandez.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 994</Line>\n        <Line>Ali</Line>\n        <Line>Amar</Line>\n        <Line>Cette Ville</Line>\n        <Line>de la Mairie</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lescos</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE ROYAL\"/>\n      <RecordEntry date=\"1846-12-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le Vingt</Line>\n          <Line>Sept Décembre, à neuf heures du matin; devant nous</Line>\n          <Line>Charles Pascal Lescos, Maire de la Ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état civil, sont comparus les sujets Haj</Line>\n          <Line>Amar, Coulaugli, natif de Elemen, âgé de cinquante</Line>\n          <Line>ans, propriétaire domicilié et demeurant à Oran,</Line>\n          <Line>rue de Dresde n°1; et Mohammed Bouazria,</Line>\n          <Line>âgé de vingt trois ans, cafetier, domicilié et demeu-</Line>\n          <Line>rant à Oran, place Napoléon; lesquels nous</Line>\n          <Line>ont déclaré qu'hier, Vingt Six Décembre prê-</Line>\n          <Line>sente année, à dix heures du matin, le nommé</Line>\n          <Line>Adil, natif de Elma, fils légitime du premier,</Line>\n          <Line>déclarant et de Dame Zora Bouazria, couloufée,</Line>\n          <Line>Native de Elemen, âgé de vingt cinq ans. Sans</Line>\n          <Line>profession son épouse, est décédé dans l'habitation</Line>\n          <Line>de ses auteurs après avoir vécu treize jours. Et</Line>\n          <Line>après lecture du présent acte de décès les comparans</Line>\n          <Line>ont déclaré ne savoir eccrire, Nous l'officier de</Line>\n          <Line>l'état civil avons signé avec le sieur Antoine</Line>\n          <Line>Schacaluga, concierge de cette Mairie, lequel ayant</Line>\n          <Line>prêté serment nous a servi d'Interprète</Line>\n          <Line>approuvé un mot rayé nul.</Line>\n          <Line>Schacaluga</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lescos</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 995</Line>\n        <Line>Francisco</Line>\n        <Line>Hernandez</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1846-12-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le vingt sept</Line>\n          <Line>Décembre, à neuf heures et demie du matin,</Line>\n          <Line>devant nous, Charles Pascal Lescos, Maire de la</Line>\n          <Line>Ville d'Oran (Algérie) officier de l'état civil, sont</Line>\n          <Line>comparus les sujets Francisco Hernandez, natif</Line>\n          <Line>de Murcie En Espagne, âgé de quarante quatre</Line>\n          <Line>ans, Condorner, domicilié et demeurant à</Line>\n          <Line>Oran, rue Wagram; et Juan Medina, âgé de</Line>\n          <Line>quarante trois ans, Coulanger, domicilié et demeu-</Line>\n          <Line>rant à Oran rue de la Reuscara, lesquels nous</Line>\n          <Line>ont déclaré que ce jour d'hui, Vingt Sept Décembre</Line>\n          <Line>à Sept heures du matin, le nommé Francisco</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/8214ca38c08b83803c7be589.png",
+    "sha256": "8460f6a54beedc1722f7c25eab976372deed632c8181f1007be519bc3d74abc4",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.183929,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b442d609e546f800702a3fda7092bf9c7e7bf747faf80ae077be05d07664f52d",
+    "visual_hash": "580490f79e61b4c8267f41a278b1e77853bcb34de234d65f825982e37e36a68b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.866370708012255,
+  "load_seconds": 2.257454374979716,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1624948736,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1090,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8c0d61d228a4a39a8d42f7bd",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0593.jpg",
+    "canvas_id": "ark:/61561/2beb2e882eaa6af256040cff1e0c07ce/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2beb2e882eaa6af256040cff1e0c07ce/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2beb2e882eaa6af256040cff1e0c07ce",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "ALI BEN HADJ AMAR, [SANS]"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0593.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/8c0d61d228a4a39a8d42f7bd.jpg",
+      "sha256": "3fe7ecbe177e1281c80fc8f5012e6c914a5f8d7b69d992021021d534b114e646",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.177856,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "65c15e21e20381f56f4cb118437ead29f0fc54258e8bbd39c0d1299c31a04fdf",
+      "visual_hash": "4455e7277b55392d6532a4a7a6d9a088e7b0ddb121020831bfb362e3b7e97304",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "3fe7ecbe177e1281c80fc8f5012e6c914a5f8d7b69d992021021d534b114e646",
+    "bytes": 1237544,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/8214ca38c08b83803c7be589.png",
+    "page_id": "8214ca38c08b83803c7be589",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4303,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/8c0d61d228a4a39a8d42f7bd.jpg",
+    "crop_sha256": "8460f6a54beedc1722f7c25eab976372deed632c8181f1007be519bc3d74abc4"
+  }
+}

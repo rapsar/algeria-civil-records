@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5dc7c03855e097ef6d778b0b34e57e2b7b6beb6bf3ae7d53b049bc45e380a999",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "bf8851163b06df7df747281b",
+  "page_id": "df931023f941b13a0e6a3e61",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations and attestations from Oran, Algeria, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N° 924</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Christophe Albert</Line>\n        <Line>Emile Schmacker</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-11\">\n        <Paragraph>\n          <Line>L'an Mil huit cent quarante neuf, le</Line>\n          <Line>onze Décembre, à une heure et demie du soir</Line>\n          <Line>par nous Jean Felix Renaud (Libon) Ma-</Line>\n          <Line>de la Ville d'Oran (Algérie) officier de l'état-</Line>\n          <Line>Civil, et Compagnon de la Suisse topographique</Line>\n          <Line>Schmacker, âgé de quarante deux ans, Lieu-</Line>\n          <Line>tenant a la troisieme Compagnie premier</Line>\n          <Line>Bataillon, du premier Régiment de la</Line>\n          <Line>Légion Etrangère, en garnison a Oran,</Line>\n          <Line>demeurant au Soin Philippe, lequel</Line>\n          <Line>nous a déclaré que le dix Décembre courant</Line>\n          <Line>à huit heures du soir, il est né, en son</Line>\n          <Line>domicile un enfant du sexe masculin</Line>\n          <Line>qu'il nous presenta de lui déclarant</Line>\n          <Line>et de dame Frédérique Chromann, âgée</Line>\n          <Line>de vingt Six ans. Sans profession</Line>\n          <Line>son épouse légitime, demeurant avec</Line>\n          <Line>lui, il déclara vouloir donner le</Line>\n          <Line>prénom à l'enfant de Christophe</Line>\n          <Line>Albert Emile. Les présentation et décla-</Line>\n          <Line>rations faites en présence des Sieurs Jean</Line>\n          <Line>Charles Billequez, âgé de trente huit ans</Line>\n          <Line>Sergeant Major à la même compagnie</Line>\n          <Line>et de la déclarante Emilienne Vanspandont</Line>\n          <Line>âgée de quarante un ans. Sergent aux</Line>\n          <Line>grenadiers du premier Bataillon, Chevalier</Line>\n          <Line>de la Légion d'honneur, tous deux</Line>\n          <Line>en garnison à Oran. Et toutes faites</Line>\n          <Line>du présent acte de naissance les cons-</Line>\n          <Line>parons ont signé avec Nous officier</Line>\n          <Line>de l'état Civil Vanspandont Billequet</Line>\n          <Line>Le Maire</Line>\n          <Line>S P Renaux (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>même Corps</Line>\n        <Line>Chamoux</Line>\n        <Line>Millequet</Line>\n        <Line>Vanspandont</Line>\n        <Line>Le Maire</Line>\n        <Line>S P Renaux (Libon)</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-12\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le onze Décembre à</Line>\n          <Line>deux heures du soir, devant nous Jean Felix Renaud, Libon,</Line>\n          <Line>maire de la ville d'Oran (Algérie) officier de l'état-Civil</Line>\n          <Line>est comparu le Sieur Jouda Hamo, âgé de quarante-sept ans,</Line>\n          <Line>portefaix, domicilié et demeurant à Oran rue de Vienne; lequel</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Abraham</Line>\n        <Line>Hamo</Line>\n        <Line>Pratique</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/df931023f941b13a0e6a3e61.png",
+    "sha256": "5dc7c03855e097ef6d778b0b34e57e2b7b6beb6bf3ae7d53b049bc45e380a999",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.200867,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "eb269d42d76abc289ef77ff18e6452cb68253ffad2c0ee80089618ed752e8263",
+    "visual_hash": "066a904aea791b4ca152d6146474cb16082469922974e8ac29850fc0ee6fa553",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.91429970803438,
+  "load_seconds": 2.052300875016954,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1003831296,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1082,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6d27cc57f8e36e49e2a25ccb",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0337.jpg",
+    "canvas_id": "ark:/61561/2d97a740b3d2cc1a9145efe0f46c14f1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2d97a740b3d2cc1a9145efe0f46c14f1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2d97a740b3d2cc1a9145efe0f46c14f1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "SCHMACKER, CHRISTOPHE, ALBERT, EMILE"
+    },
+    "declared_width": 4480,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0337.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4480,
+    "info_height": 3104,
+    "width": 4480,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/6d27cc57f8e36e49e2a25ccb.jpg",
+      "sha256": "c9133561be283b65f5bdc6b82bfafb11910d4c89587b1564aab3d69e9dd8203d",
+      "width": 4480,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.157623,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a3d4cecfd3282ca78cedcb314b99b304bd9665e12f09bd4162e9f5e1d2d86e79",
+      "visual_hash": "1f4a5eec3aa77644dde7edfd1132d9755eaf3f0c256ed1b9faf0def94049f7e3",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c9133561be283b65f5bdc6b82bfafb11910d4c89587b1564aab3d69e9dd8203d",
+    "bytes": 1201296,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/df931023f941b13a0e6a3e61.png",
+    "page_id": "df931023f941b13a0e6a3e61",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2320,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/6d27cc57f8e36e49e2a25ccb.jpg",
+    "crop_sha256": "5dc7c03855e097ef6d778b0b34e57e2b7b6beb6bf3ae7d53b049bc45e380a999"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e360a5ece3ed06e668fa8cb408339639c71929849a4101e8edafb4764aa3482b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ce25561b296eb5340a084e21",
+  "page_id": "3b655c80a46f1daff8640da9",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration in Oran, Algeria, dated 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 360.</Line>\n        <Line>Jean Pierre</Line>\n        <Line>Féligue.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>en De Berlin et Francisco Gabaldon, âgé de Vingt</Line>\n          <Line>trois ans, manœuvre domicilié et demeurant à Oran</Line>\n          <Line>faubourg de Mergantiaz, lesquels nous ont déclaré</Line>\n          <Line>qu’ils Vingt Cinq Juin présente année à Quin</Line>\n          <Line>ze heures du Soir la nommée Maria del Dilar Gabaldo</Line>\n          <Line>native de Murcie (Espagne) âgée de Dix huit</Line>\n          <Line>ans Sans profession légitime du premier</Line>\n          <Line>declarant Vain du Second, en couchée dans l’ha-</Line>\n          <Line>bitation Conjugale d’un enfant du sexe féminin</Line>\n          <Line>qui nous est présenté Sans vie, obtentum facte</Line>\n          <Line>du présent acte d’adieux les comparans ont Signé</Line>\n          <Line>avec nous Officier de l’état Civil et le Sieur</Line>\n          <Line>Hippolyte Dennain, employé en cette Maison</Line>\n          <Line>lequel ayant prêti Serment nous a Sire d’interprète</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Fran<Emphasis type=\"underline\">co</Emphasis> Lopez <Gap reason=\"illegible\" extent=\"ca. 1 word\"/> Francisca Ga<Gap reason=\"illegible\" extent=\"ca. 1 word\"/> Le Maire</Line>\n          <Line>bal dory P. Lefsepp</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1847-06-25\">\n        <DateLine>\n          <Line>Vingt Cinq Juin, à midi et demie, Mons Charles</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Tascal Lepes, Maire de la Ville d’Oran (Algérie)</Line>\n          <Line>Officier de l’état Civil, Sur l’avis qui nous a été donné</Line>\n          <Line>par Mr. Ader Officier de l’<Deletion>Etat</Deletion> <Addition>Administration</Addition></Line>\n          <Line>Comptable de l’hôpital militaire que le nom-</Line>\n          <Line>me Jean Pierre Féligue natif de Hartzwillers arrondis-</Line>\n          <Line>sement de Sarlebons, Département de la Meurthe</Line>\n          <Line>fils de Nicolas, et de Marie Schwartz, époux légi-</Line>\n          <Line>time de Catherine Achak domicilié et demeurant</Line>\n          <Line>au dit Hartzwillers, Colon, Ecransier demeurant à</Line>\n          <Line>Chrami Village District d’Oran, entré au dit <Emphasis type=\"underline\">f</Emphasis>rappt</Line>\n          <Line>le Dix huit Juin présente année y en Seul le</Line>\n          <Line>Vingt deux Juin courant à Sept heures du Soir à</Line>\n          <Line>L’age de trente neuf ans accompagné de son nom</Line>\n          <Line>des Sieurs Francisco Garcia, âgé de Trente huit ans</Line>\n          <Line>journalier domicilié et demeurant a Oran, un Mois</Line>\n          <Line>Talar, et Antoine Serracaluga âgé de Trente dix</Line>\n          <Line>trois ans, afficheur public, domicilié et demeurant à Oran</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/3b655c80a46f1daff8640da9.png",
+    "sha256": "e360a5ece3ed06e668fa8cb408339639c71929849a4101e8edafb4764aa3482b",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.225479,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9a7ef6600d36b38c0cbc4a429624eda9326a224c0a071f7f7536be1b927ca7ea",
+    "visual_hash": "be36a673d6d11c423bdf07bbe95509f24de5202ae2e348cc5a8e4b4e5ec4466d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.40606233300059,
+  "load_seconds": 2.5651413329760544,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1415135232,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1025,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0637c44841e6bfb128f73c50",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0661.jpg",
+    "canvas_id": "ark:/61561/f2fabb8971bd08e2070bae0f1cb071b6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f2fabb8971bd08e2070bae0f1cb071b6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f2fabb8971bd08e2070bae0f1cb071b6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "FETIGUE, JEAN, PIERRE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0661.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/0637c44841e6bfb128f73c50.jpg",
+      "sha256": "7faf1c7c26808422a183a8af830d9955c39d81cc976a538401333e9be96c84b2",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.208038,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "88ff5b22725187538a35312ed03e998d3630d1d646e1bc546006621e1c2e705e",
+      "visual_hash": "861155cf37caad8fdc7c1f43736b2fe2a6a0c20028eca4d42b147224aa9d108a",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7faf1c7c26808422a183a8af830d9955c39d81cc976a538401333e9be96c84b2",
+    "bytes": 1202600,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/3b655c80a46f1daff8640da9.png",
+    "page_id": "3b655c80a46f1daff8640da9",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/0637c44841e6bfb128f73c50.jpg",
+    "crop_sha256": "e360a5ece3ed06e668fa8cb408339639c71929849a4101e8edafb4764aa3482b"
+  }
+}

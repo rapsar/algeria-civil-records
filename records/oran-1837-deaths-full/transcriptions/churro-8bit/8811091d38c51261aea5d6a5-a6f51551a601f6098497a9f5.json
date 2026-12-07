@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f28f128b3324c442f056ad898cf651140a0c3d6e9adeb0043c6f06417e4866a0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a6f51551a601f6098497a9f5",
+  "page_id": "8811091d38c51261aea5d6a5",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Excerpt from a legal or administrative record concerning a death and subsequent judgment.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>+</Line>\n        <Line>approuvé le mot</Line>\n        <Line>Décès à la première</Line>\n        <Line>ligne ./.</Line>\n        <Line>le maire</Line>\n        <Line>est <Illegible reason=\"scribbled\" extent=\"ca. 1 word\"/></Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Attendu que le décès de cet individu n'a été constaté ni par l'Autorité</Line>\n        <Line>Civile, ni par l'Autorité Militaire; que dès lors il y a nécessité de Suppléer</Line>\n        <Line>à cette formalité;</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Par ces motifs.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>« Dit que le Sieur Honoré Sard est décédé à la Mairie le Vingt-huit juin</Line>\n        <Line>mil huit cent trente-Cinq;</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>« Ordonne à l'Officiel de l'Etat-Civil d'Oran d'inscrire sur ses registres</Line>\n        <Line>« courants, actes de décès, le présent jugement, et d'en faire mention sur ceux</Line>\n        <Line>« de l'Epoque où ce décès a eu lieu;</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>« Charge le Ministère public de l'exécution du présent jugement.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>« Fait et prononcé en audience publique, au Palais de Justice à Oran, le</Line>\n        <Line>« Vingt-sept février mil huit cent trente-sept, et par Monsieur Verdun, Juge</Line>\n        <Line>« Présent, Monsieur Ecchiffier, juge Suppléant, ffe. de Substitut du Procureur</Line>\n        <Line>« Général, assistés du Greffier.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>« Signé Verdun, et Forcioli, Greffier.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>« Enregistré à Oran, le deux mars mil huit cent trente-sept, f. 125, C. 5.</Line>\n        <Line>« Droit de Deux francs en Débet, Signé Courreux.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>« Pour Expédition délivré à Monsieur le Substitut du Procureur Général.</Line>\n        <Line>« Le Greffier, Signé forcioli.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Antoine Fauvet.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Extrait des minutes du Greffe du Tribunal de 1re instance d'Oran.</Line>\n        <Line>Le Tribunal, après avoir entendu le Ministère Public dans ses Conclusions,</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 45.251412208002876,
+  "load_seconds": 2.4271816669934196,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 3105767424,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 824,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "44ed629cf5a7b5a58930c04f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0619.jpg",
+    "canvas_id": "ark:/61561/5b95ffdda38913455fa442e6ba369129/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5b95ffdda38913455fa442e6ba369129/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5b95ffdda38913455fa442e6ba369129",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "FAUVET, ANTOINE"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0619.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "0084c5ad3d0c4c7a37fbcb00d139778e3f47f124b8532edbacd4dadc1f580026",
+    "bytes": 743341,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/8811091d38c51261aea5d6a5.png",
+    "page_id": "8811091d38c51261aea5d6a5",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/44ed629cf5a7b5a58930c04f.jpg",
+    "crop_sha256": "f28f128b3324c442f056ad898cf651140a0c3d6e9adeb0043c6f06417e4866a0"
+  }
+}

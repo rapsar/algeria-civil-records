@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5c0cc325e6936867b9a04fa130e8abfa3c083da6f0cc27ce1fb65269aa5e0a76",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "64a825c6616006db651c08b8",
+  "page_id": "a5958cf3e14bfee87ca40f55",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, likely from Oran, Algeria, dated 1846. The first entry concerns the death of Jean Beck. The second entry concerns the death of Abraham Hamma.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>2473</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE ROYAL\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 208</Line>\n        <Line>Jean</Line>\n        <Line>Beck</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>indiqué, et il nous a été déclaré que le nommé, Jean</Line>\n          <Line>Beck, est réellement décédé. En conséquence</Line>\n          <Line>Nous avons dressé le présent acte de décès en présence</Line>\n          <Line>des dits témoins, qui ont signé avec nous officier de</Line>\n          <Line>l'état civil après lecture faite. — Le Maire</Line>\n          <Line>H. Meyin &amp; Schalugg — P. Lefébure</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le treize avril</Line>\n          <Line>à deux heures de relevée, Nous Charles Pascal Lefébure</Line>\n          <Line>Maire de la Ville d'Oran (Algérie) officier de l'état civil</Line>\n          <Line>avons reçu de M<Above>r</Above> Ader, Officier d'administration Comptable</Line>\n          <Line>de l'hôpital militaire de cette Ville, l'avis que le sieur</Line>\n          <Line>Jean Beck, natif, d'Ornerbach, en Bavière.</Line>\n          <Line>Journalis, époux de Hessa, domicilié et demeurant</Line>\n          <Line>à Mergantbah banlieue d'Oran, fils de Jean, et d'Elisabeth</Line>\n          <Line>entré au dit hôpital le quatre avril mil huit cent</Line>\n          <Line>quarante six, à quatre heures du matin, à l'âge</Line>\n          <Line>de quarante un ans. Allongé par ses soins, Joseph</Line>\n          <Line>Charles Mejir, âgé de trente sept ans, employé, domicilié</Line>\n          <Line>et demeurant à Mergantbah, et Antoine Schalugg, a,</Line>\n          <Line>gé de trente deux ans, Commerçant à Oran, nous nous sommes</Line>\n          <Line>transporté au lieu ci-dessus indiqué, et il nous a été</Line>\n          <Line>déclaré, que le nommé Jean Beck est réellement décédé.</Line>\n          <Line>En conséquence Nous avons dressé le présent acte, de</Line>\n          <Line>décès en présence des dits témoins, qui ont signé</Line>\n          <Line>avec nous officier de l'état civil, après lecture faite.</Line>\n          <Line>H. Meyin &amp; Schalugg — Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 209</Line>\n        <Line>Abraham</Line>\n        <Line>hamma.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le quinze avril</Line>\n          <Line>à une heure de relevée, Devant nous Charles Pascal</Line>\n          <Line>Lefébure, Mairie de la Ville d'Oran (Algérie) officier</Line>\n          <Line>de l'état civil sont comparus les sieurs Salomon</Line>\n          <Line>Darmon, Israëlite, âgé de vingt quatre ans</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/a5958cf3e14bfee87ca40f55.png",
+    "sha256": "5c0cc325e6936867b9a04fa130e8abfa3c083da6f0cc27ce1fb65269aa5e0a76",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.19075,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c1b1743a64a9ae6eaa1eb9a7fe76c886e8cbebd5b37bbcef7f37abf98650611a",
+    "visual_hash": "8a8a8a07de8f13876d301c64fc23913b5378eb2d7553d1dfafd19f6d5aa09d6a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.25112587498734,
+  "load_seconds": 2.460052791982889,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1159069696,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1027,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "138392f5b7b894c485c29d2d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0314.jpg",
+    "canvas_id": "ark:/61561/8458ea28ce5002080129d25833544dd4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8458ea28ce5002080129d25833544dd4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8458ea28ce5002080129d25833544dd4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "YUNKER, JEAN"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0314.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/138392f5b7b894c485c29d2d.jpg",
+      "sha256": "2ed53fd0bf3f203838a49c43d76fb7657b5ddd18af8782203a684f282615efde",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.188751,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fd3ae57ce843fb0154a98bda5c937fcee01ebd3fe25d26d7ed2cf4db417e802c",
+      "visual_hash": "5a1fc46b02e184c8525e812a897e24596aa2aa5184fdf7042abb6a6ec4befa37",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2ed53fd0bf3f203838a49c43d76fb7657b5ddd18af8782203a684f282615efde",
+    "bytes": 1159446,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/a5958cf3e14bfee87ca40f55.png",
+    "page_id": "a5958cf3e14bfee87ca40f55",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4302,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/138392f5b7b894c485c29d2d.jpg",
+    "crop_sha256": "5c0cc325e6936867b9a04fa130e8abfa3c083da6f0cc27ce1fb65269aa5e0a76"
+  }
+}

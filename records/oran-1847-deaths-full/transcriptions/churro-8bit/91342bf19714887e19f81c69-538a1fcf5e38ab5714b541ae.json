@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "fa055d8e8dd9f126459564ca1ddb289c3561f27487b489e354a00c03b8a2c248",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "538a1fcf5e38ab5714b541ae",
+  "page_id": "91342bf19714887e19f81c69",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal or administrative proceedings from Oran, Algeria, dated 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 291.</Line>\n        <Line>Domingo.</Line>\n        <Line>Sempere.</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Demain employé en cette Maison lequel ayant</Line>\n          <Line>prêté Serment nous a Servi d'interprète</Line>\n          <Line>H. Dumin</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lefseps</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Sept, le quatre</Line>\n          <Line>Juin à midi et Demi, Devant Mons. Charles Pascal</Line>\n          <Line>Lefseps, Maire de la Ville d'Oran (Algérie) Officier</Line>\n          <Line>del'état civil, Sont comparus les Jeun. Antonio Sempere</Line>\n          <Line>natif d'Elbe, province d'Albano (Espagne) âgé de</Line>\n          <Line>quarante Six ans Journalier domicilié et Demeurant</Line>\n          <Line>Oran, rue d'Orléans, et Antonio Elsenio âgé de Vingt</Line>\n          <Line>huit ans. Journalier domicilié et Demeurant à Oran rue</Line>\n          <Line>Honorestosqueux nom ont Decliné qu'hier, trois jours</Line>\n          <Line>présente amené à deux heures du soir le nommé Domi-</Line>\n          <Line>go natif d'Elbe, sundit fils legitime du premier</Line>\n          <Line>declarant et de dame Maria Corres, natif d'Elbe</Line>\n          <Line>âgé de quarante Six ans Sans Profession Son épouse</Line>\n          <Line>est Disidé dans l'habitation de ses auteurs à l'age de douze</Line>\n          <Line>ans. Et lecture faite du present acte de Deux les comparans</Line>\n          <Line>ont Decliné ne savoir écrire Mons. Officier del'état</Line>\n          <Line>Civil avons signé avec le Jeun. Responte Demain</Line>\n          <Line>employé en cette Maison, lequel ayant prêté Serment</Line>\n          <Line>nous a Servi d'interprète</Line>\n          <Line>H. Dumin</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lefseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 292.</Line>\n        <Line>Hamed ben aissa</Line>\n        <Line>absen.</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante Sept le quatre Juin</Line>\n          <Line>à une heure de velvie, Devant Mons. Charles Pascal</Line>\n          <Line>Lefseps Maire de la Ville d'Oran (Algérie) Officier de</Line>\n          <Line>l'état civil. Sont comparus les Jeun. Hamed ben</Line>\n          <Line>Kohadja Mozabit, âgé de Vingt Cinq ans marchand</Line>\n          <Line>d'étoffes domicilié et Demeurant passage Lavary et</Line>\n          <Line>Sehman Mohammed Mozabit âgé de Vingt huit ans</Line>\n          <Line>baigneur domicilié et Demeurant à Oran rue Napoleon</Line>\n          <Line>Lesquels nous ont Decliné qu'hier trois jours présents</Line>\n          <Line>amené à deux heures du soir le nommé Hamed ben</Line>\n          <Line>Aissa absen. natif de Mozabit marchand Corvestible</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/91342bf19714887e19f81c69.png",
+    "sha256": "fa055d8e8dd9f126459564ca1ddb289c3561f27487b489e354a00c03b8a2c248",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.205307,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e4f9b40bbd6bbd5ca99a4bb55845cb653b3962e7b159b52a0f0bd4696b1eb5f9",
+    "visual_hash": "373375866bd5b5495a3c218933c0029382d507ee8ee426872dabcc071522b393",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.72969091599225,
+  "load_seconds": 2.1608902500011027,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1954873344,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1048,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "fd6a834ea6f74bc09380c09e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0640.jpg",
+    "canvas_id": "ark:/61561/ca20a873882056b6ecad6f652b4c7779/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ca20a873882056b6ecad6f652b4c7779/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ca20a873882056b6ecad6f652b4c7779",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "AMSELLEM, SALOMON"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0640.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/fd6a834ea6f74bc09380c09e.jpg",
+      "sha256": "cd7ece2787063207e4c32c3c01bb3c366af6bceb26d8f6e1ef5436add23a9557",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.224777,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8e71f502955acb4b5ff2e3aece2fe7ddec52b09caf89a093c9a81ecb8a7e2091",
+      "visual_hash": "3a2692d1b29f7185094d87ce557791e37fd098e06fba3c5780223c84aa1c43d2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "cd7ece2787063207e4c32c3c01bb3c366af6bceb26d8f6e1ef5436add23a9557",
+    "bytes": 1260512,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/91342bf19714887e19f81c69.png",
+    "page_id": "91342bf19714887e19f81c69",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/fd6a834ea6f74bc09380c09e.jpg",
+    "crop_sha256": "fa055d8e8dd9f126459564ca1ddb289c3561f27487b489e354a00c03b8a2c248"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7c874a8047f72246d9649a84a624a49a068f3735c52646efb7c9d64322308ba5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ba0fb3bd70c1c33f540166a7",
+  "page_id": "5a95eb7fb36a4944517833e0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with official stamps and entries.</PhysicalDescription>\n    <Description>Record of declarations made before a notary in Oran, Algeria, dated February 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>36</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <Stamp description=\"N. 139 Eugenio Porto\"/>\n      <Stamp description=\"N. 140 Pocissa Porto Espagnole\"/>\n      <RecordEntry date=\"1858-02-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit, à trois heures</Line>\n          <Line>de l'après midi, devant nous Eugenio Henaud (Labor) officier</Line>\n          <Line>de la Légion d'honneur, maire de la ville d'Oran, algérie, officier</Line>\n          <Line>de l'Etat civil, a comparu le sieur Ramon Porto, journalier,</Line>\n          <Line>âgé de soixante ans, domicilié et demeurant à Oran, rue du Maré-</Line>\n          <Line>chal-Robin, lequel nous a déclaré que ce jour d'hier ne s'arrêtait</Line>\n          <Line>ceux-ci à sept heures du matin il est né dans une famille de cinq enfants</Line>\n          <Line>de deux mères, de lui déclarant et de sonne Chersa Mira, son épouse</Line>\n          <Line>âgée de trente ans, lequel il nous présente, ajoutant qu'il est né Jamais</Line>\n          <Line>sorti le premier jour de sa naissance, il a déclaré lui demeuré les personnes</Line>\n          <Line>de Eugenio, en présentation de ses déclarations en bien en</Line>\n          <Line>preuve du sieurs Comas Salles, menuisier, âgé de cinquante</Line>\n          <Line>huit ans, domiciliés, demeurant à Oran, rue du maréchal-Robin, et</Line>\n          <Line>Louis pierre, Caissa, cordonnier, âgé de quarante trois ans</Line>\n          <Line>domiciliés demeurant à Oran même rue que le précédent et</Line>\n          <Line>la nature faite du présent acte de naissance lui déclarante par leur</Line>\n          <Line>français, ont dit ne savoir écrire, nous officiers de l'état</Line>\n          <Line>Civil nous-mêmes signé</Line>\n          <Line>Eugenio Henaud (Labor)</Line>\n          <Line>Eugenio Henaud (Labor)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1858-02-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit février à</Line>\n          <Line>trois heures trente minutes de l'après midi, devant nous le</Line>\n          <Line>Sieur Jean Julien Lebon, chevalier de la Légion d'honneur,</Line>\n          <Line>maire de la Ville d'Oran, algérie, officier de l'état civil, a comparu</Line>\n          <Line>le sieur Ramon Porto, journalier, âgé de soixante ans,</Line>\n          <Line>domicilié et demeurant à Oran, rue du maréchal-Robin, lequel</Line>\n          <Line>nous a déclaré qu'il est né le jour et le mois et l'année</Line>\n          <Line>du mois de janvier, ces déclarations présentation</Line>\n          <Line>en l'heure présente des sieurs Comas Salles, menuisier</Line>\n          <Line>âgé de cinquante huit ans, domiciliés et demeurant à Oran</Line>\n          <Line>rue du maréchal-Robin et Louis pierre Caissa, cordonnier</Line>\n          <Line>âgé de quarante trois ans, domiciliés et demeurant au</Line>\n          <Line>même lieu que le précédent, et la nature faite du présent</Line>\n          <Line>acte de naissance par leur français, ont dit ne savoir écrire</Line>\n          <Line>non officier de l'état civil nous avons signé</Line>\n          <Line>Le Maire</Line>\n          <Line>J. J. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/5a95eb7fb36a4944517833e0.png",
+    "sha256": "7c874a8047f72246d9649a84a624a49a068f3735c52646efb7c9d64322308ba5",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.193314,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0ca995e31c84dd31546a716a3dd6ccd50cd603f13733143c411f0c3f462b6f42",
+    "visual_hash": "ab071e075a8f9e1055bcf0aba884abfa1411bfcec46ca12130cf70fbe8d91aac",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.83901033300208,
+  "load_seconds": 2.0665627920025145,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2201075712,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1112,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ca7628d14fab78e71e806e86",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0621.jpg",
+    "canvas_id": "ark:/61561/d943db8a9c3c499ea5aa535ecfdb0145/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d943db8a9c3c499ea5aa535ecfdb0145/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d943db8a9c3c499ea5aa535ecfdb0145",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "RUBIO, MARIA DE LOS ANGELES"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0621.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/ca7628d14fab78e71e806e86.jpg",
+      "sha256": "3f156ec5c3e1b54989319848f5fc356767a2beafb9f23eedd4a0c0cf170d5e49",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.187958,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c2a836d5544133b9e767ed712ee045ea736a711d693d0597ef0398904f8a1fc1",
+      "visual_hash": "44444f2119731dbccb18219e554d4a4d532ec9961b34f35768f92165be96fd9d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "3f156ec5c3e1b54989319848f5fc356767a2beafb9f23eedd4a0c0cf170d5e49",
+    "bytes": 1436436,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/5a95eb7fb36a4944517833e0.png",
+    "page_id": "5a95eb7fb36a4944517833e0",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/ca7628d14fab78e71e806e86.jpg",
+    "crop_sha256": "7c874a8047f72246d9649a84a624a49a068f3735c52646efb7c9d64322308ba5"
+  }
+}

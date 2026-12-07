@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "312a849051db84c372e542623566ce4de781395e05274da4cad554701c9ec845",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f498cc4b1825ed8459bf51f0",
+  "page_id": "7897a146ce361d3f8c6555bf",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Page from a French marriage register, Oran, Algeria, dated July 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 564</Line>\n        <Line>Bautista</Line>\n        <Line>Gomez</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-07-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt un Juillet</Line>\n          <Line>à huit heures du matin, devant nous Jean Félix Renaud</Line>\n          <Line>(Libon) Maire de la ville d'Oran (Algérie) officier de l'état civil</Line>\n          <Line>a comparu le sieur Bautista Gomez, journalier, âgé de trente</Line>\n          <Line>trois ans, domicilié et demeurant à Oran, rue de Monau, lequel</Line>\n          <Line>nous a déclaré que ce jour d'heu, vingt un Juillet à trois heures</Line>\n          <Line>du matin, il est né en son domicile, un enfant du sexe masculin</Line>\n          <Line>qu'il nous présente et auquel il déclare vouloir donner le prénom</Line>\n          <Line>de Bautista déclarant l'avoir eu de dame Ramona</Line>\n          <Line>Malverde, sans profession, âgée de trente quatre ans son</Line>\n          <Line>épouse, demeurant avec lui, les dites présentation et déclaration</Line>\n          <Line>faits en présence de sieurs Manuel Sanchez, âgé de trente</Line>\n          <Line>neuf ans, journalier, demeurant rue de Moscou, à Oran</Line>\n          <Line>et Joaquin Vicedo, âgé de trente un ans, journalier, demeurant</Line>\n          <Line>au même lieu, tous deux domiciliés en cette ville. Et, lecture</Line>\n          <Line>faite du présent acte de naissance les comparans ont déclaré</Line>\n          <Line>ne savoir écrire, nous, officier de l'état civil avons signé avec</Line>\n          <Line>le sieur Antoine Siccarduga, lequel ayant prêté serment nous</Line>\n          <Line>a servi d'interprète.</Line>\n          <Line>Nicolas</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 565</Line>\n        <Line>Aouale</Line>\n        <Line>Mechnino</Line>\n        <Line>Israëli Indigène</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-07-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt trois</Line>\n          <Line>Juillet, à huit heures du matin, devant nous Jean Félix Renaud (Libon)</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil, a comparu</Line>\n          <Line>le sieur Samuel Mechnino, marchand de comestibles, âgé de trente</Line>\n          <Line>ans, domicilié et demeurant à Oran, rue Batishonne, lequel nous a</Line>\n          <Line>déclaré que le vingt un Juillet courant, à midi, il est né en son</Line>\n          <Line>domicile un enfant du sexe féminin qu'il nous présente et</Line>\n          <Line>auquel il déclare vouloir donner le prénom de Aouale, déclarant l'avoir eu</Line>\n          <Line>de dame Rachel Elboul, sans profession, âgée de vingt quatre</Line>\n          <Line>ans, son épouse, demeurant avec lui, les dites présentation et</Line>\n          <Line>déclaration faits en présence des sieurs Sadia Zaya, âgé de</Line>\n          <Line>quarante ans, marchand de comestibles, demeurant à Oran</Line>\n          <Line>rue d'austerlitz, et abraham Carpentier, âgé de cinquante trois</Line>\n          <Line>ans, boulanger, demeurant à Oran, rue Napoléon, tous deux domiciliés</Line>\n          <Line>en cette ville. Et, lecture faite du présent acte de naissance, les dits</Line>\n          <Line>comparans ont déclaré ne savoir écrire, les autres comparans ont signé</Line>\n          <Line>avec nous, officier de l'état civil, tous partent français.</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/7897a146ce361d3f8c6555bf.png",
+    "sha256": "312a849051db84c372e542623566ce4de781395e05274da4cad554701c9ec845",
+    "width": 2317,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.146057,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c50ab7d238da8af89b56cb295c42a41919035e3b577f4dc3835f7400aad43c31",
+    "visual_hash": "26508e6074c11e221f75ed1b62fdc0717611186dd3c13ad0a465f8bb58490b56",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.80119274999015,
+  "load_seconds": 2.1900442499900237,
+  "peak_mlx_bytes": 6090294675,
+  "process_peak_rss_bytes": 1958821888,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1252,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "47d58ae3c10165d02a9bfdad",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0237.jpg",
+    "canvas_id": "ark:/61561/40c53422090f115dc2c69fa9f5485bf1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-40c53422090f115dc2c69fa9f5485bf1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-40c53422090f115dc2c69fa9f5485bf1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "GOMEZ, BAUTISTA"
+    },
+    "declared_width": 4475,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0237.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4475,
+    "info_height": 3104,
+    "width": 4475,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/47d58ae3c10165d02a9bfdad.jpg",
+      "sha256": "2f44f4e66e6749d9952bb0c3799c6e7c84ca175756e051697b4eac80c830e90d",
+      "width": 4475,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.136627,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0eabfdcb230315fed5915ef3535d3656922f4b7ca1874059fe00d62c5951a729",
+      "visual_hash": "1abf7eeca180829709a05d6f17b9483c832f5d8b77a5f26dfb679dfc0a82623e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2f44f4e66e6749d9952bb0c3799c6e7c84ca175756e051697b4eac80c830e90d",
+    "bytes": 1201624,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/7897a146ce361d3f8c6555bf.png",
+    "page_id": "7897a146ce361d3f8c6555bf",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2317,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/47d58ae3c10165d02a9bfdad.jpg",
+    "crop_sha256": "312a849051db84c372e542623566ce4de781395e05274da4cad554701c9ec845"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "79e6fc201a7e7fe5b9c114c77284adf948061d7cf50e780b23f4fa53a6dc8c1b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "52e732760d6591425932917a",
+  "page_id": "1c73dea8b0bd14610945854e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration or similar legal act, dated 1857, from Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>44</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 116</Line>\n        <Line>Vu en Santa</Line>\n        <Line>Gil</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>à deux heures d'heure, le nommé Bissa <Emphasis type=\"underline\">Eayeb</Emphasis> <Gap reason=\"illegible\" extent=\"ca. 1 word\"/></Line>\n        <Line>arabe de la Province d'Alger, Alibataine, mearin,</Line>\n        <Line>domicilié et demeurant à Oran, à la mosquée dite</Line>\n        <Line>Djama, rue Philippe, y est décidé à l'âge de trente</Line>\n        <Line>ans, sans autres renseignemens. Et après lecture</Line>\n        <Line>du présent acte de décès, les comparans ont déclaré</Line>\n        <Line>ne savoir écrire, Nous offeurs de l'état civil avons</Line>\n        <Line>signé avec le sieur Hyppolite Dumain, employé</Line>\n        <Line>en cette Mairie, lequel ayant prêté serment nous</Line>\n        <Line>a servi d'Interprète pour la langue Espagnole</Line>\n        <Line>Signé H Dumain &amp; L. Lempes Maire</Line>\n        <Line>Pour Copie Conforme</Line>\n        <Line>L. Maire</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>P. Lepesq</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante-sept, le six Mars</Line>\n        <Line>à midi, devant Nous, Charles Pascal Joseph Maire</Line>\n        <Line>de la Ville d'Oran (Algérie) officier de l'état civil, sont</Line>\n        <Line>comparus les sieurs, Ramon Gil, natif d'Orchuela</Line>\n        <Line>province d'Albacete (Espagne), âgé de vingt Sept ans,</Line>\n        <Line>Cordonnier, domicilié et demeurant à Oran, rue d'Auguste-</Line>\n        <Line>Litz, et Antoine Olmos, âgé de trente quatre ans,</Line>\n        <Line>Cordonnier, domicilié et demeurant à Oran, rue Mont-</Line>\n        <Line>Calor, lesquels nous ont déclaré qu'ils sont en</Line>\n        <Line>présente année, à quatre heures et demie du soir la</Line>\n        <Line>nommée <Emphasis type=\"underline\">Veuve Santa</Emphasis>, née à Oran, le huit Septem-</Line>\n        <Line>bre mil huit cent quarante quatre, fille légitime</Line>\n        <Line>du premier déclarant et de dame Angela. Mugeraz,</Line>\n        <Line>native de Murcie (Espagne), âgée de trente ans, sans</Line>\n        <Line>profession son épouse, est décédée dans l'habitation</Line>\n        <Line>de ses parents à l'âge de deux ans, cinq mois, vingt</Line>\n        <Line>vingt jours. Et, après lecture du présent acte de décès,</Line>\n        <Line>les comparans ont déclaré ne savoir écrire. Nous</Line>\n        <Line>offeurs de l'état civil avons signé avec le sieur</Line>\n        <Line>Antoine Schacaluga, lequel ayant prêté serment</Line>\n        <Line>nous a servi d'interprète.</Line>\n        <Line>Signé: Schacaluga et J. Lepesq, Maire</Line>\n        <Line>Pour Copie Conforme</Line>\n        <Line>L. Maire</Line>\n        <Line>P. Lepesq</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/1c73dea8b0bd14610945854e.png",
+    "sha256": "79e6fc201a7e7fe5b9c114c77284adf948061d7cf50e780b23f4fa53a6dc8c1b",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.13974,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "06a6a806f526ced52c0001f64798efc820718ce36ebbd8688325cedd222a170f",
+    "visual_hash": "6986f4510649c250863bb34f5f1ac176fc69233571c563e6f7c285743808b821",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.92385320799076,
+  "load_seconds": 2.05320829100674,
+  "peak_mlx_bytes": 6067194549,
+  "process_peak_rss_bytes": 895221760,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1035,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ef390e754c71eb4349fdbd85",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0216.jpg",
+    "canvas_id": "ark:/61561/7024d1c7ff014249a316dc43fe0208b1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7024d1c7ff014249a316dc43fe0208b1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7024d1c7ff014249a316dc43fe0208b1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "TAYEB, AISSA"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0216.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/ef390e754c71eb4349fdbd85.jpg",
+      "sha256": "f42b1717f73a7f43743775ba851125f409265ed26c8f6833354ec2ddabe3a516",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.120331,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e5066f7e7a282c35c4a68b9392a22911db89682effaddcdbfa4ca03f213a3295",
+      "visual_hash": "31161fa3bd60ff8d39a9e40c272a681ef18f8d18b720f11380f583068b2750f6",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f42b1717f73a7f43743775ba851125f409265ed26c8f6833354ec2ddabe3a516",
+    "bytes": 977344,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/1c73dea8b0bd14610945854e.png",
+    "page_id": "1c73dea8b0bd14610945854e",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4302,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/ef390e754c71eb4349fdbd85.jpg",
+    "crop_sha256": "79e6fc201a7e7fe5b9c114c77284adf948061d7cf50e780b23f4fa53a6dc8c1b"
+  }
+}

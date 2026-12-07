@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6f953bfe38ce33d2b305e43b7f7d080335b7d33ebd7bb3d77f5fbd19a5cf070b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "7894cdb12d1c6c1d9cd53907",
+  "page_id": "510570e5ae63afcfd2440e0e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with official stamps and signatures.</PhysicalDescription>\n    <Description>Page from a French administrative register, likely from Oran, Algeria, dated 1849, detailing legal or notarial entries.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>9</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c. Q. CIRIE ET VAUSSIERE\"/>\n      <Paragraph>\n        <Line>Régional des Pyrénées Orientales, arrondissement de Perpignan, Départe-</Line>\n        <Line>ment des Pyrénées Orientales, Gis de Jus Augustus et</Line>\n        <Line>des Pays (ainsi) domiciliés et demeurant à Oran, rue</Line>\n        <Line>d'Orléans, célibataire, commis de commerce, est décédé dans</Line>\n        <Line>l'habitation maternelle à l'âge de dix-sept ans, neuf</Line>\n        <Line>mois. Et les deux parties du présent acte de décès les com-</Line>\n        <Line>paraissent aux soins de l'Officier de l'état</Line>\n        <Line>Civil, approuvé les mesures de l'enregistrement.</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 19</Line>\n        <Line>Antonia Senalva</Line>\n        <Line>veuve de</Line>\n        <Line>Francisco Pastor</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Le Maire</Line>\n        <Line>J. P. Renaud (de Bouy)</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-01-05\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le cinq</Line>\n          <Line>janvier, à cinq heures et demie nous Jean Felix</Line>\n          <Line>Renaud (Lebon) maire de la ville d'Oran (Algérie)</Line>\n          <Line>Officier de l'état Civil, Sont comparus les Suivis Fran-</Line>\n          <Line>cisco Sangano, âgé de vingt et un ans, Chauffeur, domi-</Line>\n          <Line>cilié et demeurant à Oran, Potatou del'armée; et Fran-</Line>\n          <Line>cisco Ruiz, âgé de vingt et un ans, menuisier, domi-</Line>\n          <Line>cilié et demeurant à Oran, Plaude Orléans; lesquels nous</Line>\n          <Line>ont déclaré qu'hier quatre janvier courant à quatre heures du</Line>\n          <Line>Soir, la nommée Antonia Senalva, native de Novelda,</Line>\n          <Line>province d'Albacete (Espagne), domiciliée et demeu-</Line>\n          <Line>rante à Kerganthah, Gaubourg d'Oran, Venues</Line>\n          <Line>de Francisco Pastor, est décédée dans son habita-</Line>\n          <Line>tion à l'âge de Soixante ans. Et l'acte de</Line>\n          <Line>cessez de vivre les comparans par l'Officier de l'état Civil</Line>\n          <Line>approuvé la Surcharge d'un mot.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Franc. Ruiz. Fran. Senalvo</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 20</Line>\n        <Line>Hubert Christin</Line>\n        <Line>Buts</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Le Maire</Line>\n        <Line>J. P. Renaud (de Bouy)</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-01-05\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le cinq janvier à</Line>\n          <Line>deux heures de relevée, nous Jean Felix Renaud</Line>\n          <Line>Lebon, maire de la ville d'Oran (Algérie) officier</Line>\n          <Line>de l'état civil, sur l'avis qui nous a été donné</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/510570e5ae63afcfd2440e0e.png",
+    "sha256": "6f953bfe38ce33d2b305e43b7f7d080335b7d33ebd7bb3d77f5fbd19a5cf070b",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.21994,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e387546ba567c826d2729d744bd4b0e009075e432d69830b5f7d391ab639f97b",
+    "visual_hash": "cdbd3c0c7fa06dffd642c18ae00b8d101544bbf598fdd3c9a5ab4f11ee8672d5",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.2086247500265,
+  "load_seconds": 2.2231881670304574,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1220149248,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1107,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2b29acc158d5adc79be9fc8c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0031.jpg",
+    "canvas_id": "ark:/61561/e06c0a5ae9ef59d6e54ae09696de6f36/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e06c0a5ae9ef59d6e54ae09696de6f36/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e06c0a5ae9ef59d6e54ae09696de6f36",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "PENALVA, ANTONIA"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0031.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4314,
+    "info_height": 3168,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/2b29acc158d5adc79be9fc8c.jpg",
+      "sha256": "599e35c8eabf1926b7f63cadf9f399a4bd4faadff39ce25ad7beb6e11bcaf3c3",
+      "width": 4314,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.201385,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "100de1b6411dc6a4f61678aa17918526f484dfb0bfb60e9ec2b780d7ef26c2b8",
+      "visual_hash": "9945b70d33189a6348c98cec3f5f25cbe56c25e4f3d79777986b9fd34f8db085",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "599e35c8eabf1926b7f63cadf9f399a4bd4faadff39ce25ad7beb6e11bcaf3c3",
+    "bytes": 1380108,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/510570e5ae63afcfd2440e0e.png",
+    "page_id": "510570e5ae63afcfd2440e0e",
+    "side": "right",
+    "crop_box": [
+      2077,
+      0,
+      4314,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/2b29acc158d5adc79be9fc8c.jpg",
+    "crop_sha256": "6f953bfe38ce33d2b305e43b7f7d080335b7d33ebd7bb3d77f5fbd19a5cf070b"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "bf33899d981768104653957c6f903de171e38435cbe854be1d212e5e913e9321",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "11dea5e5303fdd8f3b769d13",
+  "page_id": "1a6357c6c4e7b9418619c1c2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before officials in Oran, Algeria, concerning individuals and events, dated around 1877.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>308</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>à Oran passage Maufrais, et Jean Ecre, âgé de trente</Line>\n        <Line>ans marchand Chapelier Domicilié et Demeurant à</Line>\n        <Line>Oran, rue Philippe, lesquels nous ont Déclaré qu'hier</Line>\n        <Line>Vingt quatre novembre présente année à quatre heures</Line>\n        <Line>du soir la nommée Catherine Bastouille, native</Line>\n        <Line>de Perpignan Département des Pyrénées Orientales, Veuve</Line>\n        <Line>de louis Delapierre sans aucun renseignement Domicilié</Line>\n        <Line>et Demeurant même maison que le premier Déclarant son</Line>\n        <Line>beau fils est Décédée dans la susdite habitation</Line>\n        <Line>à l'âge de soixante dix sept ans. Et, lecture faite</Line>\n        <Line>du présent acte de Décès le premier Comparant</Line>\n        <Line>a déclaré ne savoir écrire Nous officiers de l'état</Line>\n        <Line>Civil avons signé avec le sieur Jean Ecre second</Line>\n        <Line>comparant.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Signé: pr Ecre et P Lesseps Maire</Line>\n        <Line>Pour copie Conforme</Line>\n        <Line>Le Maire</Line>\n        <Line>Stepky</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 862</Line>\n        <Line>en</Line>\n        <Line>Maria</Line>\n        <Line>Vora</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante sept le</Line>\n        <Line>Vingt cinq novembre à deux heures de relevée devant</Line>\n        <Line>nous Charles Pascal Lepers Maire de la Ville d'Oran</Line>\n        <Line>(Algérie) officier de l'état Civil sont Comparus les sieurs</Line>\n        <Line>Antonio Mojica, âgé de quarante huit ans journalier</Line>\n        <Line>domicilié et demeurant à Oran, même maison. —</Line>\n        <Line>rue Ponteba, et Mariano Candela âgé de trente</Line>\n        <Line>sept ans journalier Domicilié et Demeurant à</Line>\n        <Line>Oran même maison lesquels nous ont Décla-</Line>\n        <Line>ré qu'hier Vingt quatre novembre présente</Line>\n        <Line>année, à six heures et demie du soir la</Line>\n        <Line>nommée Maria native d'Elche province</Line>\n        <Line>d'Espagne fille légitime de feu Jose</Line>\n        <Line>Vora natal d'Elche Susdit et de Rosa Castano</Line>\n        <Line>native d'Elche âgée de trente ans journalière</Line>\n        <Line>son épouse Domicilié et demeurant à Oran même</Line>\n        <Line>maison que les Déclarants est Décédée dans l'ha-</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/1a6357c6c4e7b9418619c1c2.png",
+    "sha256": "bf33899d981768104653957c6f903de171e38435cbe854be1d212e5e913e9321",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.078522,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "bf6f212a6a221a9d6b09844457c92671d870847b354d693a9d571d5ceeb940aa",
+    "visual_hash": "219b63f3151be92d228a06855793ec4c06d40d5a39522a3e656dee371af26ab6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 37.99694991699653,
+  "load_seconds": 2.221195209014695,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2000814080,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 894,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2df484973b08b4e540194027",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0480.jpg",
+    "canvas_id": "ark:/61561/8c8d3c86e9edad52d201f7a5c5c7f91a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8c8d3c86e9edad52d201f7a5c5c7f91a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8c8d3c86e9edad52d201f7a5c5c7f91a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "BASTOULLE, CATHERINE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0480.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/2df484973b08b4e540194027.jpg",
+      "sha256": "a67009a76c59be9b71884120ca4873e9bcf04bdb194872ffef3f86f2914d9b90",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.067642,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fdeb94cc78e636a8bd79704275211d38e865b53a8ab07ab8a4dea58fbaf7784a",
+      "visual_hash": "c3aa838b6608f6a561563378920028af546c20c97842cde0c625193e10a81c32",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "a67009a76c59be9b71884120ca4873e9bcf04bdb194872ffef3f86f2914d9b90",
+    "bytes": 703787,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/1a6357c6c4e7b9418619c1c2.png",
+    "page_id": "1a6357c6c4e7b9418619c1c2",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/2df484973b08b4e540194027.jpg",
+    "crop_sha256": "bf33899d981768104653957c6f903de171e38435cbe854be1d212e5e913e9321"
+  }
+}

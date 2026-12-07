@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9b2acd942e45b672b5ffad0c88de0d3413274d972bb506e6210b8bbdae83ca6d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "dc4ea608d662fee3cb5a6b24",
+  "page_id": "457b319f76bdbc4e2b3c36de",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <Language>Hebrew</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from the Prud'hommes Court records.</PhysicalDescription>\n    <Description>Record of testimony from the Prud'hommes Court concerning a dispute between Eliezer Schou and Antonio Martinez, dated October 1875.</Description>\n    <Script>Latin</Script>\n    <Script>Hebrew</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14</PageNumber>\n      <FolioNumber>54.</FolioNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Approuvons les actes de</Line>\n        <Line>nom Escroq. et discours</Line>\n        <Line>Escroq. L. Seghers</Line>\n        <Line>Palma</Line>\n        <Line>J. F. Levaux (Clercq)</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°1069.</Line>\n        <Line>Eliezer</Line>\n        <Line>Schou.</Line>\n        <Line>Israëlite</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°1070.</Line>\n        <Line>Antonio</Line>\n        <Line>Martinez</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1875-10-18\">\n        <Paragraph>\n          <Line>Treize heures du matin, épouse de Emmanuel Palma, âgé</Line>\n          <Line>de Soixante deux ans, serrurier; Et décédé au domicile</Line>\n          <Line>conjugal, à l'âge de Soixante deux ans, à Paris, 6 rue Berthollet.</Line>\n          <Line>Et devant le président du tribunal, le déclarant</Line>\n          <Line>Parleur français, ou signé avec un officier de l'état civil</Line>\n          <Line>la décédé naine de Saroue (Liban) et premier déclarant</Line>\n          <Line>en brevet, approuvé la surcharge de nom Escroq et</Line>\n          <Line>du mot donnant</Line>\n          <Line>L. Seghers Palma frères</Line>\n          <Line>J. F. Levaux (Clercq)</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante-neuf, le dix neuf octobre,</Line>\n          <Line>à huit heures du matin, devant nous, Conseiller</Line>\n          <Line>Conseil Clercq, Maire de la ville d'Oran (Algérie),</Line>\n          <Line>officier de l'Intérieur, et comparut, le Sieur</Line>\n          <Line>Marckrai Isaac Schou, âgé de quarante ans,</Line>\n          <Line>marchand d'étoffes, domicilié en France, 3, rue</Line>\n          <Line>Napoléon, et Salomon Cline, âgé de trente</Line>\n          <Line>neuf ans, marchand d'étoffes, domicilié en France</Line>\n          <Line>4, rue de la place Blanche; Lequel nous ont déclaré,</Line>\n          <Line>que le jour d'hier à sept heures du soir, le nommé</Line>\n          <Line>Eliezer Schou, âgé de huit ans, né à Oran, fils</Line>\n          <Line>du premier déclarant et de la seconde, et</Line>\n          <Line>dja, est décédé au domicile de son père</Line>\n          <Line>à l'âge de huit ans; et l'acte de décès du présent</Line>\n          <Line>est à dire les comparants, par un français, ou</Line>\n          <Line>signé avec un officier de l'état civil</Line>\n          <Line>לפראיר</Line>\n          <Line>J. F. Levaux (Clercq)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/457b319f76bdbc4e2b3c36de.png",
+    "sha256": "9b2acd942e45b672b5ffad0c88de0d3413274d972bb506e6210b8bbdae83ca6d",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.191971,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "38ba9c77f05997bc5eccfa587de010aea6ac0b70a584759104f7b16190731aa9",
+    "visual_hash": "2502898eab7d70b2520e1c461cc72abab3358df116389b1d1e0344cc9e75c1a2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.82477375003509,
+  "load_seconds": 2.1275937080499716,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1794195456,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1031,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2e41e4aaafcc82d95b8de5eb",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0324.jpg",
+    "canvas_id": "ark:/61561/32a2122ffae8edd2e3da1f98a665bba0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-32a2122ffae8edd2e3da1f98a665bba0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-32a2122ffae8edd2e3da1f98a665bba0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "SCOTTO, MARIA"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0324.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/2e41e4aaafcc82d95b8de5eb.jpg",
+      "sha256": "04ade6002eaa8c06b98f23090d27057fdde5dc4fd326907766fd29f64b0d966b",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.189346,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2eb731c55904c8d471e4a060639a4a923a3e9093967ed52c1babf3b7fb77ef4f",
+      "visual_hash": "a44c879dab3888c131b55b45aba79c827ebc3fd87bdb7d65dac2c5d96bc01232",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "04ade6002eaa8c06b98f23090d27057fdde5dc4fd326907766fd29f64b0d966b",
+    "bytes": 1309217,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/457b319f76bdbc4e2b3c36de.png",
+    "page_id": "457b319f76bdbc4e2b3c36de",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/2e41e4aaafcc82d95b8de5eb.jpg",
+    "crop_sha256": "9b2acd942e45b672b5ffad0c88de0d3413274d972bb506e6210b8bbdae83ca6d"
+  }
+}

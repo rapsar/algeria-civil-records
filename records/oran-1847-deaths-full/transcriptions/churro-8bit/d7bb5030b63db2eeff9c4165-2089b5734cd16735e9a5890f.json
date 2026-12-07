@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "bbc7e8a8d7c035f1245dbc2f5707131c3434d47e896af273ee5086bc036f82e3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2089b5734cd16735e9a5890f",
+  "page_id": "d7bb5030b63db2eeff9c4165",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a marriage declaration or similar legal act, dated 1867.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>Domicilé et Demeurant à Oran rue Trobriand</Line>\n        <Line>et Joseph Olivi âgé d'Avant Sept ans ni=</Line>\n        <Line>gociant propriétaire, domicilié et demeurant</Line>\n        <Line>à Oran rue Sainte Marie, lesquels nous ont</Line>\n        <Line>declaré que cependant Six Juin présente aucune</Line>\n        <Line>à Cinq heures du matin, la nommée Joseph</Line>\n        <Line>Mouïe née a Oran le Vingt Sept Mai</Line>\n        <Line>présente année, fille légitime du Surn Nicolas</Line>\n        <Line>Sgitorich, natif d'ambla province de Ragon</Line>\n        <Line>en Dalmatie, âgé de Soixante deux ans</Line>\n        <Line>propriétaire, Demeurant Carrefour de la porte</Line>\n        <Line>Rouge, domicilié à Oran, et de Maria Bormadi</Line>\n        <Line>native de Gibraltar, possession Anglaise, âgé</Line>\n        <Line>de Trente quatre ans, Sans profession, Toné épouse</Line>\n        <Line>est décédé dans l'habitation de Ses auteurs à</Line>\n        <Line>l'âge de neuf Soins, et l'acte de ce décès est paru au Journal Officiel du 1er Juin 1867.</Line>\n        <Line>Les parties sont d'origine et de race Française, et sont tous deux de l'Etat Civil.</Line>\n        <Line>Signés: J. Olivi, Giacomini, et P. Lempes Mouïe</Line>\n        <Line>Joer copie conforme.</Line>\n        <Line>Le Marié</Line>\n        <Line>P. Lempes</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 301.</Line>\n        <Line>Rita.</Line>\n        <Line>Salomares.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1867-06-07\">\n        <Paragraph>\n          <Line><Initial type=\"simple\">E</Initial>t au mois d'août quarante Sept, le</Line>\n          <Line>Sept Juin, à midi et demie d'une devant</Line>\n          <Line>nous Charles Pascal Lempes Mari Delaville</Line>\n          <Line>d'Oran, (algué) Officier de l'état civil, Sous</Line>\n          <Line>Compagnie les Sires Antonio Salomares, natif</Line>\n          <Line>d'Oran, province d'Alhucisse (Espagne) âgé</Line>\n          <Line>de trente deux ans journalier, domicilié et</Line>\n          <Line>demeurant à Oran, rue Mont Labor, et</Line>\n          <Line>Francisco Navarro, âgé de Trente trois ans</Line>\n          <Line>journalier, domicilié et demeurant à Oran</Line>\n          <Line>plateau de l'arsenal, lesquels nous a déclaré</Line>\n          <Line>qu'hier Six Juin présente année à Six heures</Line>\n          <Line>du matin la nommée Rita, nature du</Line>\n          <Line>dit Oran, fille légitime du premier dé=</Line>\n          <Line>clarant et de Maria Rita Léonis, nature</Line>\n          <Line>d'Oran, âgée de Vingt huit ans Sans</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d7bb5030b63db2eeff9c4165.png",
+    "sha256": "bbc7e8a8d7c035f1245dbc2f5707131c3434d47e896af273ee5086bc036f82e3",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.137573,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "298ecf87b24827f7751892c55f32d63deebc256070f2e737106aa8d7a0d49253",
+    "visual_hash": "5fac97c9be5a43e3ef155667dfa5402a8996fbfa4fc1301881e6aec47ef489a9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.50802995898994,
+  "load_seconds": 2.1440031249949243,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1013317632,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 960,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a77b53f12962735ec63cf740",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0281.jpg",
+    "canvas_id": "ark:/61561/5ea3864e8e10f05c6319f32eb39d38c0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5ea3864e8e10f05c6319f32eb39d38c0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5ea3864e8e10f05c6319f32eb39d38c0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "PALOMARES, RITA"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0281.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/a77b53f12962735ec63cf740.jpg",
+      "sha256": "d434997d2de0303cc0d033b4a963ba12dd679344c9a6480745a5ee3a19aaed56",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.140442,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a63c7eaed9d4458c2cdc4f4939e5d49e79d87fa063fbf40116e5cf752af1a692",
+      "visual_hash": "c5f971930f79c58b4b4a12b240a4d431a2af0860c77df8c02c08932f6e56033e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d434997d2de0303cc0d033b4a963ba12dd679344c9a6480745a5ee3a19aaed56",
+    "bytes": 1000204,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d7bb5030b63db2eeff9c4165.png",
+    "page_id": "d7bb5030b63db2eeff9c4165",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/a77b53f12962735ec63cf740.jpg",
+    "crop_sha256": "bbc7e8a8d7c035f1245dbc2f5707131c3434d47e896af273ee5086bc036f82e3"
+  }
+}

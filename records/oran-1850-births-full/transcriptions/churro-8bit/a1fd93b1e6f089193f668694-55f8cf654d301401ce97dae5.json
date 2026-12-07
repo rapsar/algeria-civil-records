@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f95a1ea0808d35895a1d6388eeb8e92d02c6a81505f9b6f2b96909b242eb5318",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "55f8cf654d301401ce97dae5",
+  "page_id": "a1fd93b1e6f089193f668694",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Paris, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 371.</Line>\n        <Line>Joseph</Line>\n        <Line>Antoine</Line>\n        <Line>Breton.</Line>\n        <Line>Francis.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le vingt un avril à une heure de l'après midi</Line>\n          <Line>devant nous François Renard Libraire et notaire de la ville d'Oran, Algérie, officier de l'Etat civil, est comparu</Line>\n          <Line>le sieur Charles Breton, notaire à Marseille (Côte d'Azur) secrétaire adjoint</Line>\n          <Line>à Paris, âgé de trente ans, domicilié à Oran rue Montbrison, lequel nous a</Line>\n          <Line>à désiré que le jour d'hier, vingt un avril courant à une heure de soir,</Line>\n          <Line>lui avait donné pour abdication au nom de son épouse veuve de dame Marie Rose Hubert, née</Line>\n          <Line>de Parbenac, Espagnole, âgée de vingt deux ans, sans profession</Line>\n          <Line>et sans domicile connu, demeurant à Paris, rue des Petits Carmes, et qui</Line>\n          <Line>a déclaré à notre requête que le sieur Joseph Antoine, en présence</Line>\n          <Line>de ses parents, âgé de quarante ans, domicilié à Paris rue de la Paix, n° 10, et</Line>\n          <Line>le sieur Jean Baptiste Didon, marchand de vins, âgé de trente huit ans,</Line>\n          <Line>domicilié à Paris, rue de la Paix, n° 10, et qui est en sa possession</Line>\n          <Line>des actes de mariage, les comparait en qualité d'ancien officier de l'Etat</Line>\n          <Line>civil. Tous</Line>\n          <Line>les témoins</Line>\n          <Line>Signé</Line>\n          <Line>Antoine Breton</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 372.</Line>\n        <Line>Ramon</Line>\n        <Line>Reverac</Line>\n        <Line>Espagnolet</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le vingt sept avril,</Line>\n          <Line>à huit heures du matin, devant nous François Renard Libraire</Line>\n          <Line>et notaire de la ville d'Oran, Algérie, officier de l'Etat civil, est comparu le sieur Ramon d'Idoli,</Line>\n          <Line>natif d'Alhancas (Espagne) juge d'instruction, âgé de quarante six ans, domicilié</Line>\n          <Line>à Oran rue de la marine, lequel nous a déclaré que le jour</Line>\n          <Line>d'hier vingt un avril courant à six heures du soir, la nommée Marie</Line>\n          <Line>Cartes, née d'Alhancas (Espagne) âgée de trente huit ans, cigarière,</Line>\n          <Line>spouse légitime de Joseph Reverac, en présence de ses parents, domiciliés</Line>\n          <Line>à Oran rue du Maroc et Antonie Laïs, perruquier, âgé de trente ans,</Line>\n          <Line>domiciliés à Oran rue du Maroc, et qui est en sa possession des</Line>\n          <Line>actes de mariage, les comparait en qualité d'ancien officier de l'Etat civil, à l'invitation du sieur Didon, qui a dit</Line>\n          <Line>en avoir curé</Line>\n          <Line>Les témoins</Line>\n          <Line>Signé</Line>\n          <Line>Antoine Breton</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/a1fd93b1e6f089193f668694.png",
+    "sha256": "f95a1ea0808d35895a1d6388eeb8e92d02c6a81505f9b6f2b96909b242eb5318",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.192871,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "95b7859dde5a2d05b12493d9d7b24e1d7c862796a01947a4619154a60c7cd07d",
+    "visual_hash": "0921fffd3bc475e7f54bbfae678e8a60aead7725873eea922e4fccb48c1903f6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.25143400000525,
+  "load_seconds": 2.1418035840033554,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1840283648,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1101,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3e113770063bdb1bd8872958",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0683.jpg",
+    "canvas_id": "ark:/61561/628622f53f67224d69ae3be10e62f6f4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-628622f53f67224d69ae3be10e62f6f4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-628622f53f67224d69ae3be10e62f6f4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "BRETON, JOSEPH, ANTOINE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0683.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/3e113770063bdb1bd8872958.jpg",
+      "sha256": "d90032043fd61ca990c9024e7b442996120decd9592e1f53c896d0403a0188bd",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.198151,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d845e73d0d06ecb8a7d4af4d7b218808a2a337d55ee59a1651447fbb0eb23798",
+      "visual_hash": "5dac19975c96cc0facf5561265047be12b1051d3ccb4635830bd3174a78ed860",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d90032043fd61ca990c9024e7b442996120decd9592e1f53c896d0403a0188bd",
+    "bytes": 1515383,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/a1fd93b1e6f089193f668694.png",
+    "page_id": "a1fd93b1e6f089193f668694",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/3e113770063bdb1bd8872958.jpg",
+    "crop_sha256": "f95a1ea0808d35895a1d6388eeb8e92d02c6a81505f9b6f2b96909b242eb5318"
+  }
+}

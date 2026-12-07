@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d9f7985391f9a9248d1641d04843b7fe0b146126807d74f988ac3ffd20f23715",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2e0463fd24f649e8e38da88a",
+  "page_id": "12a3188d6f02dcdabd43dd86",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with official stamps and signatures.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, dated September 25, 1878, concerning Juana Maria Gonzalez and Pedro Tempere.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14</PageNumber>\n      <FolioNumber>182</FolioNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE IMPERIAL 1F 25c\"/>\n      <Stamp description=\"DEUXIEME ET TROISIEME\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 710.</Line>\n        <Line>Juana Maria</Line>\n        <Line>Gonzalez.</Line>\n        <Line>Espagnole.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-09-25\">\n        <Paragraph>\n          <Line>Le matin huit heures cinquante-cinq du soir du vingt cinq septembre à midi trente et un minutes</Line>\n          <Line>devant nous Pierre Nicolas Edouard David, adjoint au maire de la ville</Line>\n          <Line>d'Oran, délégué pour remplir les fonctions d'officier de l'état</Line>\n          <Line>civil, et pour enquêter en matière, en comparant le sieur Salvador Gonzalez,</Line>\n          <Line>natif de Malaga (Espagne) âgé de vingt sept ans, journalier, domicilié</Line>\n          <Line>demeurant à Oran rue Richapande, lequel nous a déclaré que le quatorze</Line>\n          <Line>septembre venu à dix heures du soir, il est né dans son habitation</Line>\n          <Line>un enfant du sexe féminin, qu'il a nommé Delia dehors et de dame</Line>\n          <Line>Rosa Garcia, nataire du même bourg lointain, âgé de vingt six</Line>\n          <Line>ans, sans profession, son épouse légitime demeurant pour lui, et demeurant</Line>\n          <Line>à l'usine les prisons de Jeanne Marie, en présence de Sieurs Comas Martinez, âgé de quarante</Line>\n          <Line>quatre ans, épouvantier, domicilié demeurant à Oran place Blanche, et</Line>\n          <Line>Alfonsso Caudillo, âgé de quarante six ans, journalier, domicilié,</Line>\n          <Line>demeurant à Oran rue du Marquis de Baguelet, et lecture faite du procès</Line>\n          <Line>verbal, les comparans ont déclaré s'en être servi, nous affirmons la vérité</Line>\n          <Line>avons signé avec le sieur Maurice Valentin, intègrement cette minute</Line>\n          <Line>D'après délégué</Line>\n          <Line>M Valentin</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 711.</Line>\n        <Line>Pedro</Line>\n        <Line>Tempere,</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-09-25\">\n        <Paragraph>\n          <Line>Le matin huit heures cinquante-cinq du soir du vingt cinq septembre à midi trente et un minutes</Line>\n          <Line>devant nous Pierre Nicolas Edouard David, adjoint au maire de la ville</Line>\n          <Line>d'Oran, délégué pour remplir les fonctions d'officier de l'état civil pour enquêter</Line>\n          <Line>en matière en matière, en comparant le sieur Ambrosio Sempere, natif</Line>\n          <Line>d'El Sal (Espagne) âgé de trente deux ans, journalier, domicilié,</Line>\n          <Line>demeurant à la mosquée du Barguantak, faubourg d'Oran, –</Line>\n          <Line>lequel nous a déclaré que le quatorze septembre venu à onze</Line>\n          <Line>heures du soir, il est né dans son habitation en présence de son épouse</Line>\n          <Line>qu'il nomme principale Delia dite Clara Oliver, nataire du même bourg lointain,</Line>\n          <Line>âgé de vingt six ans, journalier, domicilié demeurant à Oran rue du Marquis de Baguelet,</Line>\n          <Line>et lecture faite du procès verbal, les comparans ont déclaré s'en être servi, nous affirmons la vérité</Line>\n          <Line>avons signé avec le sieur Maurice Valentin, intègrement cette minute.</Line>\n          <Line>D'après délégué</Line>\n          <Line>M Valentin</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/12a3188d6f02dcdabd43dd86.png",
+    "sha256": "d9f7985391f9a9248d1641d04843b7fe0b146126807d74f988ac3ffd20f23715",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.067398,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ed997fa61c0c5217e7601358587db7ed9ce42e0a514463472e5195edb87012b2",
+    "visual_hash": "52066bd882565fef581455f50ead2d91e58554e52bbe97d26d9f8658e269d4cc",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.3345602920017,
+  "load_seconds": 2.510671291995095,
+  "peak_mlx_bytes": 6090605971,
+  "process_peak_rss_bytes": 1959723008,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1248,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "54271fb42f710daa5cc528f5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0060.jpg",
+    "canvas_id": "ark:/61561/35a9095eaa2dd012716bd7e141e55242/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-35a9095eaa2dd012716bd7e141e55242/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-35a9095eaa2dd012716bd7e141e55242",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "DERGADO, ANTONIA, MARIA, CRUX"
+    },
+    "declared_width": 4479,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0060.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4479,
+    "info_height": 3104,
+    "width": 4479,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/54271fb42f710daa5cc528f5.jpg",
+      "sha256": "635083624bb0522b78af645c3c7854cb764d4182e158258b5ab97f18e1c1a288",
+      "width": 4479,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.062912,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9a0e4c1cc279114c2047e1be3460e79d552cb0d00969947325158bbb9ca55062",
+      "visual_hash": "368f25683268f32672ec6d7c18f9911b833e951da37c64bc4c8d94eac4c239f2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "635083624bb0522b78af645c3c7854cb764d4182e158258b5ab97f18e1c1a288",
+    "bytes": 767407,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/12a3188d6f02dcdabd43dd86.png",
+    "page_id": "12a3188d6f02dcdabd43dd86",
+    "side": "right",
+    "crop_box": [
+      2159,
+      0,
+      4479,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/54271fb42f710daa5cc528f5.jpg",
+    "crop_sha256": "d9f7985391f9a9248d1641d04843b7fe0b146126807d74f988ac3ffd20f23715"
+  }
+}

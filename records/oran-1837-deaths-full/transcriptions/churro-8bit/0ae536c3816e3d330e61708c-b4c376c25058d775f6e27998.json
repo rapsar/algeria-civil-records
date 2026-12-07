@@ -1,0 +1,102 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "33214eb861a8964e5ff52e2857a4f35f8a1afe5774c80e810dc9a0323a3549a0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b4c376c25058d775f6e27998",
+  "page_id": "0ae536c3816e3d330e61708c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a death declaration and a related entry from a notarial or administrative register.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>un passe d'armes</Line>\n        <Line>Tablet: un mot</Line>\n        <Line>rayé nul à la</Line>\n        <Line>troisième ligne</Line>\n        <Line>le maire</Line>\n        <Line>P. Lesseps</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>du soir, il est décédé, au Domicile maternel</Line>\n          <Line>le nommé Louis-Romain, âgé de sept</Line>\n          <Line>mois, fils de dame Louise <Emphasis type=\"underline\">H</Emphasis>ebet, <Emphasis type=\"underline\">fils</Emphasis></Line>\n          <Line>naturel, de père inconnu, que le Comparant</Line>\n          <Line>déclare avoir adopté à l'âge de six mois,</Line>\n          <Line>cette déclaration faite en présence des</Line>\n          <Line>sieurs Collignon (Jean-Baptiste), Gendarme</Line>\n          <Line>de la Brigade d'Oran, âgé de trente cinq-</Line>\n          <Line>ans, &amp; Folet (Jean-Baptiste), Sergent</Line>\n          <Line>de Gendarmes au 62<Emphasis type=\"underline\">e</Emphasis> de ligne, âgé de</Line>\n          <Line>vingt-huit ans, en garnison à Oran, <Emphasis type=\"underline\">-</Emphasis></Line>\n          <Line>Le présent acte de décès signé par</Line>\n          <Line>nous, officiers de l'Etat-civil, ainsi que par</Line>\n          <Line>le déclarant et les témoins, après quiicture</Line>\n          <Line>lue, en a été fait.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Collignon</Line>\n          <Line>Le maire</Line>\n          <Line>P. Lesseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1837-08-15\">\n        <DateLine>\n          <Line>L'an mil huit cent trente-sept, le quinze</Line>\n          <Line>août, à neuf heures du matin, devant nous</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Charles-Fascal Lesseps, maire, officier de</Line>\n          <Line>l'Etat-civil à Oran (afrigue), est comparu</Line>\n          <Line>le sieur Menouar ben Bouma, âgé de</Line>\n          <Line>quarante ans, maçon, rue de la marine N<Emphasis type=\"underline\">o</Emphasis> 35;</Line>\n          <Line>lequel nous a déclaré que hier, à onze heures</Line>\n          <Line>du matin, il est décédé au domicile paternel</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/0ae536c3816e3d330e61708c.png",
+    "sha256": "33214eb861a8964e5ff52e2857a4f35f8a1afe5774c80e810dc9a0323a3549a0",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.156204,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "246406e71b24ae83e34e3421c591bde9dd9ebd4287cb05ed990f7c339eff5c3c",
+    "visual_hash": "b9253589a342caafb624cf0b61da3e770916b43545eebb7be75df975af250e4d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.91906250000466,
+  "load_seconds": 2.5901235420024022,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2103721984,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 810,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a698af64f05c225425a9586f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0653.jpg",
+    "canvas_id": "ark:/61561/ca626c14285da4b6cfd6e6509b6abc50/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ca626c14285da4b6cfd6e6509b6abc50/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ca626c14285da4b6cfd6e6509b6abc50",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "EL MECHERI BEN MENOUAR BEN DOUMA, [SANS]"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0653.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "ea2b349c8ab1cbb94833ed0779c382c548921d26ce7b9377bbfb043ea3fe2125",
+    "bytes": 989281,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/0ae536c3816e3d330e61708c.png",
+    "page_id": "0ae536c3816e3d330e61708c",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/a698af64f05c225425a9586f.jpg",
+    "crop_sha256": "33214eb861a8964e5ff52e2857a4f35f8a1afe5774c80e810dc9a0323a3549a0"
+  }
+}

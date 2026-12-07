@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f8caac5362e76cf18d72ca6f8a2ec8ef25777e88c237d794750a38d9c488a916",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8b90576957b1cb35001b2c82",
+  "page_id": "36a4235ffa770fc3f7698981",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated October 22, 1859, concerning Isaac Darmon and Juan Navarez, and Lucia Morales and Ropque Avarquez.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>R° 1247</Line>\n        <Line>Isaac</Line>\n        <Line>Darmon</Line>\n        <Line>=</Line>\n        <Line>Israëlite</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-22\">\n        <Paragraph>\n          <Line>L'Un mil huit Cent quatorze neuf</Line>\n          <Line>le Vingt deux Octobre, à Deux heures dix mi-</Line>\n          <Line>nutes du Soir, L'Evant nous Jean Felix Benau</Line>\n          <Line>Lebon, Maire de la Ville d'Oran Algérie officier</Line>\n          <Line>de l'Etat Civil, sont comparus les Sieurs</Line>\n          <Line>Abraham Darmon, âgé de Vingt deux Ans,</Line>\n          <Line>Colporteur domicilié demeurant à Oran, Rue</Line>\n          <Line>Mustapha, et Youcef ben Oïn, âgé de Vingt</Line>\n          <Line>trois Ans, domicilié demeurant à Oran, Rue</Line>\n          <Line>Mustapha ; lesquels nous ont déclaré,</Line>\n          <Line>que ce jour huit à cinq heures du matin, le nommé</Line>\n          <Line>Isaac Darmon, âgé de Soixante ans, colporteur</Line>\n          <Line>né à Oran, est décédé dans son domicile rue</Line>\n          <Line>Mustapha, à l'âge de Soixante ans, Epoux</Line>\n          <Line>de fraim ben Jehou ;</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Et lecture faite du présent acte</Line>\n          <Line>de décès, les déclarants, parant, prennent</Line>\n          <Line>ont dit ne Savoir écrire ; Nous officier de</Line>\n          <Line>l'Etat civil avons Signé :</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Jean Felix Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>R° 1248</Line>\n        <Line>Lucia</Line>\n        <Line>Morales</Line>\n        <Line>Epouse</Line>\n        <Line>Ropque</Line>\n        <Line>Avarquez</Line>\n        <Line>=</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-22\">\n        <Paragraph>\n          <Line>L'Un mil huit Cent quatorze neuf le</Line>\n          <Line>Vingt deux Octobre, à deux heures vingt minutes</Line>\n          <Line>du Soir, devant nous Jean Felix Benau Lebon,</Line>\n          <Line>Maire de la Ville d'Oran Algérie, officier de l'état civil</Line>\n          <Line>sont comparus les Sieurs Juan Navarez, âgé</Line>\n          <Line>de Vingt Six Ans, Marin, domicilié demeurant</Line>\n          <Line>à Oran, rue de la Marine, et Charles Criquebœuf,</Line>\n          <Line>âgé de Vingt cinq Ans, Employé ; lesquels nous</Line>\n          <Line>ont déclaré que ce jour huit à midi, la nom-</Line>\n          <Line>mée Lucia Morales née à Calpe, Province</Line>\n          <Line>d'Alacante Espagne Epouse de Ropque Avarquez et</Line>\n          <Line>mère du premier Déclarant est décédée dans son</Line>\n          <Line>domicile Rue de la Marine à l'âge de Cinquante</Line>\n          <Line>neuf Ans ; Et lecture faite du présent acte</Line>\n          <Line>de décès, le premier Déclarant a dit ne Savoir</Line>\n          <Line>écrire ; Nous officier de l'état civil avons Signé</Line>\n          <Line>avec le Second.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>El suprêment</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Jean Felix Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/36a4235ffa770fc3f7698981.png",
+    "sha256": "f8caac5362e76cf18d72ca6f8a2ec8ef25777e88c237d794750a38d9c488a916",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.19838,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "4c3b8317d966fb2d44dd83929f8d3a39351be5ce0c3f336595b4e9a96d36cddb",
+    "visual_hash": "696d46816a3d9176589ebddd44333ec836348900a5506f5f3e2d16e0255e4717",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.24799108400475,
+  "load_seconds": 2.1130720420042053,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1054343168,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1146,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "cdfbde98b10113ece54aa193",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0370.jpg",
+    "canvas_id": "ark:/61561/183254efb7f4b5c9f8609a2e9e289d17/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-183254efb7f4b5c9f8609a2e9e289d17/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-183254efb7f4b5c9f8609a2e9e289d17",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MORALES, LUCIA"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0370.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/cdfbde98b10113ece54aa193.jpg",
+      "sha256": "febd27096ec07802940274659c44d5e76d6cd5e58df7fcc33b4d549aa1413ebc",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.192719,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6981d83e0ac30e88c5c42175153a97168c7ba57db6749fd14f2136d64538f882",
+      "visual_hash": "a07e766aa0bd0125f8fdec31c6458611964943b2bc18475ad98005a0e135bdb2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "febd27096ec07802940274659c44d5e76d6cd5e58df7fcc33b4d549aa1413ebc",
+    "bytes": 1175486,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/36a4235ffa770fc3f7698981.png",
+    "page_id": "36a4235ffa770fc3f7698981",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/cdfbde98b10113ece54aa193.jpg",
+    "crop_sha256": "f8caac5362e76cf18d72ca6f8a2ec8ef25777e88c237d794750a38d9c488a916"
+  }
+}

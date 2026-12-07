@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3cd4bab6a47af8449c8d372598ba9e22e41258bda5637c7e3c765df23ef15d42",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "179b31093eb285a82890a4ec",
+  "page_id": "6ab98cdc02df76abfcfcaa17",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a register, likely from the Prud'hommes Court records, dated October 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <FolioNumber>N° 445</FolioNumber>\n    </Header>\n    <Body>\n      <RecordEntry date=\"1848-10-31\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le trente un octobre</Line>\n          <Line>à trois heures et demie De relevé, Devant nous Jean</Line>\n          <Line>Felix Renaud Lebon Maire de la ville d'Oran, officier</Line>\n          <Line>de l'état Civil sont comparus les nommés Antoine Renucci</Line>\n          <Line>âgé de vingt cinq ans, sergent infirmier major à l'hôpital</Line>\n          <Line>militaire d'Oran, et George Victor Bonastre âgé de vingt</Line>\n          <Line>quatre ans, Caporal infirmier major à l'hôpital</Line>\n          <Line>militaire d'Oran, et demeurant Lesquels nous ont</Line>\n          <Line>déclaré que le nommé Jean Christophe Judic Erannen</Line>\n          <Line>âgé de vingt cinq ans, grenadier au 1er Bataillon du 1er</Line>\n          <Line>régiment de la légion Etrangère né à Amersfoort (hollande)</Line>\n          <Line>fils de George et d'anne Marie Colbert, est Décédé le</Line>\n          <Line>trente octobre courant à trois heures du soir à l'hôpital</Line>\n          <Line>sus dit. Et lecture faite du présent acte De Décès les</Line>\n          <Line>déclarants ont signé avec nous officier de l'état civil. Le Maire</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 446</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-10-31\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le trente octobre</Line>\n          <Line>à trois heures et Demie De relevé, Devant nous Jean</Line>\n          <Line>Felix Renaud Lebon Maire de la ville d'Oran officier</Line>\n          <Line>de l'état Civil, sont comparus les nommés Antoine</Line>\n          <Line>Renucci âgé de vingt cinq ans, sergent infirmier major</Line>\n          <Line>à l'hôpital militaire d'Oran, et George Victor Bonastre</Line>\n          <Line>âgé de vingt quatre ans, tout deux demeurant au dit</Line>\n          <Line>hôpital militaire, Lesquels nous ont déclaré que le nommé</Line>\n          <Line>Charles Michel François Voesch, âgé de trente</Line>\n          <Line>quatre ans, Caporal à la 6e Compagnie du 1er Bataillon d'infanterie</Line>\n          <Line>légère d'Algérie nati de Lyon (Alsace) fils de Léonard et de marie</Line>\n          <Line>Babbier, est Décédé le trente octobre courant à cinq heures du</Line>\n          <Line>matin à l'hôpital sus dit, Et lecture faite du présent acte de Décès</Line>\n          <Line>les déclarants ont signé avec nous officier de l'état civil. Le Maire</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/6ab98cdc02df76abfcfcaa17.png",
+    "sha256": "3cd4bab6a47af8449c8d372598ba9e22e41258bda5637c7e3c765df23ef15d42",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.181808,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d7a53af628e1dd2aeaccb53f7151ef8ec83c8327706572477238d2f8ea2d355b",
+    "visual_hash": "e3f7442f2934a5d4df8f8e2cbfdb0cc305504e79668ea8d82dd64dcff3c9ada6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.30540224997094,
+  "load_seconds": 2.087815832986962,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2184904704,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 972,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "39685909fe364cfef6219698",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0161.jpg",
+    "canvas_id": "ark:/61561/3cd988c78c5df0a2bb993f5d80dc8507/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3cd988c78c5df0a2bb993f5d80dc8507/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3cd988c78c5df0a2bb993f5d80dc8507",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "NAVARRO, LOUIS"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0161.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/39685909fe364cfef6219698.jpg",
+      "sha256": "cff9086532cd94ecde6ffb54cc1249fcb0b41866de94f6ab2b2700b91f33be78",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.172638,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "651c3733d2f0b5ad46a2c4ba9cd8ec6df4c38b51e91df5390a4d7e60fa549ede",
+      "visual_hash": "d8d435fb8e0e71e916a20e6e84df4e553a025efda8a249d34d2ef1e640f3c15c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "cff9086532cd94ecde6ffb54cc1249fcb0b41866de94f6ab2b2700b91f33be78",
+    "bytes": 1253058,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/6ab98cdc02df76abfcfcaa17.png",
+    "page_id": "6ab98cdc02df76abfcfcaa17",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/39685909fe364cfef6219698.jpg",
+    "crop_sha256": "3cd4bab6a47af8449c8d372598ba9e22e41258bda5637c7e3c765df23ef15d42"
+  }
+}

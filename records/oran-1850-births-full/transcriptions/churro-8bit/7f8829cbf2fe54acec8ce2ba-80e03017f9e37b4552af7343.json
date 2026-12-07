@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5dbad63704f890d9c64738b534791df46e6e19c6f6f70754656b7bd0f4780ac4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "80e03017f9e37b4552af7343",
+  "page_id": "7f8829cbf2fe54acec8ce2ba",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, dated September 2, 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>72</PageNumber>\n      <FolioNumber>1749</FolioNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 678.</Line>\n        <Line>Jose</Line>\n        <Line>Ramon</Line>\n        <Line>Amoros,</Line>\n        <Line>Espagnol,</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-09-02\">\n        <Paragraph>\n          <Line>En mille huit cent cinquante le deux septembre à neuf heures du matin,</Line>\n          <Line>devant nous Pierre Nicolas Edouard David, adjoint au maire de</Line>\n          <Line>la ville d'Oran (Algérie) délégué pour remplir les fonctions d'officier d'Etat</Line>\n          <Line>civil par empruntement du maire, et comparant le sieur Jose Amoros,</Line>\n          <Line>né le 28 Janvier 1830 à San Agapelo (Espagne) âgé de vingt ans, journalier, domicilié à</Line>\n          <Line>Oran rue de Lodin, lequel recevra dix-huit sous le premier</Line>\n          <Line>septembre courant à neuf heures du matin, et est né d'une bonneterie ou</Line>\n          <Line>usine en ses mousquetaires, qu'il nomme présente de lui cité dans le nom</Line>\n          <Line>de l'enfant la preuve de Jose Ramon, âgé de vingt</Line>\n          <Line>huit ans, journalier, domicilié à Oran rue d'Orléans, 8, Antonin</Line>\n          <Line>Sanchez, âgé de vingt sept ans, portier, domicilié à Oran rue</Line>\n          <Line>de Bron numéro neuf, le président Timon, et la dame</Line>\n          <Line>les comparans ont dit ne reconnaitre, nous offrant en l'identité avoir</Line>\n          <Line>signé en l'identité de Marie Valentin, interprète en l'identité, approuvé</Line>\n          <Line>les aveu de Jose Ramon.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 679.</Line>\n        <Line>Isidro</Line>\n        <Line>Mira</Line>\n        <Line>Es</Line>\n        <Line>pagno</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-09-02\">\n        <Paragraph>\n          <Line>En mille huit cent cinquante le deux septembre à neuf heures du</Line>\n          <Line>matin, devant nous Pierre Nicolas Edouard David, adjoint au</Line>\n          <Line>maire de la ville d'Oran (Algérie) délégué pour remplir les fonctions</Line>\n          <Line>d'officier d'Etat civil par empruntement du maire, et comparant</Line>\n          <Line>le sieur Isidro <Deletion>Mira</Deletion>, né le 28 Janvier 1830 à San Agapelo (Espagne) âgé de vingt trois</Line>\n          <Line>ans, journalier, domicilié à Oran, place du Passeur, lequel</Line>\n          <Line>recevra dix-huit sous le premier septembre courant à neuf heures</Line>\n          <Line>du soir, dans l'identité de son premier enfant du nom de Marie</Line>\n          <Line>Valentin, et nous présente de lui cité dans le nom de Jose Perez, âgé de vingt trois ans, ouvrier</Line>\n          <Line>maçon, domicilié à Oran rue de Bron numéro neuf, le président Timon, et la dame</Line>\n          <Line>les comparans ont dit ne reconnaitre, nous offrant en l'identité avoir</Line>\n          <Line>signé en l'identité de Marie Valentin, interprète en l'identité, approuvé</Line>\n          <Line>les aveu de Jose Perez.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/7f8829cbf2fe54acec8ce2ba.png",
+    "sha256": "5dbad63704f890d9c64738b534791df46e6e19c6f6f70754656b7bd0f4780ac4",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.077789,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1e4f27a6d074933595fac3417cbb81235f51754113d1fa3996dfc19c722b4284",
+    "visual_hash": "c477091010cfa9ba4a8ffae8d3ccdada09a81ec0da69b380d64707e6ff9d8c77",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.09747808300017,
+  "load_seconds": 2.1712098329953733,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 1873903616,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1185,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "18644bc445b129d0dccda28e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0051.jpg",
+    "canvas_id": "ark:/61561/c0c2b752086a314638c2c1cb3f251489/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-c0c2b752086a314638c2c1cb3f251489/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-c0c2b752086a314638c2c1cb3f251489",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "COVER, MANUELLA"
+    },
+    "declared_width": 4479,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0051.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4479,
+    "info_height": 3104,
+    "width": 4479,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/18644bc445b129d0dccda28e.jpg",
+      "sha256": "ace88d0b292b07d1711a79b290e2695ae4c58c958639be9cf3f013d0e81e37f9",
+      "width": 4479,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.075058,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "eb5f418eb5bf7b849de1f79a20dfef26f7634d669a95735fc911079f9a98fa73",
+      "visual_hash": "3985d71dabe5221da7e5da560a9681bafa0cafa4cbb4b4212dd3dac4e1c30eb0",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ace88d0b292b07d1711a79b290e2695ae4c58c958639be9cf3f013d0e81e37f9",
+    "bytes": 778509,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/7f8829cbf2fe54acec8ce2ba.png",
+    "page_id": "7f8829cbf2fe54acec8ce2ba",
+    "side": "right",
+    "crop_box": [
+      2159,
+      0,
+      4479,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/18644bc445b129d0dccda28e.jpg",
+    "crop_sha256": "5dbad63704f890d9c64738b534791df46e6e19c6f6f70754656b7bd0f4780ac4"
+  }
+}

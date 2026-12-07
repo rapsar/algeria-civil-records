@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "439494331bdd191b7678bc0df95ca06e62c8629d7138206e7d78a8848f754096",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "adad0ab31173081492a72c12",
+  "page_id": "69d8c5dcae3b9b6f346995a1",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated October 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1275.</Line>\n        <Line>Yale</Line>\n        <Line>Pruniaux</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-23\">\n        <Paragraph>\n          <Line>L'On mil huit cent quarante neuf</Line>\n          <Line>le vingt trois Octobre, à onze heures du</Line>\n          <Line>matin, devant nous Jean Felix Renaud</Line>\n          <Line>Lebon, maire de la Ville d'Oran / Algérie/</Line>\n          <Line>officier de l'Etat-civil, sont comparus, les</Line>\n          <Line>Sieur Joseph Pruniaux, âgé de vingt un ans,</Line>\n          <Line>Teinturier, domicilié à Oran, rue</Line>\n          <Line>Napoléon, et Claude François Bruley, âgé de</Line>\n          <Line>Quinze trois ans, Artificier au premier Béjament</Line>\n          <Line>de la boulangerie, Supérieure batterie; Lesquels nous ont déclaré</Line>\n          <Line>que le jour d'hier à Dix heures du soir, le nommé</Line>\n          <Line>Jules Pruniaux, fils du premier déclarant,</Line>\n          <Line>né à Oran, est désidé au Bonvouloir de Paris</Line>\n          <Line>à l'âge de Deux mois ;</Line>\n          <Line>Et lecture faite du présent acte de Mariage</Line>\n          <Line>Les déclarants ont Signé avec nous Officier de l'Etat civil.</Line>\n          <Line>Pruniaux Bruley</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1276.</Line>\n        <Line>Sepa</Line>\n        <Line>Vidal.</Line>\n        <Line>à onze heures du matin</Line>\n        <Line>Approuvé</Line>\n        <Line>Le Maire</Line>\n        <Line>Espegevole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-30\">\n        <Paragraph>\n          <Line>L'an mil huit cent quinze neuf le vingt trois Octobre</Line>\n          <Line>à dix heures <Addition>cinquante</Addition> et demie du matin devant nous</Line>\n          <Line>Jean Felix Renaud (Lebon) maire de la commune d'Oran</Line>\n          <Line>(Algérie), officier de l'Etat Civil, sont comparus les diacre</Line>\n          <Line>José Vidal, âgé de vingt cinq ans, journalier demeurant</Line>\n          <Line>et domicilié à la Mosquée faubourg d'Oran, et le sieur</Line>\n          <Line>Gines Chinchilla âgé de vingt sept ans, journalier</Line>\n          <Line>domicilié et demeurant à la Mosquée faubourg d'Oran,</Line>\n          <Line>Lesquels ont déclaré que la nommée Sepa Vidal âgée</Line>\n          <Line>de quinze mois, fille légitime de José Vidal, premier déclarant</Line>\n          <Line>et de Jacarra Lopez, native de Rojaletz, province</Line>\n          <Line>d'Alicante (Espagne), est désidée hier vingt deux du courant</Line>\n          <Line>à neuf heures du soir au domicile de ses parents.</Line>\n          <Line>Et lecture faite du présent acte de décès, les déclarants,</Line>\n          <Line>par lante promesse, ont dit ne savoir Signé de ce reconnus</Line>\n          <Line>Nous Officiers de l'Etat Civil avons Signé <Addition>Approuvé</Addition> <Deletion>enregistré</Deletion> nul,</Line>\n          <Line>me n'est surchargé et motiporté.</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/69d8c5dcae3b9b6f346995a1.png",
+    "sha256": "439494331bdd191b7678bc0df95ca06e62c8629d7138206e7d78a8848f754096",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.166138,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "8c149e9339dd8f7fdfb397b6a431856ce9c823d1ba35a80c221a741c23ed8c3b",
+    "visual_hash": "5bacb38f4912134931bd798dd8423a01564bbc22abdd63c5713539f8497d4c2a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.031094957957976,
+  "load_seconds": 2.137556665984448,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1661927424,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1134,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ff137527663ba64cc4d8005e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0377.jpg",
+    "canvas_id": "ark:/61561/d7e8c1109a7a67c4cac8c8be7188240b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d7e8c1109a7a67c4cac8c8be7188240b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d7e8c1109a7a67c4cac8c8be7188240b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "VIDAL, PEPA"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0377.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/ff137527663ba64cc4d8005e.jpg",
+      "sha256": "c1aa633aaae33a655d67010af314e6b09410721c52f5bfa8824329aa255b63cb",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.194931,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0a0bcac3a96bad95aa9da38ba53df5b37464df0ce4970843bca5390c2cc36a52",
+      "visual_hash": "6ec5d4443b8bee0b9f1d4b9db67171cda09c4ec0e77a4db937a13ff399143ca4",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c1aa633aaae33a655d67010af314e6b09410721c52f5bfa8824329aa255b63cb",
+    "bytes": 1160631,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/69d8c5dcae3b9b6f346995a1.png",
+    "page_id": "69d8c5dcae3b9b6f346995a1",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/ff137527663ba64cc4d8005e.jpg",
+    "crop_sha256": "439494331bdd191b7678bc0df95ca06e62c8629d7138206e7d78a8848f754096"
+  }
+}

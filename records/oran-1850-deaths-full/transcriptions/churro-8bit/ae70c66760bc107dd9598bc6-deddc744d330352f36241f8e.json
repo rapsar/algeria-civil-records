@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d9c105c6c0c53d9c18b7bbb187319e3de802203f83509f38f7435c26fcaebeca",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "deddc744d330352f36241f8e",
+  "page_id": "ae70c66760bc107dd9598bc6",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page from a French marriage register, dated 1856, detailing entries N° 1400 and N° 1401.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>60</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1400</Line>\n        <Line>Marie Julie</Line>\n        <Line>Houles</Line>\n        <Line>née Brodier</Line>\n        <Line>française</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1856-11-23\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante et Vingt Six démo-</Line>\n          <Line>bre à neuf heures trois quarts du matin, devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué pour</Line>\n          <Line>remplir les fonctions de maire et d'officier de l'Etat</Line>\n          <Line>civil de la Ville d'Oran, sont comparus les Sieurs</Line>\n          <Line>Auguste Désiré Squirli, âgé de trente un Ans,</Line>\n          <Line>domicilié et demeurant à Oran, Rue Philippe</Line>\n          <Line>L Jacques Léopold Jardinard Thiery, âgé de vingt</Line>\n          <Line>sept Ans, tous deux employés à l'hôpital ci-</Line>\n          <Line>vil d'Oran, le second y demeurant, lesquels</Line>\n          <Line>nous ont déclaré que la nommée Marie Julie</Line>\n          <Line>Houles née Brodier, âgée de quarante ans, née</Line>\n          <Line>à Notre Dame de Naillac / Tarn / fille de Joseph, et de</Line>\n          <Line>Marie Anne Senegats, est décédée aujourd'hui à quatre</Line>\n          <Line>heures du matin à l'hôpital Sudil. Et lecture</Line>\n          <Line>faite, les Comparants ont signé avec nous of-</Line>\n          <Line>ficiers de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Pierre Nicolas Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1401</Line>\n        <Line>Jean Etienne</Line>\n        <Line>Rivage</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1856-11-26\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante, le Vingt Six</Line>\n          <Line>Novembre à Dix heures du matin devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué</Line>\n          <Line>pour remplir les fonctions de maire et d'officier</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont com-</Line>\n          <Line>parus les Sieurs Auguste Désiré Squirli,</Line>\n          <Line>âgé de trente Un Ans, domicilié et demeurant</Line>\n          <Line>à Oran, Rue Philippe, L Jacques Léopold</Line>\n          <Line>Jardinard Thiery, âgé de vingt sept Ans,</Line>\n          <Line>tous deux employés à l'hôpital civil d'Oran,</Line>\n          <Line>le second y demeurant. lesquels nous ont déclaré</Line>\n          <Line>que le nommé Jean Etienne Rivage, âgé</Line>\n          <Line>de trente Six Ans, Natif de Voisy le 15 / Janvier /</Line>\n          <Line>Jardinier, marié, fille de Jean Etienne et Maria</Line>\n          <Line>Angélique Cocha, est décédé le Vingt Six courant</Line>\n          <Line>à cinq heures du matin, à l'Hôpital Sudil.</Line>\n          <Line>Et lecture faite du présent acte de décès, les Com-</Line>\n          <Line>parants ont signé avec nous officiers de l'Etat</Line>\n          <Line>civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Pierre Nicolas Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/ae70c66760bc107dd9598bc6.png",
+    "sha256": "d9c105c6c0c53d9c18b7bbb187319e3de802203f83509f38f7435c26fcaebeca",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.176819,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "cc34e50fd4b03072fd081be2512afc436f1df806b27228ed36a60e6ea1a14af7",
+    "visual_hash": "8ef20da395d2fe09322b4350d289242315d777226e3826a3a153ee63cb4a4069",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.58913429200038,
+  "load_seconds": 2.0504915420006,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2926133248,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1158,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "29083e2537a9ab4aa1f9a34e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0017.jpg",
+    "canvas_id": "ark:/61561/f06e1a4c1a4463f828c9e686f5fb44bd/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f06e1a4c1a4463f828c9e686f5fb44bd/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f06e1a4c1a4463f828c9e686f5fb44bd",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "RODIERE, MARIE, JULIE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0017.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/29083e2537a9ab4aa1f9a34e.jpg",
+      "sha256": "865946dffe1185abd8486d3a7d8adfc5ba139f7dbbb89744295cc2cbc7921162",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.163193,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7c13cc016b256f3cdd23256038a58038eb65c802b5bab0932302f6051c4b0e32",
+      "visual_hash": "ff83f8ea15573c1005254a109479dff028f0403e9abf94be643b858bc92b4deb",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "865946dffe1185abd8486d3a7d8adfc5ba139f7dbbb89744295cc2cbc7921162",
+    "bytes": 1154379,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/ae70c66760bc107dd9598bc6.png",
+    "page_id": "ae70c66760bc107dd9598bc6",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/29083e2537a9ab4aa1f9a34e.jpg",
+    "crop_sha256": "d9c105c6c0c53d9c18b7bbb187319e3de802203f83509f38f7435c26fcaebeca"
+  }
+}

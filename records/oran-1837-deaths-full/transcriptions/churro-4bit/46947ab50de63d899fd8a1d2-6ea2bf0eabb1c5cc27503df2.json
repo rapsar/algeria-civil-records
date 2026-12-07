@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "29098050e168ae7b43aeec4fa9206afd915f42cbb0f809aeef6132c4e9d439f8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6ea2bf0eabb1c5cc27503df2",
+  "page_id": "46947ab50de63d899fd8a1d2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, likely from the Prud'hommes Court records.</PhysicalDescription>\n    <Description>Record of a hearing or decision, dated implicitly by context.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>111</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>après lecture faite du présent acte de</Line>\n        <Line>décès. J.</Line>\n        <Line>(13/3 57) P. Lefebvre</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No. 115.</Line>\n        <Line>Zara</Line>\n        <Line>Soultan.</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'ass. mit huit cent trente-sept le</Line>\n        <Line>vingt-quatre août, à une heure après</Line>\n        <Line>midi, devant nous, Charles Pascal Lesser, <Addition>le maire</Addition></Line>\n        <Line>maire, officier de l'Etat civil à Oran</Line>\n        <Line>(Algerie), est comparu le sieur Joseph</Line>\n        <Line>Soultan, âgé de cinquante ans, <Addition>un</Addition></Line>\n        <Line>ecrivain, desservant rue d'Espoliou</Line>\n        <Line>n°. 112; lequel a déclaré que hier, à</Line>\n        <Line>dix heures du soir, il est décidé au</Line>\n        <Line>domicile paternel &amp; maternel, la</Line>\n        <Line>nommée Zara, fille du défunt</Line>\n        <Line>Andra âgée de dix-sept mois, &amp; de</Line>\n        <Line>Mesada bant Salomon, âgé</Line>\n        <Line>de trente ans, sa femme légitime.</Line>\n        <Line>Et le présent acte de décès signé</Line>\n        <Line>&amp; fait en présence d'un sieur</Line>\n        <Line>Abraham Garson, âgé de trente-</Line>\n        <Line>sept ans, jardinier, desservant</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>un mot rayé nul-</Line>\n        <Line>à la dixième ligne.</Line>\n        <Line>le maire</Line>\n        <Line>M. Lefebvre</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 34.95080745800078,
+  "load_seconds": 1.9638838750033756,
+  "peak_mlx_bytes": 4524034369,
+  "process_peak_rss_bytes": 2086666240,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 655,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0394e31135e1b7c9fb8554db",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0658.jpg",
+    "canvas_id": "ark:/61561/dbfa829d67e43b52c00761cd9778e0e0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-dbfa829d67e43b52c00761cd9778e0e0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-dbfa829d67e43b52c00761cd9778e0e0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "CYSA BEN KASSY, [SANS]"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0658.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "182e94fc10166278146a099aa87f3a77a4fb209c2dc6003709c7a5c693f09dfc",
+    "bytes": 860966,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/46947ab50de63d899fd8a1d2.png",
+    "page_id": "46947ab50de63d899fd8a1d2",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/0394e31135e1b7c9fb8554db.jpg",
+    "crop_sha256": "29098050e168ae7b43aeec4fa9206afd915f42cbb0f809aeef6132c4e9d439f8"
+  }
+}

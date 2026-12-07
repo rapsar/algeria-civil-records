@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9d70419d5702f1e0199165945e0ff1c7089a2e3f40e29830a0cc34780218234d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "edd463b8689a8575b40a8a1f",
+  "page_id": "ea1445d1228c36e50692dc13",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a birth declaration or similar official act, dated March 9, 1837, in Oran.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>(Afrique), sont comparus les sieurs Chiloum</Line>\n        <Line>Torboul, âgé de cinquante-deux ans, marchand,</Line>\n        <Line>rue de Zurich, n° 1; et Jacob ben Jehou, âgé</Line>\n        <Line>de trente ans, chef des portefaix, rue de</Line>\n        <Line>Wagram, n° 1;</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Lesquels nous ont déclaré qu'hier, à sept heures</Line>\n        <Line>et demie du soir, la nommée Luna ben Messaud-</Line>\n        <Line>Torboul, âgée de trente-trois ans, épouse de</Line>\n        <Line>Chiloum Torboul, est accouchée d'un enfant mort-né</Line>\n        <Line>du sexe féminin, au domicile</Line>\n        <Line>conjugal.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Et le père du dit enfant signé avec nous</Line>\n        <Line>le présent acte, après qu'il lui en a été lecture,</Line>\n        <Line>ainsi qu'au sieur Jacob ben Jehou qui a déclaré</Line>\n        <Line>ne savoir signifier S. Joseph Abraham, S. Inspecteur</Line>\n        <Line>de Police, l'a signé également, comme faisant</Line>\n        <Line>fonctions d'interprète.</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>donné ./.</Line>\n        <Line>le maire</Line>\n        <Line>P. Lefsepar</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>op<Above>er</Above>é par</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Lefsepar</Line>\n      </Paragraph>\n      <DateLine>\n        <Line>Oran vingt et un</Line>\n        <Line>fevrier mil huit cent trente-sept, le neuf Mars, à</Line>\n      </DateLine>\n      <Paragraph>\n        <Line>neuf heures du matin, devant Nous. Charles-Patent</Line>\n        <Line>Lessepes, Maire, Officier de l'Etat-civil à Oran</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>16° 28.</Line>\n        <Line>MoedKai</Line>\n        <Line>ben Fredj.</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 42.14376304099278,
+  "load_seconds": 2.62500241700036,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 3097493504,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 723,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "980a937cdce75790b8ca6183",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0617.jpg",
+    "canvas_id": "ark:/61561/d46689d6a6d38e0ede568898f16c3fca/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d46689d6a6d38e0ede568898f16c3fca/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d46689d6a6d38e0ede568898f16c3fca",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "SOLER, FRANCISCA"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0617.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "0077fe67a96d99ef79a17c1ea2fa7cf7e39b1ad33aff0de6a0f534e2bbd3147d",
+    "bytes": 659653,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/ea1445d1228c36e50692dc13.png",
+    "page_id": "ea1445d1228c36e50692dc13",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/980a937cdce75790b8ca6183.jpg",
+    "crop_sha256": "9d70419d5702f1e0199165945e0ff1c7089a2e3f40e29830a0cc34780218234d"
+  }
+}

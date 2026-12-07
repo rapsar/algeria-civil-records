@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "1ef6548906d7e8cf7cbd584ea30d88a35d51098d8ebd34536742cfc5acaace6f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e437362e31918e0425a33a2c",
+  "page_id": "9f7e8405f4113ddd53e5fe30",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Marriage records from Oran, Algeria, dated 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>176</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 764</Line>\n        <Line>Luisa</Line>\n        <Line>Amoros</Line>\n        <Line>espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-08-25\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante-neuf le vingt-cinq Août</Line>\n          <Line>à une heure du soir, devant nous Jean Félix Renaud</Line>\n          <Line>(Lebon, maire de la ville d'Oran (Algérie) officier de l'état</Line>\n          <Line>Civil, Sont Comparus, les sieurs Ginès Amoros âgé de</Line>\n          <Line>vingt-six ans, célibataire journalier, domicilié et demeurant</Line>\n          <Line>à Kerganthak faubourg d'Oran, et Miguel Marseilles,</Line>\n          <Line>âgé de quarante trois ans, journalier, domicilié et demeu-</Line>\n          <Line>rant à Oran rue de Mers-el-Kebir; lesquels nous</Line>\n          <Line>ont déclaré, que ce jour d'hui vingt-cinq août à six</Line>\n          <Line>heures du matin la nommée Luisa Amoros, née</Line>\n          <Line>à Oran fille naturelle reconnue du premier déclarant</Line>\n          <Line>et de Demoiselle Teresa Macia, âgée de vingt-deux</Line>\n          <Line>ans, célibataire Couturière domiciliée et demeurant avec</Line>\n          <Line>lui; est décédée au domicile de ses père et mère à</Line>\n          <Line>l'âge de onze mois vingt-sept jours. Et lecture faite</Line>\n          <Line>du présent acte de décès les déclarans ont dit ne savoir</Line>\n          <Line>écrire nous officier de l'état civil, avons signé avec</Line>\n          <Line>le sieur Joseph Salas Interprète en cette mairie.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 765</Line>\n        <Line>Haïsa</Line>\n        <Line>Kalifa</Line>\n        <Line>épouse de</Line>\n        <Line>Id'Israël</Line>\n        <Line>Boasis</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-08-25\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante-neuf le vingt-cinq</Line>\n          <Line>Août à une heure et demie du soir, devant nous Jean</Line>\n          <Line>Félix Renaud (Lebon maire de la ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état-civil, Sont Comparus les sieurs Haïm-</Line>\n          <Line>Baasis, âgé de vingt-sept ans, marchand de comestibles</Line>\n          <Line>domicilié et demeurant à Oran rue d'Austerlitz, et David</Line>\n          <Line>Tubienah, âgé de vingt deux ans, marchand d'Etoffes</Line>\n          <Line>domicilié et demeurant à Oran rue de Zurich; lesquels parlant</Line>\n          <Line>français, nous ont déclaré que hier vingt quatre août à trois</Line>\n          <Line>heures du soir, la nommée Haïsa Kalifa, née à Oran</Line>\n          <Line>épouse du sieur Israël Boasis, âgé de soixante ans,</Line>\n          <Line>sans profession domicilié et demeurant à Oran rue</Line>\n          <Line>d'Austerlitz et mère du premier déclarant est décédée au</Line>\n          <Line>jour du sabbat, nous officier de l'état civil avons signé</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/9f7e8405f4113ddd53e5fe30.png",
+    "sha256": "1ef6548906d7e8cf7cbd584ea30d88a35d51098d8ebd34536742cfc5acaace6f",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.155441,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "2e73bdd778172585573653448bbb4bdd72804e23b97d7937c00ba3345f9c4743",
+    "visual_hash": "9397839f6f172f235052e59675413bb8d803a193dfe0cc723a3162a40ba43c2b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.33941349998349,
+  "load_seconds": 2.207768791995477,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1428307968,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1163,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "67e03d3712309532ee2a831d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0606.jpg",
+    "canvas_id": "ark:/61561/d4c282c7ac65a6657ad5ee6625df0d2f/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d4c282c7ac65a6657ad5ee6625df0d2f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d4c282c7ac65a6657ad5ee6625df0d2f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "CHOURAKI, MESSAOUDA"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0606.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4314,
+    "info_height": 3168,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/67e03d3712309532ee2a831d.jpg",
+      "sha256": "b2b0278bdd08c2f6c6f3a3e7d8176cdd00da642824fa0398940981f62d634d11",
+      "width": 4314,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.14006,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7a76586cfbb52ae013770d64016d43228922cb2e90521c161e69ff26ba98284d",
+      "visual_hash": "b11c98c6a3d6d417e51ef2a8378bc219ec920d6265cf1f615954a94d803272bc",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b2b0278bdd08c2f6c6f3a3e7d8176cdd00da642824fa0398940981f62d634d11",
+    "bytes": 1078379,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/9f7e8405f4113ddd53e5fe30.png",
+    "page_id": "9f7e8405f4113ddd53e5fe30",
+    "side": "right",
+    "crop_box": [
+      2077,
+      0,
+      4314,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/67e03d3712309532ee2a831d.jpg",
+    "crop_sha256": "1ef6548906d7e8cf7cbd584ea30d88a35d51098d8ebd34536742cfc5acaace6f"
+  }
+}

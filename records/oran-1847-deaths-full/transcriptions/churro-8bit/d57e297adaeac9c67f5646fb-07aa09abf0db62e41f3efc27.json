@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "71b8f7472372b8fbb5b312127b471ba96db8f10e1fd2bc323277c167c63b9504",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "07aa09abf0db62e41f3efc27",
+  "page_id": "d57e297adaeac9c67f5646fb",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Marriage records from Oran, Algeria, dated 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 75</Line>\n        <Line>Maria</Line>\n        <Line>Cuda</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>lettre faite. Signé J. Fuch, Schmaluga et</Line>\n          <Line>P. Lenseps, Maire.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Pour Copie Conforme</Line>\n          <Line>L. Maire.</Line>\n          <Line>P. Lenseps</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante sept, le Douze</Line>\n          <Line>Février, à huit heures du matin, devant nous Charles</Line>\n          <Line>Pascal Lenseps, Maire de la Ville d'Oran (Algérie) officier</Line>\n          <Line>de l'état civil, sont comparus les Suivrs Honoré</Line>\n          <Line>Bonifay, âgé dixquante deux ans, pilote, domicilié</Line>\n          <Line>et demeurant à Oran, rue de la Marine, et Jean Claude</Line>\n          <Line>Aimé, âgé de trente cinq ans, peintre en équipe, paysan</Line>\n          <Line>domicilié et demeurant à Oran, rue Napoléon N° 99,</Line>\n          <Line>lesquels nous ont déclaré qu'hier, onze Février présente</Line>\n          <Line>année, à trois heures du soir, la nommée, Maria</Line>\n          <Line>Cuda, native de Mahon, île de Minorque (Espagne)</Line>\n          <Line>cigareuse, célibataire, domiciliée et demeurant, dite rue</Line>\n          <Line>de la Marine, est décidée dans son habitation, à l'âge</Line>\n          <Line>de trente neuf ans, sans aucun autre renseignement.</Line>\n          <Line>Et après lecture du présent acte de décès, les comparans</Line>\n          <Line>ont signé avec nous officier de l'état civil. Signé</Line>\n          <Line>Aimé Jean Claude Bonifay et P. Lenseps</Line>\n          <Line>Maire.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Pour Copie Conforme</Line>\n          <Line>L. Maire.</Line>\n          <Line>P. Lenseps</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 76</Line>\n        <Line>Aaron</Line>\n        <Line>Cohen</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante sept, le douze</Line>\n          <Line>Février à midi, devant Nous Charles Pascal</Line>\n          <Line>Lenseps, Maire de la Ville d'Oran (Algérie)</Line>\n          <Line>Officier de l'état civil, sont comparus les Suivrs</Line>\n          <Line>Haim Cohen, Israélite, natif de cette Ville, âgé</Line>\n          <Line>de vingt deux ans, marchand de combustibles, domicilié</Line>\n          <Line>et demeurant à Oran rue d'antibes N° 37,</Line>\n          <Line>et David Semendj, âgé de trente six ans</Line>\n          <Line>tailleur d'habits, domicilié et demeurant à</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d57e297adaeac9c67f5646fb.png",
+    "sha256": "71b8f7472372b8fbb5b312127b471ba96db8f10e1fd2bc323277c167c63b9504",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.126755,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5c2e0e10e41b9a3157200fa29e553c04cd6255f7c3955e0030fc6dabab784a2b",
+    "visual_hash": "1a3af202288bb2c47ea97d21bd0433fa4ad5d40316ac8b42553c9bcc681998ec",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.25450283300597,
+  "load_seconds": 3.085899583005812,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 749289472,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 950,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "46876dbfa6d291ec9e0777f3",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0202.jpg",
+    "canvas_id": "ark:/61561/00bc58ba2bac498da6b8169767d760a1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-00bc58ba2bac498da6b8169767d760a1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-00bc58ba2bac498da6b8169767d760a1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "CUDA, MARIA"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0202.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/46876dbfa6d291ec9e0777f3.jpg",
+      "sha256": "13d2f3c5a0aebedd24690d4773f74fe8b422ca895fc43038a00a555250ffcdb2",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.100891,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "5011434756ffca09b3ff85dc2e54b9760324e7a1b6b844921d921050e6b8ec88",
+      "visual_hash": "379d58a72fdd32bbccaf6d5ff5735690967e36e4c9aa89462320e6b352e7db07",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "13d2f3c5a0aebedd24690d4773f74fe8b422ca895fc43038a00a555250ffcdb2",
+    "bytes": 928569,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d57e297adaeac9c67f5646fb.png",
+    "page_id": "d57e297adaeac9c67f5646fb",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/46876dbfa6d291ec9e0777f3.jpg",
+    "crop_sha256": "71b8f7472372b8fbb5b312127b471ba96db8f10e1fd2bc323277c167c63b9504"
+  }
+}

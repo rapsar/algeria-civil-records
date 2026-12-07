@@ -1,0 +1,127 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d5b03ee6ac7aa6732185b3abdfad7a3c7ac35a7f365da015654c75758b937d74",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0f65fe3df5c1c279e0fecb32",
+  "page_id": "de40a58ffea74c2940eb80c3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>English</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of paper, likely a cover or flyleaf, with a handwritten number '500' in the left margin. The paper shows signs of folding, creasing, and some minor discoloration.</PhysicalDescription>\n    <Description>Page 500 of a document, possibly a catalogue or index, with a handwritten number '500' in the left margin.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>500</PageNumber>\n    </Header>\n    <Body>\n      <Gap reason=\"unknown\" extent=\"Main content area of the page is blank.\"/>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/de40a58ffea74c2940eb80c3.png",
+    "sha256": "d5b03ee6ac7aa6732185b3abdfad7a3c7ac35a7f365da015654c75758b937d74",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.044922,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0313f9076db42146e80453412903f4aee04c8f05c9a8d9f9cb1221e862e77c6e",
+    "visual_hash": "93630d53599f5806213f01bbcd2dcc34f2358f20397446c21a80f1552b4fe61f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 23.899111749997246,
+  "load_seconds": 2.284988624996913,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1065156608,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 195,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b6c229a1826a4af6fe90c96a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0692.jpg",
+    "canvas_id": "ark:/61561/94bd51bc88a8881e0a6cf7dccb4f1e62/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-94bd51bc88a8881e0a6cf7dccb4f1e62/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-94bd51bc88a8881e0a6cf7dccb4f1e62",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0692.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/b6c229a1826a4af6fe90c96a.jpg",
+      "sha256": "3fb08f683566f9ad331fbe9f606f0e06cae951590057128cca19b5eb0661d4d2",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.051132,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "98005b80dc80d0f8e9b3255c9f8448872fd005ea874d3c89acff854cd53988ab",
+      "visual_hash": "70f379ac140ad3a43340554d58639acc09ea45253a9762e80a5e83895419e388",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "3fb08f683566f9ad331fbe9f606f0e06cae951590057128cca19b5eb0661d4d2",
+    "bytes": 285598,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/de40a58ffea74c2940eb80c3.png",
+    "page_id": "de40a58ffea74c2940eb80c3",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/b6c229a1826a4af6fe90c96a.jpg",
+    "crop_sha256": "d5b03ee6ac7aa6732185b3abdfad7a3c7ac35a7f365da015654c75758b937d74"
+  }
+}

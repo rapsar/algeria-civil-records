@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b852556b657bb0bd77d36c95d9db9d96836229cffa7b2f8226402cb8f134aa20",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "832a80fb47c2cfb3661d493f",
+  "page_id": "d94797ff851d59e9eb0ecd54",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Orléans, dated June 1748.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 350.</Line>\n        <Line>Jose</Line>\n        <Line>Bru.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1748-06-02\">\n        <Paragraph>\n          <Line>Domicilié Maquenar Département du Bas Rhin</Line>\n          <Line>et de dame Catherine Dunal, native de Mussy-</Line>\n          <Line>la-ville (Belgique) âgée de Trente Cinq ans Blan-</Line>\n          <Line>chisseuse et Vendeuse dans l'habitation de ses parents</Line>\n          <Line>au nouveau Kergantraz baulieu d'Oran</Line>\n          <Line>al'âge de Vingt Deux mois, Et après lecture</Line>\n          <Line>du présent acte de Dies les comparans ont</Line>\n          <Line>Signé avec nous Officier de l'Etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Papiery</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lepeyret</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'An mil huit Cent quarante Sept, le Vingt</Line>\n          <Line>trois Juin à neuf heures du matin devant nous Charles</Line>\n          <Line>Pascal Lepespe, Maire de la Ville d'Oran, l'Algérie Officier</Line>\n          <Line>de l'état Civil Sont Comparus les Suivs : Jean Ma-</Line>\n          <Line>rigé de quarante Six ans fo Baigneur demeurant</Line>\n          <Line>au nouveau Kergantraz baulieu de cette ville</Line>\n          <Line>et Jose Guilabert âgé de Trente quatre ans maçon</Line>\n          <Line>demeurant rue d'Antibes No 2 l'un et l'autre de-</Line>\n          <Line>miciliés a Oran, lesquels nous déclaré que le Vingt</Line>\n          <Line>deux Juin courant à neuf heures du matin le</Line>\n          <Line>nommé Jose Bru, natif d'Elche province d'Alicante</Line>\n          <Line>(Espagne) journalier domicilié à Oran époux de Josepha</Line>\n          <Line>Pareno est décédé dans l'habitation conjugal au dit</Line>\n          <Line>Kergantraz route d'Argent à l'âge de Trente ans</Line>\n          <Line>Et après lecture du présent acte de Dies, les compara-</Line>\n          <Line>nts Signé avec nous Officier de l'état Civil et le</Line>\n          <Line>Sieur Charles Dumoulin de cette même</Line>\n          <Line>loge ayant prété Serment nom a Servi d'interprète</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>José Guilabert</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Lepeyret</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 351.</Line>\n        <Line>Hebib.</Line>\n        <Line>Bonpla.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1748-06-02\">\n        <Paragraph>\n          <Line>L'An mil huit Cent quarante Sept, le Vingt</Line>\n          <Line>trois Juin à neuf heures et un quart du matin de-</Line>\n          <Line>vant nous Charles Pascal Lepespe Maire de la Ville d'Oran</Line>\n          <Line>(algérie) Officier de l'état civil Sont comparus</Line>\n          <Line>les Suivrs Mohamed Bonpla âgé de Trente ans</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d94797ff851d59e9eb0ecd54.png",
+    "sha256": "b852556b657bb0bd77d36c95d9db9d96836229cffa7b2f8226402cb8f134aa20",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.211319,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d753738dd08ee9b06dcc141bbc3eb23925d7f59bea8dd00f4a23687400dc42b3",
+    "visual_hash": "ed6e2a888de8524cfc0d6f3c54bc83c4a9420dbe68ad0ec096272ba8fc98c5af",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.119825207977556,
+  "load_seconds": 2.25163449998945,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 2283274240,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1021,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3fbc9f7b6dada9448cd737dc",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0658.jpg",
+    "canvas_id": "ark:/61561/d1657d3902d9abc9682ab13d7334bc0e/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d1657d3902d9abc9682ab13d7334bc0e/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d1657d3902d9abc9682ab13d7334bc0e",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1847",
+      "Nom principal": "BRU, JOSE"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0658.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1847-deaths-full/3fbc9f7b6dada9448cd737dc.jpg",
+      "sha256": "e515df2fa20b3bf2d57dc2be7071c142ea6a02715494dec30bd3fe3456e89487",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.196884,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c45510d5fe13a1e10377f3c4ba2eb818ea01acdc76ff77bcbca7513b303c7fee",
+      "visual_hash": "fa15ad6036f38752234ba757df83c36b59327d8016bd84a5c2f071a1f75d95d4",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e515df2fa20b3bf2d57dc2be7071c142ea6a02715494dec30bd3fe3456e89487",
+    "bytes": 1177825,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1847-deaths-full/d94797ff851d59e9eb0ecd54.png",
+    "page_id": "d94797ff851d59e9eb0ecd54",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1847-deaths-full/3fbc9f7b6dada9448cd737dc.jpg",
+    "crop_sha256": "b852556b657bb0bd77d36c95d9db9d96836229cffa7b2f8226402cb8f134aa20"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f38bee95a8e896d8f0c2604dcb5b0dc00afafb865552769ba92faa14cd319045",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "878adab25dafba0861af34a4",
+  "page_id": "d52ace138dcc23cbb5e4876e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page from a French notarial register, likely from the 19th century, detailing acts of death or similar legal declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>25</PageNumber>\n      <FolioNumber>19</FolioNumber>\n    </Header>\n    <Body>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Amsalem, âgé de trente ans, Bijoutier, demeurant impasse</Line>\n          <Line>Wagram, N° 11.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Et a déclaré qui en est le père, Signé avec nous; et le</Line>\n          <Line>témoin Salomon Amsalem a déclaré ne savoir Signer, après qu'il</Line>\n          <Line>leur a été fait lecture du présent acte de décès; et le Sieur Joseph</Line>\n          <Line>Abraham, Sous-Inspecteur de Police, faisant fonction d'Interprète,</Line>\n          <Line>à également Signé avec nous, Officier de l'Etat-Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 88.</Line>\n        <Line>Micoud Antoine</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1839-05-04\">\n        <DateLine>\n          <Line>L'an Mil huit Cent trente Sept, le quatre Mai, à une</Line>\n          <Line>heure de relevée; Devant nous, Charles Pascal Lefebvre, Maire,</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Officier de l'Etat-Civil à Oran (Afrique), Som Comparut:</Line>\n          <Line>Les Sieurs Lavarello (André), âgé de cinquante huit ans, propriétaire,</Line>\n          <Line>demeurant Impasse de la Douane, N° 2; et Parulieu Jean, âgé</Line>\n          <Line>de trente huit ans, Voiturier, demeurant Rue d'Orléans, N° 5. —</Line>\n          <Line>Lesquels nous ont déclaré qu'hier, à deux heures et demie de relevée,</Line>\n          <Line>est décédé dans son domicile au Village Kerguantta, Banlieue</Line>\n          <Line>d'Oran, le nommé Micoud (Antoine), âgé de trente un ans,</Line>\n          <Line>Maçon, né à Nouailles (Creuse), fils de Jean, et de</Line>\n          <Line>Genériè Gouni.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Et ont les Comparans déclaré ne savoir Signer, après</Line>\n          <Line>qu'il leur a été donné lecture du présent acte de décès, que nous</Line>\n          <Line>avons Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire,</Line>\n          <Line>P. Lefebvre</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "elapsed_seconds": 37.7699851669895,
+  "load_seconds": 2.1139249999978347,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 3163373568,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 827,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e8d2fddbe6bcd7e21756314c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0631.jpg",
+    "canvas_id": "ark:/61561/9052fe2b1171834b9a0930bdac084815/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9052fe2b1171834b9a0930bdac084815/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9052fe2b1171834b9a0930bdac084815",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1837",
+      "Nom principal": "MICOUD, ANTOINE"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0631.jpg/full/max/0/default.jpg",
+    "image_api_version": 3,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "sha256": "bb262e50ed3fa0827f52c762a2a63be282398cd215211c9135849d0aed419afa",
+    "bytes": 858417,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1837-deaths-full/d52ace138dcc23cbb5e4876e.png",
+    "page_id": "d52ace138dcc23cbb5e4876e",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1837-deaths-full/e8d2fddbe6bcd7e21756314c.jpg",
+    "crop_sha256": "f38bee95a8e896d8f0c2604dcb5b0dc00afafb865552769ba92faa14cd319045"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c676e749e61c88c2e53b6905d30cfd260b10828e7fa512856a4ac1cea8c051d7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "18072cb63d5786a900b4ff9c",
+  "page_id": "9f72818b32c7f0730294c06f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, concerning a marriage or related matter.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>177</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- n°517</Line>\n        <Line>Pierre</Line>\n        <Line>Reynaud.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Département du Doubs, rentier, domicilié et</Line>\n          <Line>demeurant à Paris, département de la Seine, âgé de</Line>\n          <Line>quarante cinq ans, est décédé dans son habitation, à l'âge de</Line>\n          <Line>quarante neuf ans. Et leçons faite du présent acte de</Line>\n          <Line>décès, les Comparans ont signé avec nous Officiers de l'état</Line>\n          <Line>civil, approuvé une signature rayée nulle.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L. Balard J. Pujos</Line>\n          <Line>P. Cettepoy</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante six, le</Line>\n          <Line>Vingt Sept Juillet, à une heure et demie, devant nous</Line>\n          <Line>Charles Pascal Lepys, Maire de la ville d'Oran (Algérie)</Line>\n          <Line>Officiers de l'état civil, sont comparus les suivis Henri Peyrouze</Line>\n          <Line>âgé de vingt cinq ans, cavalier au Deuxième régiment de</Line>\n          <Line>Hussards, premier escadron, en garnison à Kerganthat,</Line>\n          <Line>banlieue d'Oran, et Frédéric Martin</Line>\n          <Line>âgé de vingt cinq ans, boulanger, domicilié et demeu-</Line>\n          <Line>rant à Oran, rue Philippe, lesquels nous ont</Line>\n          <Line>déclaré que aujourd'hui, Vingt Sept Juillet, présente</Line>\n          <Line>année, à six heures du matin, le nommé Louise</Line>\n          <Line>Reynaud, née de Lamure, déporté de l'île de</Line>\n          <Line>l'île de Bourbon, domicilié et demeurant à</Line>\n          <Line>Kerganthat, banlieue d'Oran, épouse légitime de</Line>\n          <Line>Marianne Ferrand, née de Cannes, département</Line>\n          <Line>du Var, âgée de quarante sept ans, sans profession</Line>\n          <Line>est décédé au domicile conjugal, à l'âge de cinquante</Line>\n          <Line>ans. Et leçons faite du présent acte de</Line>\n          <Line>décès, les Comparans ont signé avec nous</Line>\n          <Line>Officiers de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Martin</Line>\n          <Line>P. Cettepoy</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- n°518.</Line>\n        <Line>Antonio</Line>\n        <Line>Morono.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cents quarante six, le Vingt Sept Juillet à une</Line>\n          <Line>heure et demie, devant nous Charles Pascal Lepys</Line>\n          <Line>Maire de la ville d'Oran (Algérie) Officiers de l'état civil,</Line>\n          <Line>sont comparus les suivis, Manuel Martinez, natal de</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/9f72818b32c7f0730294c06f.png",
+    "sha256": "c676e749e61c88c2e53b6905d30cfd260b10828e7fa512856a4ac1cea8c051d7",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.182663,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d944cf29769f889932609f8f1f3e6ae78ade7115782d673617de9806e1a3d286",
+    "visual_hash": "1d3d087c15a4e1d74f723a376b4302e48a7c86ddaccc206d0016e925d366bd37",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.58851833301014,
+  "load_seconds": 3.1480161669896916,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1216741376,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1007,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "51ee73eda13bfa3577ebff3c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0418.jpg",
+    "canvas_id": "ark:/61561/321b5e4520860ebe062647cac5e33c99/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-321b5e4520860ebe062647cac5e33c99/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-321b5e4520860ebe062647cac5e33c99",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1846",
+      "Nom principal": "KARSENTI, MAKLOUF"
+    },
+    "declared_width": 4315,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S230/DAFANCAOM02_ALGEC00S230_0418.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4315,
+    "info_height": 3168,
+    "width": 4315,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1846-deaths-full/51ee73eda13bfa3577ebff3c.jpg",
+      "sha256": "bd8ce3ff8e97ec84d4824b1b28817b994954b280ec65e1469a0556ddec0dcec0",
+      "width": 4315,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.186966,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3918108e27f5c59ccd5dbe5576d0a050b5c12c8a64526d0ff8a53460bfa6b18b",
+      "visual_hash": "3f05d74977db1affc6ba9921aaf481f4b67c48f901809f29689c392e185b9335",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "bd8ce3ff8e97ec84d4824b1b28817b994954b280ec65e1469a0556ddec0dcec0",
+    "bytes": 1190533,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1846-deaths-full/9f72818b32c7f0730294c06f.png",
+    "page_id": "9f72818b32c7f0730294c06f",
+    "side": "right",
+    "crop_box": [
+      2077,
+      0,
+      4315,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1846-deaths-full/51ee73eda13bfa3577ebff3c.jpg",
+    "crop_sha256": "c676e749e61c88c2e53b6905d30cfd260b10828e7fa512856a4ac1cea8c051d7"
+  }
+}
