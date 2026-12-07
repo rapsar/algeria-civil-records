@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "62bcc1721353c8c46a0d050479258ff8cd303db3d9a136d2b36251188b85aa17",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5fbbcb78f5cdedfe32030272",
+  "page_id": "07cf1dd33d90663376831729",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from Oran, Algeria, dated September 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 744</Line>\n        <Line>Manuel</Line>\n        <Line>Para.</Line>\n        <Line>Espegeval.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-09-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit Septembre à sept</Line>\n          <Line>heures du matin, devant nous. Pierre Nicolas Edouard David,</Line>\n          <Line>adjoint au maire de la ville d'Oran, Algérie, délégué pour remplir</Line>\n          <Line>les fonctions d'officier d'Etat civil par emplacement du maire, en</Line>\n          <Line>Comparant le sieur Jose Para, ouléf Yelby, âgé de vingt quatre</Line>\n          <Line>ans, journalier, domicilié à Oran, placeau de</Line>\n          <Line>l'arsenal, lequel nous a déclaré qu'il le jour d'hier vingt sept Septembre</Line>\n          <Line>environ à trois heures du matin, s'est nu dans son habitation en</Line>\n          <Line>raison du sens féminin, qu'il nous présente le licencié de commerce</Line>\n          <Line>avec lui, et donne l'enfant légitime de Madame Françoise Bella, native du même lieu que le maudit, âgé</Line>\n          <Line>de douze trois ans, sans profession, son épouse légitime de commerce</Line>\n          <Line>avec lui, et le sieur Ciprian Amorot, âgé de cinquante</Line>\n          <Line>ans, journalier, et Jose Compagné, âgé de soixante quatre ans, journalier</Line>\n          <Line>Tous les deux domiciliés à Oran même lieu que le</Line>\n          <Line>déclarant, sans profession, et l'article faits du présent acte les comparons ont dit</Line>\n          <Line>ne savoir écrire, nous officier d'Etat civil avons signé avec les sieurs</Line>\n          <Line>secrétaires Valensié, interprètes en lettres majuscules</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>M Valensié</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 745</Line>\n        <Line>Maria Teresa</Line>\n        <Line>Tomé</Line>\n        <Line>ouélo Espagnolet.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-09-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent Cinquante huit Septembre à huit</Line>\n          <Line>heures du matin, devant nous Pierre Nicolas Edouard David, adjoint</Line>\n          <Line>au maire de la ville d'Oran, Algérie, délégué pour remplir les fonctions</Line>\n          <Line>d'officier d'Etat civil par emplacement du maire, en Comparant le sieur</Line>\n          <Line>Antonio Tomé, ouléf de Gibraltar, profession anglaise, âgé</Line>\n          <Line>de trente neuf ans, mineur, domicilié à Oran rue moustapha,</Line>\n          <Line>lequel nous a déclaré qu'il le vingt six Septembre au courant à quatre</Line>\n          <Line>heures du soir, s'est nu dans son habitation en raison du sens féminin,</Line>\n          <Line>qu'il nous présente le licencié de vingt quatre ans, sans profession,</Line>\n          <Line>son épouse légitime domicilié avec lui, et donne l'enfant légitime de</Line>\n          <Line>Maria Teresa, en présence de l'officier d'Etat civil, et comparons</Line>\n          <Line>les sieurs François Barthet, Capitaine de Reale, âgé de soixante ans,</Line>\n          <Line>domicilié à Oran même lieu, et Jean Baptiste</Line>\n          <Line>Podesta, négociant, âgé de quarante quatre ans, domicilié</Line>\n          <Line>à Oran même lieu, et l'article faits du présent acte les comparons</Line>\n          <Line>ont signé avec les sieurs</Line>\n          <Line>Valensié, interprètes en lettres majuscules</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Antonio Tomé</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>713 Podestas</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/07cf1dd33d90663376831729.png",
+    "sha256": "62bcc1721353c8c46a0d050479258ff8cd303db3d9a136d2b36251188b85aa17",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.081604,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "91fa7a8f2c5bd186e5b203d5c3121e0feef3a9fd0ebbb8de902601612bf4d9d4",
+    "visual_hash": "e5dfc8c5a3134b4b89ecf17f02ec9f6453fab009ee81be488de99405481a68f3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 50.332141207996756,
+  "load_seconds": 2.4346810409988393,
+  "peak_mlx_bytes": 6090294675,
+  "process_peak_rss_bytes": 1181220864,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1241,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "fc1f3e39a702d93d63ae47dc",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0069.jpg",
+    "canvas_id": "ark:/61561/b8b0e711cd90a315cfe3d2a96ee6cf85/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b8b0e711cd90a315cfe3d2a96ee6cf85/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b8b0e711cd90a315cfe3d2a96ee6cf85",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "VARA, MANUELLA"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0069.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/fc1f3e39a702d93d63ae47dc.jpg",
+      "sha256": "f2742fe6f56b07eaa88ec5ac2dedde449111a08a9036fb6a90b9173f002f2609",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.072479,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "bbea5a07918f0120d0cfe084c81ee23619e24d7c12a3638821a399ac2cc46082",
+      "visual_hash": "01c4bc40e45f50b5b008be3f9c518b765e12072244ac62832bc1bc75efba6707",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f2742fe6f56b07eaa88ec5ac2dedde449111a08a9036fb6a90b9173f002f2609",
+    "bytes": 777041,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/07cf1dd33d90663376831729.png",
+    "page_id": "07cf1dd33d90663376831729",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2321,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/fc1f3e39a702d93d63ae47dc.jpg",
+    "crop_sha256": "62bcc1721353c8c46a0d050479258ff8cd303db3d9a136d2b36251188b85aa17"
+  }
+}

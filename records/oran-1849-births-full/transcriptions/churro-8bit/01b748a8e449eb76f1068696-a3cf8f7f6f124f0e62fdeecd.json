@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "12f3540a46570c05157faf217058fd55b06a64db4c1c7bc3db6fe25e858726b4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a3cf8f7f6f124f0e62fdeecd",
+  "page_id": "01b748a8e449eb76f1068696",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <Language>Arabic</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before a notary in Oran, Algeria, concerning the birth of a child and other matters.</Description>\n    <Script>Latin</Script>\n    <Script>Arabic</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>41</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 654.</Line>\n        <Line>Hassen</Line>\n        <Line>Brahim</Line>\n        <Line>contanguis</Line>\n        <Line>Brahim</Line>\n        <Line>Mohamed ben hadj hassen</Line>\n        <Line>محمد بن حسن</Line>\n        <Line>Le Maire</Line>\n        <Line>J.P. Renaud (Lebouc)</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Kerganthab, faubourg d'Oran, lequel nous a déclaré,</Line>\n        <Line>qu'il, à vingt trois Aout, à trois heures du matin,</Line>\n        <Line>il est né en son domicile, un enfant du sexe féminin,</Line>\n        <Line>qu'il nous présente, et auquel il déclare vouloir donner</Line>\n        <Line>le prénom de Thérèse, déclarant l'avoir eu de dame</Line>\n        <Line>Marie Louise Hembert, sans profession, âgée de</Line>\n        <Line>vingt quatre ans, son épouse, demeurant avec lui. Les</Line>\n        <Line>dits présentation et déclaration faite en présence du sieur</Line>\n        <Line>François Gibbal, âgé de quarante cinq ans, Poisson</Line>\n        <Line>demeurant à Oran Boulevard du Maroc, et Victor</Line>\n        <Line>Poulain, âgé de trente quatre ans, Colon, domicilié et</Line>\n        <Line>demeurant à Saint Claude province d'Oran, le premier</Line>\n        <Line>témoin. Et le tout fait de prétexte</Line>\n        <Line>acte de naissance le déclarant à dire ne savoir</Line>\n        <Line>écrit, les témoins ont signé avec nous, officier</Line>\n        <Line>de l'état civil.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Gibbal Poulain</Line>\n        <Line>Le Maire</Line>\n        <Line>J.P. Renaud Chébius</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante neuf, à vingt</Line>\n        <Line>quatre Aout, à deux heures du soir, devant nous</Line>\n        <Line>Jean Félix Bernard (Lebouc), Maire de la ville d'Oran (Algérie)</Line>\n        <Line>officier de l'état civil, a comparu, le sieur Mohammed hadj</Line>\n        <Line>Hassen, Contanguis, assesseur près le tribunal de première instance</Line>\n        <Line>d'Oran, y domicilié et demeurant rue Mont Chabas, âgé de</Line>\n        <Line>cent ans; lequel nous a déclaré que le vingt un Aout courant</Line>\n        <Line>à trois heures du soir, il est né en son domicile, un enfant du sexe</Line>\n        <Line>masculin qu'il nous présente, et auquel il déclare vouloir donner</Line>\n        <Line>le prénom de Hassen, déclarant l'avoir eu de dame Fatima Elaouda,</Line>\n        <Line>sans profession, âgée de vingt huit ans, son épouse demeurant</Line>\n        <Line>avec lui. Les dits présentation et déclaration faite en présence</Line>\n        <Line>des sieurs Hamouda Mohammed, âgé de cinquante ans</Line>\n        <Line>propriétaire, demeurant à Oran rue de la Monnaie</Line>\n        <Line>et Ali Merzouka, âgé de quarante ans, ancien</Line>\n        <Line>huiphte d'Oran, y demeurant rue Philippe, placé dans</Line>\n        <Line>domicile en cette Ville. Et, la cure faite de prétexte</Line>\n        <Line>acte de naissance le premier témoin a déclaré ne savoir</Line>\n        <Line>écrit, les autres</Line>\n        <Line>Comparans ont signé avec nous officier de l'état civil, tous</Line>\n        <Line>parlant français.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Mohamed ben hadj hassan محمد بن حسن</Line>\n        <Line>J.P. Le Maire</Line>\n        <Line>J.P. Renaud (Lebouc)</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/01b748a8e449eb76f1068696.png",
+    "sha256": "12f3540a46570c05157faf217058fd55b06a64db4c1c7bc3db6fe25e858726b4",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.143875,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "adb52306a44d2e9ece9e4bec7e927ae48d7fe6aec55367016a14e0f75baf9326",
+    "visual_hash": "72c4c30720223896067ce8e8889ae5e4b8ccd2887516f6c9e8d085783b1d5fb3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.76821462495718,
+  "load_seconds": 2.198733875004109,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2070872064,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1209,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "55b981fe694207c6956c89fc",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0261.jpg",
+    "canvas_id": "ark:/61561/f6b7baa5012148012390481695e78622/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f6b7baa5012148012390481695e78622/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f6b7baa5012148012390481695e78622",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "SOL, THERESE"
+    },
+    "declared_width": 4481,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0261.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4481,
+    "info_height": 3104,
+    "width": 4481,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/55b981fe694207c6956c89fc.jpg",
+      "sha256": "fe473973e597017939445fe9103092eaf554ca145a4aeb7dc426cf5c2d49584d",
+      "width": 4481,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.156799,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6049140b0008a067f0517cd40c07e783fc057e4a6245e37085f664d9be41babd",
+      "visual_hash": "e5f6384c3aab95a55acd83e669eeb853d16eae2c9463095eb77bded23be943d8",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fe473973e597017939445fe9103092eaf554ca145a4aeb7dc426cf5c2d49584d",
+    "bytes": 1207664,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/01b748a8e449eb76f1068696.png",
+    "page_id": "01b748a8e449eb76f1068696",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2320,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/55b981fe694207c6956c89fc.jpg",
+    "crop_sha256": "12f3540a46570c05157faf217058fd55b06a64db4c1c7bc3db6fe25e858726b4"
+  }
+}

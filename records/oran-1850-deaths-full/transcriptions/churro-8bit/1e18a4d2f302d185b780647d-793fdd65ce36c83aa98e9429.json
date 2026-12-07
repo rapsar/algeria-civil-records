@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5e8a67237bc2229270cbb8b5dd544797ac1363fb77198673a6474231d02b3baa",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "793fdd65ce36c83aa98e9429",
+  "page_id": "1e18a4d2f302d185b780647d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Ouan, dated November 1858, detailing the parties involved and the marriage ceremony.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1177</Line>\n        <Line>Miloud</Line>\n        <Line>bon</Line>\n        <Line>Himau</Line>\n        <Line>Indigène</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-18\">\n        <Paragraph>\n          <Line>L’an mil huit cent cinquante, le Dix huit</Line>\n          <Line>Novembre à deux heures après midi, Devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, adjoint délégué pour</Line>\n          <Line>exécuter les fonctions de Maire et officier de l’Etat Civil</Line>\n          <Line>de la Ville d’Ouan, sont comparus les nommés Antoine</Line>\n          <Line>Boumii, âgé de Vingt cinq ans, sergent infirmier major</Line>\n          <Line>à l’hôpital militaire d’Ouan, et Georges Victor Bonarthe,</Line>\n          <Line>âgé de Vingt quatre ans, Caporal infirmier major à</Line>\n          <Line>l’hôpital susdit, tous deux y demeurant, lesquels</Line>\n          <Line>nous ont déclaré que le nommé <Emphasis type=\"underline\">Miloud bon</Emphasis></Line>\n          <Line><Emphasis type=\"underline\">Himau Indigène</Emphasis>, sans autres renseigne-</Line>\n          <Line>ments, est décédé hier Dix Sept Novembre</Line>\n          <Line>courant à l’hôpital militaire susdit.</Line>\n          <Line>Et lecture faite du présent acte de décès,</Line>\n          <Line>les Comparants ont signé avec nous Offi-</Line>\n          <Line>cier de l’Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’Adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1178</Line>\n        <Line>François Loubens</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-18\">\n        <Paragraph>\n          <Line>L’an mil huit cent cinquante le Dix huit</Line>\n          <Line>Novembre à deux heures et demie après midi, Devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour exécuter les fonctions de Maire et officier de l’Etat</Line>\n          <Line>Civil de la Ville d’Ouan, sont comparus les nommés</Line>\n          <Line>Antoine Boumii, âgé de Vingt cinq ans, sergent infir-</Line>\n          <Line>mier major à l’hôpital militaire d’Ouan, et Georges</Line>\n          <Line>Victor Bonarthe, âgé de Vingt quatre ans, Caporal</Line>\n          <Line>infirmier major au dit hôpital, tous deux y de-</Line>\n          <Line>meurant, lesquels nous ont déclaré que le nommé</Line>\n          <Line>François Loubens, âgé de Vingt neuf ans,</Line>\n          <Line>Natif de Boulouze (Haute Garonne) fils de feu</Line>\n          <Line>Pierre, et de Catherine Gayral, Chasseur au 1er</Line>\n          <Line>Bataillon léger d’Afrique, septième Compagnie,</Line>\n          <Line>est décédé hier 10 en Septembre courant à</Line>\n          <Line>l’hôpital militaire susdit. Et lecture faite du</Line>\n          <Line>présent acte de décès, les Comparants ont</Line>\n          <Line>signé avec nous Officier de l’Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/1e18a4d2f302d185b780647d.png",
+    "sha256": "5e8a67237bc2229270cbb8b5dd544797ac1363fb77198673a6474231d02b3baa",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.172104,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "65aa747434bfe8aac0fd4976257de0136fd740a9b5f8ca81d10cf6398b814337",
+    "visual_hash": "fd2b4a91d46a6054d6fa3eaf6b14d6c1b00b45b5c6bccc2970f45f67b9be1058",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.28400108299684,
+  "load_seconds": 2.5273357079713605,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 2249211904,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1115,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "af3bd5e9e6954d31e18897fe",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0641.jpg",
+    "canvas_id": "ark:/61561/90defa9caf208d06239c3c4ece521d69/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-90defa9caf208d06239c3c4ece521d69/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-90defa9caf208d06239c3c4ece521d69",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "VINCENT, ANTOINE"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0641.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/af3bd5e9e6954d31e18897fe.jpg",
+      "sha256": "fb3ed6a00295ec96c242e8c30160106d0a00b34472875a4f1b33e9d250c5615b",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.169739,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e8602fddcc60cefce2da85604387baed4e3d0e358b3f03840d5618458dd3313a",
+      "visual_hash": "29c8fa4aa0858466e1e9cb6e7f062948546fadb749dd0ea9f4182a1a30253c8c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fb3ed6a00295ec96c242e8c30160106d0a00b34472875a4f1b33e9d250c5615b",
+    "bytes": 1162022,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/1e18a4d2f302d185b780647d.png",
+    "page_id": "1e18a4d2f302d185b780647d",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/af3bd5e9e6954d31e18897fe.jpg",
+    "crop_sha256": "5e8a67237bc2229270cbb8b5dd544797ac1363fb77198673a6474231d02b3baa"
+  }
+}

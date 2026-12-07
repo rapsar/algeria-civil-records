@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "983946643b9d00fdc06979b7b920118264a89a16fa5a8dcd3041fc50d90582b8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c50ca136ad2dc8aa541b6568",
+  "page_id": "18bc13ac26085c270d936bf7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a notarial record book.</PhysicalDescription>\n    <Description>Notarial record of marriage declarations from Oran, Algeria, dated November 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>100</PageNumber>\n      <FolioNumber>f. 16 R</FolioNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>n° 1939.</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Pascuala</Line>\n        <Line>Garcia</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-12\">\n        <Paragraph>\n          <Line>L'an Mil huit cent quarante neuf, le douze</Line>\n          <Line>Novembre, à sept heures trente minutes du matin,</Line>\n          <Line>devant Monsieur Jean Renaud Lebon, Maire</Line>\n          <Line>de la ville d'Oran, Algérie, officier de l'état civil</Line>\n          <Line>sont comparus, les Sieurs Pedro Aranda, aigé dix-huit</Line>\n          <Line>quatre ans, journalier, domicilié et demeurant à Oran, rue de Lodi</Line>\n          <Line>&amp; André Sanchez Ynnalier, aigé dix-huit quatre ans.</Line>\n          <Line>domicilié et demeurant à Oran, rue Napoléon; lesquels par-</Line>\n          <Line>lant français, nous ont déclaré que la nommée Pascuala</Line>\n          <Line>Garcia, originaire de Carthagène, épouse legitime de</Line>\n          <Line>defunt Florencio, journalier est décédée avant hier dix</Line>\n          <Line>Novembre courant à la Mosquée de Kugantah, à l'âge</Line>\n          <Line>de quarante ans, à six heures de l'après midi.</Line>\n          <Line>Et luthée faite du présent acte de décès, les</Line>\n          <Line>Comparans ont déclaré ne savoir Signer, en Com-</Line>\n          <Line>prendre, Mons officier de l'état civil, avons Seul</Line>\n          <Line>Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. P. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>n°. 1940.</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Abraham</Line>\n        <Line>Sidon</Line>\n        <Line>onc.</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Israëlite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-12\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le douze novembre à</Line>\n          <Line>sept heures quarante minutes du matin, devant Monsieur</Line>\n          <Line>Jean Renaud Lebon, maire de la Ville d'Oran (algérie)</Line>\n          <Line>officier de l'état civil, sont comparus Sieurs Maïdin,</Line>\n          <Line>Moustapha, interprète choues, aigé de vingt deux ans, domicilié</Line>\n          <Line>et demeurant à Oran, rue Sedimane, &amp; Hein Sidon, chapelier,</Line>\n          <Line>aigé de trente deux ans, demeurant à Oran, impasse d'Alm, lesquels</Line>\n          <Line>par la suite de la question, nous ont déclaré que le nommé Abraham</Line>\n          <Line>Sidon, fils legitime du second Sieur Maïdin de dame Messouda</Line>\n          <Line>Cohen, son épouse, est décédé le dix novembre courant</Line>\n          <Line>à l'âge de quinze mois, au domicile de ses auteurs, impasse</Line>\n          <Line>d'Alm, à cinq heures de l'après midi, et l'acte de</Line>\n          <Line>décès faites de dix les Comparans ont signé avec</Line>\n          <Line>le notaire officier de l'état civil, approuvé par moi aigé</Line>\n          <Line>Costume nul.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>Moustapha J. P. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/18bc13ac26085c270d936bf7.png",
+    "sha256": "983946643b9d00fdc06979b7b920118264a89a16fa5a8dcd3041fc50d90582b8",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.220718,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b93e3b2097e632cc81cc8fcfd46b178e61b8178feb07f7839ce784c1a6872ff5",
+    "visual_hash": "a8f01d93538f1895093bcaec0f53653db347e0374bfe2f657952c7df1abd528e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.37656483304454,
+  "load_seconds": 2.0578604170004837,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1463451648,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1223,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "132dcf65935c6105a0c3abbf",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0071.jpg",
+    "canvas_id": "ark:/61561/fe39a0f42b98d2de38c5849e208fe6ee/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-fe39a0f42b98d2de38c5849e208fe6ee/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-fe39a0f42b98d2de38c5849e208fe6ee",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "SIDON, ABRAHAM"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0071.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4314,
+    "info_height": 3168,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/132dcf65935c6105a0c3abbf.jpg",
+      "sha256": "4ba8bc7cb1a5b1e3a5646451bfec253ceb64c3b39a067c04cd4114e8c5718eb3",
+      "width": 4314,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.204269,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "67a340a9938882120e68fe1b77b7891869c33b0f5e69b32ad4a1b4173cea10d1",
+      "visual_hash": "ed6e91ae354d7e3f1d59f83745219aa872b9bf5e33aab74c481c02b6a280f74e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4ba8bc7cb1a5b1e3a5646451bfec253ceb64c3b39a067c04cd4114e8c5718eb3",
+    "bytes": 1208041,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/18bc13ac26085c270d936bf7.png",
+    "page_id": "18bc13ac26085c270d936bf7",
+    "side": "right",
+    "crop_box": [
+      2077,
+      0,
+      4314,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/132dcf65935c6105a0c3abbf.jpg",
+    "crop_sha256": "983946643b9d00fdc06979b7b920118264a89a16fa5a8dcd3041fc50d90582b8"
+  }
+}

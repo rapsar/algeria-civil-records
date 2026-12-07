@@ -1,0 +1,127 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "858cda8e8c5b1bafd47a2facc780c40adf1bdafc6b62fa324563ad49a992a54a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "36dd4e109041c7f9957d939f",
+  "page_id": "b73abc3e479e5636f2c0365f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page on ruled paper.</PhysicalDescription>\n    <Description>Page 2 of a register, likely an electoral or administrative record, listing names, dates, and possibly other details.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>2</PageNumber>\n    </Header>\n    <Body>\n      <Table>\n        <TableRow>\n          <TableCell role=\"header\">\n            <Line>N° des</Line>\n            <Line>Rolles</Line>\n          </TableCell>\n          <TableCell role=\"header\">\n            <Line>Noms et</Line>\n            <Line>Prénoms</Line>\n          </TableCell>\n          <TableCell role=\"header\">\n            <Line>Dates de</Line>\n            <Line>Artes</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>172</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Bauzaf matien Jean</Line>\n          </TableCell>\n          <TableCell>\n            <Line>13 Février 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>193</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Baron Jean Marie</Line>\n          </TableCell>\n          <TableCell>\n            <Line>23 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>196</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Buret Théodore</Line>\n          </TableCell>\n          <TableCell>\n            <Line>23 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>208</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Boulage Pierre</Line>\n          </TableCell>\n          <TableCell>\n            <Line>28 Mars 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>210</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Bandine Pierre</Line>\n          </TableCell>\n          <TableCell>\n            <Line>28 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>235</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Besse françois</Line>\n          </TableCell>\n          <TableCell>\n            <Line>13 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>237</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Benoit Antoine</Line>\n          </TableCell>\n          <TableCell>\n            <Line>16 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>250</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Borga coucha</Line>\n          </TableCell>\n          <TableCell>\n            <Line>18 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>254</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Boutier Raymond</Line>\n          </TableCell>\n          <TableCell>\n            <Line>20 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>269</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Barut memouna</Line>\n          </TableCell>\n          <TableCell>\n            <Line>26 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>283</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Beclard Jean</Line>\n          </TableCell>\n          <TableCell>\n            <Line>31 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>285</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Bejas françois</Line>\n          </TableCell>\n          <TableCell>\n            <Line>31 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>291</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Brocas Jean</Line>\n          </TableCell>\n          <TableCell>\n            <Line>2 Avril 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>301</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Barstero Giovanni</Line>\n          </TableCell>\n          <TableCell>\n            <Line>7 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>307</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Bayol. Eugène Joseph</Line>\n          </TableCell>\n          <TableCell>\n            <Line>9 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>315</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Beal Jean</Line>\n          </TableCell>\n          <TableCell>\n            <Line>11 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>320</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Baril Guillaume</Line>\n          </TableCell>\n          <TableCell>\n            <Line>12 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>344</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Biazzo philippe</Line>\n          </TableCell>\n          <TableCell>\n            <Line>20 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>353</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Blasco manuel</Line>\n          </TableCell>\n          <TableCell>\n            <Line>26 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>363</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Bucher, Elie. Joseph. Ignace françois.</Line>\n          </TableCell>\n          <TableCell>\n            <Line>1 Mai 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>371</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Brionnes francesco.</Line>\n          </TableCell>\n          <TableCell>\n            <Line>3 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>380</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Bertaud pierre.</Line>\n          </TableCell>\n          <TableCell>\n            <Line>7 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>382</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Bonjean nicolas</Line>\n          </TableCell>\n          <TableCell>\n            <Line>7 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>384</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Baratiart Jean</Line>\n          </TableCell>\n          <TableCell>\n            <Line>11 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>391</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Bottela Jose Mariano.</Line>\n          </TableCell>\n          <TableCell>\n            <Line>18 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>403</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Baille Jean</Line>\n          </TableCell>\n          <TableCell>\n            <Line>21 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>409</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Belmonte tzenitario.</Line>\n          </TableCell>\n          <TableCell>\n            <Line>27 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>428</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Brugada francisca.</Line>\n          </TableCell>\n          <TableCell>\n            <Line>29 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>434</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Bernard. quastasie. benoît.</Line>\n          </TableCell>\n          <TableCell>\n            <Line>2 Juin 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>447</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Bourraset. Jean. Georges.</Line>\n          </TableCell>\n          <TableCell>\n            <Line>5 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>456</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Berenguer Llora Antonia.</Line>\n          </TableCell>\n          <TableCell>\n            <Line>6 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>471</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Blasco Ramona</Line>\n          </TableCell>\n          <TableCell>\n            <Line>9 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n        <TableRow>\n          <TableCell>\n            <Line>693</Line>\n          </TableCell>\n          <TableCell>\n            <Line>Botras maria.</Line>\n          </TableCell>\n          <TableCell>\n            <Line>14 <Deletion>12</Deletion> 1849.</Line>\n          </TableCell>\n        </TableRow>\n      </Table>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-death-index-full/b73abc3e479e5636f2c0365f.png",
+    "sha256": "858cda8e8c5b1bafd47a2facc780c40adf1bdafc6b62fa324563ad49a992a54a",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.138733,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "56eade1608453f0e81ccb36a001551a522bd214ae7a76f2ff93dcfa176543b1b",
+    "visual_hash": "dbd9f35db1f31c718cc766ed186f875f5f64232413a25e1785245d2fc34d19ed",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 87.55008079204708,
+  "load_seconds": 2.172790541953873,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 3257974784,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 2754,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "dd12e7b5cd53e516877a3cc5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0633.jpg",
+    "canvas_id": "ark:/61561/98b6c0a6fe353dc40f5b396bcbe38f8f/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-98b6c0a6fe353dc40f5b396bcbe38f8f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-98b6c0a6fe353dc40f5b396bcbe38f8f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Table annuelle des décès",
+      "Date du registre": "1849"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0633.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-death-index-full/dd12e7b5cd53e516877a3cc5.jpg",
+      "sha256": "3619563f4c58a659ce62601beab856004b357c0e0077179fdb7f9f4a56fae79b",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.145782,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ccd8ec4642625451875a4c69986d518d5aeded89312b4f956e85d2f0f6c7c53b",
+      "visual_hash": "44ffb256ffb058884f12082669af2531fb2e6536dbd588bb48d34352b48bf797",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "3619563f4c58a659ce62601beab856004b357c0e0077179fdb7f9f4a56fae79b",
+    "bytes": 955111,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-death-index-full/b73abc3e479e5636f2c0365f.png",
+    "page_id": "b73abc3e479e5636f2c0365f",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4312,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-death-index-full/dd12e7b5cd53e516877a3cc5.jpg",
+    "crop_sha256": "858cda8e8c5b1bafd47a2facc780c40adf1bdafc6b62fa324563ad49a992a54a"
+  }
+}

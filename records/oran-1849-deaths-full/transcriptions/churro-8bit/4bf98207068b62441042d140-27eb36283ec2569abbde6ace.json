@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2b85a2cc8045a37664499b9546a2de3fe55b8527459b78756a63932b00f773b7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "27eb36283ec2569abbde6ace",
+  "page_id": "4bf98207068b62441042d140",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial record from Oran, Algeria, dated 1849, concerning a declaration and a subsequent act.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>53 f</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 1701.</Line>\n        <Line>Ischoua</Line>\n        <Line>bon soupene.</Line>\n        <Line>ver</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <Paragraph>\n        <Line>L'An mil huit Cent Quarante neuf le premier novembre,</Line>\n        <Line>à onze heures dix minutes du matin Derant nous Jean Felix</Line>\n        <Line>Renaud Lebon, Maire de la ville d'oran Algérie officier</Line>\n        <Line>de l'état civil, Vous Comparez les Suivrs Joseph Salas</Line>\n        <Line>interprète en cette Mairie, âgé de vingt six ans; et</Line>\n        <Line>françois Garcia, employé à la Mairie, âgé de vingt</Line>\n        <Line>Deux ans, lesquels nous ont Déclaré, que le nommé Ischoua</Line>\n        <Line>bon Soupene, né a Oran, fils de l'espèce et de Esther</Line>\n        <Line>Tassar, en Février chez ses parents le trente et un octobre, à</Line>\n        <Line>Oran Seine d'ajour, à l'âge de vingt Deux ans. Et lueur</Line>\n        <Line>faire du présent acte de Défés, les comparans ont</Line>\n        <Line>Signé avec nous officier de l'état civil</Line>\n        <Line>J Salas</Line>\n        <Line>J P Renaud Lebon</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 1702.</Line>\n        <Line>Jacques</Line>\n        <Line>Granger</Line>\n        <Line>français</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit Cent quarante neuf et le premier</Line>\n        <Line>novembre a deux ou trois, nous Jean Felix Renaud</Line>\n        <Line>Lebon, maire de l'ville d'oran algérie, officier de</Line>\n        <Line>l'état civil, vous Comparez, la Suiv Franzois garcia</Line>\n        <Line>âgé de vingt huit ans, économe domestique demeurant</Line>\n        <Line>à oran rue hobrinch, et manuel Bonmix negouane</Line>\n        <Line>âgé de trente Deux ans, domiciliés demain, a</Line>\n        <Line>oran, rue de l'arsenal, lesquels par leurs familles nous</Line>\n        <Line>ont Déclaré que le nommé Jacques Granger inscrit</Line>\n        <Line>de l'ouig. âgé de quarante huit ans, domicilié ci</Line>\n        <Line>demain, à oran rue de la motocoral, est décédé le</Line>\n        <Line>premier novembre ce jour et hier a l'age de Six heures</Line>\n        <Line>du matin. les quels déclarans sachant écrire après</Line>\n        <Line>lecture faite du present acte de défés ont Signé</Line>\n        <Line>avec nous officier de l'état civil</Line>\n        <Line>Jacques</Line>\n        <Line>Granger</Line>\n        <Line>J F Renaud Lebon</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/4bf98207068b62441042d140.png",
+    "sha256": "2b85a2cc8045a37664499b9546a2de3fe55b8527459b78756a63932b00f773b7",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.17157,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "359df2bd1ef18c2d07f54344528156618b37c027f270a5414f9fdc5cec5e7e03",
+    "visual_hash": "08a2eee7adae56a3b6a3d0fbf012a75ba009c125abaf7dac65a19d3043145fdf",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 39.89215591701213,
+  "load_seconds": 2.2002860410138965,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2316419072,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 956,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "83f2f40f64d5ff4f92232204",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0011.jpg",
+    "canvas_id": "ark:/61561/52c7ae342fe77683daaf8a0724136101/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-52c7ae342fe77683daaf8a0724136101/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-52c7ae342fe77683daaf8a0724136101",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BEN SOUSSEN, ISCHOUA"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0011.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/83f2f40f64d5ff4f92232204.jpg",
+      "sha256": "c1789356789fa9a501b9f1c80645ceb8b74f4fa5cfb28a3851a974146f4bd538",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.174332,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "93d5701c74a7286c9afc8b1313101af6bf1be6f0704bf087797777686f70f572",
+      "visual_hash": "8f06dd4175e028980f772d3aa0d5ada709e1f4ad19c4570a79899eed38f98bad",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c1789356789fa9a501b9f1c80645ceb8b74f4fa5cfb28a3851a974146f4bd538",
+    "bytes": 1150396,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/4bf98207068b62441042d140.png",
+    "page_id": "4bf98207068b62441042d140",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/83f2f40f64d5ff4f92232204.jpg",
+    "crop_sha256": "2b85a2cc8045a37664499b9546a2de3fe55b8527459b78756a63932b00f773b7"
+  }
+}

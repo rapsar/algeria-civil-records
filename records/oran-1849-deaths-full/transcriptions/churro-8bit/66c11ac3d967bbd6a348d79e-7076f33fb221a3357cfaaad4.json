@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "50238e5bd601353116b7708b949cc434a6cc2f49b85f42025402c48dea47d7c1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "7076f33fb221a3357cfaaad4",
+  "page_id": "66c11ac3d967bbd6a348d79e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten notarial register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial deed from Ouan, Algeria, dated 1749, concerning the declaration of a will.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1707</Line>\n        <Line>Charles</Line>\n        <Line>Massardière</Line>\n        <Line>français.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1749-11-09\">\n        <Paragraph>\n          <Line>L'An mil huit cent quarante neuf, le Ceur</Line>\n          <Line>Novembre, à sept heures Du matin, Devant nous</Line>\n          <Line>Jean Felix Renald Lebon, Chevalier de la légion</Line>\n          <Line>d'honneur Maire de la ville d'Ouan, Algérie, et Juan</Line>\n          <Line>Delstat civil, Sous Compris les Sieurs Jean Baptiste</Line>\n          <Line>Demoutier, agé de vingt neuf ans, Forgeur, demeurant</Line>\n          <Line>à Ouan, Village Saint Antoine; et Charles <Deletion>de</Deletion> Criquedu,</Line>\n          <Line>praticien, agé de Cinquante neuf ans, demeurant a Ouan,</Line>\n          <Line>ville de la Marmite; lesquels nous ont éclaté qu'ils nommè</Line>\n          <Line>Claude Charles Massardière, Charron, forgeron, né a Saint Gervais, Dé-</Line>\n          <Line>partement de la France Louis, est Décédé a l'age de trente sept</Line>\n          <Line>ans le premier Novembre a neuf heures Du matin en son Dome-</Line>\n          <Line>cile route de la ferme Village Saint Antoine. Et Lecture faite</Line>\n          <Line>les Declarations ou signés avec nous Officier de la cité Civille approu-</Line>\n          <Line>va les trois de un mot. Le Maire</Line>\n          <Line>Demoutier</Line>\n          <Line>Criquedu</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1708</Line>\n        <Line>Joseph</Line>\n        <Line>Riche</Line>\n        <Line>+ cinq minutes</Line>\n        <Line>approuvé</Line>\n        <Line>Le Maire</Line>\n        <Line>P. F. Renaud (Lebon)</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1749-11-09\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le deux Novembre</Line>\n          <Line>à sept heures du matin. Devant nous fia Jean</Line>\n          <Line>Renaud (Lebon) maire de la ville d'Ouan, (Algérie)</Line>\n          <Line>Officier de l'Etat Civil. Sont comparus, les Sieurs</Line>\n          <Line>Bourgade (Poir, Louis) Concierge des batiments</Line>\n          <Line>militaires, agé de quarante deux ans, domicilié</Line>\n          <Line>et demeurant à Ouan, canton de la Casbah, et <Deletion>Francis</Deletion></Line>\n          <Line>(françois) agé de vingt neuf, domestique, domicilié</Line>\n          <Line>et demeurant à Ouan fort St Philippe. Lesquels</Line>\n          <Line>nous déclaré, qu'il nommé Riche (Joseph) agé de</Line>\n          <Line>trente ans, Concierge des batiments militaires, —</Line>\n          <Line>Epoux d'Elisa Briguet, est décédé hier à deux heures</Line>\n          <Line>du soir par Domicile conjugal. Et Lecture faite du</Line>\n          <Line>présent acte de décès les comparants ont signé</Line>\n          <Line>avec Nous officier de l'Etat Civil, <Deletion>Seguard.</Deletion></Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/66c11ac3d967bbd6a348d79e.png",
+    "sha256": "50238e5bd601353116b7708b949cc434a6cc2f49b85f42025402c48dea47d7c1",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.178802,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "79ee1ae57a5c17ba51834640a03fea9326c1d5e8fd80efc950803d0f58747f07",
+    "visual_hash": "1e6d1dc2f057f8beef7c1fe723799089b91763d1c4d928dd4926d6cf7ab504e6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.29455820802832,
+  "load_seconds": 2.4231627919944003,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2077491200,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1105,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7f40d1f53c38c2cfaba5f058",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0013.jpg",
+    "canvas_id": "ark:/61561/fe0cefb74509404d4cc0e84e340b673b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-fe0cefb74509404d4cc0e84e340b673b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-fe0cefb74509404d4cc0e84e340b673b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MESSARDIER, CLAUDE, CHARLES"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0013.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/7f40d1f53c38c2cfaba5f058.jpg",
+      "sha256": "95dba876aa28ccd5a78ebc2347dd5080608df69a9ed9d5010de86f9e279184a4",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.177582,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e1f22b5ff28c5119aac84df31ab0911db38a6e2f78c8baba1fa0f840c066e754",
+      "visual_hash": "86d83743f13d41ae9a37badfcae12e85247d2b0edfd8b76e4033c4a22874511e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "95dba876aa28ccd5a78ebc2347dd5080608df69a9ed9d5010de86f9e279184a4",
+    "bytes": 1159828,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/66c11ac3d967bbd6a348d79e.png",
+    "page_id": "66c11ac3d967bbd6a348d79e",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/7f40d1f53c38c2cfaba5f058.jpg",
+    "crop_sha256": "50238e5bd601353116b7708b949cc434a6cc2f49b85f42025402c48dea47d7c1"
+  }
+}

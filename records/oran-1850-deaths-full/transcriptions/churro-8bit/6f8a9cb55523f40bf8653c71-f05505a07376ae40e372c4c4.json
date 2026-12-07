@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "586662ebeeaf322fd860244db2297b16a7dfdff0704b2e72596c1710f7e86c5e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f05505a07376ae40e372c4c4",
+  "page_id": "6f8a9cb55523f40bf8653c71",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or births from Oran, Algeria, dated 1853.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1386</Line>\n        <Line>Michel Anselme</Line>\n        <Line>Rabe</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1853-12-23\">\n        <Paragraph>\n          <Line>L’an mil huit Cent cinquante et Vingt trois</Line>\n          <Line>Décembre à une heure et demie après midi, devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, adjoint délé-</Line>\n          <Line>gué pour remplir les fonctions de maire à l’offi-</Line>\n          <Line>cier de l’Etat civil de la Ville d’Oran, sont com-</Line>\n          <Line>parus les Sieurs Auguste Léonard Squiroli, âgé</Line>\n          <Line>de trente un Ans, domicilié et demeurant à</Line>\n          <Line>Oran, rue Philippe, et Jacques Léopold Judinane</Line>\n          <Line>Thiery, âgé de Vingt Sept Ans, tous deux Em-</Line>\n          <Line>ployés à l’hôpital civil d’Oran, le second y</Line>\n          <Line>demeurant, lesquels nous ont déclaré que le</Line>\n          <Line>nommé Michel Anselme Rabe, marié,</Line>\n          <Line>Célibataire, âgé de Vingt Sept Ans, Nativé du</Line>\n          <Line>Passage Lot et Garonne f<Emphasis type=\"underline\">ille</Emphasis> de Michel et Marie</Line>\n          <Line>Ostole, est décédé le Vingt deux courant à Neuf</Line>\n          <Line>heures et demie du Soir, à l’hôpital Sardit. Lecture</Line>\n          <Line>faite, les comparants ont Signé avec nous Offi-</Line>\n          <Line>cier de l’Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’adjoint délégué</Line>\n          <Line>A. Squiroli</Line>\n          <Line>J. Thiery</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Conseil</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1387</Line>\n        <Line>Ambroise Achille</Line>\n        <Line>Fournival</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1853-12-24\">\n        <Paragraph>\n          <Line>L’an mil huit Cent cinquante, le Vingt trois</Line>\n          <Line>Décembre à deux heures de l’après midi, devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, adjoint dé-</Line>\n          <Line>légué pour remplir les fonctions de maire de</Line>\n          <Line>d’Officier de l’Etat civil de la Ville d’Oran, sont</Line>\n          <Line>comparus les Sieurs Auguste Léonard Squiroli</Line>\n          <Line>âgé de trente un Ans, domicilié et demeurant</Line>\n          <Line>à Oran, rue Philippe, et Jacques Léopold Ju-</Line>\n          <Line>dinane Thiery, âgé de Vingt Sept Ans, tous</Line>\n          <Line>deux employés à l’hôpital civil d’Oran, le</Line>\n          <Line>second y demeurant, lesquels nous ont dé-</Line>\n          <Line>claré que le nommé Ambroise Achille</Line>\n          <Line>Fournival, Chauffournier Célibataire, âgé</Line>\n          <Line>de Quarante Ans, natif de Paris f<Emphasis type=\"underline\">ille</Emphasis> de</Line>\n          <Line>Père inconnu et de Mme Constance Fournival, est</Line>\n          <Line>Décédé ce matin à Une heure au dit hôpital.</Line>\n          <Line>Et lecture faite les comparants ont Signé avec</Line>\n          <Line>nous, officier de l’Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’adjoint délégué</Line>\n          <Line>A. Squiroli</Line>\n          <Line>J. Thiery</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Conseil</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/6f8a9cb55523f40bf8653c71.png",
+    "sha256": "586662ebeeaf322fd860244db2297b16a7dfdff0704b2e72596c1710f7e86c5e",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.177338,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "340bcd08b60a3678aaf1a41da75f9a47461c8cb3b751ab7300cd8d0ad2152305",
+    "visual_hash": "55540f574c0ee982b2029590d17e5723db42353c972be3f239b3f7d75eae437c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.667756167000334,
+  "load_seconds": 2.0457050420000087,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2674802688,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1199,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ba09e96d96e6331d48660c48",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0014.jpg",
+    "canvas_id": "ark:/61561/f1b96514ec66f690b4e56f0c9bece9a5/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f1b96514ec66f690b4e56f0c9bece9a5/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f1b96514ec66f690b4e56f0c9bece9a5",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "RUSCA, JUAN, BAUTISTA"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0014.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/ba09e96d96e6331d48660c48.jpg",
+      "sha256": "2ed679d2b85ddcd4abfc943b391d808cf4e2691c1dddf3c9e5f577ec2264f17b",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.14856,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "18e744abc980aeb8914937ef0955a4a4373e3220a72f6b70d91845beb696af06",
+      "visual_hash": "82e6ba91d37e9c1985b84c45caa889ece1caca0b867957b2ab3927fa61d10f0b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2ed679d2b85ddcd4abfc943b391d808cf4e2691c1dddf3c9e5f577ec2264f17b",
+    "bytes": 1085944,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/6f8a9cb55523f40bf8653c71.png",
+    "page_id": "6f8a9cb55523f40bf8653c71",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/ba09e96d96e6331d48660c48.jpg",
+    "crop_sha256": "586662ebeeaf322fd860244db2297b16a7dfdff0704b2e72596c1710f7e86c5e"
+  }
+}

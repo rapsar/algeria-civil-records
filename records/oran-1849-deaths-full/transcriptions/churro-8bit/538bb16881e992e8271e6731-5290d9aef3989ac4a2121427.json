@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4a86e8b6dc3b4af605521dcea0a3c78608fa7c1c3322bd37de9309832dffc983",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5290d9aef3989ac4a2121427",
+  "page_id": "538bb16881e992e8271e6731",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries on a single sheet of paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated July 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 662</Line>\n        <Line>Marie</Line>\n        <Line>Barbet</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-07-27\">\n        <Paragraph>\n          <Line>En mil huit cent quarante neuf le vingt-huit</Line>\n          <Line>Juillet à trois heures du soir, devant nous Jean Félix</Line>\n          <Line>Renaud Lebon, maire de la ville d'Oran (Algérie) officier</Line>\n          <Line>de l'état civil, sont comparus, les sieurs Antoine -</Line>\n          <Line>Sciacaluga, âgé de trente cinq ans, Entrepreneur des</Line>\n          <Line>inhumations domicilié et demeurant hors ville auavin</Line>\n          <Line>vert, et Juan Diaz, âgé de quarante cinq ans, -</Line>\n          <Line>fossayeur, domicilié et demeurant à Oran rue</Line>\n          <Line>de la Moscova; lesquels parlant français nous ont</Line>\n          <Line>déclaré, que hier vingt-sept juillet à six heures du</Line>\n          <Line>soir la nommée Marie Barbet, née à Bougie</Line>\n          <Line>province de Constantine, fille légitime de Jean Barbet</Line>\n          <Line>âgé de trente huit ans, guichetier à la prison militaire</Line>\n          <Line>d'Oran et demeurant et de dame Marie Chevreux âgée</Line>\n          <Line>de trente un ans sans profession son épouse; est décédée</Line>\n          <Line>à l'hospice Civil d'Oran à l'âge de deux ans cinq mois.</Line>\n          <Line>Et lecture faite du présent acte de décès avec le premier</Line>\n          <Line>déclarant à dit ne savoir écrire, nous officier de</Line>\n          <Line>l'état-civil avons signé avec le premier</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 663</Line>\n        <Line>Rahel</Line>\n        <Line>Darmon</Line>\n        <Line>Indigène</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-07-30\">\n        <Paragraph>\n          <Line>En mil huit cent quarante neuf le vingt</Line>\n          <Line>neuf Juillet, à sept heures et demie du matin,</Line>\n          <Line>devant nous, Jean Félix Renaud Lebon, Maire de</Line>\n          <Line>la ville d'Oran (Algérie) officier de l'état civil, sont</Line>\n          <Line>comparus, les sieurs Joseph Darmon, âgé de trente cinq</Line>\n          <Line>ans, menuisier, domicilié et demeurant à Oran, rue</Line>\n          <Line>de Zurich, Léop et Mouki Addi, âgé de trente quatre ans</Line>\n          <Line>menuisier, domicilié et demeurant à Oran, rue d'Austerlitz</Line>\n          <Line>lesquels nous ont déclaré que hier, vingt huit juillet, à</Line>\n          <Line>dix heures du matin, la nommée Rahel</Line>\n          <Line>Darmon, née à Oran, fille légitime du premier</Line>\n          <Line>déclarant, et de dame Remra Laschkar, sans</Line>\n          <Line>profession, âgée de vingt cinq ans, son épouse, est</Line>\n          <Line>décédée en domicile de ses père et mère, a l'âge</Line>\n          <Line>de deux ans, Six mois. Et lecture faite du présent acte de</Line>\n          <Line>décès les comparans, parlant français, ont déclaré ne savoir écrire, Nous</Line>\n          <Line>officier de l'état civil avons signé, approuvé leature d'un morceal.</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/538bb16881e992e8271e6731.png",
+    "sha256": "4a86e8b6dc3b4af605521dcea0a3c78608fa7c1c3322bd37de9309832dffc983",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.109299,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a19d1c4dbfd51efe8dbfad434cc812127aa16708add541b2181e6e49abfaa414",
+    "visual_hash": "28cc63930acdf43b154b37867bbe0fd8eff02cc687d36807178b45c3c3843f96",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.01302162499633,
+  "load_seconds": 2.1845454999711365,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 2424537088,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1153,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "4b04899252d08c78f60cca4b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0581.jpg",
+    "canvas_id": "ark:/61561/3fb533e9a1bb98cfddcd071cbd3c1b9b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3fb533e9a1bb98cfddcd071cbd3c1b9b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3fb533e9a1bb98cfddcd071cbd3c1b9b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "PARODI, JOSEPH"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0581.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/4b04899252d08c78f60cca4b.jpg",
+      "sha256": "f48b685bb1d8ab7bb9375f4ca8aae4bc1bf11813de2a1141772415e3a8a739c0",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.112549,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "24a0c17a4c0732217de8f20d7a4006e752f7b57eda4d6d0dc27d69e1ee54f10b",
+      "visual_hash": "210ad8ac643061dc48f77fe82755d534c7d8a6e03cc38f0fa415a380b70c6b22",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f48b685bb1d8ab7bb9375f4ca8aae4bc1bf11813de2a1141772415e3a8a739c0",
+    "bytes": 995999,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/538bb16881e992e8271e6731.png",
+    "page_id": "538bb16881e992e8271e6731",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/4b04899252d08c78f60cca4b.jpg",
+    "crop_sha256": "4a86e8b6dc3b4af605521dcea0a3c78608fa7c1c3322bd37de9309832dffc983"
+  }
+}

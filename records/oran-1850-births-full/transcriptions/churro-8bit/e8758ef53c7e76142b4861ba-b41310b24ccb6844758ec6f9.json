@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "23a68014a6feb975a9a5c0b9d63794d3f1a0e6f6486fdbef43c60fbda069769d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b41310b24ccb6844758ec6f9",
+  "page_id": "e8758ef53c7e76142b4861ba",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before notary in Lyon, dated April 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <FolioNumber>16e 296.</FolioNumber>\n      <Heading type=\"other\">\n        <Line>16e 296.</Line>\n      </Heading>\n      <Heading type=\"other\">\n        <Line>16e 296.</Line>\n      </Heading>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 297.</Line>\n        <Line>Jennie Dorothee.</Line>\n        <Line>Revolte.</Line>\n        <Line>Chauvaise</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-04-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante, le premier Avril</Line>\n          <Line>à huit heures et demie du matin, devant nous Jean</Line>\n          <Line>Félix Renaud Lebon, chevalier de la Légion d'honneur</Line>\n          <Line>Maire de la Ville d'Orans Alpuig, officier de l'Etat</Line>\n          <Line>Civil, sous Compains les Sieurs Nathan Monty</Line>\n          <Line>âgé de cinquante Sept ans, interprète attestant à</Line>\n          <Line>l'état major de la place, lequel nous a déclaré</Line>\n          <Line>que le trente Mars dernier, à dix heures du matin,</Line>\n          <Line>il est né en son domicile, son enfant du sexe mas-</Line>\n          <Line>culin, qu'il nous présente de lui déclarant, et</Line>\n          <Line>que Demain Kamir Chiquito, âgé de trente deux ans,</Line>\n          <Line>voulait donner au enfant le prénom de Nepin</Line>\n          <Line>les déclarations et présentation faites en présence</Line>\n          <Line>des deux frères Gagnon, âgé de quarante cinq</Line>\n          <Line>ans, Chevalier de la Légion d'honneur, Maréchal</Line>\n          <Line>des Logis au deuxième régiment de Chasseurs d'Afrique</Line>\n          <Line>en garnison à Orans; et Memnon Leblon, âgé</Line>\n          <Line>de trente Sept ans, propriétaris, domicilié et de-</Line>\n          <Line>meurant à Orans, rue des Pyramides, Et l'entendre faire</Line>\n          <Line>en présent actes de naissance les déclarans ont signé</Line>\n          <Line>avec nous officier de l'état civil, à l'exception du</Line>\n          <Line>père du enfant, approuvé la signature du maré-</Line>\n          <Line>chal Gagnon Memnon Leblon</Line>\n          <Line>Le 18 mars</Line>\n          <Line>D. F. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1848-04-18\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante le deux Avril à huit</Line>\n          <Line>heures du matin, devant nous Théophile Renaud Lebon</Line>\n          <Line>Chevalier de la Légion d'honneur, maire de la ville</Line>\n          <Line>d'Orans, algérien, officier de l'état civil, et Compagnon de</Line>\n          <Line>l'ordre de la Légion d'honneur, domicilié et de-</Line>\n          <Line>meurant à Orans, rue des Pyramides, et l'entendre faire</Line>\n          <Line>en présent actes de naissance les déclarans ont signé</Line>\n          <Line>avec nous officier de l'état civil, à l'exception du</Line>\n          <Line>père du enfant, approuvé la signature du maré-</Line>\n          <Line>chal Gagnon Memnon Leblon</Line>\n          <Line>Le 18 mars</Line>\n          <Line>D. F. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/e8758ef53c7e76142b4861ba.png",
+    "sha256": "23a68014a6feb975a9a5c0b9d63794d3f1a0e6f6486fdbef43c60fbda069769d",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.288467,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a1bb3154b6f8a53cba46d2bcb7556e5f3ba5931dc83447249f3c05ddcc976000",
+    "visual_hash": "ca6882251e18e68dee05baa7ff2ce25b6fcedaaee25ca8ceaeec2f1e839f0e8c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.16852929200104,
+  "load_seconds": 2.2177207920030924,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2149171200,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1081,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7d2251ad41ad1644a4f32894",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0663.jpg",
+    "canvas_id": "ark:/61561/26e9bed610ad908a750ff54d4f63f7a9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-26e9bed610ad908a750ff54d4f63f7a9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-26e9bed610ad908a750ff54d4f63f7a9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "MOUTY, NESSIM"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0663.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/7d2251ad41ad1644a4f32894.jpg",
+      "sha256": "d2bbf4453d8275ea9cf89613580a85e99e3ddd559192b46d1f6e6a33f5cd5eed",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.193207,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "04bbdc920274f3f3ca9c03fd989c236d779bc107a7b1bfa077bb70e7fb7b9e3d",
+      "visual_hash": "bb7d5129360335725bcae88f0f33ac213279870c4dd4c848eb59e96b9e29201e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d2bbf4453d8275ea9cf89613580a85e99e3ddd559192b46d1f6e6a33f5cd5eed",
+    "bytes": 1492244,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/e8758ef53c7e76142b4861ba.png",
+    "page_id": "e8758ef53c7e76142b4861ba",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/7d2251ad41ad1644a4f32894.jpg",
+    "crop_sha256": "23a68014a6feb975a9a5c0b9d63794d3f1a0e6f6486fdbef43c60fbda069769d"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "cb47da1e1337a8da022149194c16aa44b50bc56658c4bfbf862eebf35141dbab",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "06df99cc00d08ae1a37bf1e3",
+  "page_id": "1f7dc17a987494ec8622801f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 981.</Line>\n        <Line>Remedios</Line>\n        <Line>Aranda</Line>\n        <Line>en payole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-12-22\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt huit décembre à deux</Line>\n          <Line>heures et demie du soir, devant nous Jean Félix Renaud, <Emphasis type=\"underline\">Lebon</Emphasis>,</Line>\n          <Line>mairie de la ville d'Oran (Algérie) officier de l'état civil; est com-</Line>\n          <Line>paru le sieur Jean Aranda, âgé de vingt trois ans, maron,</Line>\n          <Line>domicilié et demeurant à Oran plateau de l'arsenal; lequel nous</Line>\n          <Line>a déclaré que ce jour dix à trois heures du matin le nommée</Line>\n          <Line>Madelon Quin, âgée de vingt huit ans, sans profession</Line>\n          <Line>domiciliée et demeurant même maison que le déclarant son beau-</Line>\n          <Line>frère; veuve de vicente Aranda; est accouchée en son domicile,</Line>\n          <Line>d'un enfant du sexe féminin qui nous est présenté et auquel</Line>\n          <Line>on déclare vouloir donner le prénom de Remedios. Ces</Line>\n          <Line>présentation et déclaration faites en présence des sieurs Jose</Line>\n          <Line>Aracín, âgé de quarante trois ans, journalier, demeurant à Oran</Line>\n          <Line>plateau de l'arsenal, et Jose Bernabe, âgé de vingt trois</Line>\n          <Line>ans, portefaix demeurant à Oran rue de la morsossa; tous</Line>\n          <Line>deux domiciliés à Oran. Et lecture faite du présent acte de nais-</Line>\n          <Line>sance, les comparans ont dit ne savoir écrire nous officier de l'état</Line>\n          <Line>civil avons signé avec le sieur Joseph Salas interprète en cette mairie</Line>\n          <Line>Le <Emphasis type=\"underline\">Maire</Emphasis></Line>\n          <Line>J F Renaud <Emphasis type=\"underline\">Lebon</Emphasis></Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 982.</Line>\n        <Line>Marie Louise</Line>\n        <Line>Lippmann</Line>\n        <Line>française.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-12-31\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le trente un décembre à huit heures</Line>\n          <Line>du matin devant nous Jean Félix Renaud, <Emphasis type=\"underline\">Lebon</Emphasis>, mairie de la ville</Line>\n          <Line>d'Oran (Algérie) officier de l'état civil; est Comparu le sieur Alphonse</Line>\n          <Line>Lipponmann, âgé de trente six ans, marchand de comestibles, domicilié</Line>\n          <Line>et demeurant à Oran rue Napoléon; lequel nous a déclaré que le vingt</Line>\n          <Line>neuf d'octobre Courant à sept heures du soir il est né dans son</Line>\n          <Line>habitation un enfant du sexe féminin qu'il nous présente de l'ici</Line>\n          <Line>déclarant et de dame Josefa Duran, âgée de trente un ans, sans</Line>\n          <Line>profession son épouse légitime demeurant avec lui. Il déclare</Line>\n          <Line>vouloir donner à l'enfant les prénoms de Marie-Louise.</Line>\n          <Line>Ces présentation et déclaration faites en présence des sieurs françois</Line>\n          <Line>Reynat, âgé de trente-neuf ans, horloger, domicilié et demeurant</Line>\n          <Line>à Oran rue Philippe, et Jean Baptiste Bidon, âgé de trente huit</Line>\n          <Line>ans, Debitant de boissons, domicilié et demeurant à Oran place Kléber.</Line>\n          <Line>Et lecture faite du présent acte de naissance les com-</Line>\n          <Line>parans ont signé avec nous Officiers de l'état-</Line>\n          <Line>Civil</Line>\n          <Line>Lippmann <Emphasis type=\"underline\">Mignot</Emphasis> <Emphasis type=\"underline\">Lebon</Emphasis></Line>\n          <Line>J F Renaud <Emphasis type=\"underline\">Lebon</Emphasis></Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/1f7dc17a987494ec8622801f.png",
+    "sha256": "cb47da1e1337a8da022149194c16aa44b50bc56658c4bfbf862eebf35141dbab",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.130219,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "891200804fa57897bd28f7bed6ec95e635a94ca4deb3347f23d98e0d86c2877a",
+    "visual_hash": "00afc27a11d5c799a8469bd62a67d6d748fb34d36191c60006827cc9f90e70d6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.941651000001,
+  "load_seconds": 2.1299571670242585,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1126711296,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1283,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "100457fc4d5e0efc479bad93",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0352.jpg",
+    "canvas_id": "ark:/61561/83ca05d97168b0ae836656d44474f56a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-83ca05d97168b0ae836656d44474f56a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-83ca05d97168b0ae836656d44474f56a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "LIPPMANN, MARIE, LOUISE"
+    },
+    "declared_width": 4480,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0352.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4480,
+    "info_height": 3104,
+    "width": 4480,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/100457fc4d5e0efc479bad93.jpg",
+      "sha256": "691c013339290a16015043f8a85cd7d6d50eb3b055b5bb87253fcaf71b2f9ada",
+      "width": 4480,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.086517,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "689cc269432ed04e76dbd6be4e145fe265a750b024fbb43650f6696c1d09b3ff",
+      "visual_hash": "2913bc925f3d66ea6016c5c53fdbf1cb2bfbacbc50d016a4e31e56da52f38a97",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "691c013339290a16015043f8a85cd7d6d50eb3b055b5bb87253fcaf71b2f9ada",
+    "bytes": 863705,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/1f7dc17a987494ec8622801f.png",
+    "page_id": "1f7dc17a987494ec8622801f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2320,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/100457fc4d5e0efc479bad93.jpg",
+    "crop_sha256": "cb47da1e1337a8da022149194c16aa44b50bc56658c4bfbf862eebf35141dbab"
+  }
+}

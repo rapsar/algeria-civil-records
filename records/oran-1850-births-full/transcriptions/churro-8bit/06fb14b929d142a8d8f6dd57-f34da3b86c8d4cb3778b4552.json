@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7666fe5b4ba473095634e3041deafeeb866babc6343178567ba8f1a41a162d37",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f34da3b86c8d4cb3778b4552",
+  "page_id": "06fb14b929d142a8d8f6dd57",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a 19th-century French police or court record book.</PhysicalDescription>\n    <Description>Two court records from Oran, Algeria, dated August 28, 1858. Case N° 648 involves Cyrle Franine and Case N° 649 involves Antonio Bisset.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry date=\"1858-08-28\">\n        <Heading type=\"other\">\n          <Line>N° 648.</Line>\n        </Heading>\n        <Paragraph>\n          <Line>Lundi huit cent cinquante huit et</Line>\n          <Line>huit heures du soir, devant nous Jean Léon, <Emphasis type=\"underline\">maire</Emphasis> de la ville d'Oran,</Line>\n          <Line>(Algérie) officier de l'Etat civil, en comparution Etienne</Line>\n          <Line>Roux, natif de Montflanquin (Lot et Garonne), âgé de</Line>\n          <Line>vingt huit ans, célibataire, employé aux postes et chemin de fer, domicilié</Line>\n          <Line>demeurant à Oran rue de Moscou, Lequel nous a déclaré que</Line>\n          <Line>le dimanche avant-hier à trois heures de l'après-midi, la personne</Line>\n          <Line>Melanie Pandelle, née de Lille, département du Nord,</Line>\n          <Line>âgée de dix sept ans, célibataire, sans profession, domiciliée,</Line>\n          <Line>demeurant à la mosquée faubourg d'Oran, en</Line>\n          <Line>accoutre de son habitation d'un enfant de sexe féminin,</Line>\n          <Line>qui bien entendu il dut faire les premiers</Line>\n          <Line>de Cyrle Franine, en présence de Sieur François Jost, âgé de trente ans,</Line>\n          <Line>employé aux postes et chemins, domicilié à Bayonne,</Line>\n          <Line>rendit, à Eugène Frédéric Collette, concierge de poste et</Line>\n          <Line>changé, âgé de trente cinq ans, domicilié, demeurant à Oran</Line>\n          <Line>rue de l'armée, à la suite de laquelle les Compagnons</Line>\n          <Line>ont signé avec nous officier de l'Etat civil, à l'Etat civil de la</Line>\n          <Line>compagnie enregistrer le jour.</Line>\n          <Line>Le Maire</Line>\n          <Line>J P Roux</Line>\n          <Line>Collette</Line>\n          <Line>J P Roux (Léon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1858-08-28\">\n        <Heading type=\"other\">\n          <Line>N° 649.</Line>\n        </Heading>\n        <Paragraph>\n          <Line>Lundi huit cent cinquante huit et vingt huit à huit heures du</Line>\n          <Line>soir, devant nous Jean Léon, officier de l'Etat civil, en comparution la personne</Line>\n          <Line>Antonio Gines, âgé de cinquante deux ans, sage femme, domicilié</Line>\n          <Line>demeurant à Oran rue de Toulouse, laquelle nous a déclaré que hier</Line>\n          <Line>à dix heures du soir, la personne Antonio Bisset, née de</Line>\n          <Line>Montbéliard (près de Besançon) âgée de trente ans, célibataire, cuisinière</Line>\n          <Line>domiciliée, demeurant à Oran rue de la mosquée, est venue chez elle</Line>\n          <Line>d'un enfant de sexe masculin, qui venait de naître et qui est</Line>\n          <Line>venu qu'elle dut faire le présent à Antonio, en présence de Sieur</Line>\n          <Line>Antonio, en présence de Sieur Juan de Dios Lopez, âgé de trente</Line>\n          <Line>huit ans, boulanger, domicilié, demeurant à Oran rue de la mer, et Gabriel</Line>\n          <Line>Esquet, âgé de vingt sept ans, menuisier, domicilié, demeurant à</Line>\n          <Line>Oran rue Montbéliard, à la suite de laquelle les Compagnons ont</Line>\n          <Line>signé avec nous officier de l'Etat civil, avec le sieur</Line>\n          <Line>maire Lachaud, enregistrer le jour.</Line>\n          <Line>Le Maire</Line>\n          <Line>J P Roux (Léon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/06fb14b929d142a8d8f6dd57.png",
+    "sha256": "7666fe5b4ba473095634e3041deafeeb866babc6343178567ba8f1a41a162d37",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.098938,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0e2107efadaa80ee011622d05c2d393890568bc95e792dd8d6d87745e4b5fcee",
+    "visual_hash": "a30b2e1fc9c1aba9664c470f2ceedfbbaae9ae1ecad61c97f5bfb80656cbe57b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.04893633299798,
+  "load_seconds": 2.978022041999793,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1544749056,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1185,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "61dc55d44a08eebb7575ecf1",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0044.jpg",
+    "canvas_id": "ark:/61561/cecf72b633eb14b29208da3b2b30af16/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-cecf72b633eb14b29208da3b2b30af16/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-cecf72b633eb14b29208da3b2b30af16",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "ROUX, AGLAE, FRANCINE"
+    },
+    "declared_width": 4485,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0044.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4485,
+    "info_height": 3104,
+    "width": 4485,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/61dc55d44a08eebb7575ecf1.jpg",
+      "sha256": "d925c8920dac358d05149e646892362eddf53cbc9ba1f52bdd280e7ca7a1d780",
+      "width": 4485,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.086578,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ea49c2838f3438b79203d3b18c4b54d04edcff5d175e4ccf5ee091b10d80f90f",
+      "visual_hash": "09bd932c420d277b34299d96813cf8c44829eb440156394edaa19b83ed36f7d5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d925c8920dac358d05149e646892362eddf53cbc9ba1f52bdd280e7ca7a1d780",
+    "bytes": 835002,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/06fb14b929d142a8d8f6dd57.png",
+    "page_id": "06fb14b929d142a8d8f6dd57",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2322,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/61dc55d44a08eebb7575ecf1.jpg",
+    "crop_sha256": "7666fe5b4ba473095634e3041deafeeb866babc6343178567ba8f1a41a162d37"
+  }
+}

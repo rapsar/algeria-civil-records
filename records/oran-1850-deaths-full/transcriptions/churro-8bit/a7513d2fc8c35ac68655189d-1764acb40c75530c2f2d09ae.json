@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3f25df9267a46271113b9246f133f72c6eb827f2325b32ab1e4b0b872618980d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1764acb40c75530c2f2d09ae",
+  "page_id": "a7513d2fc8c35ac68655189d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from 1797, detailing witness testimonies.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1187</Line>\n        <Line>Bernard Larivière</Line>\n        <Line>= français =</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1797-11-09\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante, le dix neuf</Line>\n          <Line>Novembre à neuf heures et demie du matin, devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, Adjoint</Line>\n          <Line>délégué pour remplir les fonctions de Maire</Line>\n          <Line>et d'officier de l'Etat civil de la Ville d'Oran, sont</Line>\n          <Line>comparus les nommés Antoine Benoist, âgé</Line>\n          <Line>de Vingt cinq Ans, Sergent Infirmerie major à</Line>\n          <Line>l'hôpital militaire d'Oran, et Georges Victor Bo-</Line>\n          <Line>nastre, âgé de Vingt quatre Ans, Caporal Infirmerie</Line>\n          <Line>major au dit hôpital, tous deux y demeurant, les</Line>\n          <Line>quels nous ont déclaré que le nommé Bernard Larivière,</Line>\n          <Line>âgé de trente quatre Ans, natif de Lalgue</Line>\n          <Line>Lander, fils de Jean, et de Catherine Dallé, est Venu</Line>\n          <Line>au dit hôpital militaire, hier dix huit courant</Line>\n          <Line>à une heure du matin, il était fusillé au 68me de</Line>\n          <Line>ligne, troisième Bataillon, 2me Compagnie. Et</Line>\n          <Line>lecture faite, les comparants ont Signé avec nous</Line>\n          <Line>officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1188</Line>\n        <Line>Félix Augustin</Line>\n        <Line>Senichal</Line>\n        <Line>= français =</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1797-11-09\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante le dix neuf</Line>\n          <Line>Novembre, à neuf heures trois quarts du matin,</Line>\n          <Line>Devant nous Pierre Nicolas Edouard David, Ad-</Line>\n          <Line>joint délégué pour remplir les fonctions de Maire</Line>\n          <Line>et d'officier de l'Etat civil de la Ville d'Oran,</Line>\n          <Line>sont comparus les nommés Antoine Benoist,</Line>\n          <Line>âgé de Vingt cinq Ans, Sergent Infirmerie major à</Line>\n          <Line>l'hôpital militaire d'Oran, et Georges Victor</Line>\n          <Line>Bonastre, âgé de Vingt quatre Ans, Caporal In-</Line>\n          <Line>firmerie major au dit hôpital, tous deux y</Line>\n          <Line>demeurant, lesquels nous ont déclaré que le</Line>\n          <Line>nommé Félix Augustin Senichal, âgé de Vingt</Line>\n          <Line>Six Ans, natif de Sougeat (Ille et Vilaine)</Line>\n          <Line>fils de Jean et d'Anne Carpentier, Voltigeur</Line>\n          <Line>au Soixante huitième de ligne, troisième Bataillon,</Line>\n          <Line>est Venu au dit hôpital le dix huit courant</Line>\n          <Line>à quatre heures du matin. Et lecture faite du</Line>\n          <Line>présent acte de décès, les Comparants ont Signé</Line>\n          <Line>avec nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>Bonastre</Line>\n        <Line>Michaud</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Donard</Line>\n        <Line>Leroy</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/a7513d2fc8c35ac68655189d.png",
+    "sha256": "3f25df9267a46271113b9246f133f72c6eb827f2325b32ab1e4b0b872618980d",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.159775,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ab5c9ccd3dd315d44f3b86cf5706c97caf80d922599085c74106b171ea590332",
+    "visual_hash": "035c822ec2dc7e76bc698efd0c84a6d87e2356cbcc995659a62f02a1347dad48",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.49972604197683,
+  "load_seconds": 2.315941292035859,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2509340672,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1158,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8b9102344007eaca48aaa348",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0644.jpg",
+    "canvas_id": "ark:/61561/1615ed478a6aaa0f94eee9aa19930567/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1615ed478a6aaa0f94eee9aa19930567/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1615ed478a6aaa0f94eee9aa19930567",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "SENECHAL, FELIX, AUGUSTIN"
+    },
+    "declared_width": 4317,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0644.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4317,
+    "info_height": 3168,
+    "width": 4317,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/8b9102344007eaca48aaa348.jpg",
+      "sha256": "74d51e9e907c6b7e9302c0f31e8bc0fbabd4344b67d0c2e997786628adc7d988",
+      "width": 4317,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.163727,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e8d9774513c8fdb159b32e4f33164711cbd8457d92043a60c2d9ad9da6cc0daa",
+      "visual_hash": "6aa7d33e5f143d266762a1b5f0dadb7bfc73cfaaa47ccabdf23d404ac8faf097",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "74d51e9e907c6b7e9302c0f31e8bc0fbabd4344b67d0c2e997786628adc7d988",
+    "bytes": 1151605,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/a7513d2fc8c35ac68655189d.png",
+    "page_id": "a7513d2fc8c35ac68655189d",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2238,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/8b9102344007eaca48aaa348.jpg",
+    "crop_sha256": "3f25df9267a46271113b9246f133f72c6eb827f2325b32ab1e4b0b872618980d"
+  }
+}

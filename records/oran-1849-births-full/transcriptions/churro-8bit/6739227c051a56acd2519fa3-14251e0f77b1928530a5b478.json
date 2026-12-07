@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0960fd860a1dc407a251435c4d48babf5d9f3c71608a1f35c5028da5e5775358",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "14251e0f77b1928530a5b478",
+  "page_id": "6739227c051a56acd2519fa3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <Language>Arabic</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries on a single sheet of paper, likely from a register.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated January 1859. The first entry is for Jose Hernandez and Antonia Contrera. The second entry is for Eugène Auguste Donda and Marie Nouvrisson.</Description>\n    <Script>Latin</Script>\n    <Script>Arabic</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 78</Line>\n        <Line>Maria de la Paz</Line>\n        <Line>Hernandez</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-01-27\">\n        <Paragraph>\n          <Line>L'an mil huit cent quatorze neuf, le Vingt Sept Janvier</Line>\n          <Line>à neuf heures du matin, devant nous Jean Filius Renaud Lebon</Line>\n          <Line>Maire de la Ville d'Oran (Algérie) officier de l'état civil, et comparut</Line>\n          <Line>l'huissier Jose Hernandez, âgé de trente deux ans, Cigarrero, domicilié</Line>\n          <Line>et demeurant à Oran, rue Napoléon, lequel nous a déclaré</Line>\n          <Line>que le jour d'hier, à dix heures du soir, la nommée Antonia Contrera,</Line>\n          <Line>âgée de trente deux ans, sans profession, sa légitime épouse, est accouché</Line>\n          <Line>d'un enfant du sexe féminin qu'il nous présente</Line>\n          <Line>et auquel il donne le prénom de Maria de la Paz. En</Line>\n          <Line>présentation et déclaration faite en présence des sieurs Ahmed</Line>\n          <Line>Mati, âgé de vingt six ans, chapelier, demeurant rue</Line>\n          <Line>d'Artois et Pascal Ramon, âgé de trente ans, tailleur</Line>\n          <Line>demeurant rue Napoléon, tous deux domiciliés à Oran. Ces</Line>\n          <Line>officiers lettres du présent acte de naissance les comparant par l'acte</Line>\n          <Line>français ont signé avec nous, Officiers de l'état civil, à</Line>\n          <Line>l'exception du dernier témoin qui a déclaré ne savoir citer</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Jose Hernandez</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Jean Filius Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 79</Line>\n        <Line>Eugène Auguste</Line>\n        <Line>Donda</Line>\n        <Line>Watier</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-01-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quatorze neuf, le Vingt Sept, Janvier, à</Line>\n          <Line>midi, devant nous, Jean Filius Renaud (Lebon) Maire de la Ville</Line>\n          <Line>d'Oran (Algérie) officier de l'état civil, et comparut, dame</Line>\n          <Line>Marie Nouvrisson, Veuve Renaud, âgée de trente neuf ans,</Line>\n          <Line>sage femme, domiciliée et demeurant à Oran, rue Napoléon,</Line>\n          <Line>laquelle nous a déclaré que le vingt <Deletion>quatre</Deletion> cinq Janvier courant,</Line>\n          <Line>à huit heures du matin, la nommée Julia Donda, âgée de</Line>\n          <Line>huit ans, portière de l'hôtel de Vienne, domiciliée et</Line>\n          <Line>demeurant à Oran, rue de Vienne. Veuve du sieur Jacques</Line>\n          <Line>Boulory, décédé il y a environ six ans, est accouché dans</Line>\n          <Line>son habitation d'un enfant du sexe masculin, premier né</Line>\n          <Line>de deux Jumeaux, imme de fire inconnu, qui nous est présenté,</Line>\n          <Line>et auquel on donne le prénom de Eugène - Auguste.</Line>\n          <Line>En présentation et déclaration faite en présence des sieurs</Line>\n          <Line>François Charles Louis Mallenziér, âgé de trente un ans,</Line>\n          <Line>tambour de ville, demeurant rue Barano, et Eugène</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/6739227c051a56acd2519fa3.png",
+    "sha256": "0960fd860a1dc407a251435c4d48babf5d9f3c71608a1f35c5028da5e5775358",
+    "width": 2319,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.1483,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5e29b3b72e0b0685281374f859e780c2108c31347ace7d13b8eed3a64085f05b",
+    "visual_hash": "4e61a368c25055a36af4da2bd732240782f3e7ac23361345b5fdb1930d4fe784",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.46778829098912,
+  "load_seconds": 2.109060084039811,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 892485632,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1192,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7808e47d410d9b716db7ef7f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0107.jpg",
+    "canvas_id": "ark:/61561/0ca4cbc00eeecb93dfcd3d19b8e30712/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0ca4cbc00eeecb93dfcd3d19b8e30712/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0ca4cbc00eeecb93dfcd3d19b8e30712",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "HERNANDEZ, MARIA DE LA PAX"
+    },
+    "declared_width": 4478,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0107.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4478,
+    "info_height": 3104,
+    "width": 4478,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/7808e47d410d9b716db7ef7f.jpg",
+      "sha256": "1ad8a6d42a023b5b4497b889cecfaca739287400aee993b942532e5b69cc8225",
+      "width": 4478,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.158951,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3fa1ef9b0ffa29bf35a8ba885d2bdb318aa969566f2a2bc6e92a9e1da3c728a3",
+      "visual_hash": "79a6fe91515148ff76f3386d964500490f0d7947fd44a9bfeafcdd1b96ca8cd5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1ad8a6d42a023b5b4497b889cecfaca739287400aee993b942532e5b69cc8225",
+    "bytes": 1122005,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/6739227c051a56acd2519fa3.png",
+    "page_id": "6739227c051a56acd2519fa3",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2319,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/7808e47d410d9b716db7ef7f.jpg",
+    "crop_sha256": "0960fd860a1dc407a251435c4d48babf5d9f3c71608a1f35c5028da5e5775358"
+  }
+}

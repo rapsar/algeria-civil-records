@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3cdfec1432fbe9aec6b93a7c849db73bd065c4c8694b79527452f728d606ddf6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b6316675adb0c2c0bf0ffad5",
+  "page_id": "cca5f765eed297dd61674169",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page 35 of a French notarial register from Orléans, dated 1858, detailing marriage applications and other legal entries.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>35</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <RecordEntry date=\"1858-12-02\">\n        <Heading type=\"other\">\n          <Line>N° 1301</Line>\n        </Heading>\n        <Paragraph>\n          <Line>Joaquin</Line>\n          <Line>Mar-</Line>\n          <Line>tinez</Line>\n          <Line>Espagnol</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'On mit huit Cent cinquante le deux Décembre,</Line>\n          <Line>à Une heure après Midi, Devant nous Pierre Nicolas Edouard</Line>\n          <Line>David, Adjoint délégué pour remplir les fonctions de</Line>\n          <Line>maire et officier de l'Etat civil de la Ville d'Oran, Sont com-</Line>\n          <Line>parus les personnes Juan Bernard, âgé de quarante deux</Line>\n          <Line>ans, de Gaetano Gomez, âgé de trente ans, tous deux Jour-</Line>\n          <Line>naliers domiciliés et demeurant à Oran, rue de Moscou, les</Line>\n          <Line>quels nous ont déclaré que le nommé Joaquin Mar-</Line>\n          <Line>tinez, âgé de trente deux ans, demis, Journalier, né</Line>\n          <Line>à Albatra / Espagne / époux de Teresa Gascon,</Line>\n          <Line>Creugle, âgée de quarante ans, demeurant avec</Line>\n          <Line>lui, est décédé hier Soir à Six heures au domicile</Line>\n          <Line>conjugal, sis dans la dite rue de Moscou. Et</Line>\n          <Line>lecture faite du présent acte de décès, les Com-</Line>\n          <Line>parants ayant dit ne savoir Signer, nous Offi-</Line>\n          <Line>cier de l'Etat civil avons Signé avec l'Ins-</Line>\n          <Line>cripte.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1858-12-02\">\n        <Heading type=\"other\">\n          <Line>N° 1302</Line>\n        </Heading>\n        <Paragraph>\n          <Line>Louise</Line>\n          <Line>Clavenard</Line>\n          <Line>Française</Line>\n          <Line>=</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'On mit huit Cent cinquante le deux Décembre</Line>\n          <Line>à deux heures après Midi, Devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, Adjoint délégué pour remplir les</Line>\n          <Line>fonctions de maire et officier de l'Etat civil de la</Line>\n          <Line>Ville d'Oran, Sont comparus les Sieurs André Cla-</Line>\n          <Line>venard, âgé de trente Six ans, Boulanger, domicilié et</Line>\n          <Line>demeurant à Oran, rue Napoléon, et Jean Sacket, âgé de</Line>\n          <Line>vingt Sept ans, Cultivateur, domicilié et demeurant</Line>\n          <Line>route de la Justice d'Oran, lesquels nous ont</Line>\n          <Line>déclaré que la nommée Louise Clavenard,</Line>\n          <Line>âgée d'un an, Native d'Oran, fille du premier</Line>\n          <Line>déclarant, et de Son Epouse Claudine Artier,</Line>\n          <Line>demeurant avec lui, est décédée au dixième</Line>\n          <Line>à Six heures du Soir. Et lecture faite du présent</Line>\n          <Line>acte de décès, les Comparants ont Signé avec</Line>\n          <Line>nous (Officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>J Sacket</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/cca5f765eed297dd61674169.png",
+    "sha256": "3cdfec1432fbe9aec6b93a7c849db73bd065c4c8694b79527452f728d606ddf6",
+    "width": 2241,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.171265,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1a3025b94245a4c7fe6163b75677547055ed6898ca5414bcac63a9ce705b03cb",
+    "visual_hash": "850a2c2863eba3f6a660dacc59d7ac34bd3298a577e6b8e45a1812183ee938c3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.90883400000007,
+  "load_seconds": 2.031534875000034,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2394161152,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1143,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "26c81e1282d5c6aacdbeb587",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0672.jpg",
+    "canvas_id": "ark:/61561/e15f2eb70f45900c063df0d69a20ab60/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e15f2eb70f45900c063df0d69a20ab60/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e15f2eb70f45900c063df0d69a20ab60",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "SALEM, [SANS]"
+    },
+    "declared_width": 4321,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0672.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4321,
+    "info_height": 3168,
+    "width": 4321,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/26c81e1282d5c6aacdbeb587.jpg",
+      "sha256": "e83eff02f32f8af0d7100e1b1b4e02eb5a97bf86caea31beaa8477bf4922505c",
+      "width": 4321,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.167892,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3ddbaf94ab5c7dcb4880d729b44ab57557eb87b0c103f14b3652b7757a95423e",
+      "visual_hash": "2ae20c63a2ed81d5d935b82c8028ce77d614aa9486d8be1dfde59c3fcba6ff2a",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e83eff02f32f8af0d7100e1b1b4e02eb5a97bf86caea31beaa8477bf4922505c",
+    "bytes": 1103827,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/cca5f765eed297dd61674169.png",
+    "page_id": "cca5f765eed297dd61674169",
+    "side": "right",
+    "crop_box": [
+      2080,
+      0,
+      4321,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/26c81e1282d5c6aacdbeb587.jpg",
+    "crop_sha256": "3cdfec1432fbe9aec6b93a7c849db73bd065c4c8694b79527452f728d606ddf6"
+  }
+}

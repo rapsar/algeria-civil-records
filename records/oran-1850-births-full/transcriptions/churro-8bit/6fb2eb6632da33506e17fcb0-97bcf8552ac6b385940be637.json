@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "53106678db38b8d30af69a1680f172d86d8d036dfe43758af5d35deaf5215df5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "97bcf8552ac6b385940be637",
+  "page_id": "6fb2eb6632da33506e17fcb0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Paris, dated September 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>187</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 730.</Line>\n        <Line>Auguste</Line>\n        <Line>Lelièv.</Line>\n        <Line>français</Line>\n        <Line>1er</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-09-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit du</Line>\n          <Line>matin, devant nous Edouard Lavié, adjoint au maire</Line>\n          <Line>de la ville d'Oran (Algérie) délégué pour remplir les fonctions d'officier de l'état</Line>\n          <Line>civil en comparant le sieur Jean Frédéric Lelièvre, notaire de l'agglomération,</Line>\n          <Line>âgé de quarante ans, notaire, domicilié, demeurant à Oran rue Lamartine,</Line>\n          <Line>lequel nous a déclaré que ce jour dix huit, à deux heures du matin, il est né</Line>\n          <Line>dans son habitation un enfant d'origine musulmane, qu'il se nommera</Line>\n          <Line>en lui déclarant de la dame Agathe Toussie Epanne, native</Line>\n          <Line>de Mahon (province Espagnole) âgée de vingt huit ans, sans profession</Line>\n          <Line>connue, jeune légitime acquéreur, il donne et en fait le premier</Line>\n          <Line>de <Emphasis type=\"underline\">Auguste</Emphasis>, en présence de M. Delacroix, notaire</Line>\n          <Line>en ses séances et de ses officiers</Line>\n          <Line>de police.</Line>\n          <Line>L'adjoint délégué,</Line>\n          <Line>Edouard Lavié</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 731</Line>\n        <Line>Meriem</Line>\n        <Line>Kaoun</Line>\n        <Line>Jnaïtis.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-09-24\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le vingt quatre septembre minuit</Line>\n          <Line>du matin, devant nous Pierre Nicolas Edouard Lavié, adjoint au</Line>\n          <Line>maire de la ville d'Oran (Algérie) délégué pour remplir les fonctions d'officier</Line>\n          <Line>d'état civil, par un prêtre du diocèse, en comparant le sieur</Line>\n          <Line>Gehraïm Kaoun, notaire d'Oran, âgé de soixante dix ans, marchand</Line>\n          <Line>de chiffons, domicilié à Oran rue de Florence, lequel nous a déclaré</Line>\n          <Line>que le jour d'hier vingt quatre courant à deux heures du soir,</Line>\n          <Line>il est né dans son habitation en son foyer, qu'il</Line>\n          <Line>nommera <Emphasis type=\"underline\">Meriem</Emphasis> en présence de lui déclarant, et de dame Somba Sultane, native</Line>\n          <Line>d'Oran, âgée de trente deux ans, musulmane, domiciliée, demeurant</Line>\n          <Line>à Oran rue Lamartine, son parent, et qu'il est son premier enfant, et qu'il</Line>\n          <Line>est né quatre heures et demie du matin. En présence de M. Pierre</Line>\n          <Line>Delacroix, notaire en ses séances et de ses officiers de police.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard Lavié</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/6fb2eb6632da33506e17fcb0.png",
+    "sha256": "53106678db38b8d30af69a1680f172d86d8d036dfe43758af5d35deaf5215df5",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.065659,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "52bde695e5e55736aad4e38d9ee4f4644fb664db6a6189a9aa3cd0649475e721",
+    "visual_hash": "a27b584b75f98c49b51ea7469f7079f292deb69767fc7f83837b9dde33777a29",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.04285849999724,
+  "load_seconds": 2.2803754580017994,
+  "peak_mlx_bytes": 6090605971,
+  "process_peak_rss_bytes": 2266054656,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1062,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "be31c8728682b611e9b0ac80",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0065.jpg",
+    "canvas_id": "ark:/61561/810027032479791ffa7a86972aaffd7b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-810027032479791ffa7a86972aaffd7b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-810027032479791ffa7a86972aaffd7b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "BUGAT, JEAN, LOUIS"
+    },
+    "declared_width": 4479,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0065.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4479,
+    "info_height": 3104,
+    "width": 4479,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/be31c8728682b611e9b0ac80.jpg",
+      "sha256": "7c43ad7b946727c312423ad995d68b4260bc630d498344b1b069df6cc3a5ba53",
+      "width": 4479,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.066223,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6a46f340b547dbd3a0123bb5f48cf608c8588a1023b04feed09609bcd64e11b9",
+      "visual_hash": "81958ce9aeed29ac00372058df36a094671f85f6d33004eb0b75ff736fe3820b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7c43ad7b946727c312423ad995d68b4260bc630d498344b1b069df6cc3a5ba53",
+    "bytes": 752511,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/6fb2eb6632da33506e17fcb0.png",
+    "page_id": "6fb2eb6632da33506e17fcb0",
+    "side": "right",
+    "crop_box": [
+      2159,
+      0,
+      4479,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/be31c8728682b611e9b0ac80.jpg",
+    "crop_sha256": "53106678db38b8d30af69a1680f172d86d8d036dfe43758af5d35deaf5215df5"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "1946f3dcb4c09e9b93ba2d0844e98600f84263e5be01d687f1f603484367fb8a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2fa32d41ec94ee72f11a2200",
+  "page_id": "9a2043a1bbd4c0dd33351ca3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with official stamps and signatures.</PhysicalDescription>\n    <Description>Record of legal proceedings from Oran, Algeria, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>161</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c LOUIS-Philippe\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 626.</Line>\n        <Line>Louis</Line>\n        <Line>Jeanne</Line>\n        <Line>Charlotte</Line>\n        <Line>Kozlowski,</Line>\n        <Line>Polonais,</Line>\n        <Line>N.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-13\">\n        <Paragraph>\n          <Line>L'an mil cinqcent treize avril à neuf heures du matin,</Line>\n          <Line>devant nous François Renaud Lebor, chevalier de la Légion d'honneur,</Line>\n          <Line>maire de la ville d'Oran (Algérie) officier de l'Etat civil, en comparant</Line>\n          <Line>le sieur Jean Jules Thomas Kozlowski, natif de Cracovie</Line>\n          <Line>(Pologne), âgé de treize ans, capitaine d'artillerie au</Line>\n          <Line>premier régiment de la Légion d'honneur, chevalier de la Légion d'honneur,</Line>\n          <Line>depuis le jour de son entrée dans l'armée, et domicilié à</Line>\n          <Line>Oran, 8, rue de l'hôpital, lequel nous a déclaré que</Line>\n          <Line>il est né dans son habitation en face du service de</Line>\n          <Line>montes (boue inferieure) âgé dix-huit quatorze ans, sans profession,</Line>\n          <Line>sans adresse, sans légisime, demeurant avec lui, il est son ennemi et enfant</Line>\n          <Line>des prisons de Louise- Jeanne Charlotte, ses parentes</Line>\n          <Line>et déclarations faites en présence de Sieurs Alexandre Raffalli,</Line>\n          <Line>âgé de vingt cinq ans, sous lieutenant au premier régiment de la Légion</Line>\n          <Line>d'honneur, demeurant à Oran, avenue de la République, 2,</Line>\n          <Line>Gaston Louis napoleon Rebissot, âgé de quarante ans, tru-</Line>\n          <Line>maurant au premier régiment de la Légion d'honneur, chevalier de la Légion</Line>\n          <Line>d'honneur et national de Saint Ferdinand d'Espagne, demeurant à</Line>\n          <Line>Oran, à la Casbah, sous le duc domicilié en cette ville.</Line>\n          <Line>Et, libéré faute de preuve acte de naissance, comparant avec</Line>\n          <Line>signé avec le sergent de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud Lebor</Line>\n          <Line>Rebissot</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 627.</Line>\n        <Line>Manuel</Line>\n        <Line>hermandz</Line>\n        <Line>Espagnol,</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-13\">\n        <Paragraph>\n          <Line>L'an mil cinqcent treize avril à deux heures du soir devant</Line>\n          <Line>nous Jean Jules Renaud Lebor, chevalier de la Légion d'honneur, maire de la ville</Line>\n          <Line>d'Oran (Algérie) officier de l'Etat civil, en comparant avec Sieur Vicente hermandz, natif</Line>\n          <Line>de Guardaon (Espagne) âgé de quatre ans, journalier domicilié à</Line>\n          <Line>Oran, rue de la marine, lequel nous a déclaré qu'il est enfant</Line>\n          <Line>de onze heures du matin, demeurant son habitation au faubourg de</Line>\n          <Line>masculin, qui nous présente de la déclaration, âgé de quatre mois, sans</Line>\n          <Line>profession, ni réponse de légisime, demeurant à Oran rue de</Line>\n          <Line>moscov. Et, libéré faute de preuve acte de naissance, le comparant</Line>\n          <Line>par la suite français ordre dit ne savoir écrire, à l'exception du premier, Pionnier</Line>\n          <Line>qui a signé avec nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud Lebor</Line>\n          <Line>Jose hermandz</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/9a2043a1bbd4c0dd33351ca3.png",
+    "sha256": "1946f3dcb4c09e9b93ba2d0844e98600f84263e5be01d687f1f603484367fb8a",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.083664,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ada848c5b577e145b3f5661e8480b2f0a420561f1c4e1af6281b918a5f529a90",
+    "visual_hash": "51ecda65774a3392e7d385d731f632a5e682f9651b3ca2b19843b66f7998dcd5",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.65322008300427,
+  "load_seconds": 5.951053542004956,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 1049739264,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1254,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5993c9b5cd153732850a1c8b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0038.jpg",
+    "canvas_id": "ark:/61561/4d725abfac8884a42ada13f500f03898/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4d725abfac8884a42ada13f500f03898/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4d725abfac8884a42ada13f500f03898",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "KOZLOWSKI, LOUISE, JEANNE, CHARLOTTE"
+    },
+    "declared_width": 4482,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0038.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4482,
+    "info_height": 3104,
+    "width": 4482,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/5993c9b5cd153732850a1c8b.jpg",
+      "sha256": "ec3e320b6709b49a0c748848af83e649edf1835656cbe481652d21ec3401cb62",
+      "width": 4482,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.071518,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "bbcbbd8907cdc7f6b506b81f68af5e5b055b796b7dfbf0199b65c56c95a40400",
+      "visual_hash": "373503f75452019f2744f6a5cf21b42633fe0c0b867252ac793f26de1c497d7d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ec3e320b6709b49a0c748848af83e649edf1835656cbe481652d21ec3401cb62",
+    "bytes": 802104,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/9a2043a1bbd4c0dd33351ca3.png",
+    "page_id": "9a2043a1bbd4c0dd33351ca3",
+    "side": "right",
+    "crop_box": [
+      2161,
+      0,
+      4482,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/5993c9b5cd153732850a1c8b.jpg",
+    "crop_sha256": "1946f3dcb4c09e9b93ba2d0844e98600f84263e5be01d687f1f603484367fb8a"
+  }
+}

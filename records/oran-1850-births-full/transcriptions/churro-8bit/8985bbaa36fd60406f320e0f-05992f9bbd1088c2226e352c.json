@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "cffe136bf30283e2f035b1123863c688cebd2e4c9eef252b301bbf70ed1109a8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "05992f9bbd1088c2226e352c",
+  "page_id": "8985bbaa36fd60406f320e0f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a legal declaration made before notary P. F. Rouanet (Cabo) in Oran, Algeria, dated May 13, 1858, concerning the death of a child.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 430.</Line>\n        <Line>Marie</Line>\n        <Line>Goulet.</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 431.</Line>\n        <Line>Antonio</Line>\n        <Line>Lepagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-05-13\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante le quatorze mai année <Emphasis type=\"underline\">Lune</Emphasis> <Emphasis type=\"underline\">De relevé</Emphasis>,</Line>\n          <Line>devant nous Jean Felix Bernard Elouard, notaire de la legion d'honneur et</Line>\n          <Line>mairie de la ville d'Oran, algérie, officier de l'etat civil, en comparant la</Line>\n          <Line>nommée Marie Manierette, Veuve de Pierre Benault, sage femme</Line>\n          <Line>âgée de quarante ans domiciliée à Oran, rue Philippe, la</Line>\n          <Line>quelle nous a déclaré que le jour d'hier Présentant à dix heures</Line>\n          <Line>du soir, la nommée Françoise Bardeau, née de José Sura, âgée</Line>\n          <Line>de trente deux ans, sans profession, épouse légitime du sieur François Goulet,</Line>\n          <Line>celui ci, natif du même lieu, par laquelle elle a eu un enfant</Line>\n          <Line>de nom et d'adresse indiqués ci dessus, demeurant à la maison</Line>\n          <Line>de Barguantin fanbouge d'Oran et morte au domicile conjugal d'un</Line>\n          <Line>enfant de son premier qui naquit et périclita, et auquel on doit donner la</Line>\n          <Line>preuve de sa mort par les présentes et déclarations faites en présence desdits</Line>\n          <Line>Antoine Philippe, employé, âgé de quarante deux ans, domicilié à Oran</Line>\n          <Line>20000 boulevard audirot, et Jean Michel Jeanbonne, employé, âgé</Line>\n          <Line>de quarante six ans, domicilié à Oran, et demeurant à la maison</Line>\n          <Line>de Barguantin fanbouge d'Oran, et auquel on doit donner la</Line>\n          <Line>preuve de sa mort par les présentes actes de sa naissance et de sa mort</Line>\n          <Line>de dix ans et dix mois.</Line>\n          <Line>Le Maire</Line>\n          <Line>N° Renault</Line>\n          <Line>Jeune homme</Line>\n          <Line>Philippe</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1858-05-13\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante le quatorze mai à une heure trente</Line>\n          <Line>minutes du soir, devant nous Jean Felix Bernard Elouard, notaire de la</Line>\n          <Line>legion d'honneur, maire de la ville d'Oran, algérie, officier de l'etat civil, en comparant</Line>\n          <Line>le sieur Jose Benene, natif de Morlaix, Espagne, journalier, âgé de</Line>\n          <Line>Quarante trois ans, domicilié à Oran, place du l'assomme,</Line>\n          <Line>lequel nous a déclaré que ce jour d'hier quatorze mai courant il est</Line>\n          <Line>devenu mère, il n'est ni dans son habitation ni en sa présence</Line>\n          <Line>puisque son fils a été né le vingt trois mai dernier, son fils</Line>\n          <Line>Benone de Antonio; ces présentes actes de naissance et de sa mort</Line>\n          <Line>en présence du sieur Jose Antito, paroissien, âgé de trente trois</Line>\n          <Line>ans, domicilié à Oran, avenue Cinq Mille, et de la</Line>\n          <Line>seule Caster, paroissien, âgé de vingt sept ans, domicilié à</Line>\n          <Line>Oran, avenue de la République, et que les présentes, Belles preuves</Line>\n          <Line>en présence de ce qui précède, les comparant avec les dits</Line>\n          <Line>Antoine, vous, officier de l'Etat civil avons signé avec le sieur Joseph</Line>\n          <Line>Salat, interprète au retournerie</Line>\n          <Line>Le Maire</Line>\n          <Line>P F Rouanet (Cabo)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/8985bbaa36fd60406f320e0f.png",
+    "sha256": "cffe136bf30283e2f035b1123863c688cebd2e4c9eef252b301bbf70ed1109a8",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.183273,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0cbf4ca02c6ff87e54058b5cb9e1aeb79d915275f95fdc28592bbc9b59d56740",
+    "visual_hash": "16720e5c629a3c3a81314cc19b8b620691687105ae0004fef0a9233427f8742b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 97.48392325000168,
+  "load_seconds": 2.1043929580009717,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2493612032,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1312,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "9ea6787a951c6286b0ec8b3e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0701.jpg",
+    "canvas_id": "ark:/61561/a8c92947f0c72a729441e36cfa933b18/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a8c92947f0c72a729441e36cfa933b18/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a8c92947f0c72a729441e36cfa933b18",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "GOULET, MARIE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0701.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/9ea6787a951c6286b0ec8b3e.jpg",
+      "sha256": "9d74521e075afbd1f7a76073baefb4c557443d9939a98545ed80fe1799a78e4c",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.183731,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "423660b2805428ffcd60a449c32fd21edb40a53a0d200013190c535c68bf99c7",
+      "visual_hash": "e8666fc600e1c9bfc76700878571c9561effa7a2654d95043fa4f24eb1fbad32",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "9d74521e075afbd1f7a76073baefb4c557443d9939a98545ed80fe1799a78e4c",
+    "bytes": 1378134,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/8985bbaa36fd60406f320e0f.png",
+    "page_id": "8985bbaa36fd60406f320e0f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/9ea6787a951c6286b0ec8b3e.jpg",
+    "crop_sha256": "cffe136bf30283e2f035b1123863c688cebd2e4c9eef252b301bbf70ed1109a8"
+  }
+}

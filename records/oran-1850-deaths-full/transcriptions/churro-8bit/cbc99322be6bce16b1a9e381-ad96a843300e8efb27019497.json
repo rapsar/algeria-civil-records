@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "93f261df0a1980b54767c84fee5c713c17dac1dbca72c3629eb9cb779898fd44",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ad96a843300e8efb27019497",
+  "page_id": "cbc99322be6bce16b1a9e381",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Page from a French notarial register, likely from Oran, dated 1851, detailing attestations and declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>21</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N.º 1245</Line>\n        <Line>Chéribin</Line>\n        <Line>Léon</Line>\n        <Line>Cassagnes</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 1F 25c\"/>\n      <RecordEntry date=\"1851-11-21\">\n        <Paragraph>\n          <Line>Du mil huit Cent cinquante le Vingt cinq</Line>\n          <Line>Novembre à huit heures du matin, devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et d'Officier de</Line>\n          <Line>l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Joseph Cassagnes, âgé de trente six</Line>\n          <Line>ans, Tourneur, domicilié et demeurant à Oran, rue</Line>\n          <Line>Houssoot, et Charles Luc, âgé de trente neuf ans,</Line>\n          <Line>Cordonnier, domicilié et demeurant à Oran, Place</Line>\n          <Line>Blèber, lesquels nous ont déclaré que le nommé</Line>\n          <Line>Chéribin Léon Cassagnes, âgé de Dix mois</Line>\n          <Line>natif d'Oran, fils du premier comparant, de son</Line>\n          <Line>Epouse Sophie Victoire Peyre, demeurant avec lui,</Line>\n          <Line>est décédé hier à onze heures du matin au domicile</Line>\n          <Line>paternel. Et lecture faite du présent Acte de</Line>\n          <Line>décès, les comparants ont signé avec nous Offi-</Line>\n          <Line>cier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N.º 1246</Line>\n        <Line>Jacob Frédéric</Line>\n        <Line>Fischer</Line>\n        <Line>Baraïois</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1851-11-21\">\n        <Paragraph>\n          <Line>L'un mil huit Cent cinquante le Vingt</Line>\n          <Line>cinq Novembre à huit heures du matin,</Line>\n          <Line>devant nous Pierre Nicolas Edouard David,</Line>\n          <Line>Adjoint délégué pour remplir les fonctions</Line>\n          <Line>de Maire et d'Officier de l'Etat civil de la</Line>\n          <Line>Ville d'Oran, sont comparus les Nommés</Line>\n          <Line>Antoine Benoist, âgé de Vingt ans,</Line>\n          <Line>Sergent Infirmier Major à l'hôpital</Line>\n          <Line>militaire d'Oran, Georges Victor Bonart, <Addition>1er</Addition></Line>\n          <Line>Caporal Infirmier Major au dit hôpital</Line>\n          <Line>tous deux y demeurant, le second, âgé de Vingt</Line>\n          <Line>quatre ans, tous lesquels nous ont déclaré que</Line>\n          <Line>le nommé Jacob Frédéric Fischer, âgé de trente</Line>\n          <Line>cinq ans, natif de Osterbrucken (Baraïois) fils de</Line>\n          <Line>Christophe et Elisabeth Joleste, fusilier au 1er</Line>\n          <Line>Rég't de la Légion Etrangère 2me Baton 3ème</Line>\n          <Line>Comp., est décédé le Vingt deux courant, à huit</Line>\n          <Line>heures du matin, à l'hôpital Sardit. Et lecture</Line>\n          <Line>faite, les comparants ont signé avec nous Officier</Line>\n          <Line>de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/cbc99322be6bce16b1a9e381.png",
+    "sha256": "93f261df0a1980b54767c84fee5c713c17dac1dbca72c3629eb9cb779898fd44",
+    "width": 2239,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.221237,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c3bfdd5a512c8a1fbc29637178c8eeaed6dd1e32c4423c75da6b45d2dd7a9fa7",
+    "visual_hash": "2dce3fb5de577e0e0f68cb60ea029a2969ee079bd1c984359feef8699d44bbf7",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.02012308299999,
+  "load_seconds": 2.447530625000013,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 3050242048,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1186,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "9d97c0cc505f7bf43ec2d26f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0658.jpg",
+    "canvas_id": "ark:/61561/0996ef76ef54028b1569389460f50b84/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0996ef76ef54028b1569389460f50b84/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0996ef76ef54028b1569389460f50b84",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "GALINDO, ANTONIO"
+    },
+    "declared_width": 4317,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0658.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4317,
+    "info_height": 3168,
+    "width": 4317,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/9d97c0cc505f7bf43ec2d26f.jpg",
+      "sha256": "64b4f21e9de512135807db71141a8c59f7276f78f1728fef789b28e272a41c68",
+      "width": 4317,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.202362,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "541ab7db48cca643346f07412fca47589ffabf8e1d0266b088e1954919b6b8c2",
+      "visual_hash": "c83eff45cbe5acb5c585b229c76bd910a4a1b8493209cb0dbda9c1227d9fa72e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "64b4f21e9de512135807db71141a8c59f7276f78f1728fef789b28e272a41c68",
+    "bytes": 1266762,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/cbc99322be6bce16b1a9e381.png",
+    "page_id": "cbc99322be6bce16b1a9e381",
+    "side": "right",
+    "crop_box": [
+      2078,
+      0,
+      4317,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/9d97c0cc505f7bf43ec2d26f.jpg",
+    "crop_sha256": "93f261df0a1980b54767c84fee5c713c17dac1dbca72c3629eb9cb779898fd44"
+  }
+}

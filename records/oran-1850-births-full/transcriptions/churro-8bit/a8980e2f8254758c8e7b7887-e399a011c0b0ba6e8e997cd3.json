@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ec5962bdcefa178e207dc27c206425cb38eb40b052b99bc505cb081ede6b4acc",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e399a011c0b0ba6e8e997cd3",
+  "page_id": "a8980e2f8254758c8e7b7887",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration by Maria Dolores Lopez and Francisco Espagnolet, dated April 26, 1858, in Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 26</Line>\n        <Line>Maria Dolores</Line>\n        <Line>Lopez.</Line>\n        <Line>Francisco</Line>\n        <Line>Espagnolet</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-26\">\n        <Paragraph>\n          <Line>Oran, mairie, le dix huit, à quatre heures, quatorze ans, quinze</Line>\n          <Line>au conseil de l'arrondissement de la division de Oran,</Line>\n          <Line>Domicilié à Oran, ministre de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. qf. Renaud Chabry</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'après midi cinq ans, à trois heures de l'après midi, devant nous le conseiller</Line>\n          <Line>Blanchard Lebon, chef de la légion d'honneur, maire</Line>\n          <Line>de la ville d'Oran, algérie, officier de l'état civil, en</Line>\n          <Line>comparait le sieur Joaquin Maniez, notaire de Mogador,</Line>\n          <Line>prochain alcalde (Espagne), lequel nous a déclaré qu'il</Line>\n          <Line>est marié et que le dit marié est à trois heures du soir, la nonne</Line>\n          <Line>Elisia Roche, née de Origueta, femme d'alcante (Espagne)</Line>\n          <Line>journalière, âgé de vingt ans, épouse legitime de Luis</Line>\n          <Line>Lopez, cultivateur, notaire de Mogador (Espagne), âgé de</Line>\n          <Line>vingt sept ans, domicilié à Oran, rue d'Oran n° 13,</Line>\n          <Line>à Oran, en ce moment en Espagne, est rentrée en</Line>\n          <Line>Domicile Portugal, d'un enfant de son premier mariage,</Line>\n          <Line>qui nous est présenté et auquel on a déclaré vouloir</Line>\n          <Line>donner les précautions de Maria Dolores, âgée de</Line>\n          <Line>quinze ans, journalière, âgé de trente sept ans,</Line>\n          <Line>domiciliée à Oran rue Monthabor,</Line>\n          <Line>et Eugenio Pio journalier, âgé de vingt trois</Line>\n          <Line>ans, Domicilié à Oran rue de la</Line>\n          <Line>ville Carbach, et s'entend faire disposer de tous</Line>\n          <Line>ses biens, lesquels paraissent être au nombre de trois</Line>\n          <Line>cents francs, nous, officier de l'état civil, avons</Line>\n          <Line>signé avec le sieur Joseph Salas interprète</Line>\n          <Line>en cette mairie.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire,</Line>\n          <Line>P. qf. Renaud Chabry</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/a8980e2f8254758c8e7b7887.png",
+    "sha256": "ec5962bdcefa178e207dc27c206425cb38eb40b052b99bc505cb081ede6b4acc",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.133362,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "768b71d46d72740f01e31686d47261e153ce6a2deeace2690a66e8a0a1982990",
+    "visual_hash": "bf1015c59ee2d76fe851c289a82c7e9e021c76fe1a461cab2769d9b26713a527",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 38.57313675000478,
+  "load_seconds": 2.2367888750013663,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1986904064,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 889,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "68d3d90af9617eab2abfbbb0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0655.jpg",
+    "canvas_id": "ark:/61561/a76c268c2cddb04e2257345c8320fde6/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a76c268c2cddb04e2257345c8320fde6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a76c268c2cddb04e2257345c8320fde6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "CHARON, MARIE, LOUISE"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0655.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/68d3d90af9617eab2abfbbb0.jpg",
+      "sha256": "bb610e9c00e447ceec274af6bf5ebbc4004b9c01b03ab9a387d90de3746103ba",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.159164,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c273a4a16e5d7ec8f26ed15b71fd7c3b2430161252de5f1301c191092485b0af",
+      "visual_hash": "4f7739b7c6c8c10119c64a20070497feca2598fd00d117ccc963e5f0702cae05",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "bb610e9c00e447ceec274af6bf5ebbc4004b9c01b03ab9a387d90de3746103ba",
+    "bytes": 1393425,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/a8980e2f8254758c8e7b7887.png",
+    "page_id": "a8980e2f8254758c8e7b7887",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/68d3d90af9617eab2abfbbb0.jpg",
+    "crop_sha256": "ec5962bdcefa178e207dc27c206425cb38eb40b052b99bc505cb081ede6b4acc"
+  }
+}

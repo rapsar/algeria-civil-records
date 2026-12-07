@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "89c88fe229466b6efbe02f2fd132c62827ec0e6f06fb8b96ae5432d5f9e706d2",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8297def4ca855335597290de",
+  "page_id": "2546c2fbd8a5cd65de46bd60",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a hearing at the Prud'hommes Court (Labour Court) for the Textile Industry in Paris, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>№ 897.</Line>\n        <Line>Merline</Line>\n        <Line>Skazy.</Line>\n        <Line>Prud'hom</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-09-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent Cinquante huit, Jeudi à deux heures</Line>\n          <Line>du soir, devant nous François Romain-Labou, maire de la ville</Line>\n          <Line>d'Oran, algérien, officier de l'état civil, Chevalier de la Légion</Line>\n          <Line>d'honneur, est comparu le sieur Judas Skazy, natif d'Oran,</Line>\n          <Line>tailleur d'habits, âgé de quarante deux ans, domicilié 8, rue</Line>\n          <Line>d'Oran rue de Reclusonne No 9, lequel nous a déclaré que le</Line>\n          <Line>quatre Juillet courant à quatre heures du soir, il est venu dans</Line>\n          <Line>son habitation en compagnie de son neveu, qu'il nomme</Line>\n          <Line>primitif de lui déclarant, 32, rue Dame Rebecca Saou Caisse, et</Line>\n          <Line>native du même lieu, qu'il est âgé de vingt huit ans, sans profession</Line>\n          <Line>conforme à l'etat civil, et qui a déclaré vouloir donner à</Line>\n          <Line>l'enfant le prénom de NESSIM, en présence de ses parents, Joseph Vidal, négociant, âgé de</Line>\n          <Line>vente 42 ans, domicilié 8, rue de Reclusonne de Suez,</Line>\n          <Line>No 13, et Abraham Carsette, frère de l'enfant, négociant</Line>\n          <Line>âgé de trente deux ans, domicilié 8, rue de Reclusonne, et qui</Line>\n          <Line>a déclaré faire acte de non savoir le Comparant son épouse</Line>\n          <Line>non comparante, nous affirme de l'état civil avoir suivi</Line>\n          <Line>son marche au travail, et a prétendu ne pas connaître, et approuve les</Line>\n          <Line>paroles du neveu dit.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Alban</Line>\n          <Line>P. J. Maurel (Labou)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>№ 898.</Line>\n        <Line>Manuel</Line>\n        <Line>Giles</Line>\n        <Line>Signé</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-09-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent Cinquante huit, Jeudi, à trois heures de</Line>\n          <Line>l'après midi, devant nous François Romain-Labou, Chevalier de la Légion</Line>\n          <Line>d'honneur, maire de la ville d'Oran, algérien, officier de l'état civil, nous</Line>\n          <Line>comparut le sieur Theodore Giles, natif de Oran, âgé de</Line>\n          <Line>quatre ans, lequel nous a déclaré que ce jour d'hier à cinq heures</Line>\n          <Line>du matin, la nommée Saludora Monjica, native du même lieu</Line>\n          <Line>qu'il est venu à Oran, âgé de vingt huit ans, domicilié 8, rue</Line>\n          <Line>de Reclusonne de Suez, et que le Comparant son épouse</Line>\n          <Line>non comparante, nous affirme de l'état civil avoir suivi</Line>\n          <Line>son marche au travail, et a prétendu ne pas connaître, et approuve les</Line>\n          <Line>paroles du neveu dit.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Leandre Fernandes</Line>\n          <Line>F. J. Maurel (Labou)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/2546c2fbd8a5cd65de46bd60.png",
+    "sha256": "89c88fe229466b6efbe02f2fd132c62827ec0e6f06fb8b96ae5432d5f9e706d2",
+    "width": 2318,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.094757,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "502ea8e9c50739b0425aaa5ce7f8d851fc899e4ce127ddaed8a07a1ff1171164",
+    "visual_hash": "0d9971e110641a680aa5099afead5b35e6486033492d684fe053e19494ddaa82",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.513614041003166,
+  "load_seconds": 2.1394349169931957,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2072592384,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1152,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5b4dd88bbf1ecca7a26b54c7",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0020.jpg",
+    "canvas_id": "ark:/61561/630c295a9572ea4e81eed0ec69ed35dc/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-630c295a9572ea4e81eed0ec69ed35dc/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-630c295a9572ea4e81eed0ec69ed35dc",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "SKAZY, NESSIM"
+    },
+    "declared_width": 4477,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0020.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4477,
+    "info_height": 3104,
+    "width": 4477,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/5b4dd88bbf1ecca7a26b54c7.jpg",
+      "sha256": "cb7f01ed01a55d8e8ffed995da0248bf567e014823a0fb1d8c710b9cb3acd22b",
+      "width": 4477,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.083633,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4d4ebc18ed2416eef1a6bed24a323f5a9a183c8abb6534381f1bd38772748b68",
+      "visual_hash": "f4f734e18b3ae1e84b5c7380c7820079260c5cd4088bbfc061c02d7df6f51178",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "cb7f01ed01a55d8e8ffed995da0248bf567e014823a0fb1d8c710b9cb3acd22b",
+    "bytes": 890021,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/2546c2fbd8a5cd65de46bd60.png",
+    "page_id": "2546c2fbd8a5cd65de46bd60",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2318,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/5b4dd88bbf1ecca7a26b54c7.jpg",
+    "crop_sha256": "89c88fe229466b6efbe02f2fd132c62827ec0e6f06fb8b96ae5432d5f9e706d2"
+  }
+}

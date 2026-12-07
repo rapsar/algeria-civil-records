@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6605ad3276c358771c8bfaa401c3319f878af5c0233eb95088510fa87ac9c7a6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "43c259c04f5bf6456f82b519",
+  "page_id": "1f020e5de7740473a26250ae",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of declarations made before notary in Oran, Algeria, dated January 26, 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>127</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 77</Line>\n        <Line>Liaou</Line>\n        <Line>Amouzir</Line>\n        <Line>Tradite indigene</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Sié à Oran, plaignant de l'arsenal, lequel nous a déclaré que ce jour d'hier</Line>\n        <Line>à dix heures du matin, la nommée Sébastiana Devaloyes, âgée de</Line>\n        <Line>huit ans, sans profession, sa légitime épouse, est accouchée dans le</Line>\n        <Line>domicile conjugal d'un enfant du sexe masculin, qu'il nous présente et auquel</Line>\n        <Line>il donne le prénom d'Antonio. A présentation et déclaration faite, en</Line>\n        <Line>présence des Suivs Jose Cerapio, âgé de vingt trois ans, menuisier, demeu-</Line>\n        <Line>rant rue Napoléon, et Juan Manzanarez, âgé de soixante trois ans,</Line>\n        <Line>journalier, demeurant placeau Serrée, tous deux domiciliés à Oran.</Line>\n        <Line>Et, après lecture des prients actes de naissance, les comparans ont déclaré</Line>\n        <Line>ne savoir n'être, nous, officier de l'état civil avons signé avec les Suivs</Line>\n        <Line>Joseph Clas, interprète en cette Maison.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Salas</Line>\n        <Line>Le Maire</Line>\n        <Line>J P Renaud (Célibat)</Line>\n      </Paragraph>\n      <RecordEntry date=\"1878-01-26\">\n        <DateLine>\n          <Line>L'an mil huit cent quarante neuf, le Vingt Six Janvier, à</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>une heure un quart, après midi, devant nous Félix Renaud</Line>\n          <Line>Leton, Maire de la ville d'Oran (Algérie) officier de l'état civil, en comparant</Line>\n          <Line>dame Zara Mahmin, épouse du sieur Mouhi Amouzir, âgée de</Line>\n          <Line>quarante cinq ans, sans profession, domiciliée et demeurant à Oran,</Line>\n          <Line>rue Wagram, laquelle nous a déclaré que le jour d'avant hier, à cinq</Line>\n          <Line>heures du soir, la nommée Esther Iehou, sa belle-fille, âgée de vingt</Line>\n          <Line>ans sans profession, épouse légitime du sieur Mouhi Amouzir,</Line>\n          <Line>âgé de vingt cinq ans, marchand de comestibles, domicilié et demeurant à</Line>\n          <Line>Oran, rue Wagram, un Négril: est accouchée dans le domicile conjugal, d'un</Line>\n          <Line>enfant du sexe masculin, qui nous est présenté et auquel on donne</Line>\n          <Line>le prénom de Liaou, A présentation et déclaration faite en</Line>\n          <Line>présence des Suivs Iouda Levi, âgé de quarante ans, marchand de</Line>\n          <Line>grains, demeurant rue Wagram, et Joseph Levi, non parent, âgé</Line>\n          <Line>de vingt trois ans, marchand de beurre, demeurant rue</Line>\n          <Line>Quatre Bras, tous deux domiciliés à Oran. Et après lecture des prients</Line>\n          <Line>actes de naissance, le dernier témoins a signé avec nous, officier de l'état</Line>\n          <Line>civil, les autres comparans ont déclaré ne savoir n'être, tous partent</Line>\n          <Line>français.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J P Renaud (Célon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/1f020e5de7740473a26250ae.png",
+    "sha256": "6605ad3276c358771c8bfaa401c3319f878af5c0233eb95088510fa87ac9c7a6",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.124329,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a6bf3bd4a4562793e5fa6d92f0c00c3b6dd83982fbf864b0bd63152c1a4ccdc2",
+    "visual_hash": "14251a54dc6b4d142a5513c878d95a065c57b3bf924ac289e689e8dadb4cdb3d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.2677414159989,
+  "load_seconds": 2.150960041966755,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 1069137920,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1126,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "18320260bf33a355b0c1546e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0106.jpg",
+    "canvas_id": "ark:/61561/3f389ddf5a44a9a7bdd3d764471a75ac/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3f389ddf5a44a9a7bdd3d764471a75ac/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3f389ddf5a44a9a7bdd3d764471a75ac",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "LENTE, ANNA, LOUISE, BEATRIX"
+    },
+    "declared_width": 4479,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0106.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4479,
+    "info_height": 3104,
+    "width": 4479,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/18320260bf33a355b0c1546e.jpg",
+      "sha256": "cb8491d86090b6d8e64cf1f36e08d30dd59a2fc5931446e87e5c92a01de05cab",
+      "width": 4479,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.129639,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8597370f278b5bf2f84f582ce97b0e5c71284b4396926065089ee29530201707",
+      "visual_hash": "306402df60fb9e369949634856305df4173a86252eb93013b409779386104a9d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "cb8491d86090b6d8e64cf1f36e08d30dd59a2fc5931446e87e5c92a01de05cab",
+    "bytes": 1062157,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/1f020e5de7740473a26250ae.png",
+    "page_id": "1f020e5de7740473a26250ae",
+    "side": "right",
+    "crop_box": [
+      2159,
+      0,
+      4479,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/18320260bf33a355b0c1546e.jpg",
+    "crop_sha256": "6605ad3276c358771c8bfaa401c3319f878af5c0233eb95088510fa87ac9c7a6"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "34d8dfa7c230f3177db3d2d0608a7decf1a5c499621271cf839383c4e603db98",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "76719d8d37b946e8fa39dcf4",
+  "page_id": "ede5d4ddf08f329a79e1c5ea",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single page from a handwritten register, ink on paper.</PhysicalDescription>\n    <Description>Two marriage declarations recorded in Oran, Algeria, on March 1851.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 249.</Line>\n        <Line>Léon Eugène</Line>\n        <Line>Tenouil</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1851-03-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le dix huit mars à midi heure,</Line>\n          <Line>en matin, devant nous Jean Jérémie Renaud-Labor, chevalier</Line>\n          <Line>de la Légion d'honneur, maire de la ville d'Oran, algérie, officier</Line>\n          <Line>de l'état civil, est comparu le sieur Jean Tenouil, natif des</Line>\n          <Line>figanières, département du var, marchand de nouveautés,</Line>\n          <Line>âgé de trente six ans, domicilié &amp; demeurant à Oran rue Philippe,</Line>\n          <Line>lequel nous a déclaré que le jour d'hier, quinze mars courant à</Line>\n          <Line>quatre heures de l'après midi, il est venu se confesser à</Line>\n          <Line>l'enfant du sieur masenin, qu'il nous présente de lui déclarant</Line>\n          <Line>&amp; de dame Rose Ouvrion, natif de Draguignan, département</Line>\n          <Line>du var, âgé de vingt huit ans, marchande de modes, son épouse</Line>\n          <Line>légitime demeurant avec lui, il désire vouloir donner d'enfant les</Line>\n          <Line>prénoms de Léon Eugène; en présence de &amp; déclaration faite</Line>\n          <Line>faites en présence du sieur Maimut, horloger, âgé de quarante</Line>\n          <Line>ans, demeurant à Oran rue Jehelippe, &amp; Armand Canazy, praticien</Line>\n          <Line>âgé de trente neuf ans, demeurant rue des gueux, tous les deux domiciliés</Line>\n          <Line>en cette ville, &amp; l'autre faite en présence du sieur de malfour, lequel parait</Line>\n          <Line>ainsi signé comme officier de l'état civil.</Line>\n          <Line>Tenouil Maimut</Line>\n          <Line>Le Maire</Line>\n          <Line>J. P. Renaud Labor</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 250.</Line>\n        <Line>Mona</Line>\n        <Line>Touboul</Line>\n        <Line>troisié.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1851-03-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le dix huit mars à deux heures de</Line>\n          <Line>l'après midi, devant nous Jean Jérémie Renaud Labor, chevalier de la</Line>\n          <Line>Légion d'honneur, maire de la ville d'Oran, algérie, officier de l'état</Line>\n          <Line>civil, est comparu le sieur Saoud Touboul, natif d'Oran,</Line>\n          <Line>bourrus, âgé de trente cinq ans, domicilié &amp; demeurant à Oran</Line>\n          <Line>rue d'outertitzy, lequel nous a déclaré que le quinze mars courant</Line>\n          <Line>a quatre heures du matin, il est venu se confesser au cyleur</Line>\n          <Line>du sieur feminin, qu'il nous présente de lui déclarant</Line>\n          <Line>dame Esther Albo, native d'Oran, âgée de vingt trois</Line>\n          <Line>ans, sans profession, son épouse légitime demeurant avec</Line>\n          <Line>lui, il désire vouloir donner d'enfant les prénoms</Line>\n          <Line>de Mona; en présence &amp; déclaration faite en</Line>\n          <Line>présence du sieur Israël Albo, cousin du l'annexeur, marchand</Line>\n          <Line>de soieries, âgé de vingt neuf ans, demeurant rue d'outertitzy n°9,</Line>\n          <Line>&amp; francoz Zacharie Jehel, imprimeur, âgé de trente ans, demeurant</Line>\n          <Line>rue de milau n°10, &amp; l'autre faite en présence du sieur de malfour, lequel</Line>\n          <Line>parait ainsi signé comme officier de l'état civil.</Line>\n          <Line>T. Mairie</Line>\n          <Line>J. P. Renaud Labor</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/ede5d4ddf08f329a79e1c5ea.png",
+    "sha256": "34d8dfa7c230f3177db3d2d0608a7decf1a5c499621271cf839383c4e603db98",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.194824,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e4523eba043ee7993848f2a7e7209a645185b2f0650dbd7956daaa4cd9391869",
+    "visual_hash": "c9d7d0a78abed2d60f9222f31835f66792ee8cdfc3c7dfc878abb2bbc29bc9db",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.10038058299688,
+  "load_seconds": 2.1201684170009685,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2396766208,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1291,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "40a57800524ad1365935b57a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0651.jpg",
+    "canvas_id": "ark:/61561/521a108dee18d20c0b8ca22c346bfa06/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-521a108dee18d20c0b8ca22c346bfa06/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-521a108dee18d20c0b8ca22c346bfa06",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "FENOUIL, LEON, EUGENE"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0651.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/40a57800524ad1365935b57a.jpg",
+      "sha256": "6bc4a064f713feed0a2e67514f6ea26f96d2245a9ecb203d90f1e9889a30be86",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.19136,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "1867bea65792ace5b4cd79808f638c845a0c9640ea86b549567805fb241362b6",
+      "visual_hash": "a5f66c7d7132220d43d91a1fe151f1b19d5aad98fdd88b9c7814b232eb0524d2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "6bc4a064f713feed0a2e67514f6ea26f96d2245a9ecb203d90f1e9889a30be86",
+    "bytes": 1498376,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/ede5d4ddf08f329a79e1c5ea.png",
+    "page_id": "ede5d4ddf08f329a79e1c5ea",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/40a57800524ad1365935b57a.jpg",
+    "crop_sha256": "34d8dfa7c230f3177db3d2d0608a7decf1a5c499621271cf839383c4e603db98"
+  }
+}

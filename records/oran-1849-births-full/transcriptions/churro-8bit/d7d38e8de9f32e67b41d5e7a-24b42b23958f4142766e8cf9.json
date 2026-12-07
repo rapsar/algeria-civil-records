@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d7e8bb8633d7d4f9e8d62a2caf0fca5387af0a8f5f17820fadc5b87fbae6474e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "24b42b23958f4142766e8cf9",
+  "page_id": "d7d38e8de9f32e67b41d5e7a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Page from a French notarial or administrative register, likely from Oran, Algeria, dated 1849. Contains entries related to birth declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N 15.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°951</Line>\n        <Line>Alexandre</Line>\n        <Line>Dumas</Line>\n        <Line>français.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-12-29\">\n        <Paragraph>\n          <Line>En mil huit cent quarante neuf le dix-neuf décembre à deux</Line>\n          <Line>heures du soir, devant nous Jean Felix Denaud, (lebon) maire</Line>\n          <Line>de la ville d'Oran (algerie) officier de l'état-civil, est comparu</Line>\n          <Line>le sieur Antoine Dumas, agé de trente huit ans, Cordonnier, domi-</Line>\n          <Line>cilié et demeurant à Kerganthak faubourg d'Oran; lequel nous</Line>\n          <Line>a déclaré que hier dix-huit décembre à deux heures et demie</Line>\n          <Line>du soir, il est né dans son habitation un enfant du sexe féminin</Line>\n          <Line>qu'il nous présente de lui déclarant et de dame Christine Modeste,</Line>\n          <Line>âgée de quarante-un ans, sans profession son épouse légitime demeu-</Line>\n          <Line>rant avec lui. Jl déclare vouloir donner à l'enfant le prénom</Line>\n          <Line>de Alexandrine. Ces présentation et déclaration ont été faites</Line>\n          <Line>en présence des sieurs Etienne Schmidt, agé de trente-trois ans</Line>\n          <Line>Cordonnier, demeurant à Oran rue de la vieille Casbah, et Jean</Line>\n          <Line>François Vireau, agé de vingt-neuf ans, sieur de long, demeu-</Line>\n          <Line>rant et domicilié à Kerganthak le premier domicilié à Oran.</Line>\n          <Line>Et lecture faite du présent acte de naissance les Comparans</Line>\n          <Line>ont signé avec nous officier de l'état civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Dumas</Line>\n          <Line>Schmidt</Line>\n          <Line>Vireau</Line>\n          <Line>Le Maire</Line>\n          <Line>J. Denaud (lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°952</Line>\n        <Line>Adoun</Line>\n        <Line>Benkas</Line>\n        <Line>praticite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-12-29\">\n        <Paragraph>\n          <Line>En mil huit cent quarante neuf le vingt-décembre à deux heures du</Line>\n          <Line>soir, devant nous Jean Felix Denaud, (lebon) maire de la ville d'Oran</Line>\n          <Line>(algérie) officier de l'état civil, est comparu, le sieur Benkas</Line>\n          <Line>agé de vingt-cinq ans, maçon domicilié et demeurant à Oran rue de</Line>\n          <Line>Suez, lequel nous a déclaré que hier dix-neuf décembre à onze heures du soir</Line>\n          <Line>il est né dans son habitation un enfant du sexe masculin qu'il</Line>\n          <Line>nous présente de lui déclarant, et de dame Arbeca Hemmoun</Line>\n          <Line>âgée de vingt ans, sans profession son épouse légitime demeurant</Line>\n          <Line>avec lui. Jl déclare donner à l'enfant le prénom de Addoun,</Line>\n          <Line>Ces présentation et déclaration faites en présence des sieurs Jacob levi</Line>\n          <Line>agé de vingt-un ans, tailleur d'habits, demeurant à Oran rue d'Austerlitz</Line>\n          <Line>et Salomon Sadoun, agé de vingt-trois ans, tailleur d'habits, demeu-</Line>\n          <Line>rant à Oran rue de Suez; tous deux domiciliés à Oran. Et lecture</Line>\n          <Line>faite du présent acte de naissance, le déclarant père de l'enfant</Line>\n          <Line>a dit ne savoir écrire nous officier de l'état civil avons signé</Line>\n          <Line>avec les témoins et le sieur Joseph Salas Interprète en cette</Line>\n          <Line>maison</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Benkas</Line>\n          <Line>Jacob levi</Line>\n          <Line>Sadoun</Line>\n          <Line>Le Maire</Line>\n          <Line>J. Denaud (lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/d7d38e8de9f32e67b41d5e7a.png",
+    "sha256": "d7e8bb8633d7d4f9e8d62a2caf0fca5387af0a8f5f17820fadc5b87fbae6474e",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.105759,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "949f3224daafe28355b842aaed512c9c0ffbf9499ad35dbddfa20a6e1d5f3ca0",
+    "visual_hash": "ec4f50d1a4f5cc7e25fc85004925d1bdf461407b0637d3b7a02e104b6d807578",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.176875500008464,
+  "load_seconds": 2.121370459033642,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 1769029632,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1292,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "1231da78c1bdfb153c76b699",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0344.jpg",
+    "canvas_id": "ark:/61561/dec2234a7b174f84a3253ec24bd3df3f/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-dec2234a7b174f84a3253ec24bd3df3f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-dec2234a7b174f84a3253ec24bd3df3f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "GROS, JULES, EMILE"
+    },
+    "declared_width": 4479,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0344.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4479,
+    "info_height": 3104,
+    "width": 4479,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/1231da78c1bdfb153c76b699.jpg",
+      "sha256": "f483c9790869fca1b90be7b9fee0c5b8950d7868623970bfe1b2e6d19d9c0322",
+      "width": 4479,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.112045,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4922718e0916da10c17d2f27736d8d0efc689833dadcdd21c348ca3870962e74",
+      "visual_hash": "c8d4d26fe5ec848d159e169eb25dd38e9bb35c3f2683bda679bf6d85d9567930",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f483c9790869fca1b90be7b9fee0c5b8950d7868623970bfe1b2e6d19d9c0322",
+    "bytes": 1111907,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/d7d38e8de9f32e67b41d5e7a.png",
+    "page_id": "d7d38e8de9f32e67b41d5e7a",
+    "side": "right",
+    "crop_box": [
+      2159,
+      0,
+      4479,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/1231da78c1bdfb153c76b699.jpg",
+    "crop_sha256": "d7e8bb8633d7d4f9e8d62a2caf0fca5387af0a8f5f17820fadc5b87fbae6474e"
+  }
+}

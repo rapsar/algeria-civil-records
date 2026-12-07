@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "38b2ee187591c0247ebd3d22f823607a8d8c32899e8fa6d7aa45bda973c53f9f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3293ac075e72eb7a696cf840",
+  "page_id": "eff9154e01387c4a0dc6551f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated September 24, 1849, and September 26, 1849, detailing the parties involved and the marriage ceremony.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 850</Line>\n        <Line>Antonio</Line>\n        <Line>Martinez</Line>\n        <Line>espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-09-24\">\n        <Paragraph>\n          <Line>Du mil huit cent quarante neuf le vingt quatre</Line>\n          <Line>Septembre à une heure du soir, devant nous Jean</Line>\n          <Line>Félix Renaud (Lebon, maire de la ville d'Oran —</Line>\n          <Line>(Algérie) officier de l'état-civil, sont Comparus —</Line>\n          <Line>les sieurs, Antonio Martinez, âgé de cinquante-cinq</Line>\n          <Line>ans, Journalier, domicilié et demeurant à Oran rue</Line>\n          <Line>honscoot, et Juan Calatayu, âgé de quarante</Line>\n          <Line>ans, portefaix, domicilié et demeurant à Oran rue</Line>\n          <Line>honscoot; lesquels nous ont déclaré que hier</Line>\n          <Line>vingt trois Septembre à six heures du soir le</Line>\n          <Line>nommé Antonio Martinez, né à Aspe, province</Line>\n          <Line>d'Alicante (Espagne), Journalier, Célibataire, fils —</Line>\n          <Line>légitime du premier déclarant et de dame Maria</Line>\n          <Line>Erazes, âgée de quarante Cinq ans, Journalière son</Line>\n          <Line>épouse; est décédé au domicile de ses père et mère</Line>\n          <Line>à l'âge de vingt ans. Et lecture faite du présent</Line>\n          <Line>acte de décès les déclarans ont dit ne savoir écrire nous</Line>\n          <Line>offrièr de l'état-civil avons signé avec le sieur Joseph</Line>\n          <Line>Salas interprète en cette mairie.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 851</Line>\n        <Line>Marie F<Emphasis type=\"underline\">le</Emphasis></Line>\n        <Line>Demere</Line>\n        <Line>épouse de</Line>\n        <Line>Pic</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-09-26\">\n        <Paragraph>\n          <Line>Du mil huit cent quarante neuf le vingt-quatre Septembre</Line>\n          <Line>à trois heures du soir, devant nous Jean Félix Renaud (Lebon,</Line>\n          <Line>maire de la ville d'Oran (algérie) officier de l'état civil —</Line>\n          <Line>sont Comparus, les sieurs Pierre <Deletion>Buffeteau</Deletion> Antoine <Deletion>Sciacaluga</Deletion></Line>\n          <Line>âgé de trente-cinq ans, <Deletion>Et</Deletion> <Deletion>4</Deletion> Entrepreneur des</Line>\n          <Line>inhumations, domicilié et demeurant <Deletion>5</Deletion> <Deletion>6</Deletion> hors ville au ravin vert</Line>\n          <Line>et Juan Diez, âgé de quarante-Cinq ans, forsoyeur, domicilié et demeurant</Line>\n          <Line>à Oran rue de la Moscovia; lesquels, parant français, nous ont déclaré</Line>\n          <Line>que ce jour d'hui vingt-quatre Septembre à quatre heures du matin —</Line>\n          <Line>la nommé Marie Demere, née à Vecennes, département d'Ile</Line>\n          <Line>et Vilaine, fille de Pierre et de Matharine Joffrais, épouse légitime de</Line>\n          <Line>sieur Pic, Colon agricole de la Commune de Saint Louis —</Line>\n          <Line>demeurant; est décédée à l'hospice civil d'Oran à l'âge</Line>\n          <Line>de trente trois ans. Et lecture faite du présent acte de décès —</Line>\n          <Line>le second déclarant à dit ne savoir écrire nous officier de l'état-civil</Line>\n          <Line>avons signé avec le premier. Approuvé la rature de six mots et un mot</Line>\n          <Line>en marge. <Emphasis type=\"underline\">M</Emphasis>da Caluga</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/eff9154e01387c4a0dc6551f.png",
+    "sha256": "38b2ee187591c0247ebd3d22f823607a8d8c32899e8fa6d7aa45bda973c53f9f",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.133118,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "aae1103d0af6a14f74484b535bb38553f924601e71a9c0b5fcbde3c9ad5a5457",
+    "visual_hash": "f14260bd014bcaf3c7f1ad78f0fdc288121b062a8261bc15c4b08e43e5aaba83",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.79432133404771,
+  "load_seconds": 2.2020046249963343,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 914046976,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1277,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5ecf93f5a1e5bfa27b266c45",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0628.jpg",
+    "canvas_id": "ark:/61561/70602f44be39a42d2c36d94ed6757538/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-70602f44be39a42d2c36d94ed6757538/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-70602f44be39a42d2c36d94ed6757538",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MARTINEZ, ANTONIO"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0628.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/5ecf93f5a1e5bfa27b266c45.jpg",
+      "sha256": "810aa58268268a46787a2f7e4f6bf44530db9a02e495a48eaef6e90259e47261",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.111313,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "712b78cafd5c77e340e4fb0d190e2dc163d016ffd860c4454b04e3bef9eff49f",
+      "visual_hash": "3524588dacd2678ab1f4943f4dbf813d8af1e92e24c6fb1c61aeb97bb2753c2c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "810aa58268268a46787a2f7e4f6bf44530db9a02e495a48eaef6e90259e47261",
+    "bytes": 980482,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/eff9154e01387c4a0dc6551f.png",
+    "page_id": "eff9154e01387c4a0dc6551f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/5ecf93f5a1e5bfa27b266c45.jpg",
+    "crop_sha256": "38b2ee187591c0247ebd3d22f823607a8d8c32899e8fa6d7aa45bda973c53f9f"
+  }
+}

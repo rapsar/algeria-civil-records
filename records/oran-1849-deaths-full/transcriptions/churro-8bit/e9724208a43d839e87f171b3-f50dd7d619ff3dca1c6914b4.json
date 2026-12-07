@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "44d30245f19319640118d35ad6d63519a125e37fb3a006166857f90b95ca6da6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f50dd7d619ff3dca1c6914b4",
+  "page_id": "e9724208a43d839e87f171b3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries on a single sheet of paper, likely from a register.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1848. The first entry (No. 7961) is for Adèle Marcel and François Daudet. The second entry (No. 7962) is for Georges Daudet and Auguste Marcel.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 7961.</Line>\n        <Line>Adèle</Line>\n        <Line>Marcel.</Line>\n        <Line>française</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-11-14\">\n        <Paragraph>\n          <Line>L'An mil huit Cent quarante neuf, le quatorze</Line>\n          <Line>Novembre, à huit heures du matin, devant Monsieur Jean</Line>\n          <Line>Elia Renaud (Libon) Maire de la ville d'Oran le Magistrat</Line>\n          <Line>del'Etat Civil, Sous Comparus, les Suivrs Auguste Marcel</Line>\n          <Line>Macon, âgé de trente trois ans, domicilié et demeurant à Oran,</Line>\n          <Line>rue de Médine; et François Daudet, Camar, âgé de trente</Line>\n          <Line>sept ans, domicilié et demeurant à la Mosquée de Marguentas.</Line>\n          <Line>Lesquels nous ont déclaré que la Veuve Adèle</Line>\n          <Line>Marcel, fille légitime du premier déclarant et de</Line>\n          <Line>dame Juana Orfilas, Sans profession, est décédée</Line>\n          <Line>hier treize novembre courant, à onze heures au soir,</Line>\n          <Line>à l'âge de deux ans, au domicile de ses auteurs rue</Line>\n          <Line>de Médine. Et Lecture faite du présent acte</Line>\n          <Line>de décès, les comparans ont Signé avec Monsieur officier</Line>\n          <Line>del'Etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. P. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 7962.</Line>\n        <Line>Georges</Line>\n        <Line>Daudet</Line>\n        <Line>français</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-11-18\">\n        <Paragraph>\n          <Line>Le mil huit Cent quarante, le quatorze novembre</Line>\n          <Line>à huit heures quinze minutes du matin, devant Monsieur</Line>\n          <Line>Jean Elia Renaud Libon, Maire de la Ville d'Oran,</Line>\n          <Line>Algérie, officier de l'Etat Civil, Sous Comparu, les Suivrs</Line>\n          <Line>Auguste Marcel, maçon, âgé de trente trois ans, domicilié</Line>\n          <Line>&amp; demeurant à Oran, rue de Médine; &amp; François Daudet</Line>\n          <Line>Cartier, âgé de trente sept ans, domicilié &amp; demeurant à la</Line>\n          <Line>Mosquée de Marguentas, lesquels nous ont déclaré,</Line>\n          <Line>que le nommé Joseph Georges, originaire d'Arzew,</Line>\n          <Line>enfant naturel (nous disons &amp; mère inconnue) est décédé</Line>\n          <Line>hier treize novembre Courant, à l'âge de deux ans et</Line>\n          <Line>huit mois, au domicile du second déclarant, à huit</Line>\n          <Line>heures du soir, &amp; Lecture faite du présent</Line>\n          <Line>acte de décès Les Comparans ont Signé</Line>\n          <Line>avec nous officier de l'Etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. P. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/e9724208a43d839e87f171b3.png",
+    "sha256": "44d30245f19319640118d35ad6d63519a125e37fb3a006166857f90b95ca6da6",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.164474,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e5eefcc1822db3a4d11fb5cbc802cb297cdacf7dcbd889bba8738979f1a809f6",
+    "visual_hash": "27b610586ee9c6f7b0e539505969db42f3a676ee2dae51ca87fbc795ffba1292",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.0373950410285,
+  "load_seconds": 2.1688381250132807,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1179254784,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1101,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7349a856c835b259ca47826c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0077.jpg",
+    "canvas_id": "ark:/61561/3e1fadbc91fe5d8ceeef9d6d5ff5f0dc/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3e1fadbc91fe5d8ceeef9d6d5ff5f0dc/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3e1fadbc91fe5d8ceeef9d6d5ff5f0dc",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "NAVARRO, ANTONIA"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0077.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/7349a856c835b259ca47826c.jpg",
+      "sha256": "6686bc47394f3af346ea5eccb428b55380e29b4fb74a3083f1c1b8beda8dc458",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.177139,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7924f83ebef98f72d707af84ba1f28e9becbecd512c52e5343765361ed79af0e",
+      "visual_hash": "8155abd92ba80906ac29322307d4b3734cf358b330d388fba4f4b14a5a6f81e0",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "6686bc47394f3af346ea5eccb428b55380e29b4fb74a3083f1c1b8beda8dc458",
+    "bytes": 1148847,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/e9724208a43d839e87f171b3.png",
+    "page_id": "e9724208a43d839e87f171b3",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/7349a856c835b259ca47826c.jpg",
+    "crop_sha256": "44d30245f19319640118d35ad6d63519a125e37fb3a006166857f90b95ca6da6"
+  }
+}

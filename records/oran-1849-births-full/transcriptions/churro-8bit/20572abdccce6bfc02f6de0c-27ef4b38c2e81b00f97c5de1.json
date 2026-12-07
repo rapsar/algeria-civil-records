@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "06f6727cdc25a4178044438206880d85a34c6168f1f766816b3b2b7ebb6e08e2",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "27ef4b38c2e81b00f97c5de1",
+  "page_id": "20572abdccce6bfc02f6de0c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated March 1843.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 253</Line>\n        <Line>Abraham</Line>\n        <Line>Elmaleh</Line>\n        <Line>Israélite Indigène</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1843-03-23\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt trois Mars</Line>\n          <Line>à huit heures du matin, devant nous Jean Félix Renaud</Line>\n          <Line>Elbon Maire de la ville d'Oran (Algérie) officier de l'état civil,</Line>\n          <Line>a comparu le sieur Hordhai Elmaleh, négociant, âgé</Line>\n          <Line>de trente ans, domicilié et demeurant à Oran, rue Wagram,</Line>\n          <Line>lequel nous a déclaré qu'le jour d'hier, à dix heures du matin</Line>\n          <Line>il est né en son domicile un enfant d'issue marocain, qu'il</Line>\n          <Line>n'aspirent et auquel il déclare vouloir donner le prénom</Line>\n          <Line>de Abraham, déclarant l'avoir eu de dame Hanna</Line>\n          <Line>Situragui, sans profession, âgée de vingt deux ans, son</Line>\n          <Line>pouvoir demeurant avec lui. La dite présentation et déclaration</Line>\n          <Line>faite en présence des sieurs Abraham Aboudaram, âgé de</Line>\n          <Line>vingt trois ans, négociant, demeurant rue de Niémen, et Moyse</Line>\n          <Line>Lévi, âgé de trente trois ans, commis négociant demeurant rue</Line>\n          <Line>Napoléon, tous deux domiciliés à Oran. Et lesdits faits du</Line>\n          <Line>présent acte de naissance, les comparans parlant français</Line>\n          <Line>ont signé avec nous, officier de l'état civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>M. Elmaleh</Line>\n          <Line>A Aboudaram</Line>\n          <Line>Moyse Lévi</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 244</Line>\n        <Line>Onnarnacion</Line>\n        <Line>Garcia</Line>\n        <Line>Es pagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1843-03-24\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le Vingt quatre Mars,</Line>\n          <Line>à huit heures et demie du matin, devant nous Jean Félix Renaud</Line>\n          <Line>(Elbon) Maire de la ville d'Oran (Algérie) officier de l'état civil, a comparu</Line>\n          <Line>le sieur Lucas Arroyo, âgé de vingt un ans, garçon de Café,</Line>\n          <Line>domicilié et demeurant à Oran, rue de Moscou, lequel nous a déclaré</Line>\n          <Line>qu'le jour d'avant hier, à sept heures du soir, la nommée Jose Garcia</Line>\n          <Line>long profession, âgée de trente trois ans, épouse du sieur Jose Garcia,</Line>\n          <Line>journalier, âgé de trente six ans, domicilié et demeurant à Oran, rue de Moscou,</Line>\n          <Line>en ce moment en voyage, est accouchée au domicile conjugal, d'un enfant</Line>\n          <Line>d'issue française qui nous est présenté et auquel on donne le prénom</Line>\n          <Line>de Onnarnacion. La dite présentation et déclaration faite en présence</Line>\n          <Line>des sieurs, Jose Arroyo, firendulbarcon, âgé de trente ans, muletier, demeurant</Line>\n          <Line>rue de Moscou et Matias Bédor, âgé de vingt neuf ans, journalier,</Line>\n          <Line>demeurant même rue, tous deux domiciliés à Oran. Et après</Line>\n          <Line>lecture du présent acte de naissance, lesdits termens a déclaré ne</Line>\n          <Line>savoir cirier, les autres comparans ont signé avec nous officier</Line>\n          <Line>de l'état civil, tous parlant français</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Lucas Arroyo Jose Arroyo</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Elbon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/20572abdccce6bfc02f6de0c.png",
+    "sha256": "06f6727cdc25a4178044438206880d85a34c6168f1f766816b3b2b7ebb6e08e2",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.187408,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c39a5ccebb91f15211c692aee05aee747bbd76ae5df23575c6e5623f21919c45",
+    "visual_hash": "8fca80a9663297a38ff7e6ed9691a5a08948443bd2cb33d648d77a33d8f0b867",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.15241166600026,
+  "load_seconds": 2.2993477919953875,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2285453312,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1249,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "490e46c7ea0143f15d7a0cd4",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0156.jpg",
+    "canvas_id": "ark:/61561/9e9f3c6c23520bb9f99eba47afed6f60/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9e9f3c6c23520bb9f99eba47afed6f60/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9e9f3c6c23520bb9f99eba47afed6f60",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "MONTESINO, ANTONIO, VICTORIANO"
+    },
+    "declared_width": 4482,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0156.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4482,
+    "info_height": 3104,
+    "width": 4482,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/490e46c7ea0143f15d7a0cd4.jpg",
+      "sha256": "7b92e52d1fb56c9bb9fb760fd22227b89ad60f8a611717e4426b6a3fb948b5bc",
+      "width": 4482,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.168793,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "017d4190274b2e517ea5126908f4b6fd3e36ed5c4e50e1fa439887f96e2bb944",
+      "visual_hash": "83cb13ee227662ba0923b6a3b22aeb366902451d550b544101c87ff7bf94b875",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7b92e52d1fb56c9bb9fb760fd22227b89ad60f8a611717e4426b6a3fb948b5bc",
+    "bytes": 1271695,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/20572abdccce6bfc02f6de0c.png",
+    "page_id": "20572abdccce6bfc02f6de0c",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2321,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/490e46c7ea0143f15d7a0cd4.jpg",
+    "crop_sha256": "06f6727cdc25a4178044438206880d85a34c6168f1f766816b3b2b7ebb6e08e2"
+  }
+}

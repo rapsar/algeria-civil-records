@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f365b9f1eefa1db798a5d75eb22ff99df346ff440fa62317ffcb1b6abbe27fc7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1d15d27b57055c62ea7dc3aa",
+  "page_id": "d75b579d833628e1f7f42d83",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, likely from the 19th century, detailing birth or death records.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>24</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1376</Line>\n        <Line>Enfant</Line>\n        <Line>mort né</Line>\n        <Line>féminin</Line>\n        <Line>de</Line>\n        <Line>Joachin Ros</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c MINES ET VAUCL.\"/>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le Vingt un</Line>\n          <Line>Décembre à une heure après midi, Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, adjoint délégué pour</Line>\n          <Line>remplir les fonctions de maire et d'officier de l'Etat</Line>\n          <Line>civil de la Ville d'Oran, sont comparus les nommés</Line>\n          <Line>Joaquin Ros, âgé de Vingt quatre Ans, Charron,</Line>\n          <Line>domicilié et demeurant à Baguentah, faubourg</Line>\n          <Line>d'Oran, et Manuel Alido, âgé de quarante sept</Line>\n          <Line>Ans, Perugier, domicilié et demeurant à Oran,</Line>\n          <Line>Place Volber ; lesquels nous ont déclaré que la</Line>\n          <Line>nommée Maria Dominga Delolmo, âgée de Vingt</Line>\n          <Line>deux Ans, natale d'Oran (Espagne), Epouse du</Line>\n          <Line>premier déclarant, demeurant avec lui, est accouchée</Line>\n          <Line>au domicile conjugal, hier Vingt Décembre courant</Line>\n          <Line>à midi, d'un enfant mort né du sexe féminin.</Line>\n          <Line>Lecture faite du présent acte de décès, les Compa-</Line>\n          <Line>rants ont signé avec nous officier de l'Etat</Line>\n          <Line>Civil.</Line>\n          <Line>Ros</Line>\n          <Line>Alido</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Pierre Nicolas Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1377</Line>\n        <Line>Enfant mort né</Line>\n        <Line>féminin de</Line>\n        <Line>Joachin Ros.</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante, le Vingt un</Line>\n          <Line>Décembre à une heure après midi, Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de maire et d'officier</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Joaquin Ros, âgé de Vingt quatre ans,</Line>\n          <Line>Charron, domicilié et demeurant à Baguentah,</Line>\n          <Line>faubourg d'Oran, et Manuel Alido, âgé de qua-</Line>\n          <Line>rante sept ans, Perugier, domicilié et demeu-</Line>\n          <Line>rant à Oran Place Volber ; lesquels nous ont dé-</Line>\n          <Line>claré que la nommée Maria Dominga Delolmo,</Line>\n          <Line>âgée de Vingt deux Ans, natale d'Oran (Espa-</Line>\n          <Line>gne) Epouse du premier déclarant, demeurant avec lui,</Line>\n          <Line>est accouchée au domicile conjugal, hier Vingt Décembre</Line>\n          <Line>courant à midi, d'un enfant mort né, féminin. Et</Line>\n          <Line>lecture faite, les comparants ont signé avec nous</Line>\n          <Line>officier de l'Etat civil.</Line>\n          <Line>Ros</Line>\n          <Line>Alido</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Pierre Nicolas Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/d75b579d833628e1f7f42d83.png",
+    "sha256": "f365b9f1eefa1db798a5d75eb22ff99df346ff440fa62317ffcb1b6abbe27fc7",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.131927,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "fd5e0f78eb5a0b96808eb00d8c094bc00a6b32069c095514c8dabde6eeb236db",
+    "visual_hash": "c802153a1a7a31d22d6263eb2852104cf96b1589efaa93b79c2c54f5a4a10d61",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.68764104099955,
+  "load_seconds": 2.084819083000184,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2578563072,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1183,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "26cf639d248c6661a0644c21",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0011.jpg",
+    "canvas_id": "ark:/61561/7bd97972ad4d8795a3bb9bc9daee594b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7bd97972ad4d8795a3bb9bc9daee594b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7bd97972ad4d8795a3bb9bc9daee594b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "TOMAS, DOLORES"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0011.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/26cf639d248c6661a0644c21.jpg",
+      "sha256": "35b8765008c12a7b6f1042bd56f9c2eb6857e565feedf93b6369c7160ff0f6a0",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.138763,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "934f856f8d2da6ba753632c5721238fdecebc9116e52957537dc6c36b974b32c",
+      "visual_hash": "4d890c9491ee09897ec16655ae4d84ac9636f41bb31ea707c1e53fa7514ef967",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "35b8765008c12a7b6f1042bd56f9c2eb6857e565feedf93b6369c7160ff0f6a0",
+    "bytes": 1072084,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/d75b579d833628e1f7f42d83.png",
+    "page_id": "d75b579d833628e1f7f42d83",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/26cf639d248c6661a0644c21.jpg",
+    "crop_sha256": "f365b9f1eefa1db798a5d75eb22ff99df346ff440fa62317ffcb1b6abbe27fc7"
+  }
+}

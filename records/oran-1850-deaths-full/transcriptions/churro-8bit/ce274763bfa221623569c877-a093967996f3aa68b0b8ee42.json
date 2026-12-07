@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "63ed50ae4caad35a3d81f0d4670f475f13a29b0be47cd4a676ea37d32cc57fce",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a093967996f3aa68b0b8ee42",
+  "page_id": "ce274763bfa221623569c877",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a notary's books.</PhysicalDescription>\n    <Description>Notarial records from Oran, dated December 1858, concerning the death of Adolphe Braun and other administrative entries.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>59</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1396</Line>\n        <Line>Ramon</Line>\n        <Line>Ricciarte</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-26\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante Six</Line>\n          <Line>Décembre à huit heures du matin, devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et officier</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Antonio Ricciarte, âgé de qua-</Line>\n          <Line>rante deux ans, domicilié et demeurant à Oran,</Line>\n          <Line>rue Monserrat, et José Perez, âgé de trente un ans,</Line>\n          <Line>domicilié et demeurant à Oran, rue de Moscou,</Line>\n          <Line>tous deux Journaliers, lesquels nous ont déclaré</Line>\n          <Line>que le nommé Ramon Ricciarte, âgé de</Line>\n          <Line>quarante ans, Natif d'Oran, fils du premier déclarant,</Line>\n          <Line>de son Epouse Léonie Gomez, demeurant avec lui,</Line>\n          <Line>est décédé hier Vingt cinq courant, à trois heures du</Line>\n          <Line>matin, au domicile de ses auteurs. Et, Lecture</Line>\n          <Line>faite du présent acte de décès, les comparants ayant</Line>\n          <Line>dit ne savoir signer, nous officier de l'Etat civil</Line>\n          <Line>avons signé avec l'Interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>M Valentin</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1397</Line>\n        <Line>Adolphe</Line>\n        <Line>Braun</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-26\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante Six</Line>\n          <Line>Décembre à neuf heures du matin, devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et officier</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Antoine Benoist, âgé de Vingt cinq</Line>\n          <Line>ans, Sergent infirmier major à l'hôpital</Line>\n          <Line>militaire d'Oran, et Georges Victor Benarthe, âgé</Line>\n          <Line>de vingt quatre ans, Caporal infirmier major</Line>\n          <Line>au dit hôpital tous deux, et demeurant, les</Line>\n          <Line>quels nous ont déclaré que le nommé Adolphe</Line>\n          <Line>Braun, âgé de vingt huit ans, Natif de</Line>\n          <Line>Beauviller (Bas Rhin) fils de feu Adolphe, et de</Line>\n          <Line>Reine Félicité, Chasseur au Deuxième Régiment</Line>\n          <Line>de Chasseurs d'Afrique, premier Escadron, est décédé</Line>\n          <Line>le Vingt quatre courant à cinq heures et quart du</Line>\n          <Line>matin, à l'hôpital d'Oran. Lecture faite du</Line>\n          <Line>présent acte de décès, les comparants ont signé</Line>\n          <Line>avec nous, officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/ce274763bfa221623569c877.png",
+    "sha256": "63ed50ae4caad35a3d81f0d4670f475f13a29b0be47cd4a676ea37d32cc57fce",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.154297,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "cf2c5b204427e067f29d19c9528f4b22d60e871385ef6cd57a2e06a20b006798",
+    "visual_hash": "74391bc913ad67179971e8c7a70282b92d97b40ced8157cf62b21aa37a281f45",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.031548790999295,
+  "load_seconds": 2.0442952499997773,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2720202752,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1164,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "200097a5fb4a4d99134db8b4",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0016.jpg",
+    "canvas_id": "ark:/61561/4b3ce71fdc21c311be63c1281035db70/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4b3ce71fdc21c311be63c1281035db70/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4b3ce71fdc21c311be63c1281035db70",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "RICCIARTE, RAMON"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0016.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/200097a5fb4a4d99134db8b4.jpg",
+      "sha256": "d8b965a65cefef6ce6f2f8f889f2754261b384ccdef5b83150076542c3db661d",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.158829,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9ba36d22046ae181e369064a9a7868c0f4979d680a039d16735b35fe6e5db74e",
+      "visual_hash": "e2882e1e7bd05e8c02eed7f9e9645ce02fcb84cfd79974431c315edc0418e6e3",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d8b965a65cefef6ce6f2f8f889f2754261b384ccdef5b83150076542c3db661d",
+    "bytes": 1149220,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/ce274763bfa221623569c877.png",
+    "page_id": "ce274763bfa221623569c877",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4312,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/200097a5fb4a4d99134db8b4.jpg",
+    "crop_sha256": "63ed50ae4caad35a3d81f0d4670f475f13a29b0be47cd4a676ea37d32cc57fce"
+  }
+}

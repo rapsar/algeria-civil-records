@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "adbb649976b099c42ebe02100b4155c4073da3f07d9048c88603af4a258bb4fc",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b94741fda20e342d9e01c880",
+  "page_id": "0ce877c3e185693ca08c7916",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Page from a French civil register, likely from Oran, Algeria, dated 1858. Contains entries for the birth of Antonia Diez and the presentation of a child named Liaou.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>4</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°11</Line>\n        <Line>Antonia</Line>\n        <Line>Diez</Line>\n        <Line>espagnole</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c F. REPUBLIQUE FRANCAISE\"/>\n      <RecordEntry date=\"1858-01-02\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le deux Janvier à quatre heures</Line>\n          <Line>du soir, devant nous Jean Felix Renaud, maire de la ville</Line>\n          <Line>d'Oran (Algérie) officier de l'état-civil, chevalier de la légion</Line>\n          <Line>d'honneur, est Comparu le sieur Vicente Galvan, agé de soixante</Line>\n          <Line>trois ans, marchand de légumes, domicilié et demeurant à Oran rue</Line>\n          <Line>hors coot; lequel nous a déclaré que cependant huit deux Janvier à</Line>\n          <Line>trois heures du matin la nommée Maria Galvan, sa fille, âgée</Line>\n          <Line>de trente-huit ans, sans profession épouse légitime du sieur Pedro</Line>\n          <Line>Diez, agé de vingt-huit ans, Charretier domicilié et demeurant</Line>\n          <Line>rue hors coot (à Oran) en ce moment en voyage; est accouchée au domi=</Line>\n          <Line>cile conjugal d'un enfant de sexe féminin qui nous est</Line>\n          <Line>présenté et auquel on déclare vouloir donner le prénom de</Line>\n          <Line>Antonia. Cet présentation et déclaration faite en présence</Line>\n          <Line>des sieurs Jose Cerdan, agé de quarante-huit ans, journalier,</Line>\n          <Line>domicilié et demeurant à Kerganthak faubourg d'Oran et Tomas</Line>\n          <Line>Cerdan, non parent agé de quarante ans, journalier, domicilié et</Line>\n          <Line>demeurant à Oran rue hors coot. Et lecture faite du présent</Line>\n          <Line>acte de naissance les Comparans parlant français, ont dit ne</Line>\n          <Line>savoir écrire nous officier de l'état-civil avons signé et app=</Line>\n          <Line>rouvé le mot Jose surchargé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. Bentea</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°12</Line>\n        <Line>Liaou</Line>\n        <Line>Pariente</Line>\n        <Line>malite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-01-03\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante De trois Janvier à huit heures et</Line>\n          <Line>demi du matin, devant nous Jean Felix Renaud, maire de</Line>\n          <Line>la ville d'Oran (algérie) officier de l'état civil, Chevalier de la légion</Line>\n          <Line>d'honneur; est Comparu le sieur Jacob Pariente, agé de trente-six</Line>\n          <Line>ans, marchand d'Etoffes, domicilié et demeurant à Oran rue d'Aus=</Line>\n          <Line>=terlitz n°7; lequel nous a déclaré que hier deux Janvier, à cinq</Line>\n          <Line>heures du matin il est né dans son habitation un enfant du sexe</Line>\n          <Line>masculin qu'il nous présente de lui déclarant et de dame Esther</Line>\n          <Line>Zimra, agée de trente-deux ans, sans profession son épouse légitime demeu=</Line>\n          <Line>rant avec lui. Il déclare vouloir donner à l'enfant le prénom</Line>\n          <Line>de Liaou. Cet présentation et déclaration faite en présence des</Line>\n          <Line>siens Isaac Tata, agé de vingt-sept ans, Négociant demeurant à</Line>\n          <Line>Oran rue de Vienne et Noouchi Almosni, agé de trente-deux ans marchand</Line>\n          <Line>d'Etoffes, demeurant à Oran rue de Vienne; tous deux domiciliés</Line>\n          <Line>à Oran. Et lecture faite du présent acte de naissance les Comparans</Line>\n          <Line>parlant français, ont signé avec nous officier de l'état-civil, approuvé</Line>\n          <Line>les mots Le et trois surchargés. Jacob Pariente Le Maire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. Bentea</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/0ce877c3e185693ca08c7916.png",
+    "sha256": "adbb649976b099c42ebe02100b4155c4073da3f07d9048c88603af4a258bb4fc",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.197403,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0c2a805f438bbfc9207083829caf7543a5d25d963c23d6eeca369a584899e800",
+    "visual_hash": "8460fe6c896320e16f230d3d32197d3ea0100a7688a63e0590f1241f59c2539f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.63386775000254,
+  "load_seconds": 2.2099251249965164,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 2493022208,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1351,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "fc06f53569bd1f293be0964f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0587.jpg",
+    "canvas_id": "ark:/61561/46d90e9b280aac54a901c1c161b33c90/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-46d90e9b280aac54a901c1c161b33c90/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-46d90e9b280aac54a901c1c161b33c90",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "GARCIA, JOSEFA"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0587.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/fc06f53569bd1f293be0964f.jpg",
+      "sha256": "85d98fc45eca333d097c4f5f3834cf102ac4fe2d245c9c3f26e44c59c05bf009",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.176437,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d6dcb2e74e1762c3cc1cdc3f6f21f71e9d1cc31f8d68cb238953d7caf328e869",
+      "visual_hash": "cd1f715153f9c9324d354ea3daf3dc8867a57748295f421b01b743dbb6dfece3",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "85d98fc45eca333d097c4f5f3834cf102ac4fe2d245c9c3f26e44c59c05bf009",
+    "bytes": 1454115,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/0ce877c3e185693ca08c7916.png",
+    "page_id": "0ce877c3e185693ca08c7916",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/fc06f53569bd1f293be0964f.jpg",
+    "crop_sha256": "adbb649976b099c42ebe02100b4155c4073da3f07d9048c88603af4a258bb4fc"
+  }
+}

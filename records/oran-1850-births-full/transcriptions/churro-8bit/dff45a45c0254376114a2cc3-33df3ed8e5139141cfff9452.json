@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9dacb7eafc9f3526f0245467df60a462fa9b8cf6d9be62ce46270ffd86d8c65b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "33df3ed8e5139141cfff9452",
+  "page_id": "dff45a45c0254376114a2cc3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated April 1857, recorded by notary P. G. Renaud (de Bourg).</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>88</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 337.</Line>\n        <Line>Jose Maria</Line>\n        <Line>Sellés</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-04-28\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante Le quinze avril a neuf heures du matin,</Line>\n          <Line>devant nous Jean Jules Bernard Liban, chevalier de la Légion d'honneur</Line>\n          <Line>maire de la ville d'Oran, algérien, officier de l'Etat civil est comparu</Line>\n          <Line>le sieur Gregorio Sellés, natif de <Deletion>Madrid</Deletion> Espagne, journalier, âgé</Line>\n          <Line>de quarante Deux ans, domicilié à Oran rue de Mascagne</Line>\n          <Line>qui nous a déclaré que le Présent acte fut fait à sept heures du soir,</Line>\n          <Line>il est né dans son habitation un enfant du sexe masculin, qu'il</Line>\n          <Line>nous présente de lui déclarant être Dame Antonia Pastor, née de</Line>\n          <Line>Marita Espagne, âgée de Trente sept ans, sans profession, demeurant</Line>\n          <Line>la prison de Jose Maria ; en présence de déclarations faites</Line>\n          <Line>en présence des Sieurs Cipriano Omoros, journalier, âgé de cinquante</Line>\n          <Line>ans, domicilié à Oran, station de l'ordonnance ; Jayme Garcia,</Line>\n          <Line>journalier, âgé de quarante cinq ans, domicilié à Oran rue</Line>\n          <Line>Richpanse, et de la partie de ses amis, et d'un autre, le tout</Line>\n          <Line>en présence de l'Etat civil, et d'un autre signé avec le</Line>\n          <Line>Sieur Joseph Sales interprète en cette maison</Line>\n          <Line>J. B. Liban</Line>\n          <Line>P. G. Renaud (de Bourg)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 338.</Line>\n        <Line>Farhi</Line>\n        <Line>Haim</Line>\n        <Line>Israélite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-04-28\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante Le quinze avril à neuf heures</Line>\n          <Line>Trente minutes du matin devant nous Jean Jules Bernard</Line>\n          <Line>Liban, chevalier de la Légion d'honneur, maire de la ville d'Oran,</Line>\n          <Line>algérien, officier de l'Etat civil, est comparu le sieur</Line>\n          <Line>Haïm, natif d'Oran, marchand d'étoffes, âgé de vingt cinq ans,</Line>\n          <Line>domicilié à Oran, rue d'Oran, n° 13, lequel nous a</Line>\n          <Line>déclaré que le Présent acte fut fait à quatre heures du soir, il</Line>\n          <Line>est né dans son habitation, un enfant du sexe masculin, qu'il</Line>\n          <Line>nous présente de lui déclarant être Dame Esther Haya, née de</Line>\n          <Line>d'Algérie (algérien) âgée de trente sept ans, sans profession, son épouse</Line>\n          <Line>légitime demeurant avec lui, en présence de Farhi ; en</Line>\n          <Line>présence de déclarations faites en présence des Sieurs Israël</Line>\n          <Line>Haïm, cousin germain du déclarant, âgé de vingt ans, marchand</Line>\n          <Line>d'étoffes, domicilié à Oran rue de Fleurs, et de la partie de ses amis,</Line>\n          <Line>et d'un autre, le tout en présence de l'Etat civil, et d'un autre signé</Line>\n          <Line>avec le Sieur Trotte, marchand d'étoffes, âgé de vingt huit ans, domicilié</Line>\n          <Line>à Oran rue de Fleurs, et de la partie de ses amis, et d'un autre</Line>\n          <Line>en présence de l'Etat civil, il déclare vouloir</Line>\n          <Line>donner à l'enfant le prénom Haim</Line>\n          <Line>J. B. Liban</Line>\n          <Line>P. G. Renaud (de Bourg)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/dff45a45c0254376114a2cc3.png",
+    "sha256": "9dacb7eafc9f3526f0245467df60a462fa9b8cf6d9be62ce46270ffd86d8c65b",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.188599,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d35d39939a70fe87898b0049de28af9d7d4af06412f47f21079c6b68c5d2d6e9",
+    "visual_hash": "2b459918afb24a9e382782172ccb14a757c54401b2c744431591be86b61b8aa9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 52.70272220900006,
+  "load_seconds": 2.155022791997908,
+  "peak_mlx_bytes": 6067194549,
+  "process_peak_rss_bytes": 1952350208,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1291,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "205c1ba730c6e7d5135524fd",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0674.jpg",
+    "canvas_id": "ark:/61561/981e01a234b401bcee819f159f3d280e/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-981e01a234b401bcee819f159f3d280e/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-981e01a234b401bcee819f159f3d280e",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "CHABRIER, JULES, FRANCOIS, DESIRE"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0674.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/205c1ba730c6e7d5135524fd.jpg",
+      "sha256": "5df1aa09a81d2ce38b727e335bca57f108f9ad3ef77b88a5afc0f02df6962d7b",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.196457,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f8e205c39d4e0b9d470605ab7eb98237f3c0e7a416a4aaa42a8b85212e47b593",
+      "visual_hash": "40ff11edf28642802e98d55759098c61e8fdc5c47be69ce7adc306c327078430",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5df1aa09a81d2ce38b727e335bca57f108f9ad3ef77b88a5afc0f02df6962d7b",
+    "bytes": 1474041,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/dff45a45c0254376114a2cc3.png",
+    "page_id": "dff45a45c0254376114a2cc3",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/205c1ba730c6e7d5135524fd.jpg",
+    "crop_sha256": "9dacb7eafc9f3526f0245467df60a462fa9b8cf6d9be62ce46270ffd86d8c65b"
+  }
+}

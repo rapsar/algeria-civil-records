@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "618a8e1729ac8cdcb11dd7678eae43c3560c3e33a29f8308c20107e5d2a12599",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "89b962b198ebb4e20d20e69b",
+  "page_id": "1942342a2d02dd22bd3bd267",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on laid paper, single page.</PhysicalDescription>\n    <Description>Record of a communication to the public prosecutor regarding a legal case concerning the legitimacy of an infant child, Joseph Ange Faio, and the status of his parentage.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>41</PageNumber>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>La Communication au ministere public, pour qu'elle</Line>\n        <Line>donne ses conclusions, à commettre Monsieur Gaudillot</Line>\n        <Line>Juge, pour en faire le rapport</Line>\n        <Line>Demis à Oran, au palais de Justice, le</Line>\n        <Line>trente janvier mil huit cent cinquante. Pour le</Line>\n        <Line>président décédé, le juge en faisant ses funérailles</Line>\n        <Line>(Signé) Gaudillot</Line>\n        <Line>Le procureur de la République, attendu</Line>\n        <Line>que la filiation légitime d'un enfant <Emphasis type=\"underline\">indisputée</Emphasis> par</Line>\n        <Line>son parenté par un acte de mariage, pourra</Line>\n        <Line>être démontrée par un acte de naissance, pouvant</Line>\n        <Line>dans le cas où il n'en sera pas fait, la jurisprudence</Line>\n        <Line>d'Etat est encore nécessaire à défaut de la représentation</Line>\n        <Line>de l'acte de célébration du mariage, entre les parents</Line>\n        <Line>et que la possession d'Etat dont jouit l'enfant de</Line>\n        <Line>Joseph Ange Faio, nul ne peut être corrobore par le jugement</Line>\n        <Line>à donner à cet enfant la faculté d'être considéré comme</Line>\n        <Line>légitime. que cette qualité est due nature à partir du</Line>\n        <Line>moment où il est né, aux intérêts des parents du père et de la mère, qui pourraient</Line>\n        <Line>se trouver empêchés de contester pleinement cette filiation qui</Line>\n        <Line>est posée sur la double jurisprudence d'un jugement tenu</Line>\n        <Line>d'Etat et d'Etat civil, et sur une jurisprudence d'Etat, qu'il n'en</Line>\n        <Line>peut être établi que, en effet, Charles Joseph Faio soit le fils</Line>\n        <Line>légitime de Joseph Ange Faio, puisque le mariage de Joseph</Line>\n        <Line>Ange Faio, et de la demoiselle Carmen Robaldo, n'est</Line>\n        <Line>pas nullement prononcé. que c'est le cas d'appeler en personne</Line>\n        <Line>l'article huit cent cinquante dix, les parties intéressées</Line>\n        <Line>dehors desquelles le jugement demandé ne peut être rendu puisqu'il</Line>\n        <Line>ne sera leur envoi, et qu'il est donc leur pareil à plus tard</Line>\n        <Line>et d'attaquer malgré l'article cent douze à cent trente huit</Line>\n        <Line>car nul n'est admis à l'article trois cent vingt deux, à</Line>\n        <Line>constater l'état d'Etat qui a une profession conforme à son</Line>\n        <Line>titre d'indisponibilité. que les faits de la requête doivent</Line>\n        <Line>être prouvés et établis à qui ils réclament nullement.</Line>\n        <Line>montrer Conseils à ce qu'il plaise au tribunal de</Line>\n        <Line>ce prononcer un jugement qui sera que jusqu'au jour</Line>\n        <Line>où les parties intéressées, c'est à dire les</Line>\n        <Line>plus proches parents de lui et de la demoiselle</Line>\n        <Line>Carmen Robaldo, s'il est comparaitre des témoins</Line>\n        <Line>qui établiront la possession d'Etat de Charles</Line>\n        <Line>Joseph Faio, et si non pourront le faire de sa</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/1942342a2d02dd22bd3bd267.png",
+    "sha256": "618a8e1729ac8cdcb11dd7678eae43c3560c3e33a29f8308c20107e5d2a12599",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.139191,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f5f3c3a1ba54ed569b9bad3031323090c05e51d7713abfeec21a69cf739564d1",
+    "visual_hash": "df237b972def63430f36bd2a503aadbf15b5eee929cecbd7043a58adacd78f45",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 53.75830366700029,
+  "load_seconds": 2.806573666000986,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 1076854784,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1067,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "51d5c71a5b2d97be66ae84c6",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0629.jpg",
+    "canvas_id": "ark:/61561/d5f04decd17b26b8951a5a48e3c339ac/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d5f04decd17b26b8951a5a48e3c339ac/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d5f04decd17b26b8951a5a48e3c339ac",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "FACIO, CHARLES, PAUL, JOSEPH, MARIE"
+    },
+    "declared_width": 4316,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0629.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4316,
+    "info_height": 3168,
+    "width": 4316,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/51d5c71a5b2d97be66ae84c6.jpg",
+      "sha256": "ab448a353f85546dfd8b5aadceb37277bf5bda7aa5f55b0b824bc321a546ecc8",
+      "width": 4316,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.179001,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e903a859c2d535726625cb6624b8b760dd63e31e0e8ea7794422ca78da199080",
+      "visual_hash": "8a2847acc4cbfdee2569f0ca1a25b28c03e93f51699a6bbf4c51b01717411001",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ab448a353f85546dfd8b5aadceb37277bf5bda7aa5f55b0b824bc321a546ecc8",
+    "bytes": 1274593,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/1942342a2d02dd22bd3bd267.png",
+    "page_id": "1942342a2d02dd22bd3bd267",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2238,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/51d5c71a5b2d97be66ae84c6.jpg",
+    "crop_sha256": "618a8e1729ac8cdcb11dd7678eae43c3560c3e33a29f8308c20107e5d2a12599"
+  }
+}

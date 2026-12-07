@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4bdeca205883b94f17347a0dd7892f4ada1b538a13e7d0c91d5e165baf6ae90a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "dfeb807d2b115e735f095492",
+  "page_id": "c8d38ec578dc23425fa2e56c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated October 1841.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1343.</Line>\n        <Line>Pedro</Line>\n        <Line>Seva</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1841-10-28\">\n        <Paragraph>\n          <Line>L’an mil huit Cent quarante neuf, le majeur</Line>\n          <Line>Cinq Octobre, a midi, devant nous Jean Félix</Line>\n          <Line>Benaud (Lebon) Maire de la Ville d’Oran (Algérie)</Line>\n          <Line>Officier de l’Etat civil, Sont comparus, les Suivrs</Line>\n          <Line>Félix Joseph Bartet, âgé de trente cinq ans</Line>\n          <Line>Siétenant au Vingt troisième régiment de ligne</Line>\n          <Line>engagé sous à Oran, et Rafale Castello, âgé de</Line>\n          <Line>Vingt un ans, journalier, domicilié et demeurant</Line>\n          <Line>à Oran, rue du Moscou; Lesquels nous ont</Line>\n          <Line>déclaré que cependant Vingt huit Octobre</Line>\n          <Line>à cinq heures du matin, le nommé Pedro Seva</Line>\n          <Line>né à Crevillente (Espagne) fils de feu Manuel</Line>\n          <Line>Seva, et de dame Francisca Gomez, âgé de</Line>\n          <Line>Trente huit ans, journalier, domicilié et</Line>\n          <Line>demeurant à Oran, rue du Moscou; est décédé</Line>\n          <Line>au domicile de sa mère, à l’âge de quatre</Line>\n          <Line>ans. Et lecture faite du présent acte de décès</Line>\n          <Line>le second déclarant a dit ne savoir rien, nous</Line>\n          <Line>Officier de l’Etat civil avons signé avec le</Line>\n          <Line>premier.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Benaud (Lebon)</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1344.</Line>\n        <Line>Lemna</Line>\n        <Line>Levi</Line>\n        <Line>Israëlite</Line>\n        <Line>Epouse de</Line>\n        <Line>Joseph Amar.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1841-10-28\">\n        <Paragraph>\n          <Line>L’an mil huit Cent quarante neuf</Line>\n          <Line>le Vingt cinq Octobre à midi Dix Minutes,</Line>\n          <Line>Devant nous Jean Félix Benaud Lebon, Maire</Line>\n          <Line>de la Ville d’Oran (Algérie) Officier de l’Etat civil</Line>\n          <Line>Sont comparus, les Sieurs Joseph Ben Amour</Line>\n          <Line>âgé de Vingt trois ans, Journalier, demeurant à</Line>\n          <Line>Oran, rue Mustapha à Moïse Berchemann, âgé</Line>\n          <Line>de Vingt cinq ans, Journalier, demeurant à Oran</Line>\n          <Line>rue Mustapha; Lesquels nous ont déclaré que</Line>\n          <Line>le jour d’hier à cinq heures du soir, la nommée</Line>\n          <Line>Lemna Levi, Nativé de Mascara, Epouse du premier</Line>\n          <Line>déclarant, est décédée dans la maison conjuguée</Line>\n          <Line>à l’âge de Vingt deux ans; Et lecture</Line>\n          <Line>faite du présent acte de décès, les comparants</Line>\n          <Line>ont déclaré ne savoir Signer; Nous officier de</Line>\n          <Line>l’Etat civil avons Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Benaud (Lebon)</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c8d38ec578dc23425fa2e56c.png",
+    "sha256": "4bdeca205883b94f17347a0dd7892f4ada1b538a13e7d0c91d5e165baf6ae90a",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.211716,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "91f836d49d675c9f2395670bde33046e7f8c8a1b11c22ee818f56066aeff6d7b",
+    "visual_hash": "1f8cccf4984603cdfb8ebaa27c560781ec0a1174e5db7a12462b7e7cb2b8b2d6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.49944629101083,
+  "load_seconds": 2.1168878340395167,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1928658944,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1115,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c12a1f846e7c17a4e1a2d286",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0394.jpg",
+    "canvas_id": "ark:/61561/6b018bb60e18499122a121a963efc029/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-6b018bb60e18499122a121a963efc029/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-6b018bb60e18499122a121a963efc029",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "LEVI, ZEMMA"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0394.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/c12a1f846e7c17a4e1a2d286.jpg",
+      "sha256": "678b0c068966947b5410a3ab79fd9fcc3d6588e93193d9ffd1d9caf01bed122f",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.213638,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9221e4d55a5a7cb94f52995d072e52f287efff28fa74e8e20b267ee96a03e5c4",
+      "visual_hash": "8e78eccc461168101c7428f18ba763dc532ffc68b5b505de971584f5ff2d5c82",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "678b0c068966947b5410a3ab79fd9fcc3d6588e93193d9ffd1d9caf01bed122f",
+    "bytes": 1260451,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c8d38ec578dc23425fa2e56c.png",
+    "page_id": "c8d38ec578dc23425fa2e56c",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/c12a1f846e7c17a4e1a2d286.jpg",
+    "crop_sha256": "4bdeca205883b94f17347a0dd7892f4ada1b538a13e7d0c91d5e165baf6ae90a"
+  }
+}

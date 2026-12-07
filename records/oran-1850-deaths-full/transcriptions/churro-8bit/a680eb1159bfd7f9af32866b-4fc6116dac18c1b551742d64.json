@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f6e1e14d07dc3501bbad940e5a09c5b427ee6a7e86221312a5df870d3f44ea12",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "4fc6116dac18c1b551742d64",
+  "page_id": "a680eb1159bfd7f9af32866b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from December 1858, detailing witness testimonies.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N.° 1323</Line>\n        <Line>Léonard</Line>\n        <Line>Leuridon</Line>\n        <Line>Belge</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante et le huit</Line>\n          <Line>Décembre à huit heures du matin, devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, adjoint</Line>\n          <Line>délégué pour remplir les fonctions d'maire</Line>\n          <Line>d'officier de l'Etat civil de la Ville d'Oran,</Line>\n          <Line>sont comparus les Sieurs Antoine Benoui,</Line>\n          <Line>âgé de Vingt cinq ans, sergent infirmier major</Line>\n          <Line>à l'hôpital militaire d'Oran, et Georges</Line>\n          <Line>Victor Donashe, âgé de Vingt quatre ans, capo-</Line>\n          <Line>ral infirmier major au dit hôpital, tous deux</Line>\n          <Line>y demeurant ; lesquels nous ont déclaré que</Line>\n          <Line>le nommé Léonard Leuridon, âgé de vingt</Line>\n          <Line>sept ans, natif de Dixmude (Belgique) fils de feu</Line>\n          <Line>françois, et de Jeanne Samoi, fusilier au 1er Régiment</Line>\n          <Line>de la Légion Etrangère, 1re Bataillon, 5me Compagnie,</Line>\n          <Line>est décédé le cinq courant à quatre heures du matin, au</Line>\n          <Line>dit hôpital. Lecture faite, les comparants ont signé avec</Line>\n          <Line>nous officier de l'Etat civil. L'adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N.° 1324</Line>\n        <Line>Jean Sebille</Line>\n        <Line>Liémontain</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-18\">\n        <Paragraph>\n          <Line>L'On mil huit cent cinquante le huit Décem-</Line>\n          <Line>bre à huit heures et demie du matin. Devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, adjoint</Line>\n          <Line>délégué pour remplir les fonctions d'maire</Line>\n          <Line>d'officier de l'Etat civil de la Ville d'Oran, sont</Line>\n          <Line>comparus les Sieurs Antoine Benoui, âgé de</Line>\n          <Line>Vingt cinq ans, sergent infirmier major à</Line>\n          <Line>l'hôpital militaire d'Oran, et Georges Vic-</Line>\n          <Line>tor Donashe, âgé de Vingt quatre ans, caporal</Line>\n          <Line>infirmier major au dit hôpital tous deux</Line>\n          <Line>y demeurant, lesquels nous ont déclaré que le</Line>\n          <Line>nommé Jean Sebille, âgé de trente un ans,</Line>\n          <Line>natif de Romans (Siémant) fils d'Antoine</Line>\n          <Line>inconnus, sans autres renseignements, fusilier</Line>\n          <Line>au 1er Régiment de la Légion Etrangère, Section</Line>\n          <Line>de discipline, est décédé le cinq Décembre courant</Line>\n          <Line>à sept heures du soir à l'hôpital militaire besoût.</Line>\n          <Line>Lecture faite, les Comparants ont signé avec</Line>\n          <Line>nous officier de l'Etat civil. L'adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>Edouard David</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Benoist</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/a680eb1159bfd7f9af32866b.png",
+    "sha256": "f6e1e14d07dc3501bbad940e5a09c5b427ee6a7e86221312a5df870d3f44ea12",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.200912,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "8e47c32d4f711f2110a80c347e50736c548b6a89a8bc97082501277774bda1fd",
+    "visual_hash": "5de55e6e3b8823b6eb50933cdcf1a56178241af8bbe30f479f678d6265b96abd",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.80293041599998,
+  "load_seconds": 2.032192000000123,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2336735232,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1117,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6ae2e0adaa414e9651243576",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0678.jpg",
+    "canvas_id": "ark:/61561/10d6caa92f31c79d8e6abb768f58e7f3/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-10d6caa92f31c79d8e6abb768f58e7f3/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-10d6caa92f31c79d8e6abb768f58e7f3",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "SEBILLE, JEAN"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0678.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/6ae2e0adaa414e9651243576.jpg",
+      "sha256": "c1e05ab323632cb3b437d23bf25aa632189097649dd59703b204224b756f4f3c",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.211151,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fbee0fce6d81f8de810830cf526be276ce896ff25d0692b0cafee04d28edd9b0",
+      "visual_hash": "4e53c3c0c4ed118c8909982feb5079573a4bcb39bbb785fd428ea5f1c128f726",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c1e05ab323632cb3b437d23bf25aa632189097649dd59703b204224b756f4f3c",
+    "bytes": 1234915,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/a680eb1159bfd7f9af32866b.png",
+    "page_id": "a680eb1159bfd7f9af32866b",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/6ae2e0adaa414e9651243576.jpg",
+    "crop_sha256": "f6e1e14d07dc3501bbad940e5a09c5b427ee6a7e86221312a5df870d3f44ea12"
+  }
+}

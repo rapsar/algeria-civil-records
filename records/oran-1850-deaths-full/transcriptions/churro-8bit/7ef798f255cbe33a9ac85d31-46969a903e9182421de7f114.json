@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "63ec84a1a915b388a714ea90223142a88c9b4e5fe3fa198cfe605091287bb46e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "46969a903e9182421de7f114",
+  "page_id": "7ef798f255cbe33a9ac85d31",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before an adjoint of the civil register of Oran, Algeria, on November 28, 1858, concerning Diego Garcia and Manuel Fernandez.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1283</Line>\n        <Line>Diego Garcia</Line>\n        <Line>=</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-28\">\n        <Paragraph>\n          <Line>L'Un mil huit Cent cinquante, et le Vingt huit</Line>\n          <Line>Novembre à Neuf heures du matin, devant</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué pour</Line>\n          <Line>remplir les fonctions de Maire et d'Officier de l'Etat</Line>\n          <Line>civil de la Ville d'Oran, sont comparus les</Line>\n          <Line>nommés Juan Diaz, Interieur, âgé de quaran-</Line>\n          <Line>te deux ans, et Francisco Guillés, âgé de quarante</Line>\n          <Line>huit ans, Journalier, domicilié et demeurant à Ba-</Line>\n          <Line>guetah, faubourg d'Oran, le premier demeurant</Line>\n          <Line>à Oran, rue Monscout ; lesquels nous ont déclaré</Line>\n          <Line>que le nommé Diego Garcia, Journalier,</Line>\n          <Line>âgé de quarante cinq ans, Natif de Coria (Es-</Line>\n          <Line>pagne) fils de Juan Domingo, et de Jeanne Maria</Line>\n          <Line>Leancas, et Décédé hier, en bon domicile à Bar-</Line>\n          <Line>guetah susdit ; il était célibataire. Et</Line>\n          <Line>lecture faite, les comparants ayant dit ne savoir signer,</Line>\n          <Line>Nous officier de l'Etat civil avons signé avec</Line>\n          <Line>L'Interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>M. Valentin</Line>\n          <Line>Edouard</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1284</Line>\n        <Line>Manuel</Line>\n        <Line>Fernandez</Line>\n        <Line>=</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-28\">\n        <Paragraph>\n          <Line>L'Un mil huit Cent cinquante le Vingt huit</Line>\n          <Line>Novembre à Neuf heures du matin devant</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint</Line>\n          <Line>délégué pour remplir les fonctions de Maire et</Line>\n          <Line>d'Officier de l'Etat civil de la Ville d'Oran,</Line>\n          <Line>sont comparus les nommés Gaspar Saccha</Line>\n          <Line>âgé de quarante huit ans, et Juan Antonio</Line>\n          <Line>Galiana, âgé de quarante huit ans, tous deux</Line>\n          <Line>Journaliers, domiciliés et demeurant à Oran,</Line>\n          <Line>rue d'Orléans ; lesquels nous ont déclaré que le</Line>\n          <Line>nommé Manuel Fernandez, fils naturel</Line>\n          <Line>d'Angela Fernandez, âgé de trente trois ans, Na-</Line>\n          <Line>ture d'Aliante (Espagne) Cigaretière Veuve de</Line>\n          <Line>Sesafino Assenzio, âgé dix huit mois, est</Line>\n          <Line>Décédé hier, à dix heures du soir, au domicile</Line>\n          <Line>maternel sus indiqué. Lecture faite, les com-</Line>\n          <Line>parants ayant dit ne savoir signer, Nous</Line>\n          <Line>officier de l'Etat civil avons signé avec l'In-</Line>\n          <Line>terprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>M. Valentin</Line>\n          <Line>Edouard</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/7ef798f255cbe33a9ac85d31.png",
+    "sha256": "63ec84a1a915b388a714ea90223142a88c9b4e5fe3fa198cfe605091287bb46e",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.214828,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c349820965a15647535cc30c7fbeab77e5fc90319323fe6cc8692863d599a87e",
+    "visual_hash": "c3b89d02cd73bb0ccda442ee2c8f551606a590b5353dcc033022dfbfa135fc62",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.17339970900002,
+  "load_seconds": 1.9443864170000325,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2890104832,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1136,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "69a9d86853f7af13500679b7",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0668.jpg",
+    "canvas_id": "ark:/61561/ad73af326c2ce799c3e822ab0d04b5a0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ad73af326c2ce799c3e822ab0d04b5a0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ad73af326c2ce799c3e822ab0d04b5a0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "FERNANDEZ, MANUEL"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0668.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/69a9d86853f7af13500679b7.jpg",
+      "sha256": "6288050f841ece2352c92c89b1b649da0300b80265ded4da1515cd3eb50274db",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.20813,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9810886326560998c67e0fd4481cc7c791978a8ec4305fb6c04cb515ab441f3b",
+      "visual_hash": "1b10c573268f81cc9868cc6e73f13ada95087456ffbec45128de2e59ada8f786",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "6288050f841ece2352c92c89b1b649da0300b80265ded4da1515cd3eb50274db",
+    "bytes": 1221325,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/7ef798f255cbe33a9ac85d31.png",
+    "page_id": "7ef798f255cbe33a9ac85d31",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/69a9d86853f7af13500679b7.jpg",
+    "crop_sha256": "63ec84a1a915b388a714ea90223142a88c9b4e5fe3fa198cfe605091287bb46e"
+  }
+}

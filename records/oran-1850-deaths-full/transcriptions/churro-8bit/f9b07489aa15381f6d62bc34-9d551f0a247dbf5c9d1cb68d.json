@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f4d48ae6bc71dc3eeaa84148f9595e76563f07414a121f2f2ff190581d094b9d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "9d551f0a247dbf5c9d1cb68d",
+  "page_id": "f9b07489aa15381f6d62bc34",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings or declarations from Oran, dated November 1856.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>26</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1265</Line>\n        <Line>franisco</Line>\n        <Line>Derez</Line>\n        <Line>espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1856-11-26\">\n        <Paragraph>\n          <Line>L'An mil huit Cent cinquante, le Vingt Six</Line>\n          <Line>Novembre à huit heures du matin, devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et officier de</Line>\n          <Line>l'Etat civil de la Ville d'Oran, sont comparus les</Line>\n          <Line>nommés Juan Sanchez, âgé de trente trois ans</Line>\n          <Line>et Salvador Perez, âgé de trente un ans, tous deux</Line>\n          <Line>journaliers, domiciliés et demeurant à Marguen-</Line>\n          <Line>tah faubourg d'Oran, lesquels nous ont déclaré</Line>\n          <Line>que le nommé francois <Emphasis type=\"underline\">Derez</Emphasis>, âgé d'un an,</Line>\n          <Line>né à Oran, fils de Carlos, journalier, âgé de qua-</Line>\n          <Line>rante ans, née à Grenville (Espagne) et de son</Line>\n          <Line>Epouse Maria Fernandez, demeurant avec lui à</Line>\n          <Line>Marguentah susdit, est décédé hier Vingt cinq cou-</Line>\n          <Line>rant à six heures du soir. Lecture faite, les compa-</Line>\n          <Line>rants ayant dit ne savoir signer, nous officier</Line>\n          <Line>de l'Etat civil avons signé avec l'Interprète.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1266.</Line>\n        <Line>Jubin <Emphasis type=\"underline\">Boron</Emphasis></Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1856-11-26\">\n        <Paragraph>\n          <Line>L'An mil huit Cent cinquante, le Vingt Six</Line>\n          <Line>Novembre à huit heures du matin, devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, adjoint délé-</Line>\n          <Line>gué pour remplir les fonctions de Maire et of-</Line>\n          <Line>ficiers de l'Etat civil de la Ville d'Oran, sont</Line>\n          <Line>comparus les Sieurs Antoine Benini, âgé de</Line>\n          <Line>Vingt cinq ans, sergent infirmier major à l'hô-</Line>\n          <Line>pital militaire d'Oran, et Georges Victor Louis</Line>\n          <Line>Bonastre, âgé de Vingt quatre ans, Caporal infir-</Line>\n          <Line>miere major au dit Hospital, tous deux y demeu-</Line>\n          <Line>rant, lesquels nous ont déclaré que le nommé</Line>\n          <Line>Jubin <Emphasis type=\"underline\">Boron</Emphasis>, âgé de Vingt trois ans, Natié de Lyon</Line>\n          <Line>(Rhône) / fils d'Autreux inconnus, fusilier au 1er</Line>\n          <Line>Bataillon, 5e Compagnie du sixième huitième</Line>\n          <Line>Régiment de ligne, est décédé le Vingt quatre</Line>\n          <Line>courant, à quatre heures du soir, à l'hôpital mili-</Line>\n          <Line>taire susdit. Lecture faite, les comparants ont</Line>\n          <Line>signé avec nous officier de l'Etat civil approu-</Line>\n          <Line>vant un mot rayé nul.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/f9b07489aa15381f6d62bc34.png",
+    "sha256": "f4d48ae6bc71dc3eeaa84148f9595e76563f07414a121f2f2ff190581d094b9d",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.228088,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e6815a24ee02fc91c9f0c407c5ed7eaf0f1dd77c7d2c9fc8ef6f5ec068ad83ac",
+    "visual_hash": "fcd25dbbff2c24accb6e4ce89a54b3f3a83c1b2864237ee625b1b757edd18b0a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.482255541000086,
+  "load_seconds": 2.2393304999999373,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2190311424,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1131,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ded83a309b8526e78c48f9f2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0663.jpg",
+    "canvas_id": "ark:/61561/9a9da302cfda3dfb68b1a75cf5815924/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9a9da302cfda3dfb68b1a75cf5815924/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9a9da302cfda3dfb68b1a75cf5815924",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "BELLU, [SANS]"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0663.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/ded83a309b8526e78c48f9f2.jpg",
+      "sha256": "50353c3729968c7ee95c57e924d290ca957b4c011859adbfff22cebda884f930",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.221603,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f621958a89d9c0217f55473d32c8b0b2fc430f44e587fd3db5ae3115dc1e0e55",
+      "visual_hash": "432bac9a940ddc0e70cbeae583c5f44e2df92c085daf24e559af8b48b3bbb4b5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "50353c3729968c7ee95c57e924d290ca957b4c011859adbfff22cebda884f930",
+    "bytes": 1289863,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/f9b07489aa15381f6d62bc34.png",
+    "page_id": "f9b07489aa15381f6d62bc34",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/ded83a309b8526e78c48f9f2.jpg",
+    "crop_sha256": "f4d48ae6bc71dc3eeaa84148f9595e76563f07414a121f2f2ff190581d094b9d"
+  }
+}

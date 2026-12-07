@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "15cf609d9b5a9d972aa27467853c917de73f153a47975e7e8ff1c62b27b7a38e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "963404bc70063dd4c084c33a",
+  "page_id": "07475f5a563f1187b1be1357",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from the 19th century.</PhysicalDescription>\n    <Description>Record of legal proceedings or notarial entries from Oran, Algeria, dated 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>50</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1361</Line>\n        <Line>Mohammed ben</Line>\n        <Line>Krouïa</Line>\n        <Line>=</Line>\n        <Line>Indigène</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-12-08\">\n        <Paragraph>\n          <Line>L’an mil huit Cent cinquante huit Sept</Line>\n          <Line>Décembre à une heure après midi, Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué pour</Line>\n          <Line>remplir les fonctions de maire et officier de l’Etat</Line>\n          <Line>civil de la Ville d’Oran, sont comparus les nommés</Line>\n          <Line>Salem ben Djassar, âgé d’environ trente ans,</Line>\n          <Line>Chaouch, &amp; Mohammed ben Salem, âgé</Line>\n          <Line>d’environ vingt deux ans Portefaix, tous deux</Line>\n          <Line>domiciliés &amp; demeurant au Village Négre près Oran,</Line>\n          <Line>Nègres &amp; Musulmans ; lesquels nous ont déclaré que</Line>\n          <Line>le nommé Mohammed ben Krouïa, âgé d’vingt</Line>\n          <Line>un ans, Musulman, Nègre du Soudan, d’autre</Line>\n          <Line>inconnus, Epoux de Jathma, demeurant avec lui</Line>\n          <Line>au Village Nègre susdit, y est décédé hier seize</Line>\n          <Line>courant à huit heures du soir. Lecture faite,</Line>\n          <Line>les comparants ayant dit ne savoir signer,</Line>\n          <Line>nous officier de l’Etat civil avons signé</Line>\n          <Line>avec l’Interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’Adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1362</Line>\n        <Line>Amé Henry</Line>\n        <Line>mort née</Line>\n        <Line>=</Line>\n        <Line>francaise</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-12-08\">\n        <Paragraph>\n          <Line>L’an mil huit Cent cinquante huit Sept</Line>\n          <Line>Décembre à une heure &amp; demie de relevée, devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, Adjoint dé-</Line>\n          <Line>légué pour remplir les fonctions de maire et</Line>\n          <Line>d’officier de l’Etat civil de la Ville d’Oran,</Line>\n          <Line>sont comparus les nommés Pierre Théodore</Line>\n          <Line>Vieulle, âgé de quarante ans, Tailleur de pierre,</Line>\n          <Line>domicilié &amp; demeurant à Marguestah faubourg</Line>\n          <Line>d’Oran, &amp; Auguste Marcel, âgé de vingt quatre</Line>\n          <Line>ans, maçon. Domicilié &amp; demeurant à Oran,</Line>\n          <Line>Rue de Medine ; lesquels nous ont déclaré que</Line>\n          <Line>la Dame Amé Henry, âgée de trente deux ans</Line>\n          <Line>Native de Jozai / Charente inférieure / Epouse</Line>\n          <Line>du premier déclarant, demeurant avec lui,</Line>\n          <Line>est au couché hier à Dix heures du soir au domicile</Line>\n          <Line>conjugal d’une fille morte. Et lecture faite, les</Line>\n          <Line>Comparants ont signé avec nous officier de</Line>\n          <Line>l’Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’Adjoint délégué.</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/07475f5a563f1187b1be1357.png",
+    "sha256": "15cf609d9b5a9d972aa27467853c917de73f153a47975e7e8ff1c62b27b7a38e",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.172745,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "05b4e35701015de0e662f59498e7b3ddc1f6d064dd569870fcb07200d55b0d08",
+    "visual_hash": "14c9ce504a372d42d623877f4cf728e66710906deeab8913d897f7aa1b1b0bce",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.42925924999963,
+  "load_seconds": 2.0829789159997745,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2179776512,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1141,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "cfc84c4852421c50bd841658",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0007.jpg",
+    "canvas_id": "ark:/61561/6cb5c1ecf7a9cac16348d62fbf1c472c/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-6cb5c1ecf7a9cac16348d62fbf1c472c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-6cb5c1ecf7a9cac16348d62fbf1c472c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "HENRY, [SANS]"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0007.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/cfc84c4852421c50bd841658.jpg",
+      "sha256": "d1f3c508017e220e12627e9fedaf6fcec0d4359725ee6001054c9fa2bed3a72a",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.163574,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c132d1073aab0025a6ef1b81f1ad9cc91f48ffd46f2222fe3dbc50f0642dd6ea",
+      "visual_hash": "2f2a919b1743f6a370cdd812a6203a6c7e1c35b59e1f9c0c4ecb4c0454262c08",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d1f3c508017e220e12627e9fedaf6fcec0d4359725ee6001054c9fa2bed3a72a",
+    "bytes": 1151989,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/07475f5a563f1187b1be1357.png",
+    "page_id": "07475f5a563f1187b1be1357",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/cfc84c4852421c50bd841658.jpg",
+    "crop_sha256": "15cf609d9b5a9d972aa27467853c917de73f153a47975e7e8ff1c62b27b7a38e"
+  }
+}

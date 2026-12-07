@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3acadf722e2d9b4a1b4f06ac908fef5505692ac132122fe7e0ed5ece5e5fe4e1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e39f1761bb9c0efa8b1eb32c",
+  "page_id": "be0949d5c9c30b85b0053f20",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Marriage records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 249</Line>\n        <Line>Maria Benita</Line>\n        <Line>Mira</Line>\n        <Line>Esposal</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-03-20\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le Vingt Deux</Line>\n          <Line>Mars, à une heure après midi, devant Nous Jean Felix</Line>\n          <Line>Renaud (Lebon) Maire de la ville d'Oran (Algérie)</Line>\n          <Line>Officier de l'état civil, a comparu le sieur Manuel Mira,</Line>\n          <Line>Cordonnier, âgé de trente cinq ans, domicilié et demeurant</Line>\n          <Line>à Oran rue de Berlin, lequel nous a déclaré qu'il jouxte</Line>\n          <Line>à deux heures du soir, il est né en son domicile, un</Line>\n          <Line>enfant du sexe féminin qu'il nous présente, et auquel</Line>\n          <Line>il déclare vouloir donner les prénoms de Maria Benita</Line>\n          <Line>déclarant l'avoir eu de dame Dolores Juan, sans profession,</Line>\n          <Line>âgée de trente cinq ans, son épouse, et demeurant avec lui</Line>\n          <Line>les dites présentation et déclaration faite en présence</Line>\n          <Line>des sieurs Zephyrin Romero, âgé de trente ans, Journalier,</Line>\n          <Line>demeurant rue de Berlin, et Ramon Fras, âgé</Line>\n          <Line>de vingt-quatre ans, journalier, demeurant même</Line>\n          <Line>rue, tous deux domiciliés à Oran. Le lecteur fait du</Line>\n          <Line>présent acte de naissance se second témoin a déclaré</Line>\n          <Line>Nos savoirs enregistré, les autres comparans ont signé avec</Line>\n          <Line>Nous, Officiers de l'état civil, le sieurs Joseph Solan</Line>\n          <Line>Interprète en cette Maison</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Manuel Mira</Line>\n          <Line>Céphino Romero</Line>\n          <Line>J. F. Fras</Line>\n          <Line>Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 250</Line>\n        <Line>Jamena</Line>\n        <Line>Darmon</Line>\n        <Line>Brutile Indigène</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-03-20\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le Vingt Deux Mars, à une</Line>\n          <Line>heure un quart du soir, devant Nous Jean Felix Renaud Lebon Maire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état civil, a comparu le sieur Abraham</Line>\n          <Line>Darmon, marchand d'épicerie, âgé de vingt-quatre ans, domicilié et</Line>\n          <Line>demeurant à Oran, rue d'antibes, lequel nous a déclaré qu'il jouxte</Line>\n          <Line>à cinq heures du soir, il est né en son domicile, un enfant du sexe</Line>\n          <Line>féminin qu'il nous présente et auquel il déclare vouloir donner les</Line>\n          <Line>prénoms Jamena, déclarant l'avoir eu de dame Hernanda Bonnour</Line>\n          <Line>sans profession, âgé de vingt ans, son épouse, demeurant avec lui, les</Line>\n          <Line>dites présentation et déclaration faite en présence des sieurs, Ninian</Line>\n          <Line>Alhouck, âgé de trente ans, journalier, demeurant rue d'antibes, tous</Line>\n          <Line>deux domiciliés à Oran. Le lecteur fait du présent acte de naissance, le</Line>\n          <Line>déclarant a signé avec nous officiers de l'état civil, les témoins ont déclaré</Line>\n          <Line>Nos savoirs enregistré, tous partent fraternisé</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Alouck (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/be0949d5c9c30b85b0053f20.png",
+    "sha256": "3acadf722e2d9b4a1b4f06ac908fef5505692ac132122fe7e0ed5ece5e5fe4e1",
+    "width": 2317,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.211075,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "781fc79670d924824b1258ec0b61b84c60a6b2e373bab01bcbbc9dbbfd25269e",
+    "visual_hash": "ec73bf12c6a2eb536d4f4ba26e19d051cba427fbc47468b3f968ae0e83e86fb5",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.98328049998963,
+  "load_seconds": 2.3632520419778302,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 913932288,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1191,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b958fae8520086b91f66e990",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0155.jpg",
+    "canvas_id": "ark:/61561/8b39a0bd4348e985762d1ea2b56a74f5/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8b39a0bd4348e985762d1ea2b56a74f5/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8b39a0bd4348e985762d1ea2b56a74f5",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "MIRA, MARIA, BENITA"
+    },
+    "declared_width": 4474,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0155.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4474,
+    "info_height": 3104,
+    "width": 4474,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/b958fae8520086b91f66e990.jpg",
+      "sha256": "bb4a49534239c11047e363569899e5c7868b11903d817b6cf380dfe429aa800d",
+      "width": 4474,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.169479,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "1896930c5e7dfcd685da47a19eab4fd537c29e3ffe68d22586d74bf6577baed5",
+      "visual_hash": "f8c7939e6355711b2c7d4c24c1cc598225900f03c20bb3c7bd8211de67a87fc7",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "bb4a49534239c11047e363569899e5c7868b11903d817b6cf380dfe429aa800d",
+    "bytes": 1303169,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/be0949d5c9c30b85b0053f20.png",
+    "page_id": "be0949d5c9c30b85b0053f20",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2317,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/b958fae8520086b91f66e990.jpg",
+    "crop_sha256": "3acadf722e2d9b4a1b4f06ac908fef5505692ac132122fe7e0ed5ece5e5fe4e1"
+  }
+}

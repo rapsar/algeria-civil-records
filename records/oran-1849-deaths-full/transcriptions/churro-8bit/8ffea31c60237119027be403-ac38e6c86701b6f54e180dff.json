@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c9c91ca198ec7c9ce1937a639552a447d8b21d4b29212007021f809c43d6c212",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ac38e6c86701b6f54e180dff",
+  "page_id": "8ffea31c60237119027be403",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, dated 1847.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2237.</Line>\n        <Line>Mathieu</Line>\n        <Line>Hugonin</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-12-21\">\n        <Paragraph>\n          <Line>En mil huit Cent quarante neuf le Vingt un Décembre, à trois</Line>\n          <Line>heures de relevée, devant nous Jean Félix Renaud Lebon, Maire de la</Line>\n          <Line>Ville d'Oran, Algérie, officier de l'Etat civil, sont comparus les</Line>\n          <Line>lieux Léon Frédéric Groult, Infirmer Major, âgé de Vingt cinq ans,</Line>\n          <Line>domicilié demeurant à l'hôpital militaire d'Oran ; et Louis</Line>\n          <Line>Gauché, Soldat de première classe, âgé de Vingt six ans, domicilié à</Line>\n          <Line>demeurant au même lieu que le précédent, lesquels nous ont déclaré,</Line>\n          <Line>que le dépêchuit du mois d'Octobre dernier, à six heures du soir, le</Line>\n          <Line>nommé Mathieu Hugonin, clairon à la troisième Compagnie du</Line>\n          <Line>Quatrième Bataillon de Chasseurs à pied, né à Lyon (Rhône)</Line>\n          <Line>fils de Silvestre de Barre Jeanne Gabriel, est décédé à l'âge de Vingt Six ans</Line>\n          <Line>à l'hôpital militaire d'Oran ; Et lecture faite du présent</Line>\n          <Line>acte de décès, les Comparants ont signé avec nous</Line>\n          <Line>officier de l'Etat civil. =</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Groult (Guerin)</Line>\n          <Line>L. Maire</Line>\n          <Line>J. F. Henrée (Chevoux)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2238.</Line>\n        <Line>Antoine</Line>\n        <Line>David</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-12-21\">\n        <Paragraph>\n          <Line>En mil huit Cent quarante neuf le Vingt un Décembre à</Line>\n          <Line>trois heures trente minutes de relevée, devant nous Jean Félix</Line>\n          <Line>Renaud Lebon, Maire de la Ville d'Oran, Algérie, officier de</Line>\n          <Line>l'Etat civil, sont comparus les lieux Léon Frédéric Groult, Infirmer</Line>\n          <Line>Major, âgé de Vingt cinq ans, domicilié à demeurant à l'hôpital mili-</Line>\n          <Line>taire d'Oran, et Louis Gauché, Soldat de première classe, âgé de Vingt Six</Line>\n          <Line>ans, domicilié à demeurant au même lieu que le précédent ; les</Line>\n          <Line>quels nous ont déclaré que le dépêchuit du mois d'Octobre dernier,</Line>\n          <Line>trois heures du matin, le nommé Antoine David</Line>\n          <Line>Colon, célibataire, (fils de maissance inconnu)</Line>\n          <Line>fils de Jean Pierre de Barre Jeanne Marie Dary,</Line>\n          <Line>est décédé à l'âge de quarante deux ans, à l'hôpital militaire</Line>\n          <Line>d'Oran ; Et lecture faite du présent acte de décès, les comparants</Line>\n          <Line>ont signé avec nous officier de l'Etat civil. =</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Groult</Line>\n          <Line>L. Maire</Line>\n          <Line>J. F. Henrée (Chevoux)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8ffea31c60237119027be403.png",
+    "sha256": "c9c91ca198ec7c9ce1937a639552a447d8b21d4b29212007021f809c43d6c212",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.1539,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9ad1bd49f99590f47378f5e16765394b6d63df14d6581de2f74b13ddfba56848",
+    "visual_hash": "082ecc79c20265831c0be365d44ac32e612c633891fbdfc74260638250e88521",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.45955354202306,
+  "load_seconds": 2.32920458301669,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2250326016,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1113,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "fd3a65af00bfe3a4b1b120f4",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0148.jpg",
+    "canvas_id": "ark:/61561/5ee9a7db04d4f4cabfd7950a10792209/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5ee9a7db04d4f4cabfd7950a10792209/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5ee9a7db04d4f4cabfd7950a10792209",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "LHUILLIER, EDME, FERDINAND, AMEDEE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0148.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/fd3a65af00bfe3a4b1b120f4.jpg",
+      "sha256": "bbbca2fec3b8d8ac72da1e07aab0fe25073094479f31bfd8ebfe11da205d0e4d",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.154144,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9f133edc9415bb15280297279ceb7c4e9c81215bba08afd6df574a28ae7ed6ec",
+      "visual_hash": "aad730bdfc4501dd05e5213c20895b2280116eb0ccaac7c678b74c289f0846fc",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "bbbca2fec3b8d8ac72da1e07aab0fe25073094479f31bfd8ebfe11da205d0e4d",
+    "bytes": 1017356,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8ffea31c60237119027be403.png",
+    "page_id": "8ffea31c60237119027be403",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/fd3a65af00bfe3a4b1b120f4.jpg",
+    "crop_sha256": "c9c91ca198ec7c9ce1937a639552a447d8b21d4b29212007021f809c43d6c212"
+  }
+}

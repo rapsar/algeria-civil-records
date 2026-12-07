@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2552dbcc0a50bf8041444007a4d9cbaddbfe0933489d45c4109e11bd3c0e6cb7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "da865c7c55dca663e406dab1",
+  "page_id": "3b71909531d04b1d98376eee",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Paris, dated March 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 268.</Line>\n        <Line>Dolores</Line>\n        <Line>Amoros</Line>\n        <Line>Epagne</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit troisième à neuf</Line>\n          <Line>heures du matin, devant nous Jean Jules Renard-Libon,</Line>\n          <Line>chalculier de la Légion d'honneur, maire de la ville d'Ivry, officier de l'état civil, est comparu le sieur Vicente Juan</Line>\n          <Line>Jose Amoros natal de morada (Espagne) fortuné D'icar,</Line>\n          <Line>âgé de trente ans, domicilié à Paris, et son épouse de</Line>\n          <Line>Marguetat, Jeanboury d'Icar, lequel se sont déclarés que le</Line>\n          <Line>vingt deux mars courant à deux heures de l'après midi, il est né</Line>\n          <Line>dans son habitation un enfant du sieur Fernand, qu'il nous</Line>\n          <Line>présente de lui déclarant &amp; dudame Dominga Guilis, née</Line>\n          <Line>de neveu do (Espagne) âgé de vingt cinq ans, sans profession,</Line>\n          <Line>Son épouse légitime demeurant dans la ville, il déclare vouloir donner</Line>\n          <Line>à l'enfant le surnom de Dolores; Au présentation de</Line>\n          <Line>déclarations faites en présence du sieur François Guillet, juge</Line>\n          <Line>de la seconde, journalier, âgé de quarante cinq ans, domicilié à</Line>\n          <Line>Demougeon à la morgue de Marguetat, &amp; Sébastien Garcia,</Line>\n          <Line>journalier, âgé de trente neuf ans, domicilié à Demougeon comme l'un</Line>\n          <Line>que les précédents, &amp; lecteur faute du présent acte de naissance, le Comparant</Line>\n          <Line>est dûment assuré, nous, officier de l'état civil avons signé</Line>\n          <Line>par le sieur Joseph Delasintes porte en cette mairie.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. Renard Libon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 269.</Line>\n        <Line>Caron</Line>\n        <Line>Traille</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le vingt trois mars à neuf</Line>\n          <Line>heures de l'après midi, devant nous Jean Jules Renard-Libon, chalculier de la Légion</Line>\n          <Line>d'honneur maire de la Ville d'Ivry, officier de l'état civil, est comparu le sieur</Line>\n          <Line>Maximilien Aim, notaire d'Ivry, négociant, âgé de quarante ans, domicilié à</Line>\n          <Line>Duvernois, &amp; lecture faute du présent acte de naissance, le Comparant</Line>\n          <Line>est dûment assuré, il est né dans son habitation un enfant du</Line>\n          <Line>Sexe masculin, qu'il nous présente à lui déclarant &amp; dudame Nedjona,</Line>\n          <Line>Borgman, nègre de St Etienne, âgé de vingt quatre ans, sans</Line>\n          <Line>profession, marié pour légitime, demeurant dans la ville, il déclare</Line>\n          <Line>vouloir donner à l'enfant le surnom de Caron; Au présentation</Line>\n          <Line>de déclarations faites en présence du sieur Marsiant,</Line>\n          <Line>Marchand de bois à bois, âgé de trente quatre ans, domicilié à</Line>\n          <Line>&amp; demeurant à Ivry rue Montsabot, &amp; Abraham Hé,</Line>\n          <Line>Orfèvre, âgé de trente &amp; cinq ans, domicilié à Ivry, comme l'un</Line>\n          <Line>que les précédents, les Comparants parlant français ont dit</Line>\n          <Line>ne savoir signer, nous officier de l'état civil avons leur</Line>\n          <Line>reçu pour cette formalité.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. Renard Libon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/3b71909531d04b1d98376eee.png",
+    "sha256": "2552dbcc0a50bf8041444007a4d9cbaddbfe0933489d45c4109e11bd3c0e6cb7",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.277176,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1615abc819e3095200efbd9984adb239e1264f28f055326a8e6731cc41027299",
+    "visual_hash": "d4b1f8e0be02c2dd6eba979b3c6d5db6b614b231b2ab92f3f6644d1180cf22f6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.68692941700283,
+  "load_seconds": 2.077071750001778,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2054471680,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1272,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "1dfe44e7fa1eb7b731d8c4f4",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0656.jpg",
+    "canvas_id": "ark:/61561/2e34f192f44a2034e3c96cf7296b08a9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2e34f192f44a2034e3c96cf7296b08a9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2e34f192f44a2034e3c96cf7296b08a9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "AMOROS, DOLORES"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0656.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/1dfe44e7fa1eb7b731d8c4f4.jpg",
+      "sha256": "829a4dba0698c8185f5b6e1e1e0e18d3515d4a2b3a558a0c7db9d79c0c3637e3",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.186264,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4d85fa2827272b79ff28aa68d0072578eaf075b723f126c272e50a977ee8524f",
+      "visual_hash": "6553812a86c847c8f095f02190f7966779f028317f9430c9240151fcf88515d5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "829a4dba0698c8185f5b6e1e1e0e18d3515d4a2b3a558a0c7db9d79c0c3637e3",
+    "bytes": 1503672,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/3b71909531d04b1d98376eee.png",
+    "page_id": "3b71909531d04b1d98376eee",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/1dfe44e7fa1eb7b731d8c4f4.jpg",
+    "crop_sha256": "2552dbcc0a50bf8041444007a4d9cbaddbfe0933489d45c4109e11bd3c0e6cb7"
+  }
+}

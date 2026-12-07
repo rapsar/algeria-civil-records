@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "473aaa6f098d79e8825dabfc23c5162c671e2dd4181447c511c00079a1ee9fc1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1a6e3e2c351fd41f19f659c0",
+  "page_id": "d129176c11cf5be9495050c5",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or hearings from Oran, dated November 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>5</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c REPUBLIQUE FRANCAISE\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1181</Line>\n        <Line>Seundino</Line>\n        <Line>Albacete</Line>\n        <Line>=</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-18\">\n        <Paragraph>\n          <Line>L'un mil huit Cent cinquante le dix neuf Novembre</Line>\n          <Line>à sept heures du matin, devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, adjoint délégué pour remplir les fonctions</Line>\n          <Line>de Maire et officier de l'Etat civil de la Ville d'Oran, sont</Line>\n          <Line>comparus les nommés Seundino Albacete, âgé de</Line>\n          <Line>quarante ans, domicilié et demeurant à Oran, rue</Line>\n          <Line>de la Marine ; Domingo Blanco, âgé de trente</Line>\n          <Line>ans, Domicilié et demeurant à Oran, quartier du</Line>\n          <Line>Grand Vieux, tous deux journalistes, lesquels nous ont</Line>\n          <Line>déclaré que le nommé Seundino Albacete,</Line>\n          <Line>âgé de quatre ans et demi, natif de Bonciveja</Line>\n          <Line>(Espagne) fils du premier déclarant et de son</Line>\n          <Line>Epouse Conception Martinez, demeurant avec lui</Line>\n          <Line>est décédé hier dix huit courant à sept heures du</Line>\n          <Line>soir, au domicile de ses auteurs. Lecture faite,</Line>\n          <Line>les comparants ayant dit ne savoir écrire, Nous</Line>\n          <Line>officier de l'Etat civil avons signé avec l'Interprète.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>P. David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>5</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1182</Line>\n        <Line>Adolphe Errouel</Line>\n        <Line>=</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-19\">\n        <Paragraph>\n          <Line>L'un mil huit Cent cinquante le dix neuf</Line>\n          <Line>Novembre à huit heures du matin, devant Nous</Line>\n          <Line>Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et d'officier</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Antonio Saez, âgé de trente un ans,</Line>\n          <Line>essmerisier, domicilié et demeurant à Oran, avenue</Line>\n          <Line>de Madrid ; Manuel Diaz, âgé de vingt deux</Line>\n          <Line>ans, Camelier, domicilié et demeurant à Oran,</Line>\n          <Line>rue de Muratpha ; lesquels nous ont déclaré</Line>\n          <Line>que le nommé Adolphe Errouel, âgé de huit</Line>\n          <Line>mois, natif de Mascara (Algérie) fils naturel de</Line>\n          <Line>Catalina Errouel, âgée de vingt ans, native de</Line>\n          <Line>Madrid (Espagne), Ouvrière, domiciliée et demeu-</Line>\n          <Line>rant à Mascara, en ce moment à Bagyent al</Line>\n          <Line>Jaubourg d'Oran, est père inconnu, est décédé hier à</Line>\n          <Line>une heure de relevée, au domicile maternel. Lecture faite, les</Line>\n          <Line>déclarants ayant dit ne savoir signer, Nous officier de</Line>\n          <Line>l'Etat civil avons signé avec l'Interprète.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>P. David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/d129176c11cf5be9495050c5.png",
+    "sha256": "473aaa6f098d79e8825dabfc23c5162c671e2dd4181447c511c00079a1ee9fc1",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.17305,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9971f8edb20f7cd647ba2365f50baeeb5310a162acab99b0b3ad430c5dc908ad",
+    "visual_hash": "f5ea01f69c1264aaad3fd6ea56abe4c0b70bc9ad4aaa6096f4290c736c69bb91",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.756417334021535,
+  "load_seconds": 2.235213166975882,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2338586624,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1185,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c17d01c1365c0f4be3a63e2b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0642.jpg",
+    "canvas_id": "ark:/61561/1f2708e09ab6141c441a5ac495b991ce/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1f2708e09ab6141c441a5ac495b991ce/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1f2708e09ab6141c441a5ac495b991ce",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "DENEUVE, CHARLES, SATURNIN"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0642.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/c17d01c1365c0f4be3a63e2b.jpg",
+      "sha256": "7b43e7f38d828b2ec89bee396fb3915d781872567e575abec42e1ed7f00c4d95",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.173523,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "88f786418989e6f452c9882a248fbb46f0622011fa6f85a7fc1ba01d15adc89b",
+      "visual_hash": "eaaa2ddd50e2ac35df011223a2719acf8e431c82c20536b4491a2bde1c1cb993",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7b43e7f38d828b2ec89bee396fb3915d781872567e575abec42e1ed7f00c4d95",
+    "bytes": 1177233,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/d129176c11cf5be9495050c5.png",
+    "page_id": "d129176c11cf5be9495050c5",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/c17d01c1365c0f4be3a63e2b.jpg",
+    "crop_sha256": "473aaa6f098d79e8825dabfc23c5162c671e2dd4181447c511c00079a1ee9fc1"
+  }
+}

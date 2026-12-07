@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7d55a0fefd96311d7bfdcb8e668cb311e2ca30487170fe83db13ff8c700e03da",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2153a837856b1902e1cbfd67",
+  "page_id": "8bf2684113baa595653ad84d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, likely from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1759.</Line>\n        <Line>Jean Janouret</Line>\n        <Line>Aitelli</Line>\n        <Line>Italien</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-03\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante neuf, le trois</Line>\n          <Line>Novembre, à huit heures Vingt minutes du matin,</Line>\n          <Line>Devant nous Jean Jérémie Renard Lebon, Maire de</Line>\n          <Line>la Ville d'Oran (Algérie) officier de l'Etat civil,</Line>\n          <Line>Ont comparu, les S<Emphasis type=\"underline\">rs</Emphasis> Philippe Dario, Soldat de</Line>\n          <Line>première Classe à l'hôpital militaire, en garnison à</Line>\n          <Line>Oran, et Joseph Bonés, Entrepreneur de Maçonnerie,</Line>\n          <Line>âgé de trente huit Ans, ainsi que le premier Déclarant,</Line>\n          <Line>demeurant à Oran, rue de la Marine, lesquels ont Déclaré</Line>\n          <Line>que le nommé Jean Janouret Aitelli, âgé de trois Ans,</Line>\n          <Line>fils légitime de Dominique Aitelli, et Marie Doher, originaire</Line>\n          <Line>d'Oran, est né le huit Novembre à quatre heures du</Line>\n          <Line>soir, chez ses Pères à la Bashbah, Et lecture faite, les</Line>\n          <Line>Comparants ont Signé avec nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. Renard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1760.</Line>\n        <Line>Vicente</Line>\n        <Line>Parax.</Line>\n        <Line>espagnol</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-03\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le trois Novembre</Line>\n          <Line>à huit heures quarante minutes du matin Devant</Line>\n          <Line>Nous Jean Jérémie Renard (Lebon) maire de la ville</Line>\n          <Line>d'Oran (Algérie) officier de l'Etat civil. Sont</Line>\n          <Line>comparus, les Sieurs Pedro Borrez, âgé de vingt quatre</Line>\n          <Line>ans, journalier, domicilié et demeurant à Oran rue</Line>\n          <Line>Ponsort et Antonio Blanco, âgé de trente ans, —</Line>\n          <Line>domicilié et demeurant en cette ville, marchand de fruits,</Line>\n          <Line>lesquels nous ont Déclaré que le nommé Vicente Parax,</Line>\n          <Line>âgé de vingt ans, journalier, né à Alfoz province</Line>\n          <Line>d'Alcante (Espagne) (sans autres renseignements) est —</Line>\n          <Line>né le huit Novembre à quatre heures du matin, et</Line>\n          <Line>parlant français ont dit ne savoir écrire, Nous —</Line>\n          <Line>officiers d'Etat civil avons Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. Renard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8bf2684113baa595653ad84d.png",
+    "sha256": "7d55a0fefd96311d7bfdcb8e668cb311e2ca30487170fe83db13ff8c700e03da",
+    "width": 2229,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.194992,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5ad07e15380d04a45417b188a76d6a7c59c7ac92abede0c5ed469f9ed2496c47",
+    "visual_hash": "6692d480f005a34b1af620e49837ed04c7da6d9e15f140549783e3319f906cff",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.74410654103849,
+  "load_seconds": 2.1683630000334233,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 938115072,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 995,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e5d110e5d134856554f463e5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0026.jpg",
+    "canvas_id": "ark:/61561/9a6bdaca4d9959289d00b0cb51ff6f3f/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9a6bdaca4d9959289d00b0cb51ff6f3f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9a6bdaca4d9959289d00b0cb51ff6f3f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "AITELLI, JEAN, INNOCENT"
+    },
+    "declared_width": 4299,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0026.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4299,
+    "info_height": 3168,
+    "width": 4299,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/e5d110e5d134856554f463e5.jpg",
+      "sha256": "12e34ec07c505f2805718715deb14fc77bfc10d262d73b01f807b727cd41296c",
+      "width": 4299,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.193176,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f2ebf92ac9963d3e5ac0afd848cc51ad55ead0bd0ec0efa2baaa792d293056b0",
+      "visual_hash": "90974bf4a31c0472f7267efb960b32cc312fa9366af07b20816826ca29efd71c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "12e34ec07c505f2805718715deb14fc77bfc10d262d73b01f807b727cd41296c",
+    "bytes": 1134539,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8bf2684113baa595653ad84d.png",
+    "page_id": "8bf2684113baa595653ad84d",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2229,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/e5d110e5d134856554f463e5.jpg",
+    "crop_sha256": "7d55a0fefd96311d7bfdcb8e668cb311e2ca30487170fe83db13ff8c700e03da"
+  }
+}

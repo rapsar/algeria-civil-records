@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d011a042ecfae5e68709797386a01f3d53179d11c9fa82a41ea1a2ae897a12e3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "714b36eaa78a45e7b7c4f18e",
+  "page_id": "efdc9641a4c13596f9968e6c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with official stamps and signatures.</PhysicalDescription>\n    <Description>Notarial records from Orléans, dated November 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>15</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1221.</Line>\n        <Line>Henry</Line>\n        <Line>Jean</Line>\n        <Line>Baptiste</Line>\n        <Line>Evoux</Line>\n        <Line>français</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-21\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante le Vingt un Novembre</Line>\n          <Line>à trois heures de relevée, Devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, Adjoint délégué pour remplir les</Line>\n          <Line>fonctions de Maire et officier de l'Etat civil de la</Line>\n          <Line>Ville d'Oran, sont comparus les nommés Antoine</Line>\n          <Line>Bonucci, âgé de Vingt cinq ans, Sergent Infirmer</Line>\n          <Line>Major à l'Hôpital Militaire d'Oran, Georges Victor</Line>\n          <Line>Bonastre, âgé de Vingt quatre ans, Caporal Infirmer</Line>\n          <Line>Major au dit Hôpital, tous deux y demeurant, lesquels</Line>\n          <Line>nous ont déclaré que le nommé Henry Jean Baptiste</Line>\n          <Line>Evoux, âgé de Vingt trois ans, Nativé de El-</Line>\n          <Line>clainilliers (Somme) fille de Mme, et de Jean</Line>\n          <Line>Marie Caroline Revel, fusilier au Soixante huitième</Line>\n          <Line>de ligne, troisième D'artillon, Douzième Compagnie, est</Line>\n          <Line>Secrédi le dix neuf courant, à cinq heures du soir, au</Line>\n          <Line>dit Hôpital Militaire. Et lecture faite, les Com-</Line>\n          <Line>parants ont signé avec nous officier de l'Etat</Line>\n          <Line>civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>P. David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1222.</Line>\n        <Line>Louis</Line>\n        <Line>Batreau</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-21\">\n        <Paragraph>\n          <Line>L'Enveil huit Cent Cinquante le Vingt un No-</Line>\n          <Line>vembre, à trois heures et demie de relevée, Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué pour</Line>\n          <Line>remplir les fonctions de Maire et officier de l'Etat</Line>\n          <Line>civil de la Ville d'Oran, sont comparus les nommés</Line>\n          <Line>Antoine Bonucci, âgé de Vingt cinq ans, Sergent</Line>\n          <Line>Infirmer Major à l'Hôpital Militaire d'Oran, -</Line>\n          <Line>Georges Victor Bonastre, âgé de Vingt quatre ans,</Line>\n          <Line>Caporal Infirmer Major au dit Hôpital, tous deux</Line>\n          <Line>y demeurant lesquels nous ont déclaré que le nom-</Line>\n          <Line>mé Louis Batreau, âgé de trente quatre ans, né</Line>\n          <Line>à Poitiers (France), fille de Charles et de Marie</Line>\n          <Line>Demontiers, 10e expérie servent au cinquième</Line>\n          <Line>Régiment d'artillerie, Vingtième Batterie, est</Line>\n          <Line>Secrédi le dix neuf courant, à six heures du soir</Line>\n          <Line>au dit Hôpital militaire d'Oran. Et lecture faite du</Line>\n          <Line>présent Acte de décès, les comparants ont Signé</Line>\n          <Line>avec nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>P. David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/efdc9641a4c13596f9968e6c.png",
+    "sha256": "d011a042ecfae5e68709797386a01f3d53179d11c9fa82a41ea1a2ae897a12e3",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.239944,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "969ac17d290a658b0f40dbadf6cff66d0bd3459eeaf38cc4d3212c5ba2e78fd0",
+    "visual_hash": "481a45d2d4c442f57188e889a7ea08c8db52a2cdf91a0b8a90f058b0f98da031",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.024509291979484,
+  "load_seconds": 2.275853166007437,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1981464576,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1195,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "257bbabae13ad77d0bccad74",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0652.jpg",
+    "canvas_id": "ark:/61561/5b70cfa7c87ef73d1bfe40438b188b29/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5b70cfa7c87ef73d1bfe40438b188b29/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5b70cfa7c87ef73d1bfe40438b188b29",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "MOREL, FRANCOIS"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0652.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/257bbabae13ad77d0bccad74.jpg",
+      "sha256": "7a79d4ad6ee1fce6c093b4b0def39973bb4b0885cfdb2ff88140d8f3a3aa1887",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.184494,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3e6e4416e458db5d861b5aea8554b682e9d98d72af8109e74cdbb137b12dde9d",
+      "visual_hash": "23eb9396e325c04f1b7b644d1a812e2030b26546af40e99ea129a7071c87994f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7a79d4ad6ee1fce6c093b4b0def39973bb4b0885cfdb2ff88140d8f3a3aa1887",
+    "bytes": 1251562,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/efdc9641a4c13596f9968e6c.png",
+    "page_id": "efdc9641a4c13596f9968e6c",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/257bbabae13ad77d0bccad74.jpg",
+    "crop_sha256": "d011a042ecfae5e68709797386a01f3d53179d11c9fa82a41ea1a2ae897a12e3"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "aeacc5afba5f3ca09d365a353ebfb652f22151517ca1c07b983d824d8a9bd0ae",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a48bb46b2e0525ec6d329ecb",
+  "page_id": "2e93feeda037ec5743838d44",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries on a single page of a register, ink on paper.</PhysicalDescription>\n    <Description>Two marriage declarations recorded in Oran, Algeria, on January 5, 1858. Includes signatures and marginal notes.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 25</Line>\n        <Line>Gustave Casimir Adrien</Line>\n        <Line>Guillaume</Line>\n        <Line>François</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-01-05\">\n        <Paragraph>\n          <Line>national de Saint ferdinand d’Espagne en garnison à Oran y</Line>\n          <Line>demeurant. Et lecture faite du présent acte de naissance les</Line>\n          <Line>Comparans ont signé avec nous officier de l’état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Guillaume</Line>\n          <Line>Guillaume</Line>\n          <Line>Leboucq</Line>\n          <Line>P. Q. Renaud</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 26</Line>\n        <Line>Juan Manuel</Line>\n        <Line>Perez</Line>\n        <Line>espagnol</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-01-05\">\n        <Paragraph>\n          <Line>En mil huit cent cinquante le cinq Janvier à une heure du soir</Line>\n          <Line>devant nous Jean Felix Renard, plénip. maire de la ville d’oran</Line>\n          <Line>(algérie) officier de l’état civil, chevalier de la Légion d’honneur,</Line>\n          <Line>est comparu le sieur Antoine Guillaume, âgé de trente</Line>\n          <Line>neuf ans, garde du génie de deuxième classe, domicilié et demeurant</Line>\n          <Line>à Oran; lequel nous a déclaré que hier quatre Janvier à onze</Line>\n          <Line>heures du soir, il est né dans son habitation un enfant du sexe</Line>\n          <Line>masculin qu’il nous présente de lui déclarant et de dame Hélène</Line>\n          <Line>Emma Perotin, âgée de vingt-cinq ans, sans profession son</Line>\n          <Line>épouse légitime demeurant avec lui. Il déclare vouloir donner</Line>\n          <Line>à l’enfant les prénoms de Gustave Casimir Adrien. Ces</Line>\n          <Line>présentation et déclaration faites en présence des sieurs Edouard</Line>\n          <Line>Joseph Lesur, âgé de quarante-sept ans, garde du génie de deux</Line>\n          <Line>aine classe, Chevalier de la légion d’honneur, et Jean françois</Line>\n          <Line>Cristol, âgé de trente-un ans, garde du génie de deuxième classe</Line>\n          <Line>tous deux domiciliés et demeurants à Oran. Et lecture faite du présent</Line>\n          <Line>acte de naissance, les comparans ont signé avec nos officiers de</Line>\n          <Line>l’état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Guillaume</Line>\n          <Line>Guillaume</Line>\n          <Line>Leboucq</Line>\n          <Line>P. Q. Renaud</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>En mil huit cent cinquante le cinq Janvier à deux heures et demie du</Line>\n        <Line>soir, devant nous Jean Felix Renard, plénip. maire de la ville d’oran (algérie)</Line>\n        <Line>officier de l’état civil, chevalier de la légion d’honneur; est comparu, le sieur</Line>\n        <Line>Juan Perez, âgé de vingt-neuf ans, portefeu, domicilié et demeurant</Line>\n        <Line>à oran rue de la marine; lequel nous a déclaré que le trois Janvier à</Line>\n        <Line>deux heures du soir, il est né dans son habitation un enfant du sexe</Line>\n        <Line>masculin qu’il nous présente de lui déclarant et de dame Maria</Line>\n        <Line>Manuela Martinez, âgée de dix-huit ans, sans profession</Line>\n        <Line>son épouse légitime demeurant avec lui. Il déclare vouloir donner</Line>\n        <Line>à l’enfant les prénoms de Juan Manuel. Ces présentation</Line>\n        <Line>et déclarations faites en présence des sieurs Guiseppe Romero,</Line>\n        <Line>âgé de trente-cinq ans, menuisier, demeurant à Oran rue d’austertite</Line>\n        <Line>et Antonio Robira, âgé de vingt-sept ans, boulanger, demeurant</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/2e93feeda037ec5743838d44.png",
+    "sha256": "aeacc5afba5f3ca09d365a353ebfb652f22151517ca1c07b983d824d8a9bd0ae",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.154633,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e0ad7ebaf40c990454f281d18de2f0668955803e23ffa03407f5f6fd5b1c8369",
+    "visual_hash": "ad89e27c8c411d8eaa8f98f31c089a213ba48dfae3b44842ce584485912f8aee",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.69472854199921,
+  "load_seconds": 2.1222837919995072,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2495414272,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1291,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "26c4fd821d0eb83e6d45061c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0591.jpg",
+    "canvas_id": "ark:/61561/5d4661987f86af7eacd93f19b028b04e/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5d4661987f86af7eacd93f19b028b04e/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5d4661987f86af7eacd93f19b028b04e",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "DELETRA, ALEXANDRE, LEON"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0591.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/26c4fd821d0eb83e6d45061c.jpg",
+      "sha256": "6c99e7924da55c915c997346f55e877383970ecff70441cb9d01989c748f6845",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.165939,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "112dbb64ccb13ded15872c3012dd6423e1e711e829f62ca552ac976c1c663dbb",
+      "visual_hash": "916dbc553fe555ade056cfeabae6438120631cfeefd617025597bb592db53503",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "6c99e7924da55c915c997346f55e877383970ecff70441cb9d01989c748f6845",
+    "bytes": 1384518,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/2e93feeda037ec5743838d44.png",
+    "page_id": "2e93feeda037ec5743838d44",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/26c4fd821d0eb83e6d45061c.jpg",
+    "crop_sha256": "aeacc5afba5f3ca09d365a353ebfb652f22151517ca1c07b983d824d8a9bd0ae"
+  }
+}

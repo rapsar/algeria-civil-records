@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "175c99b74fa80cd675fc1aaa296c0996c46c8cb9f270a29c70fb89d91ff171cc",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "791bfc4210597f787fb556e3",
+  "page_id": "c85f645dc64736262bfe51d2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a notarial record book.</PhysicalDescription>\n    <Description>Notarial record of a declaration by Jose Mira concerning his son Pedro Bellio, and a declaration by M. Cohen concerning his son Salomon Cohen.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>150</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>(bis) N. S. R.</Line>\n        <Line>Jode</Line>\n        <Line>Mira</Line>\n        <Line>Espegeul.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit Jean Julliet, âgé de huit ans demeurant</Line>\n          <Line>dans une maison située rue d'Oran, algérie, officier de l'etat civil, et Comparant devant</Line>\n          <Line>Jose Mira, notaire demeurant à Oran, place de l'hôpital, lequel</Line>\n          <Line>vous a déclaré que ce jour dix huit du mois de juillet dernier il était à</Line>\n          <Line>l'habitation d'un enfant du sexe masculin, portant le nom de</Line>\n          <Line>declaraud et de dame Manuela Barroso, née de manuel</Line>\n          <Line>que le sexe dit, âgé de vingt huit ans, sans profession, son épouse</Line>\n          <Line>lythiene demeurant avec lui, il dit avoir déclaré à l'enfant le</Line>\n          <Line>prénom de Jose. en presence de l'ecrivain public</Line>\n          <Line>des sieurs Pedro Bellio, garçon menuisier, âgé de vingt deux</Line>\n          <Line>ans, domicilié à Oran, mineur, qui le suivit de l'autre</Line>\n          <Line>à Jacques Solari, journalier, âgé de vingt ans, domicilié</Line>\n          <Line>à Oran, sans profession, et l'autre jour du même jour, en presence de</Line>\n          <Line>devisseaux, le Comparant dit au nom de Jose, non officier de</Line>\n          <Line>l'état civil, avoué signataire desdits Manuela Barroso, née de manuel</Line>\n          <Line>menuisier.</Line>\n          <Line>Lefebvre</Line>\n          <Line>M. Valensi</Line>\n          <Line>P. G. Murer</Line>\n          <Line>Chabot</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. S. R.</Line>\n        <Line>Mardoché</Line>\n        <Line>Cohen</Line>\n        <Line>procès</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit Jean Julliet, âgé de huit ans</Line>\n          <Line>demeurant dans une maison située rue d'Oran, algérie, officier de l'etat</Line>\n          <Line>civil, et Comparant devant Salomon Cohen, notaire à Oran, place de l'hôpital,</Line>\n          <Line>âgé de vingt huit ans, domicilié à Oran, sans profession, lequel</Line>\n          <Line>vous a déclaré que le jour dix huit du mois de juillet dernier il était à</Line>\n          <Line>l'habitation d'un enfant du sexe masculin, portant le nom de</Line>\n          <Line>declaraud et de dame Manuela Barroso, née de manuel</Line>\n          <Line>que le sexe dit, âgé de vingt deux ans, sans profession, son épouse</Line>\n          <Line>lythienne demeurant avec lui, il dit avoir déclaré à l'enfant le</Line>\n          <Line>prénom de Jose. en presence de l'ecrivain public</Line>\n          <Line>des sieurs Pedro Bellio, garçon menuisier, âgé de vingt deux</Line>\n          <Line>ans, domicilié à Oran, mineur, qui le suivit de l'autre</Line>\n          <Line>à Jacques Solari, journalier, âgé de vingt ans, domicilié</Line>\n          <Line>à Oran, sans profession, et l'autre jour du même jour, en presence de</Line>\n          <Line>devisseaux, le Comparant dit au nom de Jose, non officier de</Line>\n          <Line>l'état civil, avoué signataire desdits Manuela Barroso, née de manuel</Line>\n          <Line>menuisier.</Line>\n          <Line>Lefebvre</Line>\n          <Line>M. Valensi</Line>\n          <Line>P. G. Murer</Line>\n          <Line>Chabot</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n    <Footer>\n      <SignatureMark>1UP; 0775</SignatureMark>\n      <SignatureMark>J. G. Murer (Chabot)</SignatureMark>\n    </Footer>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/c85f645dc64736262bfe51d2.png",
+    "sha256": "175c99b74fa80cd675fc1aaa296c0996c46c8cb9f270a29c70fb89d91ff171cc",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.054779,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "fc47a107822e67daa3567d5fadb0cd9d5845816ce10b8721b3d7b10639342c88",
+    "visual_hash": "403763a9619acdfba1a072bf11bb306a35334b0cee5dbc271b32c111e34ac578",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.34772066699952,
+  "load_seconds": 2.1994067080013338,
+  "peak_mlx_bytes": 6090606049,
+  "process_peak_rss_bytes": 1826553856,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1273,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a6a748a7ace54e0f76363cc4",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0026.jpg",
+    "canvas_id": "ark:/61561/64f430d68615504c417b280789e5bd29/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-64f430d68615504c417b280789e5bd29/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-64f430d68615504c417b280789e5bd29",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "GONZALVE, LOUISE, VINCENTE"
+    },
+    "declared_width": 4482,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0026.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4482,
+    "info_height": 3104,
+    "width": 4482,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/a6a748a7ace54e0f76363cc4.jpg",
+      "sha256": "c01d191ace1a2c436a01b756e784a63f11fae62d455b2bc92132a95db306dd7a",
+      "width": 4482,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.052414,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e90012f4152a71a31834596d8ef02c36f2277de68333c3b96aaaf4b2918512ef",
+      "visual_hash": "6b3ba2a6d3d945417ff43033df3cc4fbdf9c5a92b962967e800ad21a92a4b0d8",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c01d191ace1a2c436a01b756e784a63f11fae62d455b2bc92132a95db306dd7a",
+    "bytes": 730476,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/c85f645dc64736262bfe51d2.png",
+    "page_id": "c85f645dc64736262bfe51d2",
+    "side": "right",
+    "crop_box": [
+      2161,
+      0,
+      4482,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/a6a748a7ace54e0f76363cc4.jpg",
+    "crop_sha256": "175c99b74fa80cd675fc1aaa296c0996c46c8cb9f270a29c70fb89d91ff171cc"
+  }
+}

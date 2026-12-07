@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "90ef89ff882c8a45b7ab3606419e450d6133e9fede88e4d430a832e7757ab159",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2205b5fd8217b54074d77843",
+  "page_id": "13c4bb62bbc634998ce653f2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14</PageNumber>\n      <Heading type=\"other\">\n        <Line>J. 50-</Line>\n      </Heading>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 2263</Line>\n        <Line>Philibert</Line>\n        <Line>Bissol</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-12-29\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante neuf, le Vingt Sept Décembre à deux</Line>\n          <Line>heures de relevée, Devant nous Jean Jérémie Lebon, Maire de la</Line>\n          <Line>Ville d'Oran, Algérie, officier de l'Etat civil, sont comparus les Suivrs :</Line>\n          <Line>Stéphane Cambrisse, Subalternes, âgé de Trente trois ans, domicilié et de-</Line>\n          <Line>meurant à Oran, Place Voltaire ; et Joseph Granet, Entrepreneur, âgé de</Line>\n          <Line>Vingt huit ans, domicilié et demeurant à Oran, impasse Diman,</Line>\n          <Line>lesquels nous ont déclaré que ce jour huit Vingt Sept Décembre courant à deux heures après midi le nommé Philibert Bissol, céliba-</Line>\n          <Line>taire, fils de parents de Père et Mère inconnus, né à Jamel</Line>\n          <Line>flot de Garennes, est décédé à l'âge de Vingt sept ans, au domicile</Line>\n          <Line>du Sieur Tachet son beau frère, rue de Médine à Oran.</Line>\n          <Line>Et lecture faite du présent acte de décès, les Com-</Line>\n          <Line>parants ont signé avec nous officier de l'Etat civil</Line>\n          <Line>à trente minutes.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Sieur</Line>\n          <Line>P. G. Bergez (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 2264</Line>\n        <Line>Amé Maria</Line>\n        <Line>Paya</Line>\n        <Line>=</Line>\n        <Line>Espagnole</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-12-28\">\n        <Paragraph>\n          <Line>Ambroise Granet</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante neuf, le Vingt huit Décembre à huit heures</Line>\n          <Line>du matin, devant nous Jean Jérémie Lebon, Maire de la Ville</Line>\n          <Line>d'Oran, Algérie, officier de l'Etat civil, sont comparus les Suivrs An-</Line>\n          <Line>tonio Lamas, journalier âgé de Trente ans, domicilié et demeurant à</Line>\n          <Line>Oran, à la Marguerite de Marguentah, faubourg de la Ville, Rue</Line>\n          <Line>Mont Chabot, lesquels parlant français, nous ont déclaré que le jour</Line>\n          <Line>d'hier, Vingt Sept Décembre courant à dix heures du matin la nommée</Line>\n          <Line>Amé Maria Paya, fille légitime de José Paya et de Jeanne</Line>\n          <Line>Maria Fortoza, née à Pétrol, Espagne, est décédée au domicile de ses Père</Line>\n          <Line>et Mère à l'âge de Sept ans, à la Marguerite de Marguentah faubourg d'Oran ; Et</Line>\n          <Line>lecture faite du présent acte de décès, les Comparants ont dit ne savoir écrire ;</Line>\n          <Line>Vous officier de l'Etat civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. G. Bergez (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/13c4bb62bbc634998ce653f2.png",
+    "sha256": "90ef89ff882c8a45b7ab3606419e450d6133e9fede88e4d430a832e7757ab159",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.135315,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b1107540a01b08730caa09669d8cb643207866852850d21ff770504080635bbf",
+    "visual_hash": "b5bce739402beafe1290c91adcac04a80f79616730bbab8e6bb7fee6db3ad5dc",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.79183175001526,
+  "load_seconds": 2.086088915995788,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 2116632576,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1136,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e5e4f594cb7bcc9ee23c6723",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0154.jpg",
+    "canvas_id": "ark:/61561/a4dfc69b9d08d2d4e9ae465771aaa5d8/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a4dfc69b9d08d2d4e9ae465771aaa5d8/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a4dfc69b9d08d2d4e9ae465771aaa5d8",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BISSOL, PHILIBERT"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0154.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/e5e4f594cb7bcc9ee23c6723.jpg",
+      "sha256": "c6d8f80ccee37f47e16e39d3d9d2d020fa92390b2548d91ff09df62245082cde",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.140762,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "43c91d6abcde0c89c9a606cfcd62c70c672ce53634239ae1552f1b3f8d682369",
+      "visual_hash": "6d9802ba91436caa38dc4dd66d27e789806995b3afc41ce6d45645a590f43eb5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c6d8f80ccee37f47e16e39d3d9d2d020fa92390b2548d91ff09df62245082cde",
+    "bytes": 968314,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/13c4bb62bbc634998ce653f2.png",
+    "page_id": "13c4bb62bbc634998ce653f2",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/e5e4f594cb7bcc9ee23c6723.jpg",
+    "crop_sha256": "90ef89ff882c8a45b7ab3606419e450d6133e9fede88e4d430a832e7757ab159"
+  }
+}

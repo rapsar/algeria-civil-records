@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "61dc33d0522546d022bec4a8fbc3b5ff47044cf45b7225dbe80c0ff479f9bb01",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d56075abc7bd7c3b24b949bd",
+  "page_id": "7d206b84cc9df2a2c0fee4c3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two notarial records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14</PageNumber>\n      <FolioNumber>143.</FolioNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1421.</Line>\n        <Line>Liaou</Line>\n        <Line>Schoë</Line>\n        <Line>Præsile</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-09\">\n        <Paragraph>\n          <Line>L’an mil huit Cent quarante neuf, le vingt</Line>\n          <Line>Sept Octobre, à trois heures du soir, devant nous</Line>\n          <Line>Jean Félix Renaud (Libre) Maire de la ville d’Oran</Line>\n          <Line>(Algérie) Officier de l’état Civil, Sous Compagnie, les</Line>\n          <Line>Sieurs Joseph Yehou, âgé de vingt deux ans,</Line>\n          <Line>Cordonnier, domicilié et demeurant à Oran, rue Napoléon;</Line>\n          <Line>et Mouche Patros, âgé de quarante Cinq, Cordonnier</Line>\n          <Line>domicilié et demeurant à Oran même maison que</Line>\n          <Line>le précédent, lesquels nous ont déclaré que ce jour d’hui</Line>\n          <Line>Onze Sept Octobre, à deux heures du soir, le</Line>\n          <Line>nommé Liaou Yehou, frère du premier déclarant</Line>\n          <Line>né à Oran, journalier, fils légitime de feu Jacob</Line>\n          <Line>Yehou, et de dame Manne Farshkar, âgée de</Line>\n          <Line>huitte neuf ans, Sans profession, est décédé au</Line>\n          <Line>domicile de sa mère, à l’âge de dix huit ans.</Line>\n          <Line>Et les deux faire du présent acte de décès, les décla-</Line>\n          <Line>rant ont dit ne pouvoir écrire a cause de</Line>\n          <Line>l’absence du jour du Sabbat, nous Officier de</Line>\n          <Line>l’état Civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire.</Line>\n          <Line>J. F Renaud (Libre)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°, 1422,</Line>\n        <Line>Jose Antonio</Line>\n        <Line>Fenoll.</Line>\n        <Line>=</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-20\">\n        <Paragraph>\n          <Line>L’an mil huit Cent quarante neuf le vingt Sept</Line>\n          <Line>Octobre courant à trois heures dix minutes, Devant nous</Line>\n          <Line>Jean Félix Renaud Lebon, Maire de la Ville d’Oran (Algérie)</Line>\n          <Line>Officier de l’état civil, Sous Compagnie, les Sieurs Jose</Line>\n          <Line>Winder, âgé de trente trois ans, Cordonnier, domicilié et</Line>\n          <Line>demeurant à Oran, ramepe de madrid et, le Sr. Jaïmou Ro-</Line>\n          <Line>driguez, âgé de Trente cinq ans, Journalier, domicilié et</Line>\n          <Line>demeurant à Oran, rue houssoul, lesquels nous ont</Line>\n          <Line>déclaré que le nommé Jose Antonio Fenoll, âgé de</Line>\n          <Line>Trente huit ans, Journalier, Veuve de Jeronima Franiz,</Line>\n          <Line>fille légitime de José de Josefa Soler, natif d’Orihuela</Line>\n          <Line>(Santander) d’aliante (Espagne) est décédé hier à onze</Line>\n          <Line>heures et demie de matin, dans la maison fraternelle.</Line>\n          <Line>Et lecture faite du présent acte de décès, les comparants,</Line>\n          <Line>parlant très bien le français, ont déclaré ne savoir signer,</Line>\n          <Line>nous Officier de l’état civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire.</Line>\n          <Line>J. F Renaud (Libre)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/7d206b84cc9df2a2c0fee4c3.png",
+    "sha256": "61dc33d0522546d022bec4a8fbc3b5ff47044cf45b7225dbe80c0ff479f9bb01",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.224548,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "bc2f6889b114f15be012347064603d11db966c4e1665087eca8d4ad0970350ad",
+    "visual_hash": "d9f993d277a61cb15f9e6b32292dd902272f3b19b4311789b69210f07ac79324",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.20500900002662,
+  "load_seconds": 2.106204124982469,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2579300352,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1186,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f75a877f33105ec247aee1d4",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0413.jpg",
+    "canvas_id": "ark:/61561/598058fb186a415b4a5c3c23be9c7006/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-598058fb186a415b4a5c3c23be9c7006/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-598058fb186a415b4a5c3c23be9c7006",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "AICH, HAIM"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0413.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/f75a877f33105ec247aee1d4.jpg",
+      "sha256": "06e4d85bbe0f3ec6868404a1fbc2bbb18eaa87cd0aa9c72e7cf28f7c1da2561e",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.237656,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "116f71d6906a7d068e5c50f7801bb060616006ad1218d540b6c2d5fa3ce13204",
+      "visual_hash": "09b7a0699baf2547d44542cd0ee05d268338750a53bc8504f787afcfd567a769",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "06e4d85bbe0f3ec6868404a1fbc2bbb18eaa87cd0aa9c72e7cf28f7c1da2561e",
+    "bytes": 1293660,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/7d206b84cc9df2a2c0fee4c3.png",
+    "page_id": "7d206b84cc9df2a2c0fee4c3",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/f75a877f33105ec247aee1d4.jpg",
+    "crop_sha256": "61dc33d0522546d022bec4a8fbc3b5ff47044cf45b7225dbe80c0ff479f9bb01"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8b50db50ec5f0e0d7c31b06eb84bc4183c1479adb0cb592961d53bef19807c8b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b161ae959b56e3a334ab1f48",
+  "page_id": "1847ef331f31cd7a69191908",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a notary's book.</PhysicalDescription>\n    <Description>Notarial deed concerning a marriage registration, dated March 21, 1858, Algiers.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>55</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 207.</Line>\n        <Line>Laurenzo</Line>\n        <Line>Ruiz Marogota</Line>\n        <Line>Es. Pageot</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent Cinquante huitième et cinquante huitième</Line>\n          <Line>et dixième mois, durant la nuit, Jean Julien Bernard Lebon, chambrier,</Line>\n          <Line>de la légion d'honneur, maire de la Ville d'Oran, Algérie, officier</Line>\n          <Line>de l'etat civil ; et comparant, la dame Saladra Ruiz, âgée</Line>\n          <Line>de quarante, sans profession, épouse légitime de Felipe Ruiz, domicilié</Line>\n          <Line>à la mosquée de l'Arguentale, laquelle a eu à</Line>\n          <Line>déclaré que le dix mars courant, à vingt heures du matin, la</Line>\n          <Line>même nuit, Marie Carmen del Vera, bellefille de la déclarante, âgée de</Line>\n          <Line>vingt trois ans, sans profession, épouse de Juan Pedro Ruiz, marquis de</Line>\n          <Line>l'Arguentale, baron d'Oran, en conversation avec l'intéressé et des</Line>\n          <Line>gens du lieu, est passée en donnant naissance à un enfant du sexe</Line>\n          <Line>masculin, qui n'eut point été présenté. Et auquel on déclara vouloir donner</Line>\n          <Line>le prénom de Lorenzo, conformation et déclaration faite</Line>\n          <Line>au préfet des jeunes. Diego Perez, journalier, âgé de vingt cinq ans,</Line>\n          <Line>domicilié et demeurant à Oran rue Montben, et Sabatine Escalante,</Line>\n          <Line>journalier, âgée de quarante ans, domiciliée et demeurant dans</Line>\n          <Line>la même rue que le précédent, et tous deux fuite du présent</Line>\n          <Line>acte du mois Janvier, les Conseils ont dû en savoir vivre</Line>\n          <Line>non officiel de l'état Civil avoir signé avec le jeune Joseph Salas</Line>\n          <Line>interprète en cette maison.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire.</Line>\n          <Line>J. Bernard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 208.</Line>\n        <Line>Maria</Line>\n        <Line>Mernandez</Line>\n        <Line>Es. Pageot.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-21\">\n        <Paragraph>\n          <Line>Le mardi huit Cinq et Vingt huitième mois et dixième mois de</Line>\n          <Line>l'après midi, durant la nuit, Jean Julien Bernard Lebon, chambrier de la légion</Line>\n          <Line>d'honneur, maire de la Ville d'Oran, Algérie, officier de l'état civil, et</Line>\n          <Line>comparant, de Jean Jayme Hernandez, âgé de quarante quatre ans,</Line>\n          <Line>journalier, domicilié et demeurant à la mosquée de l'Arguentale, laquelle a eu</Line>\n          <Line>à déclaré que depuis deux quarts de nuit, elle est passée en donnant naissance</Line>\n          <Line>à un enfant du sexe masculin. Juan Pedro Ruiz, âgé de vingt trois ans,</Line>\n          <Line>baron d'Oran, en conversation avec l'intéressé et des gens du lieu, est passée</Line>\n          <Line>en donnant naissance à un enfant du sexe masculin. Diego Perez, journalier,</Line>\n          <Line>âgé de vingt cinq ans, domicilié et demeurant dans la même rue que le précédent,</Line>\n          <Line>et tous deux fuite du présent acte du mois Janvier, les Conseils ont dû en savoir</Line>\n          <Line>vivre non officiel de l'état Civil avoir signé avec le jeune Joseph Salas</Line>\n          <Line>interprète en cette maison.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire.</Line>\n          <Line>J. Bernard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/1847ef331f31cd7a69191908.png",
+    "sha256": "8b50db50ec5f0e0d7c31b06eb84bc4183c1479adb0cb592961d53bef19807c8b",
+    "width": 2239,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.16658,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "567e54368a010c65f8b7f341dceb66f797d871201cb4240aa8794ae0ed1a28dc",
+    "visual_hash": "f1716b47c0287bc24b02593a7329a0446eab82af89521a8d11632a8b0b239e0b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.92326391700044,
+  "load_seconds": 2.156081291999726,
+  "peak_mlx_bytes": 6067194549,
+  "process_peak_rss_bytes": 2117959680,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1238,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "22d75210488c7118220ea061",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0641.jpg",
+    "canvas_id": "ark:/61561/8125ab94aa83c3755345ad5d1cca9fa8/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8125ab94aa83c3755345ad5d1cca9fa8/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8125ab94aa83c3755345ad5d1cca9fa8",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "BERNAUER, JEAN, JOSEPH"
+    },
+    "declared_width": 4318,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0641.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4318,
+    "info_height": 3168,
+    "width": 4318,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/22d75210488c7118220ea061.jpg",
+      "sha256": "65bebe5de2bd4eb09589c285706962b98d02121e94fcb2a04e5725e4f4265079",
+      "width": 4318,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.152954,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8252d7e79963c8da8ce71d5eeae85bf23cf1af18abd82fb03a62101225154381",
+      "visual_hash": "c578c78db1f99e16690059540aec1801eeb7dd994a5f99e0830244cae7405819",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "65bebe5de2bd4eb09589c285706962b98d02121e94fcb2a04e5725e4f4265079",
+    "bytes": 1421958,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/1847ef331f31cd7a69191908.png",
+    "page_id": "1847ef331f31cd7a69191908",
+    "side": "right",
+    "crop_box": [
+      2079,
+      0,
+      4318,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/22d75210488c7118220ea061.jpg",
+    "crop_sha256": "8b50db50ec5f0e0d7c31b06eb84bc4183c1479adb0cb592961d53bef19807c8b"
+  }
+}

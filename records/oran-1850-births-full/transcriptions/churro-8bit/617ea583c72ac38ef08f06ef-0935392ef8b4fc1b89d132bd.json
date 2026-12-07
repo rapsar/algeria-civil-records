@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "938fcc1b744b103f509324df8cf2ef58b552e3a0f96f9125a850bf0ca8518910",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0935392ef8b4fc1b89d132bd",
+  "page_id": "617ea583c72ac38ef08f06ef",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Page from a French notarial register from Oran, Algeria, dated 1851, detailing declarations of paternity.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>13</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 47</Line>\n        <Line>Josefa Maria</Line>\n        <Line>Navarro</Line>\n        <Line>espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1851-01-12\">\n        <Paragraph>\n          <Line>Dans mil huit cent cinquante le douze Janvier à deux heures</Line>\n          <Line>et demie du soir, Devant nous Jean Felix Renaud, notaire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état-civil, chevalier</Line>\n          <Line>de la légion d'honneur; est comparu le Sieur Jose Navarro,</Line>\n          <Line>âgé de vingt six ans, journalier, domicilié et demeurant à</Line>\n          <Line>Oran rue horscoot; lequel nous a déclaré que hier onze</Line>\n          <Line>Janvier à huit heures du matin, il est né dans son habita-</Line>\n          <Line>tion un enfant du sexe féminin qu'il nous présente de</Line>\n          <Line>lui déclarer et de dame Tomas Maestre, âgée de vingt</Line>\n          <Line>ans, sans profession, épouse légitime demeurant avec</Line>\n          <Line>lui. Je déclare vouloir donner à l'enfant les prénoms de</Line>\n          <Line>Joséfa Maria. Ces présentation et déclaration faites en</Line>\n          <Line>présence des Sieurs Jose Maestre, grand père du nouveau né</Line>\n          <Line>âgé de quarante huit ans, journalier, demeurant à Oran rue</Line>\n          <Line>horscoot et Francisco Marco, âgé de trente ans, journalier</Line>\n          <Line>demeurant à Oran rue Contesta; tous deux domicilié et demeu-</Line>\n          <Line>rant à Oran. Et lecture faite du présent acte de naissance les</Line>\n          <Line>Comparans parlant français ont dit ne savoir écrire, nous</Line>\n          <Line>officier de l'état-civil avons signé</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Leilgaire</Line>\n          <Line>F. F. Maestre (deban)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 48</Line>\n        <Line>Luisa</Line>\n        <Line>Nornota</Line>\n        <Line>espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1851-01-12\">\n        <Paragraph>\n          <Line>Dans mil huit cent cinquante le douze Janvier à deux heures</Line>\n          <Line>trois quarts du soir, devant nous Jean Felix Renaud, notaire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état-</Line>\n          <Line>civil, chevalier de la légion d'honneur; est comparu le</Line>\n          <Line>Sieur Lorenzo Nornota, âgé de trente trois ans, maçon</Line>\n          <Line>domicilié et demeurant à Kerganthak faubourg d'Oran; lequel</Line>\n          <Line>nous a déclaré que hier onze Janvier à onze heures du matin</Line>\n          <Line>il est né dans son habitation un enfant du sexe féminin</Line>\n          <Line>qu'il nous présente de lui déclarer et de dame Teresa</Line>\n          <Line>Anguila, âgée de vingt trois ans, sans profession, son</Line>\n          <Line>épouse légitime demeurant avec lui. Je déclare vouloir donner</Line>\n          <Line>à l'enfant les prénoms de Luisa. Ces présentation et déclarations</Line>\n          <Line>faites en présence des Sieurs Pedro Celes, âgé de quarante ans,</Line>\n          <Line>cordonnier, domicilié et demeurant à Kerganthak surdit, et Pedro</Line>\n          <Line>Lourmare, âgé de trente-huit ans, manœuvre, domicilié et demeurant</Line>\n          <Line>à Oran rue Napoléon. Et lecture faite du présent acte de naissance</Line>\n          <Line>les comparans ont dit ne savoir écrire nous officier de l'état-civil avons</Line>\n          <Line>signé avec le sieur Joseph Salas interprète en cette maison. Approuvé</Line>\n          <Line>la lecture d'un mot et le mot Celes a surchargé</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>F. F. Nornota (deban)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/617ea583c72ac38ef08f06ef.png",
+    "sha256": "938fcc1b744b103f509324df8cf2ef58b552e3a0f96f9125a850bf0ca8518910",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.193237,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a9859b8533e4a70423f2ce2968c79d65b902e630f781d98bc3f9a0318c206827",
+    "visual_hash": "0e09d7cd2b32708b217951cedeec07da9dc62d8e20753ac6f0d41fe5aee32e34",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.20100229200034,
+  "load_seconds": 2.0336389999993116,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1053081600,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1309,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "70e9e6a7df6116767b79834d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0596.jpg",
+    "canvas_id": "ark:/61561/6673b5c49b22bb4950e1054730bd6fc2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-6673b5c49b22bb4950e1054730bd6fc2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-6673b5c49b22bb4950e1054730bd6fc2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "MASSEN, KALIN"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0596.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/70e9e6a7df6116767b79834d.jpg",
+      "sha256": "f76d37dc78c171cf01c8ef0f13d2cdfb92b5d9467bb01d5a2ca9755fa3dfd7d4",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.149567,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d7bbecbf904577223006563abeef2da836fb6b87acd9958c6162fe88501c09bf",
+      "visual_hash": "1f1001ec79f04538725722e72d4bc7cfad6b74e7cf8a62006e0249e86af83ab5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f76d37dc78c171cf01c8ef0f13d2cdfb92b5d9467bb01d5a2ca9755fa3dfd7d4",
+    "bytes": 1412225,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/617ea583c72ac38ef08f06ef.png",
+    "page_id": "617ea583c72ac38ef08f06ef",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/70e9e6a7df6116767b79834d.jpg",
+    "crop_sha256": "938fcc1b744b103f509324df8cf2ef58b552e3a0f96f9125a850bf0ca8518910"
+  }
+}

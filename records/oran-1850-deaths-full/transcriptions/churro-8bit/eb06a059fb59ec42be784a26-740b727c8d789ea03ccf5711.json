@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9b6088867655f34833a229b142239bbeb9a414d4e7b3185f331699b48331b28e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "740b727c8d789ea03ccf5711",
+  "page_id": "eb06a059fb59ec42be784a26",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from Orléans, dated December 1850.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1311</Line>\n        <Line>Elie Jacques</Line>\n        <Line>Mathut</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1850-12-04\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante, le quatre Décembre,</Line>\n          <Line>à deux heures et demie après midi, Devant nous Pierre</Line>\n          <Line>Nicolas Edouard David, adjoint délégué pour rem-</Line>\n          <Line>plir les fonctions de maire et d'officier de l'Etat</Line>\n          <Line>civil de la Ville d'Oran, sont comparus les nom-</Line>\n          <Line>més Victor Mahut, âgé de trente cens, Débitant</Line>\n          <Line>de liqueurs, domicilié et demeurant à Oran, Bou-</Line>\n          <Line>levard Oudinot, et Mathieu Sébastien Witsen, âgé</Line>\n          <Line>de cinquante ans, Nativé de Rotterdam, commis,</Line>\n          <Line>domicilié et demeurant aussi Boulevard Oudinot,</Line>\n          <Line>lesquels nous ont déclaré que le nommé Elie</Line>\n          <Line>Jacques Mahut, âgé de deux ans, né à Sedan,</Line>\n          <Line>fondus / fils du premier déclarant, et de Marie</Line>\n          <Line>Jeanne Darley, son épouse, demeurant avec lui, en</Line>\n          <Line>décédé ce matin à huit heures, au domicile de ses</Line>\n          <Line>parents. Et lecture faite, les Comparants ont</Line>\n          <Line>signé avec nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1312</Line>\n        <Line>Antoine Boyer</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1850-12-06\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante, le six Décembre</Line>\n          <Line>à sept heures et demie du matin devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de maire et d'offi-</Line>\n          <Line>cier de l'Etat civil de la Ville d'Oran, sont com-</Line>\n          <Line>parus les Sieurs Jean Baptiste Martin, âgé</Line>\n          <Line>de trente quatre ans, Vordonnier, et André</Line>\n          <Line>Charton, âgé de vingt huit ans, Secretaire</Line>\n          <Line>de la Chambre de commerce, tous deux domiciliés</Line>\n          <Line>et demeurant à Oran, rue d'Orléans, lesquels nous</Line>\n          <Line>ont déclaré que le Sieur Antoine florent Boyer</Line>\n          <Line>âgé de trente neuf ans, Nativé d'Ayde Chérault</Line>\n          <Line>negociant, domicilié et demeurant à Oran, Rue</Line>\n          <Line>d'Orléans, fils de Jacques, et de Petronille Magagnos,</Line>\n          <Line>fils de Margarita Cecadora Léocadia Puig y Mondo, est</Line>\n          <Line>décédé ce matin à trois heures et un quart, en son domicile</Line>\n          <Line>Et lecture faite, les Comparants ont signé avec</Line>\n          <Line>nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/eb06a059fb59ec42be784a26.png",
+    "sha256": "9b6088867655f34833a229b142239bbeb9a414d4e7b3185f331699b48331b28e",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.171799,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1093d8d2117737fa8ea9f5afd8597b9b955131914ef55163642b28b9d18332c5",
+    "visual_hash": "6c3a064f276f4c0dfd44a36c2573bbd0ca7c1f7e5e847d7ebf18a0311c8d5a13",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.414634665999984,
+  "load_seconds": 1.9005273340003441,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 3588521984,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1102,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c4216248f3be5e6eabcb3c75",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0675.jpg",
+    "canvas_id": "ark:/61561/88f215c257907fb3b522e42a0db5a082/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-88f215c257907fb3b522e42a0db5a082/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-88f215c257907fb3b522e42a0db5a082",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "BOYER, ANTOINE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0675.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/c4216248f3be5e6eabcb3c75.jpg",
+      "sha256": "4b381cd17bcc83f61f19465438e4f9feb1a0042a167cf0ad47083fa0b4c469de",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.193909,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "5d42501165008bca8babbae2f66681929751f3213c761800bd44486df26ce719",
+      "visual_hash": "8cd46e16436985bb378147fc278c51bce9905bf7e67cf9cd89e10ecf56f05320",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4b381cd17bcc83f61f19465438e4f9feb1a0042a167cf0ad47083fa0b4c469de",
+    "bytes": 1178097,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/eb06a059fb59ec42be784a26.png",
+    "page_id": "eb06a059fb59ec42be784a26",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/c4216248f3be5e6eabcb3c75.jpg",
+    "crop_sha256": "9b6088867655f34833a229b142239bbeb9a414d4e7b3185f331699b48331b28e"
+  }
+}

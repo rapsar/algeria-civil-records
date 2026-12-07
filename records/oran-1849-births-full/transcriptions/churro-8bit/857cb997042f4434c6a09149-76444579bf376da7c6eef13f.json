@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4675300b1bb3ccdcdb686a4db88c5665b9714baf550a44b6e20e501ec0287dcb",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "76444579bf376da7c6eef13f",
+  "page_id": "857cb997042f4434c6a09149",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a French civil register, likely from the 19th century, detailing birth or death declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 705</Line>\n        <Line>Joseph</Line>\n        <Line>Boyer</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le onze Septembre a</Line>\n          <Line>huit heures un quart du matin, devant nous Jean</Line>\n          <Line>Félix Renaud Lebon, Maire de la Ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état civil, a comparu, dame Marie Cissinet</Line>\n          <Line>domestique, âgée de quarante quatre ans, domiciliée et demeu-</Line>\n          <Line>rant à Oran rue Monscout à l'hospice civil; laquelle nous</Line>\n          <Line>a déclaré que le huit Septembre courant, à dix heures</Line>\n          <Line>du soir, la nommée Marguerite Boyer, célibataire,</Line>\n          <Line>domestique, âgée de dix neuf ans, domiciliée à Oran, demeu-</Line>\n          <Line>rant route de Mizzerghini, est accouchée au dit hospice</Line>\n          <Line>civil, d'un enfant du sexe masculin qui nous est présenté</Line>\n          <Line>issu de père inconnu et auquel on donne le prénom de</Line>\n          <Line>Joseph. Les dites présentation et déclaration faite</Line>\n          <Line>en présence des Sieurs Vincent Rimbaud, âgé de</Line>\n          <Line>quarante quatre ans, marchand de combustible, demeurant</Line>\n          <Line>à Oran, rue Philippe, et Antoine Siccaluga, âgé de</Line>\n          <Line>cent trente cinq ans, Entrepreneur des inhumations, demeurant hors</Line>\n          <Line>Ville au ravin vert, tous deux domiciliés en cette ville. Et, lecture</Line>\n          <Line>faite du présent acte de naissance la déclarante et le premier témoin</Line>\n          <Line>ne s'étant pas soulevé contre la déclaration faite par la déclarante et le premier témoin</Line>\n          <Line>et le second témoin a signé avec nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Etat civil</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 706</Line>\n        <Line>Marie - Prosper</Line>\n        <Line>Amelie</Line>\n        <Line>Voignier</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le onze Septembre à neuf</Line>\n          <Line>heures du matin, devant nous Jean Félix Renaud Lebon, Maire de la</Line>\n          <Line>Ville d'Oran (Algérie) officier de l'Etat civil, a comparu, le sieur Joseph</Line>\n          <Line>Voignier, Semestre du service Topographique, domicilié et demeurant</Line>\n          <Line>à Kerganstah faubourg d'Oran, âgé de trente ans; lequel nous a déclaré</Line>\n          <Line>que le neuf Septembre courant, à neuf heures et demie du matin, il est né</Line>\n          <Line>en son domicile un enfant du sexe féminin, qu'il nous présente, et</Line>\n          <Line>auquel il déclare vouloir donner les prénoms de Marie Prosper</Line>\n          <Line>Amelie; déclarant l'avoir eée de dame Marie Julie Monter,</Line>\n          <Line>son profession, âgée de trente ans, son épouse, demeurant avec lui, les dites</Line>\n          <Line>presentation et déclaration faite en présence des Sieurs Adolphe Dehien</Line>\n          <Line>âgé de cinquante deux ans, curé de public, demeurant à Oran, rue de</Line>\n          <Line>la marquise, et Jean Baptiste Jarry, âgé de trente cinq ans, peintre,</Line>\n          <Line>demeurant à Kerganstah sur dit, tous deux domiciliés en cette ville.</Line>\n          <Line>Et, lecture faite du présent acte de naissance les comparant</Line>\n          <Line>ont signé avec nous officier de l'état civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Etat civil</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/857cb997042f4434c6a09149.png",
+    "sha256": "4675300b1bb3ccdcdb686a4db88c5665b9714baf550a44b6e20e501ec0287dcb",
+    "width": 2319,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.119797,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1e437de1587a03a9a7ae5a7e49b25d45191e53ad1672c0b7c2ae43c488fc2c27",
+    "visual_hash": "e32bc2723981e03bddf0927986261493d8b95e72e1cf320db56209c4126217e0",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.695181209011935,
+  "load_seconds": 2.205795791989658,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1104936960,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1274,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "34c0ac7e44840d95d3072252",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0275.jpg",
+    "canvas_id": "ark:/61561/fad725967a03c1af684ace4f8e9da8fd/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-fad725967a03c1af684ace4f8e9da8fd/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-fad725967a03c1af684ace4f8e9da8fd",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "BOYER, JOSEPH"
+    },
+    "declared_width": 4479,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0275.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4479,
+    "info_height": 3104,
+    "width": 4479,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/34c0ac7e44840d95d3072252.jpg",
+      "sha256": "5210bba4d7f26bcfd97406962e37768e00515c154f9ab00b7744f344732428c3",
+      "width": 4479,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.113892,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "17778b0ef1c2504e5bf5b77cfd9eeb0a5060a8e02f371f0cfcd39963ec194072",
+      "visual_hash": "97f32da2367dac95c95813e1151b52038518f18c53416d154e53af0b4de43f52",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5210bba4d7f26bcfd97406962e37768e00515c154f9ab00b7744f344732428c3",
+    "bytes": 1155841,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/857cb997042f4434c6a09149.png",
+    "page_id": "857cb997042f4434c6a09149",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2319,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/34c0ac7e44840d95d3072252.jpg",
+    "crop_sha256": "4675300b1bb3ccdcdb686a4db88c5665b9714baf550a44b6e20e501ec0287dcb"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "78af5a1d6be02c2c1908082e14addd37dd6d6f794a61b63fe812afcd0f75e73b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e7814d9063974261db669a0b",
+  "page_id": "de9e0b4e8bec3953ef2f9e64",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from Oran, Algeria, dated 1845.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>89 f</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"Circular stamp with text 'TIMBRE 25c' and an allegorical figure of Justice.\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1845.</Line>\n        <Line>Joseph</Line>\n        <Line>Trigan</Line>\n        <Line>français</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1846.</Line>\n        <Line>Manuel</Line>\n        <Line>Perjante.</Line>\n        <Line>Es pagnol.</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1845-11-18\">\n        <Paragraph>\n          <Line>L’an mil huit Cent quarante Neuf le cinq novembre</Line>\n          <Line>à une heure vingt minutes de l’après midi, Devant nous</Line>\n          <Line>Jean Felix Renaud Lebon, Maire de la Ville d’Oran (Algérie),</Line>\n          <Line>Officier de l’Etat civil, Sont comparus les Sieurs Jean</Line>\n          <Line>Boalhat, Propriétaire, âgé de soixante deux ans, domici-</Line>\n          <Line>lié demeurant à Oran, à la mosquée de Kerguentah &amp;</Line>\n          <Line>Jacques Lorin, Journalier, âgé de quarante sept ans, de-</Line>\n          <Line>meurant à Oran, rue de Mert el Nébir, lesquels nous ont</Line>\n          <Line>déclaré que le nommé Joseph Trigan, menuisier</Line>\n          <Line>âgé de quarante deux ans est décédé ce jourd’hui</Line>\n          <Line>cinq Novembre courant à onze heures du matin</Line>\n          <Line>en son domicilé à la mosquée ; Et l’Etat fait</Line>\n          <Line>du présent acte de décès, le 1er Août seul a signé avec</Line>\n          <Line>nous officier de l’Etat civil, le Second comparant ayant</Line>\n          <Line>déclaré ne savoir le faire ;</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1845-11-18\">\n        <Paragraph>\n          <Line>L’an mil huit cent quarante neuf le seize Novembre</Line>\n          <Line>à Sept heures du matin. Devant nous Jean Felix Renaud</Line>\n          <Line>(Lebon) Maire de la ville d’Oran (Algérie) Officier de l’Etat</Line>\n          <Line>civil. Sont comparus, les sieurs José Remiño, âgé de</Line>\n          <Line>trente six ans, journalier, domicilié et demeurant à Oran</Line>\n          <Line>rue de Prado, et José Vives, âgé de trente six ans journalier</Line>\n          <Line>domicilié et demeurant à Oran rue de l’Ordonnance. Lesquels nous</Line>\n          <Line>ont déclaré que le nommé Manuel Perjante, âgé de</Line>\n          <Line>quarante ans, natif d’Osseé (Espagne), Epoux de Teresa</Line>\n          <Line>Botella, âgé de quarante ans sans profession, domicilié</Line>\n          <Line>et demeurant à Oran rue de l’Ordonnance, est décédé hier</Line>\n          <Line>à quatre heures du soir au domicile conjugal. Et l’Etat fait</Line>\n          <Line>du présent acte de décès les comparants parlant</Line>\n          <Line>français, ont dit ne savoircrire nous officier de l’Etat civil</Line>\n          <Line>avons signé l’Approuvé le mot <Emphasis type=\"underline\">Teresa</Emphasis> surchargé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/de9e0b4e8bec3953ef2f9e64.png",
+    "sha256": "78af5a1d6be02c2c1908082e14addd37dd6d6f794a61b63fe812afcd0f75e73b",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.154312,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a840ed8d4c0b5bce3a4541df064fed9339d48dfa4bb7549f06f44733f085befb",
+    "visual_hash": "4eb548ea3b37836c16baed015feab29a035587ae582864deac7eaa5da1070202",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.40337208297569,
+  "load_seconds": 2.051449416030664,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1249787904,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1137,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "24baa8121a1033dd6a668d47",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0047.jpg",
+    "canvas_id": "ark:/61561/3ef3ed0729d7ee9a7c720c553405983e/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3ef3ed0729d7ee9a7c720c553405983e/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3ef3ed0729d7ee9a7c720c553405983e",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "TRIGAN, JOSEPH"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0047.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/24baa8121a1033dd6a668d47.jpg",
+      "sha256": "f468768b98ba097010a409ccde15d78f8ccefef01795e7e7c94e188d8817d3c4",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.178421,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "16a8b6395686a87943988c092087a3a3f5226b0a41bde1a051ed11277fa42ea5",
+      "visual_hash": "e92f06998c0dad85f37b4a7fd27b2851b23c5e3a940886b7db0d135aade66bff",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f468768b98ba097010a409ccde15d78f8ccefef01795e7e7c94e188d8817d3c4",
+    "bytes": 1118255,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/de9e0b4e8bec3953ef2f9e64.png",
+    "page_id": "de9e0b4e8bec3953ef2f9e64",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/24baa8121a1033dd6a668d47.jpg",
+    "crop_sha256": "78af5a1d6be02c2c1908082e14addd37dd6d6f794a61b63fe812afcd0f75e73b"
+  }
+}

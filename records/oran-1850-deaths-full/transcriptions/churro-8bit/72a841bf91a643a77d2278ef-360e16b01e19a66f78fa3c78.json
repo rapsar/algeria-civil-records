@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "04cc97949092fe11d2a71da575c6be82a574cf0049b6bb751443c6dec9996a2a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "360e16b01e19a66f78fa3c78",
+  "page_id": "72a841bf91a643a77d2278ef",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, dated December 28, 1872.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1410</Line>\n        <Line>Jean Mauy</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1411</Line>\n        <Line>Stanislas</Line>\n        <Line>Torregrsca</Line>\n        <Line>=</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Par jugement rectificatif du Tribunal civil</Line>\n        <Line>d’Oran en date du 23 Juillet 1872, il est</Line>\n        <Line>ordonné que l’acte ci enjoint d’appliquer</Line>\n        <Line>à Ladislas Torregrsca époux de</Line>\n        <Line>Concepción Recarnora.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Par <Emphasis type=\"other\">P</Emphasis>er <Emphasis type=\"other\">M</Emphasis>anu</Line>\n      </Paragraph>\n      <RecordEntry date=\"1872-12-28\">\n        <Paragraph>\n          <Line>L’An mil huit Cent cinquante, le Vingt huit</Line>\n          <Line>Décembre à dix heures du matin, Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et d’offi-</Line>\n          <Line>cier de l’Etat civil de la Ville d’Oran, sont com-</Line>\n          <Line>parus les Sieurs Auguste Désiré Sgurali, âgé</Line>\n          <Line>de trente un Ans, domicilié à</Line>\n          <Line>Oran, rue Philippe, et Jacques Lepold Ferdinand</Line>\n          <Line>Thiery, âgé de vingt sept Ans, tous deux Em-</Line>\n          <Line>ployés à l’hôpital civil d’Oran, le Second</Line>\n          <Line>y demeurant ; lesquels nous ont déclaré que</Line>\n          <Line>le nommé Jean Mauy, célibataire, Maçon,</Line>\n          <Line>âgé de vingt six Ans, natif de St Bazile</Line>\n          <Line>(Corrèze) fils de Pierre inconnu et de Jeanne</Line>\n          <Line>Mauy, est décédé hier à Neuf heures du Matin</Line>\n          <Line>à l’hôpital Sardit. Lecture faite, les comparants</Line>\n          <Line>ont signé avec nous officier de l’Etat civil.</Line>\n          <Line>L’adjoint délégué</Line>\n          <Line>A. Sgurali</Line>\n          <Line>J. Thiery</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1872-12-28\">\n        <Paragraph>\n          <Line>L’An mil huit Cent cinquante et le Trente</Line>\n          <Line>Décembre à huit heures du matin, Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et d’officier</Line>\n          <Line>de l’Etat civil de la Ville d’Oran, ont comparu</Line>\n          <Line>les nommés Pasqual Martinez, âgé de trente</Line>\n          <Line>quatre Ans, Cigariers, domicilié et demeurant</Line>\n          <Line>à Oran, rue Napoléon, et Jean Maria, âgé de</Line>\n          <Line>vingt quatre Ans, Marin, domicilié et demeu-</Line>\n          <Line>rant à Oran, rue de la Marine, lesquels nous</Line>\n          <Line>ont déclaré que le nommé Stanislas Torre-</Line>\n          <Line>grsca, âgé de trente quatre Ans, natif de Corre-</Line>\n          <Line>vija (Espagne) Garçon de café, Epoux de Concepción</Line>\n          <Line>Murante, demeurant avec lui, est décédé hier Vingt</Line>\n          <Line>Neuf varant à Sept heures du matin, au do-</Line>\n          <Line>micile conjugal, sis à Oran, rue Napoléon. Lecture</Line>\n          <Line>faite, les comparants ayant dit ne savoir signer,</Line>\n          <Line>nous officier de l’Etat civil avons signé avec</Line>\n          <Line>l’Interprète.</Line>\n          <Line>L’adjoint délégué</Line>\n          <Line>M. Valentin</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/72a841bf91a643a77d2278ef.png",
+    "sha256": "04cc97949092fe11d2a71da575c6be82a574cf0049b6bb751443c6dec9996a2a",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.17392,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "af93a6076c00767953756ab1c4b9ba63d203375030639f4133155eb15f4bd873",
+    "visual_hash": "a102c5936cd32429e41b1b782a5f03aba2ff3f92cbfeef337daece8500d2b094",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.28850254200006,
+  "load_seconds": 1.996854166999583,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2712174592,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1266,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "60e48f22ac4b8f36f4d39f13",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0020.jpg",
+    "canvas_id": "ark:/61561/ce6b9c805da271d38ee2ccfed0eb519a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ce6b9c805da271d38ee2ccfed0eb519a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ce6b9c805da271d38ee2ccfed0eb519a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "FUENTES, ANTONIO"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0020.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/60e48f22ac4b8f36f4d39f13.jpg",
+      "sha256": "762d69b7948064f3b8cde908451f04949aaa32f40eb403ea503b5e36fc6a73b2",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.159439,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c75f8ccebc78eaa7ae1a819bac4ebccd4e5552997bd8399492db9ea4b992d350",
+      "visual_hash": "6159fc3c0c508c6d1bd1843698a777741d12c1e998c1728c4190ed1d2c49369b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "762d69b7948064f3b8cde908451f04949aaa32f40eb403ea503b5e36fc6a73b2",
+    "bytes": 1164877,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/72a841bf91a643a77d2278ef.png",
+    "page_id": "72a841bf91a643a77d2278ef",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/60e48f22ac4b8f36f4d39f13.jpg",
+    "crop_sha256": "04cc97949092fe11d2a71da575c6be82a574cf0049b6bb751443c6dec9996a2a"
+  }
+}

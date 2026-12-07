@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3263867c9dc1f680e4ddac17e303f5a935b90c4cef7e72fc16206bcb5040a284",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "883f864e9c2c1e19987a0308",
+  "page_id": "8f8b0e9f755e0db0abfba5c8",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated November 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1191</Line>\n        <Line>Aaron Teboul</Line>\n        <Line>=</Line>\n        <Line>Israëlite</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-10\">\n        <Paragraph>\n          <Line>L'An mil huit Cent cinquante et le Dix Novembre</Line>\n          <Line>à une heure après midi, Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et Officier</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Isaac Albo, âgé de Vingt</Line>\n          <Line>Neuf ans, marchand de soieries, domicilié à</Line>\n          <Line>Oran, rue d'Austerlitz, et Saad de</Line>\n          <Line>Chaloum Teboul, âgé de trente ans, Boucher,</Line>\n          <Line>domicilié à Oran, rue de Milan,</Line>\n          <Line>lesquels nous ont déclaré que le nommé Aaron</Line>\n          <Line>Teboul, âgé de quatorze mois, Israëlite, né à Oran,</Line>\n          <Line>fils du premier déclarant et de Son Epouse Moussem</Line>\n          <Line>Bent Yousef Cohen Sali, demeurant avec lui, est</Line>\n          <Line>décédé au domicile de Ses Auteurs, hier Dix huit</Line>\n          <Line>Courant à cinq heures du Soir. Lecture faite, les</Line>\n          <Line>Comparants ont Signé avec nous officier de l'Etat</Line>\n          <Line>civil et l'Interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Albo</Line>\n          <Line>David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1192</Line>\n        <Line>Abd el Kader</Line>\n        <Line>ben Ali.</Line>\n        <Line>Indigène</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-10\">\n        <Paragraph>\n          <Line>L'An mil huit Cent cinquante le Vingt Novembre</Line>\n          <Line>à Sept heures du matin, Devant nous Pierre</Line>\n          <Line>Nicolas Edouard David, Adjoint délégué pour</Line>\n          <Line>remplir les fonctions de Maire et Officier de</Line>\n          <Line>l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Ali ben hadj Abdallah, âgé de</Line>\n          <Line>Vingt un ans, Salem Jerradj Mouloud, Sœur</Line>\n          <Line>deux maures, musulmans, Journaliers, domiciliés</Line>\n          <Line>et demeurant au Village Nègre, dans le lieu</Line>\n          <Line>d'Oran, lesquels nous ont déclaré que le nom-</Line>\n          <Line>mé Abd el Kader ben Ali, âgé de deux ans,</Line>\n          <Line>Natif d'Oran, fils du premier Comparant et</Line>\n          <Line>de Sa femme Jamina, demeurant avec lui, est</Line>\n          <Line>décédé hier, à trois heures du Soir, au domicile</Line>\n          <Line>paternel. Et Lecture faite du présent acte</Line>\n          <Line>relevé, les déclarants ayant dit ne Savoir</Line>\n          <Line>Signer, nous officier de l'Etat civil, avons</Line>\n          <Line>Signé avec l'Interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/8f8b0e9f755e0db0abfba5c8.png",
+    "sha256": "3263867c9dc1f680e4ddac17e303f5a935b90c4cef7e72fc16206bcb5040a284",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.168304,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "da00e1b318ba46bd9125ff05ea825da4921007b67e3636655473f2afc0a3365c",
+    "visual_hash": "3e592b40f0528f1dbae0eae58ab959cd08b7ef839e978285d5dc3ed017d47dd2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.36574220797047,
+  "load_seconds": 2.169392167008482,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 1937293312,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1106,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "1825f74d0611d8dbab9c481c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0645.jpg",
+    "canvas_id": "ark:/61561/c81bb7bf581370153b9f5d719248b1db/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-c81bb7bf581370153b9f5d719248b1db/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-c81bb7bf581370153b9f5d719248b1db",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "ABDELKADER BEN ALI, [SANS]"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0645.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/1825f74d0611d8dbab9c481c.jpg",
+      "sha256": "85b961126e2351044d7f29248f828ba45cea3f9ef3e651904696dea0e91b5d06",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.162735,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ec09dd983d97cdfdea7775e4dcbac513d502b7c9cd948f7de1be4e58efb72d0d",
+      "visual_hash": "81258fd78a215888f4b84f3f8d86c925e7a6d303802f22f71381d1a61d044f1e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "85b961126e2351044d7f29248f828ba45cea3f9ef3e651904696dea0e91b5d06",
+    "bytes": 1140769,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/8f8b0e9f755e0db0abfba5c8.png",
+    "page_id": "8f8b0e9f755e0db0abfba5c8",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/1825f74d0611d8dbab9c481c.jpg",
+    "crop_sha256": "3263867c9dc1f680e4ddac17e303f5a935b90c4cef7e72fc16206bcb5040a284"
+  }
+}

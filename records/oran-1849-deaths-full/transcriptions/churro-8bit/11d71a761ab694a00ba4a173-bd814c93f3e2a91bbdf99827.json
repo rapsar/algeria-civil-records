@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d53f4139096e95269306921ee5570a734025ef65d97654263f21c63e30b1a392",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "bd814c93f3e2a91bbdf99827",
+  "page_id": "11d71a761ab694a00ba4a173",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book. Page 195.</PhysicalDescription>\n    <Description>Record of declarations of death in Oran, Algeria, dated November 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>195</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 770</Line>\n        <Line>Marie</Line>\n        <Line>Fourous,</Line>\n        <Line>Feuve</Line>\n        <Line>Quebot,</Line>\n        <Line>française</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-18\">\n        <Paragraph>\n          <Line>En mil huit cent quarante neuf et le dix neuf novembre à</Line>\n          <Line>huit heures trente cinq minutes du matin; Devant nous Jean Félix,</Line>\n          <Line>Renaud Lebon, Maire de la ville d'Oran, Algérie, officier de l'Etat civil,</Line>\n          <Line>sont comparus, les Sieurs, Auguste Désiré Squiroli, âgé de trente un ans,</Line>\n          <Line>employé, domicilié à Oran, rue Philippe, et Jacques, Géopolo, Ferdinand</Line>\n          <Line>Chiéry, âgé de Vingt Sept ans, employé et domicilié à l'hôpital civil</Line>\n          <Line>d'Oran, lesquels nous ont déclaré que la nomsée <Emphasis type=\"underline\">Fourous</Emphasis>, Marie,</Line>\n          <Line>Jeune Guebot, originaire de Caumont, Département de l'Ariège, âgée</Line>\n          <Line>de Vingt cinq ans, profession de Domestique, Sans autres renseignemens,</Line>\n          <Line>est décédée à l'hôpital civil d'Oran, le jour d'hier dix huit novembre</Line>\n          <Line>courant à trois heures du Soir. Et lecture faite du présent acte de décès,</Line>\n          <Line>les comparants ont Signé avec nous, Officier de l'Etat civil.</Line>\n          <Line>A. Squiroli J. Chiéry Le Maire.</Line>\n          <Line>F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 771.</Line>\n        <Line>Henry</Line>\n        <Line>Beckmann,</Line>\n        <Line>Hanovre,</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-18\">\n        <Paragraph>\n          <Line>En mil huit cent quarante neuf et le vingt Novembre à huit heures</Line>\n          <Line>du matin: Devant nous Jean Félix Renaud Lebon, Maire de la</Line>\n          <Line>ville d'Oran, Algérie, officier de l'Etat civil, sont comparus, les Sieurs.</Line>\n          <Line>Georges Victor Benastie, âgé de Vingt quatre ans, Caporal Infirmier</Line>\n          <Line>major à l'hôpital militaire d'Oran, et Charles Robert, âgé de Vingt,</Line>\n          <Line>Cinq ans, Caporal Infirmier major audit hôpital, tous deux <Deletion>généraux</Deletion><Addition>généraux</Addition>,</Line>\n          <Line>lesquels nous ont déclaré que le nommé <Emphasis type=\"underline\">Beckmann</Emphasis>, Henry,</Line>\n          <Line>fusilier à la Cinquième Compagnie du premier bataillon du premier</Line>\n          <Line>Régiment de la Légion Etrangère, fils de feu Frédéric et de feue Catherine</Line>\n          <Line>Elisabeth Harns, née le seize décembre mil huit cent vingt quatre à Rossen,</Line>\n          <Line>(Hanovre) est décédé à l'hôpital militaire d'Oran, le jour d'hier</Line>\n          <Line>dix neuf novembre courant, à Six heures du matin. Et lecture</Line>\n          <Line>faite du présent acte de décès, les comparants ont Signé avec nous, officier</Line>\n          <Line>de l'Etat civil.</Line>\n          <Line>Beckmann Robert Le Maire.</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/11d71a761ab694a00ba4a173.png",
+    "sha256": "d53f4139096e95269306921ee5570a734025ef65d97654263f21c63e30b1a392",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.123535,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b0730940dd8ba58bd59c4f518ac0e40238df6a59e9d0f03a8bf2e92322c69575",
+    "visual_hash": "2fc4855d74e32bec07f89cab48b8efec77e871f0b61146c71c606425cc9fc392",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.289886499987915,
+  "load_seconds": 2.073899583017919,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1919008768,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1156,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "9c1684ef8155da63e9cd2a10",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0242.jpg",
+    "canvas_id": "ark:/61561/dfcc253566a260ee2ae7cdb95537ff41/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-dfcc253566a260ee2ae7cdb95537ff41/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-dfcc253566a260ee2ae7cdb95537ff41",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BECKMANN, HENRY"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0242.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/9c1684ef8155da63e9cd2a10.jpg",
+      "sha256": "5fdf6d3ff816fb774efda009ac3cb18171b9b40a1bca2e5c695e5620093c7e5f",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.087906,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "524c8a738673128c35aafee7228f7b8005c18cb579d93d3a8fef8f400ab93232",
+      "visual_hash": "931855c949b9f79abf09db7b75ad38fc5f3e268076552d1ff063769b833a9260",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5fdf6d3ff816fb774efda009ac3cb18171b9b40a1bca2e5c695e5620093c7e5f",
+    "bytes": 998672,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/11d71a761ab694a00ba4a173.png",
+    "page_id": "11d71a761ab694a00ba4a173",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/9c1684ef8155da63e9cd2a10.jpg",
+    "crop_sha256": "d53f4139096e95269306921ee5570a734025ef65d97654263f21c63e30b1a392"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "27a9217534a623ec7a9a1131a86a2b441813e1a68607ab5bbe92379862c4ad50",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a601f5569359c94f1fee6e22",
+  "page_id": "c9e26f29edc8ce172da24246",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Page from a French notarial register from Oran, Algeria, dated 1848, detailing declarations and births.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>10.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>pour de Zorah</Line>\n        <Line>Adidjha âgée</Line>\n        <Line>de soixante ans.</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>30</Line>\n        <Line>Salam</Line>\n        <Line>Le Maire</Line>\n        <Line>J F Renaud (Lebon)</Line>\n        <Line>N° 107</Line>\n        <Line>Jean Paul</Line>\n        <Line>Dupuis</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>âgé de quarante deux ans, cafetier, domicilié et demeurant à</Line>\n          <Line>Oran rue Montabor, et Ali ben Mohammed, âgé de quarante</Line>\n          <Line>deux ans, maître d’école, domicilié et demeurant à Oran rue</Line>\n          <Line>Philippe à la grande Mosquée; lesquels nous ont déclaré</Line>\n          <Line>que le vingt six Janvier à midi le nommé Kada ben</Line>\n          <Line>Hadj-Ali, né à Elmeen, fils de Hadj-Ali et de Salma bient</Line>\n          <Line>Elicha, marchand d’Etoffer domicilié et demeurant rue Monta</Line>\n          <Line>=bor, est décédé dans son habitation à l’âge de quatre</Line>\n          <Line>vingt-quinze ans. Et lecture faite du présent acte de décès</Line>\n          <Line>le premier déclarant a dit ne savoir écrire nous affirme</Line>\n          <Line>de l’état civil avons signé avec le second et le sieur Joseph</Line>\n          <Line>Salas Interprète en cette maison</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salam</Line>\n          <Line>J. F Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 108</Line>\n        <Line>Rose Adelaïde</Line>\n        <Line>Marie Brie</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-01-27\">\n        <DateLine>\n          <Line>En mil huit cent quarante neuf le vingt sept Janvier</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>à midi, devant nous Jean Felix Renaud (lebon) maire</Line>\n          <Line>de la ville d’Oran (algérie) officier de l’état civil,</Line>\n          <Line>sont comparus les sieurs Sébastien Thomas âgé</Line>\n          <Line>de quarante ans, Restaurateur domicilié et demeurant à Oran</Line>\n          <Line>rue Napoléon N°168, et Eugène Bazotte, âgé de</Line>\n          <Line>trente deux ans, Charron, domicilié et demeurant à Oran</Line>\n          <Line>Impasse philippe; lesquels nous ont déclaré, que le vingt</Line>\n          <Line>Six Janvier courant à quatre heures du soir le nommé</Line>\n          <Line>Jean Paul Dupuis, né à Bordeaux département de la Gironde</Line>\n          <Line>fils de Martin Dupuis et de Jeanne Pauchaux; est</Line>\n          <Line>décédé dans l’habitation du premier déclarant à l’âge de</Line>\n          <Line>Cinq ans Sept mois. Et lecture faite du présent acte</Line>\n          <Line>de décès les déclarans ont signé avec nous officier</Line>\n          <Line>de l’état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Thomas</Line>\n          <Line>J. F Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c9e26f29edc8ce172da24246.png",
+    "sha256": "27a9217534a623ec7a9a1131a86a2b441813e1a68607ab5bbe92379862c4ad50",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.152679,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "4bb6f40b7a467ab00ac6f8be4894d5b0cf94279997d8ce3a26c97903235efe57",
+    "visual_hash": "1753c7cd5ef918a8b8d9501e899068563675daedc79ace54fe15e400062cbcb5",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.303920625010505,
+  "load_seconds": 2.1746419579721987,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1583742976,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1067,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e31625957d692f990872acf5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0441.jpg",
+    "canvas_id": "ark:/61561/5129b4cdb86bde5b4f9948b1f4fc6bf6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5129b4cdb86bde5b4f9948b1f4fc6bf6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5129b4cdb86bde5b4f9948b1f4fc6bf6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "CAPPRY, MADELEINE"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0441.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/e31625957d692f990872acf5.jpg",
+      "sha256": "a8205a8ca64d0c616df5f798f7d63a57a5d70fce488994c918b80a82106619dd",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.150131,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "92e229046c5bd782cf72c0d31b91c50761d5792416fe6d8f3ac2b3d74d152bc8",
+      "visual_hash": "530f8eb9b46661586231c7a304860555f9603dbcf07c6f5aeb9507661bf65638",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "a8205a8ca64d0c616df5f798f7d63a57a5d70fce488994c918b80a82106619dd",
+    "bytes": 1110233,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c9e26f29edc8ce172da24246.png",
+    "page_id": "c9e26f29edc8ce172da24246",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/e31625957d692f990872acf5.jpg",
+    "crop_sha256": "27a9217534a623ec7a9a1131a86a2b441813e1a68607ab5bbe92379862c4ad50"
+  }
+}

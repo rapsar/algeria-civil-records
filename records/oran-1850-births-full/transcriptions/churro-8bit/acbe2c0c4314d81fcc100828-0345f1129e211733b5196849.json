@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "70f5c7ae1d1cee51d33bdcfc02eb3b92f6011419a7c26569edd065495de319d9",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0345f1129e211733b5196849",
+  "page_id": "acbe2c0c4314d81fcc100828",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from Oran, Algeria, dated September 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>183</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 714,</Line>\n        <Line>herri</Line>\n        <Line>Pasqual</Line>\n        <Line>Esposant</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-09-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent Cinquante le dix huit septembre à deux heures du matin,</Line>\n          <Line>devant nous Pierre Nicolas Edouard David, adjoint au maire de la ville</Line>\n          <Line>d'Oran (Algérie) délégués pour remplir les fonctions d'officiers de l'Etat civil, en</Line>\n          <Line>comparait la nommée Verstra Genis, âgée de cinquante deux ans, sage</Line>\n          <Line>feu, épouse du sieur Pasqual, domicilié, demeurant à Oran</Line>\n          <Line>rue de Touville, laquelle nous a déclaré que le dix huit courant</Line>\n          <Line>à trois heures du matin, la nommée Franina Paya, native d'Oran</Line>\n          <Line>(Espagne) âgée de vingt quatre ans, couturière, épouse legitime de Pasqual</Line>\n          <Line>(Nomus) âgé de vingt huit ans, menuisier, demeurant à Oran</Line>\n          <Line>rue d'Oran, est descendu au domicile conjugal d'un enfant nommé</Line>\n          <Line>qui nous a présenté à banquet ou dîner donner le prénom de Henri</Line>\n          <Line>en présentation &amp; déclaration faites en présence du sieur Henri Lérouge, âgé</Line>\n          <Line>de vingt deux ans, ébéniste, domicilié à Oran rue de la Douane</Line>\n          <Line>et Antonio Meira, âgé dix huit ans, ébéniste, domicilié à Oran</Line>\n          <Line>rue d'Oran, ainsi que le précédent heure, &amp; toutes faites en présence</Line>\n          <Line>de nous, lesquels avons déclaré avoir écrasé, nous, officiers d'Etat civil</Line>\n          <Line>en ses signé avec le sieur Maurice Valentin, interprète en cette matière.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 715.</Line>\n        <Line>Antonia</Line>\n        <Line>Maria</Line>\n        <Line>Cabellanda</Line>\n        <Line>Esposant</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-09-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent Cinquante le dix huit septembre à huit</Line>\n          <Line>heures du matin, devant nous Pierre Nicolas Edouard David,</Line>\n          <Line>adjoint au maire de la ville d'Oran (Algérie) délégués pour remplir les</Line>\n          <Line>fonctions d'officiers de l'Etat civil par emplacement du maire, et comparant</Line>\n          <Line>le sieur Pedro Cabellanda, natal de Murcie (Espagne) âgé de</Line>\n          <Line>trente douze ans, journalier, domicilié à Oran rue du Bac, et la nommée</Line>\n          <Line>Antonia Maria, âgée de vingt cinq ans, sans profession, nous</Line>\n          <Line>comparant à la comparaiture de leur domicile, en présence du sieur</Line>\n          <Line>Andres Sanchez, âgé de trente trois ans, journalier, domicilié à Oran</Line>\n          <Line>rue de l'Etat civil, et du sieur Maurice Valentin, interprète en cette</Line>\n          <Line>matière.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/acbe2c0c4314d81fcc100828.png",
+    "sha256": "70f5c7ae1d1cee51d33bdcfc02eb3b92f6011419a7c26569edd065495de319d9",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.064865,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5b3f0465e3b69144caaf9c18ff256f7e71389723cdb1b64c467eee54af02eb6e",
+    "visual_hash": "8517709333beb9bb89c7733ee06697b0c9f86565c728c0520f2805e73a0e39ad",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.1642792499988,
+  "load_seconds": 2.201170667001861,
+  "peak_mlx_bytes": 6090611950,
+  "process_peak_rss_bytes": 1355153408,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1135,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e927d01b3b2de64ded21fe76",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0061.jpg",
+    "canvas_id": "ark:/61561/9602429304dfb32ce895897411245e23/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9602429304dfb32ce895897411245e23/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9602429304dfb32ce895897411245e23",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "ANIORTE, ROSALIA"
+    },
+    "declared_width": 4484,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0061.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4484,
+    "info_height": 3104,
+    "width": 4484,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/e927d01b3b2de64ded21fe76.jpg",
+      "sha256": "04b782891b64c8fd71984658b585dba74ee060e35cedadc0d24395c6eef3fced",
+      "width": 4484,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.058075,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "30ef435c3dd985e43351dd48a5a757049ddc50fc613c24dfd515e0adbe507f6f",
+      "visual_hash": "d870e395bdae0e696ac240432c6d2c4b50d5f504c77cdaa2af22e183579df274",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "04b782891b64c8fd71984658b585dba74ee060e35cedadc0d24395c6eef3fced",
+    "bytes": 755596,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/acbe2c0c4314d81fcc100828.png",
+    "page_id": "acbe2c0c4314d81fcc100828",
+    "side": "right",
+    "crop_box": [
+      2162,
+      0,
+      4484,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/e927d01b3b2de64ded21fe76.jpg",
+    "crop_sha256": "70f5c7ae1d1cee51d33bdcfc02eb3b92f6011419a7c26569edd065495de319d9"
+  }
+}

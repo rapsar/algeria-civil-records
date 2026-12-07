@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "71203a611906d8c16fde757141cb4363df8890fa40fff2a4e0778bc2dc46e807",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ed9fa004a00ac0f91ecefb05",
+  "page_id": "dd9bd080d51a8e3d6ee59b54",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 483</Line>\n        <Line>Jose francisco</Line>\n        <Line>Alfonso</Line>\n        <Line>espagne</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Comparus, les Sieurs Antoine Sciacaluga agé de trente quatre</Line>\n          <Line>ans, Entrepreneur des Inhumations, Domicilié à Oran</Line>\n          <Line>demeurant hors ville au ravin vert, et Jean Diez, âgé</Line>\n          <Line>de quarante cinq ans, fossoyeur, domicilié et demeurant à</Line>\n          <Line>Oran rue de la Moscova; lesquels, parlant français nous</Line>\n          <Line>ont déclaré que hier onze Juin à deux heures du soir</Line>\n          <Line>le nommé Louis Ferdinand Louver, né à Oran —</Line>\n          <Line>fils de père inconnu et de Ismerie Louves, âgée de Vingt-</Line>\n          <Line>deux ans, célibataire, faisant partie de la Colonie agricole</Line>\n          <Line>de fleurs, arrondissement d'Oran; est décédé à l'hospice</Line>\n          <Line>Civil d'Oran à l'âge de trois mois. Et lecture faite du</Line>\n          <Line>présent acte de décès le second déclarant a dit ne</Line>\n          <Line>savoir écrire nous officier de l'état-civil avons signé.</Line>\n          <Line>Approuvé le mot hier surchargé. avec le premier.</Line>\n          <Line>Sciacaluga</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Aideur)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 484</Line>\n        <Line>Alexandre</Line>\n        <Line>Damiot</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le douze Juin</Line>\n          <Line>à une heure du soir, devant nous Jean Felix Renaud</Line>\n          <Line>Le bon maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>l'état-civil, Sont comparus les Sieurs Jose Alfonso</Line>\n          <Line>âgé de quarante quatre ans, horloger, domicilié et</Line>\n          <Line>demeurant à Oran rue d'Ego, et Jose Rodriguez,</Line>\n          <Line>âgé de trente un ans, boulanger, domicilié et demeu-</Line>\n          <Line>rant à Oran rue d'Ego, lesquels parlant français —</Line>\n          <Line>nous ont déclaré que hier onze Juin à neuf heures</Line>\n          <Line>du soir le nommé Jose Francisco Alfonso, né</Line>\n          <Line>à Oran, fils du premier déclarant et de femme</Line>\n          <Line>Abuncion Martinz; est décédé au domicile de</Line>\n          <Line>son père à l'âge de treize mois. Et lecture faite</Line>\n          <Line>du présent acte de décès les déclarants ont signé avec</Line>\n          <Line>nous officier de l'Etat-civil. Approuvé les mots d'Ego</Line>\n          <Line>et Boulanger surchargés.</Line>\n          <Line>José Alfonso</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Aideur)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/dd9bd080d51a8e3d6ee59b54.png",
+    "sha256": "71203a611906d8c16fde757141cb4363df8890fa40fff2a4e0778bc2dc46e807",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.154007,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c56f2d74d0c0da1ed8f239d5d6778a46993af5c572222b991cf4fca3c6827d69",
+    "visual_hash": "659a2bf8708d6b8b52349eba589a5775ea4468de4fcb357a3b0a08de020850ac",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.302880083967466,
+  "load_seconds": 2.171546625031624,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1939128320,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1003,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2210b779410be5a9ba923b66",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0536.jpg",
+    "canvas_id": "ark:/61561/f662381d152b198361067f1a612a36ee/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f662381d152b198361067f1a612a36ee/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f662381d152b198361067f1a612a36ee",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "DAHAN, ESTHER"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0536.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/2210b779410be5a9ba923b66.jpg",
+      "sha256": "e46996a5ff4a00b14e6e43601a75623cc516df0cbc04d2bcfd3d97f6f9894783",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.143738,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "44e7fe12963724de5729d8e2845935884291520547080120f99d5f197640f760",
+      "visual_hash": "a2e94170bd6e186e795f0bd19cd5bce2c73df4e856053fa8404aab716dffdea2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e46996a5ff4a00b14e6e43601a75623cc516df0cbc04d2bcfd3d97f6f9894783",
+    "bytes": 1059398,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/dd9bd080d51a8e3d6ee59b54.png",
+    "page_id": "dd9bd080d51a8e3d6ee59b54",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/2210b779410be5a9ba923b66.jpg",
+    "crop_sha256": "71203a611906d8c16fde757141cb4363df8890fa40fff2a4e0778bc2dc46e807"
+  }
+}

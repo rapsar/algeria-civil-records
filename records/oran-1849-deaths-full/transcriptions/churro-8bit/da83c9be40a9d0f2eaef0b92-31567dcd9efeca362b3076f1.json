@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c45929be54b4f87578f119e33f64570b8acbcdb3afe0c8ad38b139529c505b3f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "31567dcd9efeca362b3076f1",
+  "page_id": "da83c9be40a9d0f2eaef0b92",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2157.</Line>\n        <Line>Antonia</Line>\n        <Line>Torrés</Line>\n        <Line>=</Line>\n        <Line>Espagnole</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-12-10\">\n        <Paragraph>\n          <Line>L’an mil huit Cent quarante neuf le dix Décembre,</Line>\n          <Line>Neuf heures du matin, devant nous Jean félix Abouard Le-</Line>\n          <Line>bon, Maire de la Ville d’Oran, Algérie, officier de l’Etat civil,</Line>\n          <Line>sont comparus les Sieurs Thomas Lopez, Journalier, âgé de trente</Line>\n          <Line>ans, domicilié et demeurant à la Mosquée de Karguntah, faubourg</Line>\n          <Line>d’Oran, et Françoise Wéra, Journalière, âgée de Trente ans, domiciliée</Line>\n          <Line>et demeurant à Oran, Place de l’hôpital, lesquels parlant français, nous</Line>\n          <Line>ont déclaré que la nommée Antonia Torrés,</Line>\n          <Line>née à Aspe, Espagne, fille légitime de Jose Torrés et de Vve</Line>\n          <Line>nom et prénoms inconnus est décidée à l’âge de trois ans, hier</Line>\n          <Line>neuf Décembre courant, à une heure de l’après midi, au domi-</Line>\n          <Line>cile de ses auteurs, à la Mosquée de Karguntah.</Line>\n          <Line>Et lecture faite du présent acte de décès, les comparants in-</Line>\n          <Line>terpellés de le signer ont dit se savoir écrire, nous officier</Line>\n          <Line>de l’Etat Civil avons seul signé. Le Maire</Line>\n          <Line>J. F. Abouard (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2158.</Line>\n        <Line>Louise</Line>\n        <Line>Tréche.</Line>\n        <Line>=</Line>\n        <Line>française</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-12-10\">\n        <Paragraph>\n          <Line>L’an mil huit Cent quarante neuf le dix Décembre</Line>\n          <Line>à une heure de l’après midi, devant nous Jean félix Abouard</Line>\n          <Line>Lebon, Maire de la Ville d’Oran, Algérie, officier de l’Etat civil</Line>\n          <Line>sont comparus les Sieurs Pierre Tréche, Journalier, âgé de</Line>\n          <Line>Trente trois ans, domicilié et demeurant à Oran à la Mosquée de</Line>\n          <Line>Karguntah, faubourg d’Oran, et Pierre Roy, Journalier, âgé de</Line>\n          <Line>quarante six ans, domicilié et demeurant au même lieu</Line>\n          <Line>que le précédent, lesquels nous ont déclaré que la nommée Louise</Line>\n          <Line>Tréche, née à Montagnan, Province d’Oran, fille légitime</Line>\n          <Line>du premier déclarant et de Vve Magdalena Wahidoum, sans pro-</Line>\n          <Line>fession, son épouse, est décidée à l’âge de trois mois, hier neuf courant</Line>\n          <Line>à deux heures de l’après midi, rue St Hippire, dans le quartier du Gamin de Paris;</Line>\n          <Line>Et lecture faite du présent acte de décès, le second comparant a seul signé avec nous</Line>\n          <Line>Officier de l’Etat civil, le premier ayant déclaré ne savoir le faire.</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Abouard (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/da83c9be40a9d0f2eaef0b92.png",
+    "sha256": "c45929be54b4f87578f119e33f64570b8acbcdb3afe0c8ad38b139529c505b3f",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.152634,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a7b827fad3ff929536e39f056e868cda17761518f079b03f43f6a4e5865dd0aa",
+    "visual_hash": "e61c91e7824334df27e0762e4f6886f73e24502ec4501ad8697fb000440e45be",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.0659431249951,
+  "load_seconds": 2.3216140419826843,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 1228406784,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1115,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d93dae4b3e142bc374404da5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0126.jpg",
+    "canvas_id": "ark:/61561/336df782322123d770cd3ea46a2dda81/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-336df782322123d770cd3ea46a2dda81/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-336df782322123d770cd3ea46a2dda81",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BARDOUX, JEAN, BAPTISTE, LOUIS, FRANCOIS"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0126.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/d93dae4b3e142bc374404da5.jpg",
+      "sha256": "db93396c1f470c349a6d59418e71ccf22e390aea177de1f3e935933a720e49f1",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.144012,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6d381cdf010946282bdd98f8ef1d77fb7c8513d648773af1837f2034e34880b1",
+      "visual_hash": "f8e9497e11517b14eea14ed5ba38d298624d5dafa29d764425ee5d1a7e0f9599",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "db93396c1f470c349a6d59418e71ccf22e390aea177de1f3e935933a720e49f1",
+    "bytes": 1016248,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/da83c9be40a9d0f2eaef0b92.png",
+    "page_id": "da83c9be40a9d0f2eaef0b92",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/d93dae4b3e142bc374404da5.jpg",
+    "crop_sha256": "c45929be54b4f87578f119e33f64570b8acbcdb3afe0c8ad38b139529c505b3f"
+  }
+}

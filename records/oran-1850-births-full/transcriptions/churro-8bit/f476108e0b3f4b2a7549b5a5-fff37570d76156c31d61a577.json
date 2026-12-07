@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "9e572fc5e9272e13ce0b6f76680cc98426548c7cf686180516e107d8e289c19a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "fff37570d76156c31d61a577",
+  "page_id": "f476108e0b3f4b2a7549b5a5",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Paris, 18th century.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 980.</Line>\n        <Line>Isabella Maria</Line>\n        <Line>Barro</Line>\n        <Line>Espey</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Par milliardant Ringuant le vingt et huit Mai à deux</Line>\n          <Line>heures de l'après midi, Devant nous Veuille Bernard Lebon, 2</Line>\n          <Line>escripteur de la legiion d'honneur, notaire de la ville de Paris, algérien</Line>\n          <Line>affilié de l'ordre civil, et Comparu le sieur françois Madarès,</Line>\n          <Line>nais de Madrid, province de madrid (Espagne) journalier, agé</Line>\n          <Line>de trente ans, domicilié demeurant à Paris rue Richelieu,</Line>\n          <Line>lequel nous a déclaré que le vingt trois mars courant a six heures</Line>\n          <Line>enfort il est dans son habitation au faubourg des</Line>\n          <Line>fermes, qu'il nous présente de lui disant et de dame Lucien</Line>\n          <Line>Romero, nates de Madrid Espagne, âgé de vingt deux ans,</Line>\n          <Line>sans profession, son épouse legitime demeurant avec lui, il</Line>\n          <Line>doit avoir un enfant le premier de Isabella</Line>\n          <Line>Maria. Par présentation de l'acte de naissance de</Line>\n          <Line>frère françois Rodrigue journalier agé enfort et demeurant</Line>\n          <Line>avenue de mure rue du diable, et Marius Guillen, journalier</Line>\n          <Line>agé de quarante sept ans, domicilié et demeurant même rue que les</Line>\n          <Line>prétendus, et en leur fausse preuve d'acte de naissance comparant</Line>\n          <Line>est dit en avoir curé, nous affirme de l'état civil nous signé</Line>\n          <Line>par le sieur Joseph Valas interprete en cette mairie.</Line>\n          <Line>J. B. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 281.</Line>\n        <Line>Joseph</Line>\n        <Line>Ripoll</Line>\n        <Line>Espey</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Par milliardant Ringuant le vingt trois mars aduentement cinq</Line>\n          <Line>minutes de l'après midi, Devant nous Veuille Bernard Lebon, notaire de la</Line>\n          <Line>ville de Paris, algérien, affilié de l'ordre civil, et Comparu le sieur Antonio</Line>\n          <Line>Ripoll, nates de l'ordre civil Espagnol, journalier, agé de trente six</Line>\n          <Line>ans, domicilié et demeurant 56 avenue de l'orgueilleux, faubourg des</Line>\n          <Line>fermes, lequel nous a déclaré que le vingt trois mars courant a vingt heures du</Line>\n          <Line>soir, il est dans son habitation au faubourg des messieurs qu'il</Line>\n          <Line>nous présente et lui disant et de dame Angela Ripoll, nates</Line>\n          <Line>d'Elisa Espagne, agée trente deux ans, sans profession, son épouse</Line>\n          <Line>legitime demeurant Paris, et disons en lui donner à l'effet le</Line>\n          <Line>premier d'acte de naissance. Par présentation de l'acte de</Line>\n          <Line>naissance du sieur Raulisto Cardona, journalier,</Line>\n          <Line>agé de vingt deux ans, domicilié et demeurant 20 rue de</Line>\n          <Line>la monopoli, et françois guillot, journalier, agé de</Line>\n          <Line>seize ans, domicilié et demeurant même lieu que</Line>\n          <Line>le déclarant, et en leur fausse preuve d'acte de naissance</Line>\n          <Line>comparant est dit en avoir curé, nous affirme de</Line>\n          <Line>l'état civil nous signé par le sieur Joseph Valas interprete en</Line>\n          <Line>cette mairie.</Line>\n          <Line>J. B. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/f476108e0b3f4b2a7549b5a5.png",
+    "sha256": "9e572fc5e9272e13ce0b6f76680cc98426548c7cf686180516e107d8e289c19a",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.191605,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "92c71ec4626e01c6acb86f9124f63c73b5a6bb83c7b123ae8b3411ddb131e858",
+    "visual_hash": "0045919cfa8daf9239242e0c6907cf5d01581a1a7091a055bd5e669d9dccd6cb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.43815149999864,
+  "load_seconds": 2.22525454100105,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1746321408,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1213,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "376566190693929f964a6ec3",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0659.jpg",
+    "canvas_id": "ark:/61561/97ee38e9eae474d8a9de88bd907d00da/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-97ee38e9eae474d8a9de88bd907d00da/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-97ee38e9eae474d8a9de88bd907d00da",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "NAVARRO, ISABELLA, MARIA"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0659.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/376566190693929f964a6ec3.jpg",
+      "sha256": "f99622fefb995c5cd0725b61470ed41d59c4ebeb989d5b96faa26fcbfad8a759",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.194092,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8ba30f23054ed8a4cc2510bb6ab3b7d5147f70f12ac70eb1d7d8f77e5ba5dc6a",
+      "visual_hash": "0dcc5d4688a36af835242905042e700945699d7f29e320f9c096dd707bbb5023",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f99622fefb995c5cd0725b61470ed41d59c4ebeb989d5b96faa26fcbfad8a759",
+    "bytes": 1484295,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/f476108e0b3f4b2a7549b5a5.png",
+    "page_id": "f476108e0b3f4b2a7549b5a5",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/376566190693929f964a6ec3.jpg",
+    "crop_sha256": "9e572fc5e9272e13ce0b6f76680cc98426548c7cf686180516e107d8e289c19a"
+  }
+}

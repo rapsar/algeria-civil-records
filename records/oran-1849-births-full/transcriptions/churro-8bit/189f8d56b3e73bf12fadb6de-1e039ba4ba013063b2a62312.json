@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "aae4d871faf02fccec5343f8667b503e7f5fdcfb2c5e5638c24f0197d7792abe",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1e039ba4ba013063b2a62312",
+  "page_id": "189f8d56b3e73bf12fadb6de",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <Language>Hebrew</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two birth records from Oran, Algeria, dated 1849, recorded by Jean Felix Renaud, Maire.</Description>\n    <Script>Latin</Script>\n    <Script>Hebrew</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°961.</Line>\n        <Line>Thérèse</Line>\n        <Line>Dubois</Line>\n        <Line>française</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-12-24\">\n        <Paragraph>\n          <Line>Du mil huit cent quarante neuf le vingt quatre décembre à</Line>\n          <Line>neuf heures et demie du matin, Devant nous Jean Felix</Line>\n          <Line>Renaud, Lebon, maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>l'état-civil; est comparu, le sieur Claude Dubois, agé de quarante</Line>\n          <Line>un ans, serrurier, domicilié et demeurant à Sidi-Chamy, pro-</Line>\n          <Line>vince d'Oran; lequel nous a déclaré que hier vingt trois Décembre</Line>\n          <Line>à sept heures du soir la dame Rose Constantin, agée de trente</Line>\n          <Line>cinq ans, couturière, son épouse légitime demeurant avec lui, de partage</Line>\n          <Line>en cette ville est accouchée au domicile du sieur Mathieu Guil-</Line>\n          <Line>humon rue d'Orléans, d'un enfant du sexe féminin qu'il nous présente, et</Line>\n          <Line>auquel il déclare vouloir donner le prénom de Thérèse. Ces présen-</Line>\n          <Line>tation et déclaration faites en présence des sieurs Mathieu Guil-</Line>\n          <Line>humon agé de quarante deux ans, serrurier, domicilié et demeurant</Line>\n          <Line>à Oran rue d'Orléans, et Pierre Lassanta, agé de trente-cinq</Line>\n          <Line>ans, afficheur Public, domicilié et demeurant à Oran rue Bassano.</Line>\n          <Line>Et lecture faite du présent acte de naissance les Comparans ont</Line>\n          <Line>signé avec nous officier de l'état civil</Line>\n          <Line>Dubois Claude Guilhumon. P. Lassanta Le Maire</Line>\n          <Line>Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°962.</Line>\n        <Line>Chadom</Line>\n        <Line>Farouch</Line>\n        <Line>Israélite</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-12-24\">\n        <Paragraph>\n          <Line>Du mil huit cent quarante neuf le vingt quatre Décembre à une</Line>\n          <Line>heure du soir, Devant nous Jean Felix Renaud, Lebon, maire de la</Line>\n          <Line>ville d'Oran (Algérie) officier de l'état-civil, est comparu, le sieur</Line>\n          <Line>Liaou Farouch, agé de vingt-cinq ans, bijoutier, domicilié et demeu-</Line>\n          <Line>rant à Oran rue de Vienne lequel nous a déclaré que hier vingt-</Line>\n          <Line>trois Décembre à quatre heures et demie du soir il est né dans son</Line>\n          <Line>habitation un enfant du sexe masculin qu'il nous présente</Line>\n          <Line>de lui déclarant, et de dame Esther Ayès, agée de dix-neuf ans,</Line>\n          <Line>sans profession son épouse légitime demeurant avec lui. Il déclare</Line>\n          <Line>vouloir donner à l'enfant le prénom de Chadom, ces présentation</Line>\n          <Line>et déclaration faites en présence des sieurs Abraham Nestali, agé</Line>\n          <Line>de trente sept ans, bijoutier, demeurant à Oran rue Wagram, et Benjamin</Line>\n          <Line>Gabay, agé de trente-deux ans, sans profession, demeurant à Oran rue</Line>\n          <Line>Wagram; tous deux domiciliés à Oran. Et lecture faite du présent</Line>\n          <Line>acte de naissance les Comparans parlant français, ont signé</Line>\n          <Line>avec nous officier de l'état-civil. Et approuvé la nature d'un</Line>\n          <Line>mot.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>לבדה פליט</Line>\n          <Line>גאבס</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. G. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/189f8d56b3e73bf12fadb6de.png",
+    "sha256": "aae4d871faf02fccec5343f8667b503e7f5fdcfb2c5e5638c24f0197d7792abe",
+    "width": 2318,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.123962,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9c7d505980a2aae65cc7984b9160ede2cd0257199c24a87a624aed300eb3bde0",
+    "visual_hash": "3d8c319caa8aa6f2fcde853b8d39b8e94c8ed3c4566a088c316b67776554ec13",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.68892924999818,
+  "load_seconds": 2.4433390829944983,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1180860416,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1278,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e9b61e279a7afb415587f9c3",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0347.jpg",
+    "canvas_id": "ark:/61561/cb24f5175b788f71128c268aaf1cf770/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-cb24f5175b788f71128c268aaf1cf770/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-cb24f5175b788f71128c268aaf1cf770",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "DUBOIS, THERESE"
+    },
+    "declared_width": 4477,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0347.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4477,
+    "info_height": 3104,
+    "width": 4477,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/e9b61e279a7afb415587f9c3.jpg",
+      "sha256": "2bed55fcfb15ddec47f431c2588c37911daf138335f7b856ca51c4f9ba765117",
+      "width": 4477,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.11171,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "1e67f6e38637ea9439474d2b309f7e02e8fe1d283a043de469a27b586116a303",
+      "visual_hash": "9d8eeb373bce51112669c80693b3336080a6df5d859ce5a835ede9a65ec6c18c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2bed55fcfb15ddec47f431c2588c37911daf138335f7b856ca51c4f9ba765117",
+    "bytes": 1165565,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/189f8d56b3e73bf12fadb6de.png",
+    "page_id": "189f8d56b3e73bf12fadb6de",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2318,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/e9b61e279a7afb415587f9c3.jpg",
+    "crop_sha256": "aae4d871faf02fccec5343f8667b503e7f5fdcfb2c5e5638c24f0197d7792abe"
+  }
+}

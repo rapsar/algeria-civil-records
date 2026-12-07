@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "155742006f281e4654ea675d5507c22322aa8c6078cb86e79d07a08b131d261c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "fb8611b3e5248aa1703bdd26",
+  "page_id": "8f2c7e1c15633c55d04abc73",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, with a fiscal stamp.</PhysicalDescription>\n    <Description>Notarial records from Oran, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>62</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1408</Line>\n        <Line>Bolores</Line>\n        <Line>BuenDia</Line>\n        <Line>Veuve</Line>\n        <Line>De</Line>\n        <Line>Socha</Line>\n        <Line>Espe=</Line>\n        <Line>=quole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-09\">\n        <Paragraph>\n          <Line>L'An mil huit Cent Cinquante et Le Vingt</Line>\n          <Line>Neuf Decembre à huit heures et demie du matin, devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, adjoint délé-</Line>\n          <Line>gué pour remplir les fonctions de Maire et d'officier</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Cipriano Lorente, âgé de Vingt cinq</Line>\n          <Line>Ans, Tailleur d'habits, domicilié et demeurant</Line>\n          <Line>à Oran, rue d'Austerlitz et José Schierdo, âgé de Vingt</Line>\n          <Line>et deux Ans, Boulangier, domicilié et demeurant</Line>\n          <Line>à Oran, rue Mont Chabor ; lesquels nous ont</Line>\n          <Line>déclaré que la nommée Dolores BuenDia Veuve</Line>\n          <Line>de Miguel Socha, âgée de Soixante ans, native</Line>\n          <Line>de Carthagène / Espagne / est décédée hier Vingt huit</Line>\n          <Line>courant à Sept heures du soir, en son domicile à</Line>\n          <Line>Oran, Place Blanche. Lecture faite les comparants ayant</Line>\n          <Line>dit ne savoir signer, nous officier de l'Etat civil avons</Line>\n          <Line>signé avec l'Interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1409</Line>\n        <Line>Zeyda Saieg</Line>\n        <Line>Veuve Touboul</Line>\n        <Line>=</Line>\n        <Line>Israëlite</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-10\">\n        <Paragraph>\n          <Line>L'An mil huit Cent Cinquante, le Vingt</Line>\n          <Line>Neuf Decembre, à neuf heures du matin, devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, adjoint dé-</Line>\n          <Line>légué pour remplir les fonctions de Maire et</Line>\n          <Line>d'officier de l'Etat civil de la Ville d'Oran, sont</Line>\n          <Line>comparus les nommés Aaron Saieg, âgé de Vingt</Line>\n          <Line>cinq Ans, marchand de grains, et Eliasou</Line>\n          <Line>Nahon, âgé de Vingt deux Ans, marchand</Line>\n          <Line>Colporteur, tous deux domiciliés et demeurant</Line>\n          <Line>à Oran, rue Napoléon ; lesquels nous ont dé-</Line>\n          <Line>claré que la nommée Zeyda Saieg, Veuve</Line>\n          <Line>de Messaoud Touboul, âgée de quarante deux ans</Line>\n          <Line>et native d'Oran, est décédée le Vingt huit Décembre</Line>\n          <Line>courant, à cinq heures du soir, en son domicile</Line>\n          <Line>à Oran, Place des quatre bas. Et Lecture faite du</Line>\n          <Line>présent acte de décès, les comparants ayant dit ne</Line>\n          <Line>savoir signer, nous officier de l'Etat civil avons</Line>\n          <Line>signé avec l'Interprété.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>Edouard David</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>M. Valentin</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/8f2c7e1c15633c55d04abc73.png",
+    "sha256": "155742006f281e4654ea675d5507c22322aa8c6078cb86e79d07a08b131d261c",
+    "width": 2240,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.153458,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "15f79165ab15bdd206b10b2ef13a6df49595235cbb22ebdd8d0e0e18e62386a8",
+    "visual_hash": "2aca550a300cad4df4f472c326f94ac3004a566fa413e45c6c1bdcf87cfbdd17",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.33519883400004,
+  "load_seconds": 2.070352042000195,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2623799296,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1223,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5acdf52c734932c021cf0922",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0019.jpg",
+    "canvas_id": "ark:/61561/8131117f6ffd13c1fc2e0830d29a601f/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8131117f6ffd13c1fc2e0830d29a601f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8131117f6ffd13c1fc2e0830d29a601f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "BUCUDIA, DOLORES"
+    },
+    "declared_width": 4319,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0019.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4319,
+    "info_height": 3168,
+    "width": 4319,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/5acdf52c734932c021cf0922.jpg",
+      "sha256": "8320b0a9e9d8a26cbc259379c4c821ed3f5912529929e60bfd91dc3f4fd8ddbf",
+      "width": 4319,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.179565,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3c91612b17148a19765382732307b34fea2ea7b0db3bbb7e9837550363948420",
+      "visual_hash": "5bfc38793acad8612555c92dfda6a7ac336bfcb183313408052c3a889b5c83c4",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "8320b0a9e9d8a26cbc259379c4c821ed3f5912529929e60bfd91dc3f4fd8ddbf",
+    "bytes": 1199926,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/8f2c7e1c15633c55d04abc73.png",
+    "page_id": "8f2c7e1c15633c55d04abc73",
+    "side": "right",
+    "crop_box": [
+      2079,
+      0,
+      4319,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/5acdf52c734932c021cf0922.jpg",
+    "crop_sha256": "155742006f281e4654ea675d5507c22322aa8c6078cb86e79d07a08b131d261c"
+  }
+}

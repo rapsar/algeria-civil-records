@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "77df1244864e68631aa9fdeba508bcc52eab62844ecaebefe85c8fa5a20222be",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0970533e84852863c25c442b",
+  "page_id": "2cb4c3ef285f8d8a8fe41932",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated October 1841. The first entry is for Jean Baptiste Caro and Marie Lebon. The second entry is for Charles Benoist and Marie Malot.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1156</Line>\n        <Line>par</Line>\n        <Line>Jean Baptiste</Line>\n        <Line>Caro</Line>\n        <Line>allemand</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1841-10-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, vingt un</Line>\n          <Line>octobre, à dix heures quarante minutes du matin,</Line>\n          <Line>devant nous Jean Julien Renaud Lebon, Maire de la</Line>\n          <Line>Ville d'Oran (Algérie) officier de l'état civil sont comparus</Line>\n          <Line>les Sieurs Joseph Maroni, âgé de trente ans, peintre</Line>\n          <Line>en Ecouv, domicilié et demeurant à Oran, rue</Line>\n          <Line>Philippe, et Joseph Olive, âgé de trente cinq ans</Line>\n          <Line>ferblantier, domicilié et demeurant à Oran, rue</Line>\n          <Line>Napoléon, lesquels nous ont déclaré, que le vingt</Line>\n          <Line>octobre courant, à trois heures du soir le nommé Jean</Line>\n          <Line>Baptiste Caro, natif de Rosano (Italie),</Line>\n          <Line>peintre en étoffes, domicilié et demeurant à Oran, à</Line>\n          <Line>l'heyanthal, faubourg d'Oran, époux de Dame (nom et</Line>\n          <Line>prenoms inconnus) est décédé en son domicile à l'âge</Line>\n          <Line>de trente cinq ans, Et ledit Caro, dit présent avec</Line>\n          <Line>le Sieur Maroni ont signé avec nous officier</Line>\n          <Line>de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Maroni</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1157.</Line>\n        <Line>par</Line>\n        <Line>Charles</Line>\n        <Line>Benoist</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1841-10-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt un Octobre</Line>\n          <Line>à Dix heures cinquante minutes, devant nous Jean Julien</Line>\n          <Line>Renaud Lebon, Maire de la Ville d'Oran (Algérie) officier de</Line>\n          <Line>l'état civil, sont comparus, les Sieurs Jean Lorat, âgé de vingt</Line>\n          <Line>cinq ans, quincailler, domicilié et demeurant à Oran, Place</Line>\n          <Line>d'Orléans, et Joseph Rolland, âgé de Vingt sept ans, Baigne-</Line>\n          <Line>ur, domicilié et demeurant à Oran, rue Napoléon, lesquels</Line>\n          <Line>nous ont déclaré qu'hier Vingt Octobre à sept heures du soir,</Line>\n          <Line>le nommé Charles Benoist, né à Oualouse, Départe-</Line>\n          <Line>ment de la haute Garonne fils d'Etienne Benoist, âgé de Vingt</Line>\n          <Line>quatre ans, Maçon, domicilié et demeurant à Oran, Rue de la</Line>\n          <Line>Marine, et de Dame Marie Malot, âgée de Vingt cinq ans</Line>\n          <Line>sans profession, Son Epouse, est décédé au domicile de Ses Père et</Line>\n          <Line>Mère à l'âge de huit ans ; Et lecture faite du présent acte de</Line>\n          <Line>décès, le premier déclarant a dit ne savoir écrire ; Nous, officier</Line>\n          <Line>de l'état civil avons signé avec le premier.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Rolland</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/2cb4c3ef285f8d8a8fe41932.png",
+    "sha256": "77df1244864e68631aa9fdeba508bcc52eab62844ecaebefe85c8fa5a20222be",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.191055,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e23e6e3a87a06dd604ff21b76fab94456ed9828f957d7f818b05ea646ebb573b",
+    "visual_hash": "6d77665915bd7c7673d6768625a9559ef6da339407d4b7488d4f24db4eb68254",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.100880999991205,
+  "load_seconds": 2.0893265830236487,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 2511323136,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1174,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5b25b6d2ec730b5bfd2737a9",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0347.jpg",
+    "canvas_id": "ark:/61561/e248b26d17f4bf44090a1f3c5c574282/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e248b26d17f4bf44090a1f3c5c574282/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e248b26d17f4bf44090a1f3c5c574282",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "CARO, JEAN, BAPTISTE"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0347.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/5b25b6d2ec730b5bfd2737a9.jpg",
+      "sha256": "b426c59a98df0717d97f020383ebf653ddad038ae414ec0e113537ccf04b57c6",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.185471,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "41d141abe2b1c704c89fdedbfb54e49eabbd5fde45ab58abb880750ac2968872",
+      "visual_hash": "f8395f52bac8c1e283ad6d57a47174ce58623e063827279dfad615c3171c8c7d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b426c59a98df0717d97f020383ebf653ddad038ae414ec0e113537ccf04b57c6",
+    "bytes": 1192882,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/2cb4c3ef285f8d8a8fe41932.png",
+    "page_id": "2cb4c3ef285f8d8a8fe41932",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/5b25b6d2ec730b5bfd2737a9.jpg",
+    "crop_sha256": "77df1244864e68631aa9fdeba508bcc52eab62844ecaebefe85c8fa5a20222be"
+  }
+}

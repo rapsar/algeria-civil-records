@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "97f8ed5978308f9367eba8f8afbb05198b94cbd39de01609252cd41da7dc3246",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d1a2420cdcbf3f8348fa08ff",
+  "page_id": "a3cc6369a0e7e289b3b6ffc1",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Notarial deed concerning the marriage of Simha Boumich and Siboni, dated October 18, 1858, Oran.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1043.</Line>\n        <Line>Simha Boumich</Line>\n        <Line>épouse</Line>\n        <Line>Siboni</Line>\n        <Line>Marité</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Nous, Jean Felix Renard Lebon, Maire de la</Line>\n        <Line>Ville d'Oran (Algérie), officier de l'état civil</Line>\n        <Line>sont comparus, les Sieurs Salomon Erbibo, âgé</Line>\n        <Line>de cinquante cinq ans, marchand ambulant,</Line>\n        <Line>domicilié et demeurant à Oran, rue de</Line>\n        <Line>la Paix; David Deboul, âgé de trente ans, bi-</Line>\n        <Line>joutier, domicilié et demeurant à Oran, rue de</Line>\n        <Line>la Paix; lesquels nous ont déclarés qu'hier</Line>\n        <Line>deux Sept Octobre, à neuf heures du soir, la</Line>\n        <Line>nommée Kemeran Erbibo, née à Oran, fille</Line>\n        <Line>legitime du premier déclarant et de dame</Line>\n        <Line>Henina Sebban, âgée de vingt neuf ans</Line>\n        <Line>sans profession, Son épouse; est décédée</Line>\n        <Line>au domicile de ses père et mère à l'âge</Line>\n        <Line>des quatre ans. Et lecture faite du présent</Line>\n        <Line>acte de décès, les déclarans ont signé avec</Line>\n        <Line>nous officier de l'état civil, approuvé la</Line>\n        <Line>surcharge de deux mots, le dix huit Octobre</Line>\n        <Line>1858</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>J F Levard (Lebon)</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Par mil huit cent quarante neuf le dix huit</Line>\n        <Line>Octobre, à une heure après midi, devant nous</Line>\n        <Line>Jean Felix Renard Lebon, Maire de la Ville d'Oran</Line>\n        <Line>(Algérie) officier de l'état civil, lesquels me sont comparus,</Line>\n        <Line>les Sieurs Louis Siboni, âgé de vingt deux ans, marchand</Line>\n        <Line>de liqueurs, domicilié et demeurant à Teganzhab, faubourg</Line>\n        <Line>d'Oran, et Joseph Sibonis oncle du président, âgé de</Line>\n        <Line>cinquante ans, marchand d'etoffe, domicilié et demeurant</Line>\n        <Line>à Oran, rue Napoléon. lesquels nous ont déclaré que</Line>\n        <Line>ajouré d'hui à Six heures du matin, la nommée Simha</Line>\n        <Line>Boumich, née du premier déclarant et belle sœur du second,</Line>\n        <Line>sans profession, épouse légitime de Sieur Jacob Siboni,</Line>\n        <Line>âgé de quarante cinq ans, domicilié et demeurant à Teganzhab</Line>\n        <Line>sinon dit, en décédé au domicile conjugal, à l'âge de</Line>\n        <Line>quarante deux ans. Et, lecture faite du présent acte de décès</Line>\n        <Line>les déclarans, parant se marier, ont signé avec nous</Line>\n        <Line>officier d'état civil. approuvé la surcharge de deux mots</Line>\n        <Line>neuf.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>J F Levard (Lebon)</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/a3cc6369a0e7e289b3b6ffc1.png",
+    "sha256": "97f8ed5978308f9367eba8f8afbb05198b94cbd39de01609252cd41da7dc3246",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.196381,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "7a06575dc06ced8dfe3fd3c7c80dfc62fc35df62e1c52a57a0a999966f733ef7",
+    "visual_hash": "e3620e00f09ada651da629347503a23d2d5aecaaf70a8fc1cb5c02cd487be5a6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.76433945901226,
+  "load_seconds": 2.103643833019305,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2002878464,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1076,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3d90d0c25c47cf19859cedfa",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0317.jpg",
+    "canvas_id": "ark:/61561/319b43da2743588617ddab51058ef688/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-319b43da2743588617ddab51058ef688/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-319b43da2743588617ddab51058ef688",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "VERLEE, PIERRE"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0317.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/3d90d0c25c47cf19859cedfa.jpg",
+      "sha256": "90fc88e9624d6c012ee06878b6af87052aac13bccbdf2324e794274bbeb6d3e4",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.182892,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fa65b257c0ddd9855d82f5b57b25ecdf56adcabc51545b735fc1bf609a739fc2",
+      "visual_hash": "6ea8d1946eb0e341d595818f0fd8180171ba4653a3227ea16514d40b0135cb5f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "90fc88e9624d6c012ee06878b6af87052aac13bccbdf2324e794274bbeb6d3e4",
+    "bytes": 1317124,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/a3cc6369a0e7e289b3b6ffc1.png",
+    "page_id": "a3cc6369a0e7e289b3b6ffc1",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/3d90d0c25c47cf19859cedfa.jpg",
+    "crop_sha256": "97f8ed5978308f9367eba8f8afbb05198b94cbd39de01609252cd41da7dc3246"
+  }
+}

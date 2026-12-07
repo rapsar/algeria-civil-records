@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "fcee0351fd648da108901dccb7035ccdfd652fa9790cc9ab868806cac7dc638a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0caca6024a71ae54fd7ecbd8",
+  "page_id": "a3648b77bffee01a58134ee4",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before notary Jules Florimont, dated April 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 349</Line>\n        <Line>de</Line>\n        <Line>Jules Léopold</Line>\n        <Line>Florimont</Line>\n        <Line>Guilleray</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-25\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt cinq avril,</Line>\n          <Line>devant nous, Jean Jules Renaud (lebon) Maire de la ville</Line>\n          <Line>d'Oran (Algérie) officier de l'etat civil, a comparu le sieur</Line>\n          <Line>françois, ambroise Guilleray, âgé de cinquante six ans,</Line>\n          <Line>marchand de vins, domicilié et demeurant à Oran rue de la</Line>\n          <Line>Vieille Carbat, lequel nous a déclaré que ce jour d'hui à</Line>\n          <Line>cinq heures d'après midi il est né dans son habitation</Line>\n          <Line>un enfant du sexe masculin qu'il nous présente, duquel</Line>\n          <Line>auquel il déclare vouloir donner les prénoms Jules</Line>\n          <Line>Léopold Florimont, déclarant l'avoir eu de son</Line>\n          <Line>amie Baratia son épouse legitime, âgée trente six</Line>\n          <Line>ans, sans profession, demeurant avec lui; Le dit enfant, présentation</Line>\n          <Line>et déclaration faite, en présence des sieurs Joseph Eimerel</Line>\n          <Line>syndic du bouclier, âgé de trente sept ans, demeurant</Line>\n          <Line>à Oran Place Mleboro et Florimont Baudy, Propriétaire</Line>\n          <Line>âgé de quarante deux ans, demeurant à Oran, rue</Line>\n          <Line>Napoléon; tous domiciliés à Oran. Et lecture faite du</Line>\n          <Line>présent acte de naissance; les déclarants ont signé avec</Line>\n          <Line>nous officiers de l'etat civil approuvé par le Maire</Line>\n          <Line>à midi.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. J. Renaud (lebon)</Line>\n          <Line>Guilleray</Line>\n          <Line>Florimont Baudy</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 350</Line>\n        <Line>de</Line>\n        <Line>Maria Pepa</Line>\n        <Line>Bordenave</Line>\n        <Line>=</Line>\n        <Line>Aspagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-26\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt six avril</Line>\n          <Line>devant nous, Jean Jules Renaud (lebon) Maire de la ville</Line>\n          <Line>d'Oran (Algérie) a comparu le sieur Jose Bordenave,</Line>\n          <Line>journalier, âgé de vingt huit ans, demeurant à la mosquée</Line>\n          <Line>Saoubourg d'Oran. Lequel nous a déclaré que le jour d'hier</Line>\n          <Line>vingt cinq avril, à quatre heures du matin, il est né dans</Line>\n          <Line>son habitation, en sauf du sexe feminin, qu'il nous</Line>\n          <Line>prière et au quel il déclare vouloir donner les prénoms</Line>\n          <Line>de Maria Pepa, déclarant l'avoir eue de</Line>\n          <Line>Maria Ros, âgée de vingt cinq ans, journalière demeurant</Line>\n          <Line>avec lui; La dite présentation et déclaration faite en présence</Line>\n          <Line>des sieurs franco Cavales, âgé de vingt cinq ans, demeurant</Line>\n          <Line>à la Mosquée, journalier et Juan Navarro, âgé de trente</Line>\n          <Line>trois, journalier, demeurant à la Mosquée tous domiciliés à</Line>\n          <Line>Oran. Et lecture faite du présent acte de naissance les déclarants</Line>\n          <Line>ont dit ne savoir écrire nous officiers de l'état civil avons signé</Line>\n          <Line>et le sieur Joseph Salas interprète en cette manière à huit</Line>\n          <Line>heures du matin.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. J. Renaud (lebon)</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/a3648b77bffee01a58134ee4.png",
+    "sha256": "fcee0351fd648da108901dccb7035ccdfd652fa9790cc9ab868806cac7dc638a",
+    "width": 2319,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.174591,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "18be6f3ed0e0b59d771caa1021bd5b7b9ae980797e92f0c959e3c88a5b7d8e91",
+    "visual_hash": "d6a0ab2ae0455091c4fe2468d9bc2a6323be06dd74f62572a6696b55552f714e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.91647254099371,
+  "load_seconds": 2.107890249986667,
+  "peak_mlx_bytes": 6090294675,
+  "process_peak_rss_bytes": 936755200,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1299,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0bdb99d1aae8b08e4bbecf05",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0181.jpg",
+    "canvas_id": "ark:/61561/5316cfcfe5da1152206e59f6e6d41238/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5316cfcfe5da1152206e59f6e6d41238/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5316cfcfe5da1152206e59f6e6d41238",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "GUILLERCY, JULES, LEOPOLD, FLORIMONT"
+    },
+    "declared_width": 4478,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0181.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4478,
+    "info_height": 3104,
+    "width": 4478,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/0bdb99d1aae8b08e4bbecf05.jpg",
+      "sha256": "409dcbd9bd7246257db1a40341ffeaf2c9df4530f41f41145ff01d57fc79b95b",
+      "width": 4478,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.174377,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "98199735a645d560cbbf63616d00204c959df017b529aa84e81a2594dcaeaeac",
+      "visual_hash": "5fc752946c7dd81eba0c9689da51eb5e24b869d1d3fc8a3de3d40acdaa5c7f89",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "409dcbd9bd7246257db1a40341ffeaf2c9df4530f41f41145ff01d57fc79b95b",
+    "bytes": 1270181,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/a3648b77bffee01a58134ee4.png",
+    "page_id": "a3648b77bffee01a58134ee4",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2319,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/0bdb99d1aae8b08e4bbecf05.jpg",
+    "crop_sha256": "fcee0351fd648da108901dccb7035ccdfd652fa9790cc9ab868806cac7dc638a"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b334baf80d2aad53aafde5db5ce8a3cec4876be72ca521c5c754d037a25e032e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b6cea9ee220927667de62e69",
+  "page_id": "6aa827beca23978c60e8f639",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Page from a handwritten register, paper, good condition.</PhysicalDescription>\n    <Description>Record of a marriage declaration from Oran, Algeria, dated November 19, 1869, and a related entry from November 20, 1869.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <FolioNumber>f. 11 R</FolioNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>n. 1919.</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Julie</Line>\n        <Line>Beranger.</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>épouse de</Line>\n        <Line>Claude Brun</Line>\n        <Line>française.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1869-11-19\">\n        <Paragraph>\n          <Line><Initial type=\"simple\">A</Initial>u Mil huit Cent quarante neuf, le neuf Novembre</Line>\n          <Line>ao<Above>u</Above> une, S<Above>ur</Above> Nomises au sein, devant Nous Jean Silène</Line>\n          <Line>Renard Lebon Maire de la Ville d'Oran (Algérie) Officier</Line>\n          <Line>del'état Civil, Vost Comparses, les uns, Pierre Mourad</Line>\n          <Line>Charpentier, âgé de vingt Sept ans, domicilié et</Line>\n          <Line>demeurant à Oran, impasse Philippe; et Jean Labat,</Line>\n          <Line>Maitres bottier, au tram des Equipages Militaires, âgé</Line>\n          <Line>de trente un ans, en garnison à Oran; Lesquels nous ont</Line>\n          <Line>déclaré, que la nommée Julie Brun, née Beranger,</Line>\n          <Line>originaires du Mans (Sarthe), épouse légitime de Claude</Line>\n          <Line>Brun, Contremaire, est décédée aujourd'hui neuf</Line>\n          <Line>Novembre Courant, à quatre heures du matin, al'âge de</Line>\n          <Line>cinquante trois ans, au domicile Conjugal, Marché des</Line>\n          <Line>arabes. Et Lecture faite du présent acte de décès, les</Line>\n          <Line>Comparans ont signé avec Nous Officier de</Line>\n          <Line>l'état Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. P. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>n. 1920</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Dorothée</Line>\n        <Line>Lauvent</Line>\n        <Line>française,</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1869-11-20\">\n        <Paragraph>\n          <Line><Initial type=\"simple\">A</Initial>u mil huit Cent quarante neuf, du Novembre a</Line>\n          <Line>sept heures du matin, devant nous Jean Silène Renard</Line>\n          <Line>Lebon, maire de la Ville d'Oran, algérien, officier d'état</Line>\n          <Line>Civil sous Comparus, les sieurs Antoine Marc Mussi,</Line>\n          <Line>employé aux subsistances militaires, âgé de cinquante ans,</Line>\n          <Line>domicilié et demeurant à Oran, rue de la marine, et Joseph Antoine</Line>\n          <Line>marie Salas, âgé de trente trois ans, commis de la marine, domicilié</Line>\n          <Line>et demeurant à Oran, lesquels ont déclaré, que la nommée</Line>\n          <Line>Dorothée Lauvent, en religion Saint Bernard, religieuse de</Line>\n          <Line>chœur a la Sainte Trinité, originaire de Briançon (hauts alpes)</Line>\n          <Line>est décédée aujourd'hui dix Novembre courant à une heure</Line>\n          <Line>du matin, au Courant des fêtes de la sainte Trinité, de l'âge de</Line>\n          <Line>Vingt Sept ans, et Lecture faite du présent acte</Line>\n          <Line>de décès les Comparans ont signé avec nous</Line>\n          <Line>officier de l'état Civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>Mussi Salas J. P. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/6aa827beca23978c60e8f639.png",
+    "sha256": "b334baf80d2aad53aafde5db5ce8a3cec4876be72ca521c5c754d037a25e032e",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.188751,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "275653e71dd0ede151b131483b267d87867494ac93ec173b953134020ce9c04a",
+    "visual_hash": "dcdf9fff1db744f7b9c3f162b18d2ac727cdcdc6e7e5a3853549063fe03905b9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.4324561249814,
+  "load_seconds": 2.0720787500031292,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1506918400,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1218,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5ba0a466b2ff83204310f79c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0066.jpg",
+    "canvas_id": "ark:/61561/9a8bc417e10087d8f7bd057ab7d30515/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9a8bc417e10087d8f7bd057ab7d30515/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9a8bc417e10087d8f7bd057ab7d30515",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "LAURENT, DOROTHEE"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0066.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/5ba0a466b2ff83204310f79c.jpg",
+      "sha256": "17fcc47310b4b4eb22e08002f993285c6e9973a10c826a6081520ab3d847c711",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.180893,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d1a086fc525ec65af327d772bcf2708a690a5dd50495fe0369f4250099cef840",
+      "visual_hash": "ac77344784aa9e01b94166185bb2ed96704673d8999d35ab018bd1229cd0bdff",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "17fcc47310b4b4eb22e08002f993285c6e9973a10c826a6081520ab3d847c711",
+    "bytes": 1123052,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/6aa827beca23978c60e8f639.png",
+    "page_id": "6aa827beca23978c60e8f639",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/5ba0a466b2ff83204310f79c.jpg",
+    "crop_sha256": "b334baf80d2aad53aafde5db5ce8a3cec4876be72ca521c5c754d037a25e032e"
+  }
+}

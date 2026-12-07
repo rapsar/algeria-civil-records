@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "04df755291a8b7a1e9d62de4abdd8e1b0f5b2befc5356e93a4595a2250c23343",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d62dcce8b53ee5cd9c3f6854",
+  "page_id": "f262395ae265b036cca1baeb",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from 19th-century France, detailing civil records.</PhysicalDescription>\n    <Description>Page 122 of a marriage register, containing entries for n° 562 and n° 563.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>122</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 562</Line>\n        <Line>Barbet</Line>\n        <Line>Francquevill</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <RecordEntry date=\"1849-07-19\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le dix neuf Juillet à</Line>\n          <Line>quatre heures du soir, devant nous Jean Felix Renaud (Lebon)</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil, a comparu</Line>\n          <Line>dame Marie Eissinet, âgée de quarante quatorze ans, domiciliée</Line>\n          <Line>et demeurant à Oran, rue Honnorat, à l'hospice civil,</Line>\n          <Line>laquelle nous a déclaré que le jour d'avant hier, à une heure du</Line>\n          <Line>matin, la nommée Marie Chevreux, sa femme, âgée</Line>\n          <Line>de trente un ans, porte chef, à la prison civile d'Oran, est née</Line>\n          <Line>huit ans, épouse du sieur Jean Barbet, âgé de</Line>\n          <Line>soixante huit ans, porte chef, à la prison civile d'Oran, est née</Line>\n          <Line>deuxième et auquel on donne les prénoms de Caroline</Line>\n          <Line>Marief. les dites présentation et déclaration faite en présence</Line>\n          <Line>des sieurs Jose Perez, âgé de vingt trois ans, Berger, demeurant</Line>\n          <Line>à Oran, rue Honnorat, et Federico Navarro, âgé de trente ans,</Line>\n          <Line>journalier, demeurant à Oran, même rue, tous deux domiciliés</Line>\n          <Line>en cette ville. Et. l'ultime faute du mari de naissance les</Line>\n          <Line>comparans ont déclaré ne savoir écrire, nous officier de l'état civil</Line>\n          <Line>avons signé avec le sieur Antoine Sciaraluga, lequel ayant prêté serment</Line>\n          <Line>nous a servi d'interprète. Approuvé le mot Sciaraluga Surcharge.</Line>\n          <Line>Le Caire</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 563</Line>\n        <Line>Rosa</Line>\n        <Line>Dali</Line>\n        <Line>Anglo Multair</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-07-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le</Line>\n          <Line>quinze Juillet, à deux heures du soir, devant nous Jean Felix Renaud</Line>\n          <Line>(Lebon), Maire de la ville d'Oran (Algérie) officier de l'état civil, a</Line>\n          <Line>comparu, le sieur Pedro Dali, marchand bonbonnier, âgé de vingt</Line>\n          <Line>huit ans, Célibataire, domicilié et demeurant à Oran, rue</Line>\n          <Line>d'Antibes, lequel nous a déclaré qu'il est né à Paris le dix neuf Juillet courant,</Line>\n          <Line>à sept heures et demie du soir, d'est né en son domicile un enfant du</Line>\n          <Line>sixe féminin, qu'il nous présente, se reconnaissant pour en être le</Line>\n          <Line>père et l'avoir vu dénommé Maria Garcia, âgée de vingt trois ans</Line>\n          <Line>sans profession, célibataire, demeurant avec lui, et donne à l'enfant</Line>\n          <Line>les prénoms de Rosa. les dites présentation et déclaration</Line>\n          <Line>faite en présence des sieurs Pablo Saspardi, âgé de trente ans</Line>\n          <Line>marchand de bonbons, demeurant à Oran, rue d'Antibes, et Pedro</Line>\n          <Line>Saspardi, tous deux domiciliés en cette ville. Lesdites fautes du père et de la mère</Line>\n          <Line>les comparans ont déclaré ne savoir écrire, nous officier de l'état civil avons</Line>\n          <Line>signé avec le sieur Antoine Sciaraluga, lequel ayant prêté</Line>\n          <Line>serment nous a servi d'interprète.</Line>\n          <Line>Le Caire</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/f262395ae265b036cca1baeb.png",
+    "sha256": "04df755291a8b7a1e9d62de4abdd8e1b0f5b2befc5356e93a4595a2250c23343",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.15065,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f8a91909858f77f27becdcc5411f64fe6be3a086a72a7e741843c8a976733da3",
+    "visual_hash": "d5f4069eb7e6db89f828861519be959dc5e55943422d8f67c022545d442acab6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.50624974997481,
+  "load_seconds": 2.153543875028845,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 997720064,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1309,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "28746c47f3ed5f3c5fe039c2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0236.jpg",
+    "canvas_id": "ark:/61561/caf046527d4f021c25034314c51de45e/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-caf046527d4f021c25034314c51de45e/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-caf046527d4f021c25034314c51de45e",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "PERAL, FRANCISCO"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0236.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/28746c47f3ed5f3c5fe039c2.jpg",
+      "sha256": "f2c062b7c09b5b8a6ce8787b0d3560d81731b8802a58188e1d8428a3b808d64c",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.1362,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fba11bfa0042f6f28c82d5396ae60fa42e915df34e2ee2738e6564a6badd0c54",
+      "visual_hash": "baa09f5a28b599e650c2edff30224078671a709b197590861cbd14fe03f54ada",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f2c062b7c09b5b8a6ce8787b0d3560d81731b8802a58188e1d8428a3b808d64c",
+    "bytes": 1186906,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/f262395ae265b036cca1baeb.png",
+    "page_id": "f262395ae265b036cca1baeb",
+    "side": "right",
+    "crop_box": [
+      2161,
+      0,
+      4483,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/28746c47f3ed5f3c5fe039c2.jpg",
+    "crop_sha256": "04df755291a8b7a1e9d62de4abdd8e1b0f5b2befc5356e93a4595a2250c23343"
+  }
+}

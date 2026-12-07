@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "977175b2d067d38a7972cbdd76f26e4ff02b4133eb674a8fa50953e5c5b2b48f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "93124f8d002fe350a60b42c8",
+  "page_id": "62e9a223f607f8327f33783f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book. Page 10 of a larger volume.</PhysicalDescription>\n    <Description>Two birth records from Oran, Algeria, dated December 1848. Includes official attestations and signatures.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>10.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 931.</Line>\n        <Line>Abd-el-Kader</Line>\n        <Line>Neffi</Line>\n        <Line>maure.</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c. REPUBLIQUE FRANCAISE. SEINE ET VALLEE.\"/>\n      <RecordEntry date=\"1848-12-13\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le treize décembre</Line>\n          <Line>à quatre heures du soir, devant nous Jean Félix Renaud, lebon</Line>\n          <Line>maire de la ville d'Oran (Algérie) officier de l'état Civil</Line>\n          <Line>est Comparu le sieur Mohamet Neffi, âgé de trente-cinq</Line>\n          <Line>ans, boucher, domicilié et demeurant à Oran rue de Berlin;</Line>\n          <Line>lequel nous a déclaré que ce jour d' huit treize décembre à deux</Line>\n          <Line>heures du matin; il est né dans son habitation un</Line>\n          <Line>enfant du sexe masculin qu'il nous présente de lui</Line>\n          <Line>déclarant, et de dame Haycha Alliel, âgée de dix-neuf</Line>\n          <Line>ans, sans profession son épouse légitime demeurant avec lui,</Line>\n          <Line>Il déclare vouloir donner à l'enfant le prénom de Abd el Kader</Line>\n          <Line>Ces présentation et déclaration faites en présence des sieurs</Line>\n          <Line>Mohamet Alliel, beau-frère du déclarant, âgé de vingt-cinq</Line>\n          <Line>ans, agent de police, demeurant à Oran rue de Berlin,</Line>\n          <Line>et François Charles Louis Mallengier, âgé de trente deux</Line>\n          <Line>ans, boulanger, demeurant à Oran rue Bassano; tous deux</Line>\n          <Line>domiciliés en cette ville. Et lecture faite du présent acte</Line>\n          <Line>de naissance le déclarant a dit ne savoir écrire nous</Line>\n          <Line>officier de l'état-civil avons signé avec les témoins</Line>\n          <Line>Tous parlent français</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Mohamet</Line>\n          <Line>Abd el Kader</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 932.</Line>\n        <Line>Oran</Line>\n        <Line>Midioni</Line>\n        <Line>Israélite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-12-13\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le quatorze décembre à huit</Line>\n          <Line>heures du matin, devant nous Jean Félix Renaud, lebon maire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état-civil; est Comparu,</Line>\n          <Line>le sieur Joseph Midioni, âgé de vingt quatre ans, Négociant, domi-</Line>\n          <Line>cilié et demeurant à Oran rue de Zurich; lequel nous a déclaré que le</Line>\n          <Line>douze décembre Courant à midi, il est né dans son habitation un</Line>\n          <Line>enfant du sexe <Deletion>l'âge</Deletion> masculin qu'il nous présente, de lui déclarant et de</Line>\n          <Line>dame Farhi Ychou, âgée de vingt-deux ans, sans profession son épouse</Line>\n          <Line>légitime demeurant avec lui. Il déclare vouloir donner à l'enfant</Line>\n          <Line>le prénom de Aaron. Ces présentation et déclaration faites en présen-</Line>\n          <Line>ce des sieurs Simon Bedouck, âgé de vingt deux ans, tailleur d'habits</Line>\n          <Line>demeurant à Oran rue d'Austerlitz et Abraham Ylouse, âgé de vingt</Line>\n          <Line>deux ans, Négociant, demeurant à Oran place blanche; tous deux</Line>\n          <Line>domiciliés à Oran. Et lecture faite du présent acte de naissance</Line>\n          <Line>les Comparans parlant français ont signé avec nous officier de</Line>\n          <Line>l'état-civil. Approuvé la coteau d'un mot le Maire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Joseph Midioni</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud</Line>\n          <Line>Lebouc</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/62e9a223f607f8327f33783f.png",
+    "sha256": "977175b2d067d38a7972cbdd76f26e4ff02b4133eb674a8fa50953e5c5b2b48f",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.13472,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "cbeb438fb56b7d09142353629a631f1528385d1f7867d19f1eed188c1be95186",
+    "visual_hash": "6abda09d11ea53ac2d3326d72c03fc5ff3a77f38c818aded7806a94d5015d359",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.1063246250269,
+  "load_seconds": 2.1916657910333015,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 2471100416,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1349,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b8db9191509d15b40ee42cef",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0339.jpg",
+    "canvas_id": "ark:/61561/1be1ef05c34fae4c26f28a6ff83cf70a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1be1ef05c34fae4c26f28a6ff83cf70a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1be1ef05c34fae4c26f28a6ff83cf70a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "LABADIE, JEAN"
+    },
+    "declared_width": 4479,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0339.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4479,
+    "info_height": 3104,
+    "width": 4479,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/b8db9191509d15b40ee42cef.jpg",
+      "sha256": "00910be392f124449488fb2e679c0095d7ce4f600aad6af7f5d1ce9d321088d9",
+      "width": 4479,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.125656,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "041294e9f4b3f759d12d2ca6b0464b6c9138edaf31a8fb9617646804e83ca6dd",
+      "visual_hash": "4c40e22fc1185c04c757f07a694711c661759fc2bef5951aaa46a69a5051eda1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "00910be392f124449488fb2e679c0095d7ce4f600aad6af7f5d1ce9d321088d9",
+    "bytes": 1162053,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/62e9a223f607f8327f33783f.png",
+    "page_id": "62e9a223f607f8327f33783f",
+    "side": "right",
+    "crop_box": [
+      2159,
+      0,
+      4479,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/b8db9191509d15b40ee42cef.jpg",
+    "crop_sha256": "977175b2d067d38a7972cbdd76f26e4ff02b4133eb674a8fa50953e5c5b2b48f"
+  }
+}

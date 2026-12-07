@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "181841216853729e050ff42e7bd25e57c684182785b04902afe76b0dcd12fa63",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b9bb1cdcbd3220fe2b05ecde",
+  "page_id": "27d41ce7cb978d20eabcaa3a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single sheet of paper, handwritten entries in ink.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 925</Line>\n        <Line>Maria</Line>\n        <Line>Cigoso</Line>\n        <Line>Epagnolo</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-02-21\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante huit Jeudi trois heures</Line>\n          <Line>du matin, devant nous André Frère, premier adjoint au maire</Line>\n          <Line>de la ville d'Oran, algérie, délégué pour remplir les fonctions</Line>\n          <Line>d'officier d'Etat civil, et Comparait devant Salvador Cigoso, natif</Line>\n          <Line>de Regalis Espagne, journalier, âgé de vingt neuf ans, domicilié</Line>\n          <Line>et demeurant à la maison de Marguerite Joubourg d'Oran, lequel</Line>\n          <Line>nous a déclaré qu'il y était venu faire un travail de deux heures et qu'il</Line>\n          <Line>demanderait à être mis dans son habitation comme facteur de cuisine</Line>\n          <Line>publique premier de l'usine d'Oran, devant Maria Ferrandis,</Line>\n          <Line>notaire du même lieu, lequel a déclaré ne pas avoir reçu de lui, et</Line>\n          <Line>pourquoi il a demandé à être mis dans son habitation comme facteur de cuisine</Line>\n          <Line>premier de l'usine Ferrandis, fille de l'ancien, journalier, âgé</Line>\n          <Line>de vingt ans, domicilié à Oran rue de la Couronne, 2, et Robert</Line>\n          <Line>Stiles, journalier, âgé de vingt six ans, domicilié à Oran rue de l'usine</Line>\n          <Line>de la Couronne, 2, et lui a fait la déclaration ci-dessus faite et comparut</Line>\n          <Line>avec les autres témoins et fut reçu en partie parmi eux.</Line>\n          <Line>Albany</Line>\n          <Line>Le adjoint Delorme</Line>\n          <Line>Y Fricot</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 926.</Line>\n        <Line>Henri Jean</Line>\n        <Line>Pierre.</Line>\n        <Line>Orbary.</Line>\n        <Line>François.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-02-21\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante huit, cinq heures du matin,</Line>\n          <Line>devant nous André Frère, premier adjoint au maire de la ville d'Oran, algérie,</Line>\n          <Line>délégué pour remplir les fonctions d'officier d'état civil, et</Line>\n          <Line>comparut devant Louis Orbary, natif de Tunisie, et demeurant</Line>\n          <Line>à Oran rue de la Couronne, 2, et qui a déclaré qu'il était venu faire un</Line>\n          <Line>travail de deux heures et qu'il demandait à être mis dans son</Line>\n          <Line>habitation comme facteur de cuisine, et que nous, présents, cédant à son</Line>\n          <Line>désir, l'avons reçu en partie parmi eux.</Line>\n          <Line>Pour le maire Empeka</Line>\n          <Line>Le adjoint Delorme,</Line>\n          <Line>Pierre</Line>\n          <Line>Y Fricot</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/27d41ce7cb978d20eabcaa3a.png",
+    "sha256": "181841216853729e050ff42e7bd25e57c684182785b04902afe76b0dcd12fa63",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.068069,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c92b75593151ab9a54f80d3416c1b504229ca466a28cda4ad7341e4b2269820f",
+    "visual_hash": "747c531143935d0d1d649943615d80caa3f23831eb5799554ade8574c474ecee",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.94968449999942,
+  "load_seconds": 2.120813083001849,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2486747136,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1011,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c40155fef3d7250534c443d0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0011.jpg",
+    "canvas_id": "ark:/61561/15be8e3d4e0c19624dcef818d83dba33/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-15be8e3d4e0c19624dcef818d83dba33/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-15be8e3d4e0c19624dcef818d83dba33",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "TIGOSA, MARIA"
+    },
+    "declared_width": 4482,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0011.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4482,
+    "info_height": 3104,
+    "width": 4482,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/c40155fef3d7250534c443d0.jpg",
+      "sha256": "87bbb4568f41b9cf171c4dd428ec7105899e7525deca8e1fcbee60c804382dea",
+      "width": 4482,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.065216,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0747701bf737112eee8bc72a55ff8be0ebb1b378e1e7df220acd4cffd8c27384",
+      "visual_hash": "45c314dfe8e4b7a967cc521a1dfe5693fd72c9d160a61aadaf5d5ce4a25dca5b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "87bbb4568f41b9cf171c4dd428ec7105899e7525deca8e1fcbee60c804382dea",
+    "bytes": 782202,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/27d41ce7cb978d20eabcaa3a.png",
+    "page_id": "27d41ce7cb978d20eabcaa3a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2321,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/c40155fef3d7250534c443d0.jpg",
+    "crop_sha256": "181841216853729e050ff42e7bd25e57c684182785b04902afe76b0dcd12fa63"
+  }
+}

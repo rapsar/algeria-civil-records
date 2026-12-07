@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0a1ac2d7e994b990f7363a80755967ce1dad702a7b0c5e6316c4dd0a501664b3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "706c467f92230e1717ceb827",
+  "page_id": "2728d62955d9c77e874fe1b1",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Page 179.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated November 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>179</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 706</Line>\n        <Line>Elie Jean</Line>\n        <Line>Marie Constant.</Line>\n        <Line>Voetel</Line>\n        <Line>François</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-19\">\n        <Paragraph>\n          <Line>Lundi huit cent quarante neuf, en le onze novembre à neuf heures Vingt</Line>\n          <Line>Minutes du Matin, Devant Nous Jean Felix Lebon Maire de la Ville</Line>\n          <Line>d'Oran (Algérie) Officier de l'Etat Civil, Sont comparus les Sieurs Auguste Pierre</Line>\n          <Line>Siquroli, agé de trente ans, employé et domicilié à Oran rue Philippe, et</Line>\n          <Line>Jacques Léopold Ferdinand Thiéry, agé de Vingt Sept ans, employé et domicilié</Line>\n          <Line>à l'hôpital Civil d'Oran, les Quels Nous ont déclaré Que Le Nommé</Line>\n          <Line>Elie Jean Marie Constant VOETEL, agé de trente huit ans, né</Line>\n          <Line>à Alberte, Arrondissement de Piconne, Département de la Somme, Proprié-</Line>\n          <Line>taire, est décédé à l'hôpital Civil d'Oran le Jour d'hier dix novembre</Line>\n          <Line>Courant à deux heures du Soir en lecture faite du Present acte</Line>\n          <Line>de décès, les Comparans ont Signé avec Nous Officier de l'Etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>A Lagnel L. Thiéry</Line>\n          <Line>P. F. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 707</Line>\n        <Line>Antoinette</Line>\n        <Line>Caroline</Line>\n        <Line>Cabrifon.</Line>\n        <Line>Française.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-19\">\n        <Paragraph>\n          <Line>Lundi huit cent quarante neuf en le onze novembre à Neuf heures trente</Line>\n          <Line>Minutes du Matin, Devant Nous Jean Felix Lebon Maire de la</Line>\n          <Line>Ville d'Oran (Algérie) Officier de l'Etat civil, Sont comparus Les Sieurs Maurice</Line>\n          <Line>Bernard agé de Soixante ans, Entreprenant des Substructions, domicilié à</Line>\n          <Line>Oran rue Philippe et Jean Jacques Stacconi, agé de trente cinq ans, contrôleur</Line>\n          <Line>des revenus Municipaux domicilié à Oran rue Mesnil-Ribis, les Quels</Line>\n          <Line>Nous ont déclaré Que la Nommée Antoinette Caroline CABRIFON,</Line>\n          <Line>épouse de Benjamin Carvin, né à Toulouse, Département de la haute</Line>\n          <Line>Garonne, agée de Vingt-cinq ans Sans autres renseignemens, est décédée</Line>\n          <Line>à l'hospice Civil d'Oran, le Jour d'hier dix novembre Courant à trois heures</Line>\n          <Line>du Matin, en lecture faite du Present acte de décès les Comparans ont</Line>\n          <Line>Signé avec Nous Officiers de l'Etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J.D. Timonery</Line>\n          <Line>P. F. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/2728d62955d9c77e874fe1b1.png",
+    "sha256": "0a1ac2d7e994b990f7363a80755967ce1dad702a7b0c5e6316c4dd0a501664b3",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.105011,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "19a63822890a485dd425baafe8946016520865079f60034b90a78d3e0fa08ff1",
+    "visual_hash": "2f6e07eeb1e7e5078cbb2d9b9dd86ee6b982e1ba11dfbd90369e89d61ca8a6ba",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.81846437504282,
+  "load_seconds": 2.0508225000230595,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1676263424,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1040,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5cf94c43ffd84ba73195fee4",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0226.jpg",
+    "canvas_id": "ark:/61561/d6a1513bc09b6b1c317ad19c2980f5c1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d6a1513bc09b6b1c317ad19c2980f5c1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d6a1513bc09b6b1c317ad19c2980f5c1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "CABRIFON, ANTOINETTE, CAROLINE"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0226.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/5cf94c43ffd84ba73195fee4.jpg",
+      "sha256": "dad758a4e86a99aeb7a092478f664d1ad5ddc54409f595235d90c775524a9d18",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.092041,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "1fdbaede53d9a3ed83b9984c202469290a46d2999022eda61472893a794ee4ef",
+      "visual_hash": "460cee6cb8d1d6273ae7bf68dd145b8f0dbfcd286834edc00e36a500e47f0945",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "dad758a4e86a99aeb7a092478f664d1ad5ddc54409f595235d90c775524a9d18",
+    "bytes": 1048153,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/2728d62955d9c77e874fe1b1.png",
+    "page_id": "2728d62955d9c77e874fe1b1",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4313,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/5cf94c43ffd84ba73195fee4.jpg",
+    "crop_sha256": "0a1ac2d7e994b990f7363a80755967ce1dad702a7b0c5e6316c4dd0a501664b3"
+  }
+}

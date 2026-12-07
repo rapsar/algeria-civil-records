@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ad8cfd18e587df571dd6001b892e9e166fc985cdf66fe11b3244d5570bc66ed1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d31d39ef12d91e850bfefb1d",
+  "page_id": "ed481d1453247c940361d36d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2025.</Line>\n        <Line>Victorine</Line>\n        <Line>Gibal</Line>\n        <Line>française</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-21\">\n        <Paragraph>\n          <Line>L'An mil huit cent quarante neuf, le vingt et un novembre</Line>\n          <Line>à midi, vingt minutes, devant nous Jean Felix Renard, <Emphasis type=\"underline\">notaire</Emphasis></Line>\n          <Line>maire de la Ville d'Oran, Algérie, officier de l'Etat civil, sont</Line>\n          <Line>comparus les Sieurs François Gibal, coiffeur, âgé de quarante</Line>\n          <Line>cinq ans, domicilié et demeurant à Oran, place de la Mairie,</Line>\n          <Line>et Charles Gabriel Lemarchand, praticien, âgé de vingt sept</Line>\n          <Line>ans, domicilié et demeurant au même lieu quels précèdent</Line>\n          <Line>lesquels nous ont déclaré que la Nommée Victorine Gibal</Line>\n          <Line>née à Orano, âgé de Vingt-trois mois, fille légitime</Line>\n          <Line>du premier déclarant et de Dame Victorine Sual,</Line>\n          <Line>et décédée hier Vingt novembre courant à onze</Line>\n          <Line>heures du soir, à l'âge susdit, au domicile sus-ecrit</Line>\n          <Line>et mise place de la Mairie, et lesdites</Line>\n          <Line>parties du présent acte de décès, les déclarant</Line>\n          <Line>ont signé avec nous officier de l'Etat-civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renard (Cachet)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2026.</Line>\n        <Line>Diego</Line>\n        <Line>Caminselli</Line>\n        <Line>Espagnol</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-21\">\n        <Paragraph>\n          <Line>L'An mil huit Cent quarante neuf, le Vingt et un</Line>\n          <Line>Novembre, à midi trente minutes du matin, devant nous</Line>\n          <Line>Jean Felix Renard, notaire, mairie de la Ville d'Oran,</Line>\n          <Line>Algérie, officier de l'Etat-civil, Sont comparus les</Line>\n          <Line>Sieurs Joseph Varon, menuisier, âgé de vingt et un</Line>\n          <Line>ans, domicilié et demeurant à Oran, rue de la mairie</Line>\n          <Line>et Philippe, hygiéniste, menuisier âgé de trente quatre</Line>\n          <Line>ans, domicilié et demeurant à Oran, rue Napoléon,</Line>\n          <Line>lesquels parlant français, nous ont déclaré que le nommé</Line>\n          <Line>Diego, Caminselli, né à Muta (Espagne) âgé de</Line>\n          <Line>quinze ans, moyen, fils légitime de Salvador Caminselli</Line>\n          <Line>quidé, et de feu Inocatine Inocaras, en décédé à l'âge de</Line>\n          <Line>sept ans d'hui Vingt et un novembre courant, à neuf</Line>\n          <Line>heures du matin, au domicile sus-écrit, place du colisée à</Line>\n          <Line>Oran, et lesdites parties du présent acte déclarés les comparants ont signé avec</Line>\n          <Line>nous officier d'Etat-civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renard (Cachet)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/ed481d1453247c940361d36d.png",
+    "sha256": "ad8cfd18e587df571dd6001b892e9e166fc985cdf66fe11b3244d5570bc66ed1",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.180756,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ce2cda36392ea16cdd96b3baffac7633420aa5586f38c0375cda645dca11dec6",
+    "visual_hash": "7f4a707af3687a94fa4d5275a3177a5dd43b729c0ee8fb3d601941dd508fb9ae",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.344419791013934,
+  "load_seconds": 2.156018999987282,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1007370240,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1114,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2df0849f376e4312085c1a76",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0093.jpg",
+    "canvas_id": "ark:/61561/4adb5d5c1e4b482fb17d18e4a86e190a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4adb5d5c1e4b482fb17d18e4a86e190a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4adb5d5c1e4b482fb17d18e4a86e190a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "DRAY, MOUCHI"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0093.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/2df0849f376e4312085c1a76.jpg",
+      "sha256": "1208e6a7a0ddeac7966cb3b425a3bdf4e65d6db4b093a4df4258a82e80336461",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.152374,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ddd32004d7b532e2239046d1239032edb05accfc55982371312e458777c2ecbd",
+      "visual_hash": "8bb5cf2af88dec67f0e757ea96b148b9c9c2a0c0cc3792c876c57351687b3e7f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1208e6a7a0ddeac7966cb3b425a3bdf4e65d6db4b093a4df4258a82e80336461",
+    "bytes": 1044889,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/ed481d1453247c940361d36d.png",
+    "page_id": "ed481d1453247c940361d36d",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/2df0849f376e4312085c1a76.jpg",
+    "crop_sha256": "ad8cfd18e587df571dd6001b892e9e166fc985cdf66fe11b3244d5570bc66ed1"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "865c3a29e1860acb3cd37e3a435246cc02722b7e3bd5e045509211c4f9ae393c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c16827d8009a87896cc9f039",
+  "page_id": "683fc9610e5a5ec32e872fbd",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>39</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1317</Line>\n        <Line>Joseph</Line>\n        <Line>Goupil</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-06\">\n        <Paragraph>\n          <Line>L’an mil huit Cent Cinquante, le six Décembre</Line>\n          <Line>à neuf heures et demie du matin, Devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, Adjoint délégué pour remplir les fonctions de</Line>\n          <Line>maire et d’officier de l’Etat civil de la Ville d’Oran, sont com-</Line>\n          <Line>parus les Suivrs Antoine Bonucci, âgé de Vingt cinq ans,</Line>\n          <Line>Sergeant Infanterie major à l’hôpital militaire d’Oran,</Line>\n          <Line>et Georges Victor Bonastre, âgé de Vingt quatre ans,</Line>\n          <Line>Caporal Infanterie major au dit hôpital, tous deux y</Line>\n          <Line>demeurant, lesquels nous ont déclaré que le nommé</Line>\n          <Line>Joseph Goupil, âgé de Vingt six ans, Natif de</Line>\n          <Line>Bouzay, département d’Indre et Loire, fils de Jo-</Line>\n          <Line>seph et de Magdeleine Lepivier, Chasseur au 11me</Line>\n          <Line>légier, 2me Bataillon, 2me Comp., est décédé le</Line>\n          <Line>Cinquième courant à huit heures du matin</Line>\n          <Line>à l’hôpital militaire Sardit. Et lecture</Line>\n          <Line>faite du présent acte de décès, les Comparants</Line>\n          <Line>ont reçué avec nous officier de l’Etat Civil.</Line>\n          <Line>L’Adjoint délégué</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Bonastre</Line>\n          <Line>Edouard</Line>\n          <Line>Leroy</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1318</Line>\n        <Line>Jean Baptiste Alexandre</Line>\n        <Line>Foray</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-06\">\n        <Paragraph>\n          <Line>L’an mil huit Cent Cinquante le six Décembre</Line>\n          <Line>à dix heures du matin, Devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, Adjoint délégué pour remplir les fon-</Line>\n          <Line>tions de maire et d’officier de l’Etat civil de la Ville</Line>\n          <Line>d’Oran, sont comparus les nommés Emmanuel Van</Line>\n          <Line>der Meulen, âgé de trente cinq ans, Tailleur de pierres, do-</Line>\n          <Line>micilié et demeurant à Marguentah, faubourg d’Oran, et</Line>\n          <Line>Louis Videau, âgé de Quarante cinq ans, menuisier</Line>\n          <Line>domicilié et demeurant à la Senia, Banlieue d’Oran, les</Line>\n          <Line>quels nous ont déclaré que le nommé Jean Baptiste</Line>\n          <Line>Alexandre Foray, âgé de Vingt neuf ans, Natif</Line>\n          <Line>de Tramel / Aube / Domestique, Veuf, fils de</Line>\n          <Line>Nicolas Cyrille, et de Sophie Scholastique Chapelot,</Line>\n          <Line>est décédé hier cinq courant à midi, en son domi-</Line>\n          <Line>cile à Marguentah. Lecture faite du présent acte</Line>\n          <Line>de décès, les Comparants ont signé avec nous</Line>\n          <Line>officier de l’Etat civil.</Line>\n          <Line>L’Adjoint délégué</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Vandermeulen</Line>\n          <Line>Edouard</Line>\n          <Line>Leroy</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/683fc9610e5a5ec32e872fbd.png",
+    "sha256": "865c3a29e1860acb3cd37e3a435246cc02722b7e3bd5e045509211c4f9ae393c",
+    "width": 2239,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.171417,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "28dbd7b204e095954096edfc33f9587a1be645d4cd77fc813153ea2746473de2",
+    "visual_hash": "6edb504f439904f888b62b5d00609197cb242e5a5daff534f0060e57a611a2d2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.431136916000014,
+  "load_seconds": 1.9993085410001186,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2366914560,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1207,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f1b53cd38799817c576a15cd",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0676.jpg",
+    "canvas_id": "ark:/61561/822b1219d6ff16cc9eccff75dd416b37/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-822b1219d6ff16cc9eccff75dd416b37/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-822b1219d6ff16cc9eccff75dd416b37",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "RAKIA BENT BEN AOUNA"
+    },
+    "declared_width": 4317,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0676.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4317,
+    "info_height": 3168,
+    "width": 4317,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/f1b53cd38799817c576a15cd.jpg",
+      "sha256": "0173896f1dfa8e97b9db78926dbe4e16989f6078ba158220c9d5c13ac34b9798",
+      "width": 4317,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.190781,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7f93ae022d4d3022ac3b14716186747d59fa0700111332377ee572ff585eebe7",
+      "visual_hash": "02c3851067b7b4684019356534258ae91f49806fbf82c0fecebfa46f30d447b8",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "0173896f1dfa8e97b9db78926dbe4e16989f6078ba158220c9d5c13ac34b9798",
+    "bytes": 1171402,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/683fc9610e5a5ec32e872fbd.png",
+    "page_id": "683fc9610e5a5ec32e872fbd",
+    "side": "right",
+    "crop_box": [
+      2078,
+      0,
+      4317,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/f1b53cd38799817c576a15cd.jpg",
+    "crop_sha256": "865c3a29e1860acb3cd37e3a435246cc02722b7e3bd5e045509211c4f9ae393c"
+  }
+}

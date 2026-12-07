@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "cc8c6442cfe652436983ea400c21efeeb18780df9742c6d845174910a984e5f4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d56141cccff83515c80e1208",
+  "page_id": "47b406c67797a62b83bc0c8c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage declarations recorded by the Mairie of Oran, Algeria, on December 12 and 13, 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry date=\"1859-12-12\">\n        <Heading type=\"other\">\n          <Line>N° 929.</Line>\n          <Line>Jean Labadie</Line>\n          <Line>français.</Line>\n          <Line>+ Célibataire</Line>\n          <Line>Le Maire</Line>\n          <Line>P. J. Renaud (Lébon)</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le douze décembre à deux heures</Line>\n          <Line>du soir, devant nous Jean Félix Renaud, lebon maire de la ville</Line>\n          <Line>d'Oran (algérie) officier de l'état civil, est comparu, le sieur Jean</Line>\n          <Line>Labadie, agé de vingt-neuf ans, célibataire, Cochet, domicilié et demeurant</Line>\n          <Line>à Oran rue Bouquenou; lequel nous a déclaré que ce jour d'hui à huit heures</Line>\n          <Line>et demie du matin la nommée Maria Francisca Segura, âgée de vingt-</Line>\n          <Line>neuf ans, domestique domiciliée et demeurant même maison que le</Line>\n          <Line>déclarant, est accouchée en son domicile d'un enfant du sexe</Line>\n          <Line>masculin qu'il nous présente, se reconnaissant en être le père</Line>\n          <Line>et auquel il déclare vouloir donner le prénom de Jean. Ces</Line>\n          <Line>présentation et déclaration faites en présence des Sieurs</Line>\n          <Line>Guillaume Marty, agé de trente six ans, cultivateur, domicilié</Line>\n          <Line>et demeurant à Oran rue Baquenou, et Jose Balaguez, agé de vingt</Line>\n          <Line>deux ans, marin, domicilié et demeurant à Oran rue de la</Line>\n          <Line>marine. Et lecture faite du présent acte de naissance les</Line>\n          <Line>Comparans ont dit ne savoir écrire nous officier de</Line>\n          <Line>l'état-civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. J. Renaud (Lébon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>le onze décembre courant</Line>\n        <Line>à onze heures du soir</Line>\n        <Line>Le Maire</Line>\n        <Line>P. J. Renaud (Lébon)</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-12-13\">\n        <Heading type=\"other\">\n          <Line>N° 930.</Line>\n          <Line>Miguel</Line>\n          <Line>Matos</Line>\n          <Line>expagnol</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le treize décembre à deux heures</Line>\n          <Line>du soir, devant nous Jean Félix Renaud, lebon maire de la ville</Line>\n          <Line>d'Oran (algérie) officier de l'état-civil; est comparu, le dame</Line>\n          <Line>Sebastiana Noguera, âgée de cinquante-six ans, blanchisseuse,</Line>\n          <Line>domiciliée et demeurant à Oran rue Mont Thabor, veuve de Jose</Line>\n          <Line>Saragosa, laquelle nous a déclaré que la nommée Isabel Gal-</Line>\n          <Line>lego, âgée de vingt-sept ans, couturière, domiciliée et demeurant</Line>\n          <Line>à Oran rue Mont Thabor, veuve de Jose Matos, et Cousine de</Line>\n          <Line>la déclarante; est accouchée en son domicile d'un enfant du sexe</Line>\n          <Line>masculin qui nous est présenté auquel on déclare vouloir donner</Line>\n          <Line>à l'enfant le prénom de Miguel. Ces présentation et déclaration</Line>\n          <Line>faites en présence des Sieurs Juan Perez, agé de vingt-neuf ans, por-</Line>\n          <Line>tant cultivateur, demeurant route de la Sénia;</Line>\n          <Line>tous deux domiciliés à Oran. Et lecture faite du présent</Line>\n          <Line>acte de naissance les comparants et les Comparans</Line>\n          <Line>officiers de l'état-civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. J. Renaud (Lébon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/47b406c67797a62b83bc0c8c.png",
+    "sha256": "cc8c6442cfe652436983ea400c21efeeb18780df9742c6d845174910a984e5f4",
+    "width": 2319,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.128525,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "7962cb2e0fdd1963309be34d994878807859d9135c982a04640d7dafb810754e",
+    "visual_hash": "322cde265085f6f9f8c8f1620ada48bf18a1bdb31244c059ebc96d33dcadc302",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.19151462498121,
+  "load_seconds": 2.1916657910333015,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2471100416,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1264,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b8db9191509d15b40ee42cef",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0339.jpg",
+    "canvas_id": "ark:/61561/1be1ef05c34fae4c26f28a6ff83cf70a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1be1ef05c34fae4c26f28a6ff83cf70a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1be1ef05c34fae4c26f28a6ff83cf70a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "LABADIE, JEAN"
+    },
+    "declared_width": 4479,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0339.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4479,
+    "info_height": 3104,
+    "width": 4479,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/b8db9191509d15b40ee42cef.jpg",
+      "sha256": "00910be392f124449488fb2e679c0095d7ce4f600aad6af7f5d1ce9d321088d9",
+      "width": 4479,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.125656,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "041294e9f4b3f759d12d2ca6b0464b6c9138edaf31a8fb9617646804e83ca6dd",
+      "visual_hash": "4c40e22fc1185c04c757f07a694711c661759fc2bef5951aaa46a69a5051eda1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "00910be392f124449488fb2e679c0095d7ce4f600aad6af7f5d1ce9d321088d9",
+    "bytes": 1162053,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/47b406c67797a62b83bc0c8c.png",
+    "page_id": "47b406c67797a62b83bc0c8c",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2319,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/b8db9191509d15b40ee42cef.jpg",
+    "crop_sha256": "cc8c6442cfe652436983ea400c21efeeb18780df9742c6d845174910a984e5f4"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a0497be34455437eda4d5ff754c1fbb0fdd32f86c05cd344c4f87681c4572923",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "bca7b8d5e00fa5639cd75bb7",
+  "page_id": "1109be5a63ae2aa8192aca62",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage declarations recorded in Oran, Algeria, on March 21, 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry date=\"1849-03-21\">\n        <Heading type=\"other\">\n          <Line>No 205</Line>\n          <Line>Mord Kaï</Line>\n          <Line>El Hanoui</Line>\n          <Line>Marie Indigine</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, lundi 21 mars, à</Line>\n          <Line>huit heures du matin, devant nous, Jean Félix Renaud Lebon,</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil, accompagné</Line>\n          <Line>Abraham El Hanoui, marchand d'offres, âgé de quarante</Line>\n          <Line>deux ans, domicilié et demeurant à Oran, rue du Rempart</Line>\n          <Line>lequel nous a déclaré que le jour d'avant hier, à huit heures</Line>\n          <Line>du matin, il est né en son domicile, sis rue du Rempart, un</Line>\n          <Line>enfant de sexe masculin, qu'il nous présente, et auquel il</Line>\n          <Line>déclare vouloir donner le prénom de Mord Kaï, déclarant l'avoir eu</Line>\n          <Line>de dame Néphima Ommar, sans profession, âgée de vingt</Line>\n          <Line>huit ans, son épouse, demeurant avec lui, les dites présentation</Line>\n          <Line>et déclaration faite en présence des sieurs Mimoun Ahmed,</Line>\n          <Line>âgé de cinquante cinq ans, tailleur, demeurant rue Napoléon,</Line>\n          <Line>et Mouhdi Darmon, âgé de vingt un ans, tailleur demeurant</Line>\n          <Line>rue Kieberg, tous deux domiciliés à Oran. Et, lecture faite</Line>\n          <Line>du présent acte de naissance, les comparant par l'acte</Line>\n          <Line>français ont signé avec nous, officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>295</Line>\n        <Line>113</Line>\n        <Line>113</Line>\n        <Line>113</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-03-21\">\n        <Heading type=\"other\">\n          <Line>No 206</Line>\n          <Line>Mohammed</Line>\n          <Line>Baba Ali</Line>\n          <Line>Toure</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, lundi 21 mars, à huit</Line>\n          <Line>trois quarts du matin, devant nous Jean Félix Renaud Lebon,</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil, a comparu le</Line>\n          <Line>suis Baba Ali, propriétaire, âgé de soixante ans, demeurant</Line>\n          <Line>à Oran, lequel nous a déclaré que le jour d'avant hier, à onze heures</Line>\n          <Line>du soir, il est né en son domicile, sis rue de la Mosquée, un enfant</Line>\n          <Line>de sexe masculin, qu'il nous présente, et auquel il déclare vouloir</Line>\n          <Line>donner le prénom de Mohammed, déclarant l'avoir eu de dame</Line>\n          <Line>Alidja Kriki, sans profession, âgée de dix huit ans, son</Line>\n          <Line>épouse, demeurant avec lui, les dites présentation et déclaration</Line>\n          <Line>faite en présence des sieurs Mohammed Mustapha, âgé de cinquante</Line>\n          <Line>sept ans, sans profession, demeurant rue de la Mosquée, et Mohammed</Line>\n          <Line>Kansour, âgé de soixante ans, Khezzan de la Mosquée, et demeurant</Line>\n          <Line>tous deux domiciliés à Oran. Et, lecture faite du présent acte de nais-</Line>\n          <Line>sance le premier timbre a déclaré ne pouvoir écrire, les autres comparant</Line>\n          <Line>ont signé avec nous, officier de l'état civil, et lesquels Joseph Salas</Line>\n          <Line>integraillé en acte. Marie</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>9x10</Line>\n        <Line>100</Line>\n        <Line>100</Line>\n        <Line>100</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/1109be5a63ae2aa8192aca62.png",
+    "sha256": "a0497be34455437eda4d5ff754c1fbb0fdd32f86c05cd344c4f87681c4572923",
+    "width": 2319,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.201324,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "7ee285d7dbaafb5dbf166357a8fd9f8b58cc18cf0ae3c7bcdaf76803f4c1b070",
+    "visual_hash": "5542f6cd731d055e41030680efd3f193aff7e79fd6815857a2473dea20c10dcf",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 50.960241792025045,
+  "load_seconds": 2.375769999984186,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 898662400,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1310,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2b61baee4c28adbbf7539dc9",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0144.jpg",
+    "canvas_id": "ark:/61561/4710e3e03ac431a71c3d7381b1330ee9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4710e3e03ac431a71c3d7381b1330ee9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4710e3e03ac431a71c3d7381b1330ee9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "EL KANOUI, MORDKAI"
+    },
+    "declared_width": 4479,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0144.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4479,
+    "info_height": 3104,
+    "width": 4479,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/2b61baee4c28adbbf7539dc9.jpg",
+      "sha256": "488881dec8fb110abe6fa16dcc35ee04c7ff51758b31b9023954ba4b30879193",
+      "width": 4479,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.227539,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2d4c33989485a91981525964b00e73fa33bcb8e7a5f8d8526efc8a48c3c18fbd",
+      "visual_hash": "11eb8e370e6c47a66fdbbedcde500d7abbc681fb405dcaa7f5c9d7299f8ddd05",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "488881dec8fb110abe6fa16dcc35ee04c7ff51758b31b9023954ba4b30879193",
+    "bytes": 1306973,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/1109be5a63ae2aa8192aca62.png",
+    "page_id": "1109be5a63ae2aa8192aca62",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2319,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/2b61baee4c28adbbf7539dc9.jpg",
+    "crop_sha256": "a0497be34455437eda4d5ff754c1fbb0fdd32f86c05cd344c4f87681c4572923"
+  }
+}

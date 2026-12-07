@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d5d541fcfa8fb9cbf69b129a3ae968463b3260c8b214c3c93d4b3825899f696f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "74ed37a0187b35f2cdc0a38f",
+  "page_id": "aa781ff92a8a337b9659c6bb",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1918. Entries N° 2231 and N° 2232.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <FolioNumber>14 f° 42.</FolioNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2231.</Line>\n        <Line>Ceresa</Line>\n        <Line>Quisito</Line>\n        <Line>Spagnol</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1918-12-20\">\n        <Paragraph>\n          <Line>L’an mil huit cent quarante neuf le vingt Décembre, à trois heures</Line>\n          <Line>de relevée, devant nous Jean Félix Benoît Lebon, Maire de la Ville</Line>\n          <Line>d’Oran, Algérie, Officier de l’Etat civil, Sont comparus les Sieurs</Line>\n          <Line>Promisio Marco, Journalier, âgé de Trente quatre ans, do-</Line>\n          <Line>micilié et demeurant à Oran, place Nemoart, et Vincent Gonzalès</Line>\n          <Line>Journalier, âgé de Vingt deux ans, domicilié et demeurant à Oran,</Line>\n          <Line>Rue de Moscou, lesquels, parlant français, nous ont</Line>\n          <Line>déclaré que hier 20 <Emphasis type=\"underline\">d</Emphasis>’<Emphasis type=\"underline\">n</Emphasis> 1918 Décembre à cinq heures</Line>\n          <Line>du Soir, la nommée <Emphasis type=\"bold\">Ceresa Quisito</Emphasis> née à <Emphasis type=\"underline\">Albatera</Emphasis> (Es-</Line>\n          <Line>pagne), fille légitime de Pedro Quinto et de <Emphasis type=\"underline\">Dame</Emphasis> Josefa Segura,</Line>\n          <Line>est décidée à l’âge de trois ans et six mois, au Domicile de ses Père</Line>\n          <Line>et Mère, Rue de Berlin ; Et lecture faite du présent acte de</Line>\n          <Line>décès, les déclarants ont dit ne savoir écrire ; Nous, Officier de</Line>\n          <Line>l’Etat Civil avons signé. =</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>D. F. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2232</Line>\n        <Line>Théodore</Line>\n        <Line>Schneider.</Line>\n        <Line>Prussien</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1918-12-21\">\n        <Paragraph>\n          <Line>L’an mil huit cent quarante neuf, le vingt un Décembre à huit</Line>\n          <Line>heures du matin, devant nous Jean Félix Benoît Lebon, Maire de la Ville</Line>\n          <Line>d’Oran, Algérie, Officier de l’Etat civil, Sont comparus les Sieurs Louis Grault</Line>\n          <Line>Infirmier major, âgé de Vingt cinq ans, domicilié et demeurant à</Line>\n          <Line>Hôpital Militaire d’Oran, 1 Louis Gaulché, Soldat de première classe, âgé de</Line>\n          <Line>Vingt six ans, domicilié et demeurant au même lieu que le précédent,</Line>\n          <Line>lesquels nous ont déclaré que le Dijikt du mois d’Octobre dernier à Neuf</Line>\n          <Line>heures du Soir, le nommé <Emphasis type=\"bold\">Théodore Schneider</Emphasis> justicier à la Cin-</Line>\n          <Line>quième Compagnie du deuxième Bataillon du premier régiment</Line>\n          <Line>de la Légion étrangère, fils de feu Antonine et de Dame</Line>\n          <Line>Marguerite Sent, né à Wismansdorf (Prusse) est décédé</Line>\n          <Line>à l’âge de vingt six ans à l’hôpital militaire d’Oran.</Line>\n          <Line>Et lecture faite du présent acte de décès, les Comparants ont</Line>\n          <Line>signé avec nous Officier de l’Etat civil. =</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>D. F. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/aa781ff92a8a337b9659c6bb.png",
+    "sha256": "d5d541fcfa8fb9cbf69b129a3ae968463b3260c8b214c3c93d4b3825899f696f",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.133148,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f0424df899cdac95160845b48cc84c7fb79fef2a5ef8e9aa162a97c4d8119c77",
+    "visual_hash": "c23c62e3091515f53936f643f76e09653a0183a87bd1fba6d2ec457aeaa56b54",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.16772237495752,
+  "load_seconds": 2.539174792007543,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1714388992,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1219,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b267fa9a6614b3640bdc44d2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0146.jpg",
+    "canvas_id": "ark:/61561/92fbd8f5b6d63c78b5e07fb5f44321e4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-92fbd8f5b6d63c78b5e07fb5f44321e4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-92fbd8f5b6d63c78b5e07fb5f44321e4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "QUINTO, TERESA"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0146.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/b267fa9a6614b3640bdc44d2.jpg",
+      "sha256": "750f1c169c763db5fa198292882f6654aa4e9518e49cff5f5729354ed98493d7",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.13353,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6170485584623ee82574d84c41f3c54c982989eabe306ad94c18d4be57e87515",
+      "visual_hash": "29b419b17f8b3d64b52f99cc2b2c5f013ec6afaf41f93ea79d672b4e0948ef91",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "750f1c169c763db5fa198292882f6654aa4e9518e49cff5f5729354ed98493d7",
+    "bytes": 967825,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/aa781ff92a8a337b9659c6bb.png",
+    "page_id": "aa781ff92a8a337b9659c6bb",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4313,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/b267fa9a6614b3640bdc44d2.jpg",
+    "crop_sha256": "d5d541fcfa8fb9cbf69b129a3ae968463b3260c8b214c3c93d4b3825899f696f"
+  }
+}

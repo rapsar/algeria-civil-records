@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e9188691f2eaa258eeb012bc0197b807d82b676156f1e17bf04731ce00001cd6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b96a83f50039446ccdece8be",
+  "page_id": "6b47761d260f6cb529aab985",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page from a marriage register, likely from Oran, Algeria, dated 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1442</Line>\n        <Line>Esther Benit</Line>\n        <Line>Behou</Line>\n        <Line>Israëlite</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante, trente</Line>\n          <Line>Decembre à midi, Devant nous Pierre Nico-</Line>\n          <Line>las Edouard David, Adjoint délégué pour rem-</Line>\n          <Line>plir les fonctions de maire et d'officier de</Line>\n          <Line>l'Etat civil de la Ville d'Oran, ont comparu,</Line>\n          <Line>les nommés Moïse Ben Jehou, âgé de Vingt</Line>\n          <Line>sept Ans, négociant, et David Ben Jehou, âgé</Line>\n          <Line>de Vingt six Ans, Colporteur, tous deux domiciliés</Line>\n          <Line>demeurant à Oran, Rue Napoléon; lesquels</Line>\n          <Line>nous ont déclaré que la nommée Esther Ben</Line>\n          <Line>Behou, Israëlite, âgée de trois jours, Native</Line>\n          <Line>d'Oran, fille du premier déclarant et de son</Line>\n          <Line>Epouse Sosinka ben Jehou, demeurant avec</Line>\n          <Line>lui, est décédée hier Vingt Neuf Decembre con-</Line>\n          <Line>rant, à quatre heures du Soir au Domicile de</Line>\n          <Line>ses Auteurs. Lecture faite, le second comparant ayant</Line>\n          <Line>dit ne savoir signer, nous officier de l'Etat civil avons</Line>\n          <Line>signé avec le premier et l'Interprète. L'adjoint délégué</Line>\n          <Line>Adolphe</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1443</Line>\n        <Line>Marie Sophie</Line>\n        <Line>Winter</Line>\n        <Line>Laçoponne</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante, le trente</Line>\n          <Line>Decembre à une heure après midi, devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué</Line>\n          <Line>pour remplir les fonctions de maire et d'officier</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, ont comparu</Line>\n          <Line>les Sieurs Jacques Guiter, âgé de Vingt cinq Ans,</Line>\n          <Line>Garçon Limonadier, domicilié à Oran, Rue Mont Thabor;</Line>\n          <Line>et Ferdinand Winter, âgé de trente Un Ans, Menuisier, domicilié et</Line>\n          <Line>demeurant à Oran, rue Mont Thabor; les</Line>\n          <Line>quels nous ont déclaré que la nommée</Line>\n          <Line>Marie Sophie Winter, âgée de Dix Mois,</Line>\n          <Line>Native d'Oran, fille du second déclarant, et de</Line>\n          <Line>Victoire Bissinger son Epouse, demeurant avec lui,</Line>\n          <Line>est décédée hier, à quatre heures du Soir, au Do-</Line>\n          <Line>micile de ses Auteurs; Lecture faite, le premier décla-</Line>\n          <Line>rant ayant dit ne savoir signer, nous officier</Line>\n          <Line>de l'Etat civil avons signé avec le second.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>Adolphe</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/6b47761d260f6cb529aab985.png",
+    "sha256": "e9188691f2eaa258eeb012bc0197b807d82b676156f1e17bf04731ce00001cd6",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.160156,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "9d3efc5cb6ae5a3d41a29bd7a91a295a87863f7cbe9b38f4b7635ee0ba21b563",
+    "visual_hash": "f46a33c5bc8a3fc1a72b922871f7b0a09a20247370c9a163eae6118a948edf1c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.72593374999997,
+  "load_seconds": 2.080361792000076,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2569175040,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1041,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "019f3d03b5b9fc0e7e085b2b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0021.jpg",
+    "canvas_id": "ark:/61561/8dadebcdca9562d946efed58a1894f89/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8dadebcdca9562d946efed58a1894f89/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8dadebcdca9562d946efed58a1894f89",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "MOHAMMED BEN BALDJI, [SANS]"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0021.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/019f3d03b5b9fc0e7e085b2b.jpg",
+      "sha256": "9315064fd15b9d12d732d4be47cbe1f1873470558f9c2eaec08168f2526e59ff",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.162231,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6e5db4376de4a885582af95bc7d5b3776e6006ac77f676afed8205f683052341",
+      "visual_hash": "8c169531502105b6e2936251702e66f776b2837fb5fd0eb5292b5a2447ac19c4",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "9315064fd15b9d12d732d4be47cbe1f1873470558f9c2eaec08168f2526e59ff",
+    "bytes": 1152241,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/6b47761d260f6cb529aab985.png",
+    "page_id": "6b47761d260f6cb529aab985",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/019f3d03b5b9fc0e7e085b2b.jpg",
+    "crop_sha256": "e9188691f2eaa258eeb012bc0197b807d82b676156f1e17bf04731ce00001cd6"
+  }
+}

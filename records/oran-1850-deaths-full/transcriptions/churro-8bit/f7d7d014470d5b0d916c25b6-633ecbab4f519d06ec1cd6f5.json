@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "601738d03e0f073621a201cbaed8b9bfbd231ad1bc08b1f863fc472d26a1514f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "633ecbab4f519d06ec1cd6f5",
+  "page_id": "f7d7d014470d5b0d916c25b6",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with official stamps and signatures.</PhysicalDescription>\n    <Description>Record of legal declarations or entries from Oran, dated 1851.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>64</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <Stamp description=\"MOUVEMENT DE VALEURS\"/>\n      <RecordEntry date=\"1851-12-31\">\n        <Heading type=\"other\">\n          <Line>N° 1406</Line>\n        </Heading>\n        <Paragraph>\n          <Line>Moham<Emphasis type=\"underline\">ed</Emphasis></Line>\n          <Line>ben</Line>\n          <Line>Baldji.</Line>\n          <Line>Indigène.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante, le trente un</Line>\n          <Line>Décembre, à huit heures du matin, Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué pour</Line>\n          <Line>remplir les fonctions de Maire et d'officier de l'Etat</Line>\n          <Line>civil de la Ville d'Oran, sont comparus les Sieurs</Line>\n          <Line>Mohammed Mustapha, âgé de trente un ans,</Line>\n          <Line>Cafetier, et Ibrahim ben Mustapha, âgé de</Line>\n          <Line>Vingt six ans, Propriétaire, tous deux musulmans,</Line>\n          <Line>domiciliés et demeurant à Oran, rue d'Austerlitz;</Line>\n          <Line>lesquels nous ont déclaré que le nommé Mo<Emphasis type=\"underline\">hammed</Emphasis></Line>\n          <Line>Ben Baldji, âgé de vingt cinq ans,</Line>\n          <Line>Natif d'Alger, Garçon Cafetier, Célibataire, Musulman,</Line>\n          <Line>fils de Baldji et de Mère inconnue, est décédé ce</Line>\n          <Line>matin à une heure après minuit, en son domicile</Line>\n          <Line>rue d'Austerlitz. Lecture faite, les comparants ayant</Line>\n          <Line>dit ne savoir signer, nous officier de l'Etat Civil</Line>\n          <Line>avons signé avec l'Interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edmond Léon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1851-12-31\">\n        <Heading type=\"other\">\n          <Line>N° 1417</Line>\n        </Heading>\n        <Paragraph>\n          <Line>François</Line>\n          <Line>Vauris</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante, le trente</Line>\n          <Line>un Décembre à neuf heures du matin, Devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, Adjoint délé<Emphasis type=\"underline\">gué</Emphasis></Line>\n          <Line>pour remplir les fonctions de Maire et d'offi<Emphasis type=\"underline\">cier</Emphasis></Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont compa<Emphasis type=\"underline\">r</Emphasis>us</Line>\n          <Line>les Sieurs Charles Robert, âgé de vingt cinq</Line>\n          <Line>ans, premier Soldat à l'hôpital militaire</Line>\n          <Line>d'Oran, et Georges Victor Bonarthe, âgé de</Line>\n          <Line>Vingt quatre ans, Caporal infirmier et major</Line>\n          <Line>au dit Hôpital; tous deux demeurant, les</Line>\n          <Line>quels nous ont déclaré que le nommé François</Line>\n          <Line>Vauris, âgé de vingt trois ans, Natif de Laps, /Né</Line>\n          <Line>partement du Puy de Dôme/ fils de feu Jean, et de</Line>\n          <Line>Françoise Lachamps, Chasseur au quinze Bataillon de</Line>\n          <Line>Chasseurs à pied, troisième Compagnie, est décédé le</Line>\n          <Line>vingt neuf Décembre courant à l'hôpital militaire</Line>\n          <Line>d'Oran, à onze heures et demie du matin. Et lecture</Line>\n          <Line>faite, les comparants ont signé avec nous officier</Line>\n          <Line>de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edmond Léon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>Bonarthe Robert</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/f7d7d014470d5b0d916c25b6.png",
+    "sha256": "601738d03e0f073621a201cbaed8b9bfbd231ad1bc08b1f863fc472d26a1514f",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.177979,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "8b3d58ac07ae03bf8078013a39438a7bb62cdb97e1a5b656f8ba766ca3278938",
+    "visual_hash": "c016ce9eb9620bbe1dc2303caae14aa4052c7c90e160e47eaea09f3d74f239a7",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.04684654100038,
+  "load_seconds": 2.080361792000076,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2569175040,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1247,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "019f3d03b5b9fc0e7e085b2b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0021.jpg",
+    "canvas_id": "ark:/61561/8dadebcdca9562d946efed58a1894f89/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8dadebcdca9562d946efed58a1894f89/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8dadebcdca9562d946efed58a1894f89",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "MOHAMMED BEN BALDJI, [SANS]"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0021.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/019f3d03b5b9fc0e7e085b2b.jpg",
+      "sha256": "9315064fd15b9d12d732d4be47cbe1f1873470558f9c2eaec08168f2526e59ff",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.162231,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6e5db4376de4a885582af95bc7d5b3776e6006ac77f676afed8205f683052341",
+      "visual_hash": "8c169531502105b6e2936251702e66f776b2837fb5fd0eb5292b5a2447ac19c4",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "9315064fd15b9d12d732d4be47cbe1f1873470558f9c2eaec08168f2526e59ff",
+    "bytes": 1152241,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/f7d7d014470d5b0d916c25b6.png",
+    "page_id": "f7d7d014470d5b0d916c25b6",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/019f3d03b5b9fc0e7e085b2b.jpg",
+    "crop_sha256": "601738d03e0f073621a201cbaed8b9bfbd231ad1bc08b1f863fc472d26a1514f"
+  }
+}

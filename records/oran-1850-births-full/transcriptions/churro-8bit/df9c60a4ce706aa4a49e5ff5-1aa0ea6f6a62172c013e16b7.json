@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d60e50cf35f54f5cf4009376da9e648f6e8be555b247c97c0775440113b7c068",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1aa0ea6f6a62172c013e16b7",
+  "page_id": "df9c60a4ce706aa4a49e5ff5",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a notary's book.</PhysicalDescription>\n    <Description>Record of two birth registrations from February 1858, page 33 of a notary's register.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>33</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 128.</Line>\n        <Line>Joseph</Line>\n        <Line>Raymond</Line>\n        <Line>François</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-02-08\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante, le huit février, à trois heures</Line>\n          <Line>aujourdhier, devant nous Jean Petit, Renaud Lebon, Mari de la</Line>\n          <Line>Celle d'Iran, Algérien, officier de l'etat civil, Charalier de la ligne</Line>\n          <Line>d'hommes, est comparu le sieur Radinon, Carillade, âgé de</Line>\n          <Line>vingt quatre ans, maison domicilié et demeurant à Oran,</Line>\n          <Line>rue Bajerno; lequel nous a déclaré que cependant lundi</Line>\n          <Line>huit février, il a fait briser du matin, il en a eu</Line>\n          <Line>un enfant du sexe masculin, qu'il</Line>\n          <Line>nous présente de lui déclarant, qu'il</Line>\n          <Line>est né à Oran, demeurant</Line>\n          <Line>avec lui, il déclare vouloir donner les preuves de son</Line>\n          <Line>enfance, les présentes et déclaration faites en</Line>\n          <Line>présence des Sires Louis Charles Manig, âgé de</Line>\n          <Line>vingt quatre ans, domicilié et demeurant à Oran,</Line>\n          <Line>passage Maufrais; et Etienne Monier, âgé dix huit</Line>\n          <Line>sept ans, maison, domicilié et demeurant à Oran, rue</Line>\n          <Line>de Genève, le premier demain jour de Long. Et cette</Line>\n          <Line>faite au présent acte de naissance, les comparaisons</Line>\n          <Line>ont signé avec nous officier de l'etat civil,</Line>\n          <Line>approuvé la nature de son acte.</Line>\n          <Line>fait à Oran le huit février 1858</Line>\n          <Line>Le Maire</Line>\n          <Line>F. Petit</Line>\n          <Line>Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 129.</Line>\n        <Line>Francisca</Line>\n        <Line>Rubira</Line>\n        <Line>—</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-02-08\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante, le huit février à neuf heures</Line>\n          <Line>et quart du matin, devant nous Jean Petit, Renaud Lebon, Mari</Line>\n          <Line>de la Celle d'Iran, Algérien, officier de l'etat civil, Charalier de la ligne</Line>\n          <Line>d'hommes, est comparu le Sieur Antonio Rubira, âgé de</Line>\n          <Line>vingt six ans, boulanger, domicilié et demeurant à Oran rue de</Line>\n          <Line>Moscou, lequel nous a déclaré que le jour d'avant hier, à une</Line>\n          <Line>heure du matin, il est né en son domicile en face du dix septième</Line>\n          <Line>quartier, avec ses parents de lui déclarant et de dame Maria</Line>\n          <Line>Mounera, âgée de vingt deux ans, sans profession, demeurant</Line>\n          <Line>avec lui; il déclare vouloir donner les preuves Francisca</Line>\n          <Line>la dite représentation et déclaration faites en présence des</Line>\n          <Line>dieux Antonio Miradele, âgé de cinquante ans, Jeune fille</Line>\n          <Line>domicilié et demeurant à Oran rue de Moncon et Bartholomé</Line>\n          <Line>Sanchez, âgé de trente six ans, journalier demeurant</Line>\n          <Line>hors ville au ravin Plaisir et futur faillite du présent acte de</Line>\n          <Line>naissance et les comparaisons dites au dorein écrire nous offrant</Line>\n          <Line>de l'etat civil avec le Sieur Joseph Salas</Line>\n          <Line>interprète en cette Maison</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Petit</Line>\n          <Line>Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/df9c60a4ce706aa4a49e5ff5.png",
+    "sha256": "d60e50cf35f54f5cf4009376da9e648f6e8be555b247c97c0775440113b7c068",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.209106,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "dd1dbf6e5cf78bd737a8303938ae0c3c15521e4f0c406db354016cc4a67a5ba3",
+    "visual_hash": "2300c07c14e206364144738a6e29c2ee1d074dd30767e9c52b0dd3ed90877c13",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.59302245800063,
+  "load_seconds": 2.125765541000874,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1472217088,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1280,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ab486cf88cfcd620fb4d81ce",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0618.jpg",
+    "canvas_id": "ark:/61561/2323a81a81ef8ee1f52311da63e6c003/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2323a81a81ef8ee1f52311da63e6c003/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2323a81a81ef8ee1f52311da63e6c003",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "PASTOR, JOSE, ANTONIO, RAMON"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0618.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/ab486cf88cfcd620fb4d81ce.jpg",
+      "sha256": "85065489601a2b350133514e69822d5f7c4db1d828671bc4c84824ccef366321",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.215851,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4ce0e435e0048fe06e2cebb9063edda860fca07ae88cd6bdb147716720db6689",
+      "visual_hash": "fe7103a47f4604cac9e454eca24b1bf448c8e6979a8d3a681bd7208ff7fe2813",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "85065489601a2b350133514e69822d5f7c4db1d828671bc4c84824ccef366321",
+    "bytes": 1499058,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/df9c60a4ce706aa4a49e5ff5.png",
+    "page_id": "df9c60a4ce706aa4a49e5ff5",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/ab486cf88cfcd620fb4d81ce.jpg",
+    "crop_sha256": "d60e50cf35f54f5cf4009376da9e648f6e8be555b247c97c0775440113b7c068"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8362e51c21678a1b5ca66dd046c52213ae1c2407919d3e4d5fb2c5baa253b306",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "277bc75c0d41e36997971401",
+  "page_id": "54ed34e1576f6a26b6ea4fee",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Marriage records from Oran, Algeria, dated 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 644</Line>\n        <Line>Aouda</Line>\n        <Line>Bou Aïal</Line>\n        <Line>Coulongis</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-08-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt huit, à</Line>\n          <Line>dix heures après midi, devant nous Jean Felix Renaud (Libon)</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil, a comparu</Line>\n          <Line>le sieur Belassem Bou Aïal, Coulongis, garçon</Line>\n          <Line>boulanger, âgé de vingt quatre ans, domicilié et demeurant à</Line>\n          <Line>Oran, rue Pontéba, lequel nous a déclaré qu'il désiré tout</Line>\n          <Line>courant, à cinq heures du soir, il est né en son domicile, un enfant</Line>\n          <Line>du sexe masculin, qu'il nous présente et auquel il déclare vouloir</Line>\n          <Line>donner le prénom de Aouda, déclarant l'avoir eu de</Line>\n          <Line>dame Ahmeda Cherifa, Coulonglise, sans profession, âgée de</Line>\n          <Line>vingt ans, son épouse demeurant avec lui. Lesdits présentation</Line>\n          <Line>et déclaration faits en présence des sieurs Ali Mahiddin, âgé</Line>\n          <Line>de cinquante ans, propriétaire, demeurant à Oran rue du Caire,</Line>\n          <Line>et Hammo Abdallah, âgé de vingt deux ans, maguignon,</Line>\n          <Line>demeurant hors ville au village des nègres, tous deux domiciliés</Line>\n          <Line>à Oran. Et. lecture faite du present acte de mariage les comparans</Line>\n          <Line>ont déclaré ne savoir écrire, Nous officier de l'état civil avons</Line>\n          <Line>signé avec le sieur Joseph Salas, intyprit en cette Mairie.</Line>\n          <Line>J.F. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 645</Line>\n        <Line>Nedjma</Line>\n        <Line>Amsellem</Line>\n        <Line>Marthe Indigène</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-08-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt un Août, à sept heures</Line>\n          <Line>du matin, devant nous Jean Felix Renaud (Libon) Maire de la Ville</Line>\n          <Line>d'Oran (Algérie) officier de l'état civil, a comparu, le sieur, Kalifa</Line>\n          <Line>Echoual, propriétaire, âgé de trente cinq ans, domicilié et demeurant à</Line>\n          <Line>Oran, rue Magram; lequel nous a déclaré qu'il est vingt huit à</Line>\n          <Line>onze heures du soir, la nommée Toultana Saya, sabelle Soeur,</Line>\n          <Line>sans profession, âgé de dix huit ans épouse légitime du sieur</Line>\n          <Line>Chéloum Amsellem, négociant, âgé de trente six ans, domicilié</Line>\n          <Line>et demeurant à Oran, rue Magram, en ce moment en voyage, et</Line>\n          <Line>aucun fils au domicile conjugal, d'un enfant du sexe féminin qui</Line>\n          <Line>nous en présenté, et auquel on donne le prénom de Nedjma.</Line>\n          <Line>Les dits présentation et déclaration faits en présence des sieurs Mouhi</Line>\n          <Line>Berdjman, âgé de vingt six ans, commis, demeurant à Oran, rue</Line>\n          <Line>de Vienne et Salomon Daoud, âgé de vingt huit ans, porte feints</Line>\n          <Line>demeurant à Oran, rue d'auterlitz, tous deux domiciliés à Oran. Et.</Line>\n          <Line>lecture faite du present acte de mariage les comparans ont déclaré ne savoir écrire, Nous officier de l'état civil avons signé avec</Line>\n          <Line>le sieur Mouhi Berdjman, tous partent franchir.</Line>\n          <Line>J.F. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/54ed34e1576f6a26b6ea4fee.png",
+    "sha256": "8362e51c21678a1b5ca66dd046c52213ae1c2407919d3e4d5fb2c5baa253b306",
+    "width": 2317,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.136139,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f2d5f02883678effb1e5776cc9f26f99696877bc509d220ac1e4bdad0cc00648",
+    "visual_hash": "83103672839faf0646fbd894e04585f7ef0890983deade175284d09eda3ed1df",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.89630933402805,
+  "load_seconds": 2.5746707499492913,
+  "peak_mlx_bytes": 6090294675,
+  "process_peak_rss_bytes": 1289469952,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1242,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "05f6738166b85f15b3315831",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0258.jpg",
+    "canvas_id": "ark:/61561/8e9139a20a1d46813decc7c7b6b598e3/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8e9139a20a1d46813decc7c7b6b598e3/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8e9139a20a1d46813decc7c7b6b598e3",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "BOU AIAL, AOUDA"
+    },
+    "declared_width": 4475,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0258.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4475,
+    "info_height": 3104,
+    "width": 4475,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/05f6738166b85f15b3315831.jpg",
+      "sha256": "4cd750c6a6ec39a42027ee05a2a035e39a8aa942314eef9d32f4cbc6643cd35e",
+      "width": 4475,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.140503,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0c0d6b361f1097ea1145750bc15eb7a09e3d97fc18f5056c1b27897314391367",
+      "visual_hash": "a19ddc5146c44e712be4b201b23588b1a2c387a7474b4094c9d7864f510a61c2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4cd750c6a6ec39a42027ee05a2a035e39a8aa942314eef9d32f4cbc6643cd35e",
+    "bytes": 1169837,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/54ed34e1576f6a26b6ea4fee.png",
+    "page_id": "54ed34e1576f6a26b6ea4fee",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2317,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/05f6738166b85f15b3315831.jpg",
+    "crop_sha256": "8362e51c21678a1b5ca66dd046c52213ae1c2407919d3e4d5fb2c5baa253b306"
+  }
+}

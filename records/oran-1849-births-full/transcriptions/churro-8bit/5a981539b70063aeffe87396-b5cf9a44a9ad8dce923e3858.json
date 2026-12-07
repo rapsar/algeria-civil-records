@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4c3556b326f3d5fce00a8430eb6cc1ff36b6a637f5d2d78abeb43fd386615e74",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b5cf9a44a9ad8dce923e3858",
+  "page_id": "5a981539b70063aeffe87396",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage declaration records from Oran, Algeria, dated January 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 54</Line>\n        <Line>Marie</Line>\n        <Line>Miralles</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-01-20\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le Vingt Janvier, à une</Line>\n          <Line>heure après midi, devant Nous Jean Felix Renaud Lebon, Maire</Line>\n          <Line>de la Ville d'Oran (Algérie) Officier de l'Etat civil, est comparu le</Line>\n          <Line>Sieur Vicente Sevilla, âgé de quarante quatorze ans, journalier, domicilié</Line>\n          <Line>et demeurant à Keganthah, faubourg d'Oran, lequel nous a déclaré</Line>\n          <Line>que le jour d'hier, à trois heures du matin, la nommée Maria</Line>\n          <Line>Sevilla, âgée dix huit ans, sans profession, épouse de</Line>\n          <Line>Joseph Miralles, âgé de vingt trois ans, journalier, domicilié et</Line>\n          <Line>demeurant au dit Keganthah, est accouchée au domicile conjugal</Line>\n          <Line>d'un enfant du sexe féminin qui nous est présenté et auquel</Line>\n          <Line>on donne le prénom de Marie. Ces présentation et déclaration</Line>\n          <Line>faite en présence des Sieurs Pascal Anton, âgé de quarante huit ans,</Line>\n          <Line>couturier demeurant rue de la Marine, domicilié et</Line>\n          <Line>Manuel Cirera, âgé de quarante deux ans, journalier, domicilié</Line>\n          <Line>et demeurant au dit Keganthah. Et après lecture du présent</Line>\n          <Line>acte de Naissance les comparans ont déclaré ne savoir enire</Line>\n          <Line>Nous, Officiers de l'Etat civil avons signé avec le Sieur</Line>\n          <Line>Joseph Sulas, Interprète en cette Maison. Le déclarant</Line>\n          <Line>est père de l'enoucheur.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salazie</Line>\n          <Line>D. J. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 55</Line>\n        <Line>Anna Franisca</Line>\n        <Line>Sébastiana</Line>\n        <Line>Estarellas</Line>\n        <Line>Espegnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-01-20\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le Vingt Janvier, à une</Line>\n          <Line>heure trois quarts du soir, devant Nous, Jean Felix Renaud Lebon</Line>\n          <Line>Maire de la Ville d'Oran (Algérie) Officier de l'Etat civil, est comparu</Line>\n          <Line>le Sieur Estarellas, Sébastian Estarellas, âgé de vingt</Line>\n          <Line>deux ans, tailleur domicilié et demeurant, rue</Line>\n          <Line>Napoléon ; lequel nous a déclaré que aujourd'hui à sept</Line>\n          <Line>heures et demie du matin, la nommée Isabel Carasco,</Line>\n          <Line>âgée de vingt deux ans, sans profession, sa légitime épouse</Line>\n          <Line>est accouchée dans son domicile, d'un enfant du sexe</Line>\n          <Line>féminin qu'il nous présente, et auquel il donne le prénom</Line>\n          <Line>de Anna Franisca Sébastiana. Ces</Line>\n          <Line>présentation et déclaration faite en présence du sieur, Victor</Line>\n          <Line>de Bombay, âgé de huit seize ans, peintre, demeurant</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/5a981539b70063aeffe87396.png",
+    "sha256": "4c3556b326f3d5fce00a8430eb6cc1ff36b6a637f5d2d78abeb43fd386615e74",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.13974,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "8985c3984ca0a2aadd7af0ae74b4d68a2da68fa6ab62768733403d01e4a0d948",
+    "visual_hash": "33cb4d9610749d956e0c346b7ee5add11c6b652ac0e2079e4c49875b2ef3cd7e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.40148537501227,
+  "load_seconds": 2.207686040957924,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2850881536,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1102,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "06c5bf2e75ceeffebbfb4ce3",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0100.jpg",
+    "canvas_id": "ark:/61561/1777a22b22d98c1a1ed9141a364384e2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1777a22b22d98c1a1ed9141a364384e2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1777a22b22d98c1a1ed9141a364384e2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "QUESADA, JOSE"
+    },
+    "declared_width": 4481,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0100.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4481,
+    "info_height": 3104,
+    "width": 4481,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/06c5bf2e75ceeffebbfb4ce3.jpg",
+      "sha256": "fc1cd9ed2d950b1e72468c612426284ea15a7347986095b2496494f974d1a535",
+      "width": 4481,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.14299,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4c63eb1d2443f3b421c670196d19a1e5df7672c58bc8877773583696a1b0da6d",
+      "visual_hash": "fe118067ebaf44ca677d5544c10046593038d4a8876e6239569fc9f025c9c643",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fc1cd9ed2d950b1e72468c612426284ea15a7347986095b2496494f974d1a535",
+    "bytes": 1154133,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/5a981539b70063aeffe87396.png",
+    "page_id": "5a981539b70063aeffe87396",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2320,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/06c5bf2e75ceeffebbfb4ce3.jpg",
+    "crop_sha256": "4c3556b326f3d5fce00a8430eb6cc1ff36b6a637f5d2d78abeb43fd386615e74"
+  }
+}

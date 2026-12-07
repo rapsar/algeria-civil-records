@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "32e1a5902ba8d6d7425817aaf2226edd60f8f52eab20b288d98a2404ed0c332c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "674f8c118c5d7689a0f34763",
+  "page_id": "e8ddb32468cab45a2af07484",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a French administrative or notarial register, likely from Oran, Algeria, dated 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 172</Line>\n        <Line>Jean Mathieu</Line>\n        <Line>Banzhaf</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-02-15\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le quinze février</Line>\n          <Line>à trois heures du soir, devant nous Jean Felix Renaud</Line>\n          <Line>Lebon, maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>l'état Civil sont comparus les Sieurs Pierre</Line>\n          <Line>Buffeleau, âgé de trente trois ans, Elève d'administration</Line>\n          <Line>à l'hôpital militaire d'Oran y demeurant et Pierre</Line>\n          <Line>Augustin Leroux âgé de vingt-sept ans, Sergent</Line>\n          <Line>Inférieur Major à l'hôpital militaire d'Oran y</Line>\n          <Line>demeurant; lesquels nous ont déclaré que le quatorze</Line>\n          <Line>février courant à neuf heures du matin le nommé Jean</Line>\n          <Line>Mathieu Banzhaf, né à Bsaubeuren (Wurtemberg)</Line>\n          <Line>Fusilier à la troisième compagnie du premier Bataillon</Line>\n          <Line>du premier régiment de la légion étrangère fils de Jean</Line>\n          <Line>Mathieu et de feu Reine Langen; est décédé à l'hôpital</Line>\n          <Line>militaire d'Oran à l'âge de dix neuf ans mois.</Line>\n          <Line>Et lecture faite du présent acte de décès les déclarans</Line>\n          <Line>ont signé avec nous, officier de l'état Civil, approuvé le mot de</Line>\n          <Line>surcharge <Emphasis type=\"underline\">Buffeleau</Emphasis></Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>F. J. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 173</Line>\n        <Line>Francisca Coll</Line>\n        <Line>épouse de</Line>\n        <Line>Jean Bella</Line>\n        <Line>espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-02-16\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le seize février</Line>\n          <Line>à midi, devant nous Jean Felix Renaud Lebon maire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état Civil sont</Line>\n          <Line>comparus les Sieurs Antonis Martin, âgé de vingt</Line>\n          <Line>trois ans, tailleur d'habits domicilié et demeurant à Oran</Line>\n          <Line>rue de la marine, et Antonis <Deletion>Jea</Deletion> Jeu, âgé de vingt</Line>\n          <Line>huit ans, Journalier, domicilié et demeurant à Oran</Line>\n          <Line>rue de la marine; lesquels parlant français nous ont</Line>\n          <Line>déclaré que le quinze février courant à trois heures du</Line>\n          <Line>soir la nommée Francisca Coll, née à Nice (Hyppagne)</Line>\n          <Line>Couturière épouse de Jean Bella âgé de quarante-deux</Line>\n          <Line>ans, Journalier, domicilié et demeurant à Oran rue de</Line>\n          <Line>la marine; est décédée dans l'habitation Conjuguée</Line>\n          <Line>à l'âge de vingt-quatre ans. Et lecture faite du</Line>\n          <Line>présent acte de décès le second déclarant a dit</Line>\n          <Line>ne savoir écrire, nous officier de l'état Civil avons</Line>\n          <Line>signé avec le premier, approuvé un mot rayé nul.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>F. J. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/e8ddb32468cab45a2af07484.png",
+    "sha256": "32e1a5902ba8d6d7425817aaf2226edd60f8f52eab20b288d98a2404ed0c332c",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.136795,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6c3a1fd829ac2c453e866d59bdef2b9eec9fcc79e826ee7ea0ec9ab4d577535f",
+    "visual_hash": "5bca86236b63ee90ad1284ee634bc6b71153cfa5355b4943eba8001bff095b0e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.49221741699148,
+  "load_seconds": 2.1754014999605715,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2005155840,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1168,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "00aec050ea7d1439f2791bad",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0458.jpg",
+    "canvas_id": "ark:/61561/a5e72425498ce6963efb051d493eef17/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a5e72425498ce6963efb051d493eef17/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a5e72425498ce6963efb051d493eef17",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "COLL, FRANCISCA"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0458.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4301,
+    "info_height": 3168,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/00aec050ea7d1439f2791bad.jpg",
+      "sha256": "7dbd4da2313ecb5c69e3325286950880f609a41d9d2423783ad86545bba55917",
+      "width": 4301,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.128677,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "20172d8ce3b94e0b566a185778633e0b25e08881563216f058c47491b67293b3",
+      "visual_hash": "346108107bf82ea8a818f806dff133dc06ea8c4c47e5cc5ea7f8bbf8ee6b9810",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7dbd4da2313ecb5c69e3325286950880f609a41d9d2423783ad86545bba55917",
+    "bytes": 1032011,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/e8ddb32468cab45a2af07484.png",
+    "page_id": "e8ddb32468cab45a2af07484",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/00aec050ea7d1439f2791bad.jpg",
+    "crop_sha256": "32e1a5902ba8d6d7425817aaf2226edd60f8f52eab20b288d98a2404ed0c332c"
+  }
+}

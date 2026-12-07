@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d4755ee38661f2d70661101e2d0125e70f1895dabdbb57dc40c5129e9cb62401",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "bd99fc2e8129fc2d922d6de0",
+  "page_id": "36aadb0e93058c2c94665109",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of notarial acts or official declarations from Oran, dated December 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1406</Line>\n        <Line>Joseph Eugène</Line>\n        <Line>Sabourin</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-20\">\n        <Paragraph>\n          <Line>Le vingt huit Cent cinquante et vingt</Line>\n          <Line>huit Décembre à Six heures du matin, Ve-</Line>\n          <Line>nant nous Pierre Nicolas Edouard David, Ad-</Line>\n          <Line>joint délégué pour remplir les fonctions de</Line>\n          <Line>Maire et d'Officier de l'Etat civil de la</Line>\n          <Line>Ville d'Oran, Sont comparus les Sieurs Antoine</Line>\n          <Line>Bonucci, âgé de trente ans, sergent In-</Line>\n          <Line>firmier Major à l'Hôpital Militaire d'Oran,</Line>\n          <Line>et Georges Victor Bonastre, âgé de vingt quatre</Line>\n          <Line>ans, Caporal Infirmier Major au dit Hôpital,</Line>\n          <Line>Tous deux y demeurant, lesquels nous ont</Line>\n          <Line>déclaré que le nommé Joseph Eugène Sabourin</Line>\n          <Line>âgé de vingt sept ans, natif de Lorient, Chas-</Line>\n          <Line>seur au 11e Régiment d'Infanterie, S. d'Avon, père</Line>\n          <Line>compris, est décédé le Vingt Six courant, à onze heures</Line>\n          <Line>du soir au dit hôpital. Lecture faite, les comparants ont Signé</Line>\n          <Line>avec nous officier de l'Etat civil, approuvant un mot notaire</Line>\n          <Line>remplacé par l'Interprète.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>L'adjoint délégué</Line>\n        <Line>13 montre</Line>\n        <Line>L. C. Minier</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1407</Line>\n        <Line>Gaspar Falcon</Line>\n        <Line>espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-29\">\n        <Paragraph>\n          <Line>Le vingt huit Cent Cinquante et Le Vingt</Line>\n          <Line>neuf Décembre à huit heures du matin, devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, Adjoint délé-</Line>\n          <Line>gué pour remplir les fonctions de Maire et</Line>\n          <Line>d'Officier de l'Etat civil de la Ville d'Oran, Sont</Line>\n          <Line>comparus les nommés Gaspar Falcon, âgé de</Line>\n          <Line>vingt quatre ans, Maçon et Marcel Louis,</Line>\n          <Line>âgé de quarante Six ans, Journalier, tous</Line>\n          <Line>deux domiciliés et demeurant à Kaeguenta,</Line>\n          <Line>faubourg d'Oran, lesquels nous ont déclaré que</Line>\n          <Line>le nommé Gaspar Falcon, âgé de Vingt</Line>\n          <Line>trois ans, natif d'Oran, fils du premier déclarant</Line>\n          <Line>de Josepha Corregossa, Son Epouse, demeu-</Line>\n          <Line>rant avec lui, est décédé hier à deux heures</Line>\n          <Line>après midi, au domicile de Ses auteurs. Et</Line>\n          <Line>lecture faite, les comparants ayant dit ne Savoir</Line>\n          <Line>ecrire, nous officier de l'Etat civil avons Signé</Line>\n          <Line>avec l'Interprète.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>L'adjoint délégué</Line>\n        <Line>M. Valentin</Line>\n        <Line>David</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/36aadb0e93058c2c94665109.png",
+    "sha256": "d4755ee38661f2d70661101e2d0125e70f1895dabdbb57dc40c5129e9cb62401",
+    "width": 2239,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.19957,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "cbab6cccbfa9e35c391019095689bd9a168407222ef9a471b6f4597aeff30716",
+    "visual_hash": "3d43df7d7858da8b51befe260e0a1f437487a2393634424076586723d3e65b6f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.90964316600002,
+  "load_seconds": 2.070352042000195,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2623799296,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1127,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "5acdf52c734932c021cf0922",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0019.jpg",
+    "canvas_id": "ark:/61561/8131117f6ffd13c1fc2e0830d29a601f/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8131117f6ffd13c1fc2e0830d29a601f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8131117f6ffd13c1fc2e0830d29a601f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "BUCUDIA, DOLORES"
+    },
+    "declared_width": 4319,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0019.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4319,
+    "info_height": 3168,
+    "width": 4319,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/5acdf52c734932c021cf0922.jpg",
+      "sha256": "8320b0a9e9d8a26cbc259379c4c821ed3f5912529929e60bfd91dc3f4fd8ddbf",
+      "width": 4319,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.179565,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3c91612b17148a19765382732307b34fea2ea7b0db3bbb7e9837550363948420",
+      "visual_hash": "5bfc38793acad8612555c92dfda6a7ac336bfcb183313408052c3a889b5c83c4",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "8320b0a9e9d8a26cbc259379c4c821ed3f5912529929e60bfd91dc3f4fd8ddbf",
+    "bytes": 1199926,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/36aadb0e93058c2c94665109.png",
+    "page_id": "36aadb0e93058c2c94665109",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2239,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/5acdf52c734932c021cf0922.jpg",
+    "crop_sha256": "d4755ee38661f2d70661101e2d0125e70f1895dabdbb57dc40c5129e9cb62401"
+  }
+}

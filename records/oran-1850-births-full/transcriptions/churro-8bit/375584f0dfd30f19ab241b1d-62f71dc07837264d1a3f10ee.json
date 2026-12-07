@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b1ec4258ffb592effc7d6c8a2cdfdefbb0f611ecb8bd8b51ede5338fcef7bbdf",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "62f71dc07837264d1a3f10ee",
+  "page_id": "375584f0dfd30f19ab241b1d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before notary J. R. Renard in Paris, dated February 25, 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 177.</Line>\n        <Line>Antonio</Line>\n        <Line>Olmo.</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-02-25\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante et vingt cinq fevrier</Line>\n          <Line>à trois heures de l'après midi, devant nous Jean Jules</Line>\n          <Line>Renard Libon, chevalier de la Légion d'honneur, maire</Line>\n          <Line>de la ville d'Oran, Algérie, officier de l'Etat civil, par comparution</Line>\n          <Line>le sieur, Antonio Olmo, major, âgé quarante ans</Line>\n          <Line>domicilié à Dunkerque d'Oran, gelaun blanche, lequel</Line>\n          <Line>nous a déclaré que le vingt six courant à huit heures du</Line>\n          <Line>soir, il est né dans son habitation en son fief du sexe</Line>\n          <Line>masculin, qu'il nous présente de lui déclarant et de dame</Line>\n          <Line>Eugenia Pignaranda, âgée de vingt neuf ans, sans profession,</Line>\n          <Line>jouissant légitime d'un enfant de son nom, il déclare vouloir</Line>\n          <Line>donner à l'enfant le prénom de Antoine, en présence</Line>\n          <Line>des déclarations faites en présence du sieur, Antoine Ollé, maire</Line>\n          <Line>faites, âgé de vingt trois ans, domicilié à Dunkerque d'Oran,</Line>\n          <Line>gelaun blanche, et Francisco Vera, coupeur de tabac, âgé de</Line>\n          <Line>vingt cinq ans, domicilié à Dunkerque d'Oran, boulevard Oudinot</Line>\n          <Line>et lecture faite du présent acte, nous avons les comparants ont dit</Line>\n          <Line>ne savoir écrire nous affirme de l'Etat civil avec l'insistance</Line>\n          <Line>de cette maison toujours solas.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. R. Renard (Notaire)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 178.</Line>\n        <Line>Messire</Line>\n        <Line>Himmon</Line>\n        <Line>Jraillé</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-02-25\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le vingt cinq fevrier à</Line>\n          <Line>trois heures trente minutes du soir, devant nous Jean Jules</Line>\n          <Line>Renard Libon, chevalier de la Légion d'honneur, maire de la ville</Line>\n          <Line>d'Oran, Algérie, officier de l'Etat civil, par comparution le sieur</Line>\n          <Line>David Himmon, marchand d'étoffes, âgé de quarante</Line>\n          <Line>huit ans, domicilié à Dunkerque d'Oran, lequel</Line>\n          <Line>nous a déclaré que le vingt six courant à huit heures du soir</Line>\n          <Line>il est né dans son habitation en son fief du sexe masculin, qu'il</Line>\n          <Line>nous présente de lui déclarant et de dame Anna Schraum,</Line>\n          <Line>âgée de trente ans, sans profession jouissant légitime d'un enfant</Line>\n          <Line>avec lui, il déclare vouloir donner à l'enfant le prénom de</Line>\n          <Line>Nessime, en présence des déclarations faites en présence</Line>\n          <Line>des sieurs Schraum, Himmon, maire et du sieur</Line>\n          <Line>d'étoffes, âgé de vingt deux ans, domicilié à Dunkerque d'Oran</Line>\n          <Line>et lecture faite du présent acte de main de</Line>\n          <Line>mesme maison, qu'il déclare avoir les comparants par la déposition</Line>\n          <Line>des deux preneurs en mains et d'un témoin à l'exception du premier</Line>\n          <Line>en mains qui a dit ne savoir écrire.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le faire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. R. Renard (Notaire)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/375584f0dfd30f19ab241b1d.png",
+    "sha256": "b1ec4258ffb592effc7d6c8a2cdfdefbb0f611ecb8bd8b51ede5338fcef7bbdf",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.177841,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a912829e5d914e526e33e360380b9ce0ce11f74905364e17d8e3f58d9511e8c6",
+    "visual_hash": "bb14bb4b62f0c7b4a1f4f79494088bec24d5457b08d889a7a090f6295a393ebe",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 58.09643258400138,
+  "load_seconds": 2.6455960419989424,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2207481856,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1248,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "06b6fc86c9e7b98d77ceb4c6",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0633.jpg",
+    "canvas_id": "ark:/61561/b6df2f4fb65304738f23400d6b1d4c99/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b6df2f4fb65304738f23400d6b1d4c99/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b6df2f4fb65304738f23400d6b1d4c99",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "ALMO, ANTONIO"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0633.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/06b6fc86c9e7b98d77ceb4c6.jpg",
+      "sha256": "11e9ec882333b897c782d8d00ddb9ae148b7a5cba102f75f5864a34c0b545141",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.179764,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8b79e1ba671946274900ce6218b2c7917e174332c0ee58a2fdfde35115486b3d",
+      "visual_hash": "07b966dc0531a89275825969562a7017ef9ffa21d41b98975b837ccfc6d8ff6c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "11e9ec882333b897c782d8d00ddb9ae148b7a5cba102f75f5864a34c0b545141",
+    "bytes": 1463073,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/375584f0dfd30f19ab241b1d.png",
+    "page_id": "375584f0dfd30f19ab241b1d",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/06b6fc86c9e7b98d77ceb4c6.jpg",
+    "crop_sha256": "b1ec4258ffb592effc7d6c8a2cdfdefbb0f611ecb8bd8b51ede5338fcef7bbdf"
+  }
+}

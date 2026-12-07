@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "69971bb85ee29275d8f0e1befcac7aaa14924549e0472589b227972f77c4fb4b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "651b67853051c45551096064",
+  "page_id": "8cd22e32fe11012fc25b79f3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <Heading type=\"other\">\n        <Line>1859</Line>\n      </Heading>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>26° 672</Line>\n        <Line>Joseph</Line>\n        <Line>Schou</Line>\n        <Line>Indigène</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-07-01\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le premier Aout</Line>\n          <Line>a sept heures et demie du matin, devant nous Jean Felix</Line>\n          <Line>Renard (Libon) Maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>l'état civil, sont comparus, les sieurs, Bordhai Medieni,</Line>\n          <Line>âgé de cinquante un ans, négociant, domicilié et demeurant à</Line>\n          <Line>Oran, rue de Zurich, et Mouhi Djian, âgé de quarante deux</Line>\n          <Line>ans, tailleur, domicilié et demeurant au même lieu. Lesquels</Line>\n          <Line>nous ont déclaré qu'hier trente un Juillet, à deux heures</Line>\n          <Line>après midi, le nommé Joseph Schou, natif d'Oran,</Line>\n          <Line>fils légitime du sieur Judas Schou, âgé de trente sept ans,</Line>\n          <Line>Rabbin, domicilié et demeurant à Oran, rue de Zurich,</Line>\n          <Line>et de dame Esther Nahmani, âgée de vingt sept ans, sans</Line>\n          <Line>profession, son épouse, est décédé au domicile de ses parents</Line>\n          <Line>mère à l'âge de six ans sept mois et vingt jours. Et,</Line>\n          <Line>lecture faite du présent acte de décès les déclarans parlant</Line>\n          <Line>français ont signé avec nous officier de l'état civil, approuvé</Line>\n          <Line>la recture d'un mot nuls, et la surcharge du mot Schou.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 673</Line>\n        <Line>Josaphine</Line>\n        <Line>Carion</Line>\n        <Line>épouse de</Line>\n        <Line>Louis</Line>\n        <Line>Bayol</Line>\n        <Line>espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-07-08\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le premier Aout à huit</Line>\n          <Line>heures du matin, devant nous Jean Felix Renard (Libon) maire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état civil sont</Line>\n          <Line>comparus, les sieurs Joseph Andrieu, âgé de trente six</Line>\n          <Line>ans, Négociant, domicilié et demeurant à Oran rue de</Line>\n          <Line>la marine, et Bienvenu Baudoin, âgé de trente</Line>\n          <Line>huit ans, Négociant domicilié et demeurant à Oran rue</Line>\n          <Line>de la marine; lesquels nous ont déclaré, que ce jour d'hui</Line>\n          <Line>premier Aout à cinq heures du matin la nommée Josephi=</Line>\n          <Line>ne Carion, née à Carthagène (Espagne) épouse légitime</Line>\n          <Line>du sieur Louis Bayol, âgé de quarante ans, Boulanger, domi=</Line>\n          <Line>cilié et demeurant à Oran rue Philippe; est décédée</Line>\n          <Line>au domicile conjugal à l'âge de vingt-neuf ans.</Line>\n          <Line>Et lecture faite du présent acte de décès les déclarans</Line>\n          <Line>ont signé avec nous officier de l'état civil. Approuvé</Line>\n          <Line>le mot quarante surcharge:</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>J Andrieu</Line>\n        <Line>Baudoin</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P. Renard (Libon)</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8cd22e32fe11012fc25b79f3.png",
+    "sha256": "69971bb85ee29275d8f0e1befcac7aaa14924549e0472589b227972f77c4fb4b",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.137558,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b80b3e62c5b7db428a2a11b2a8d429449f7698912246050998e9d078ab7706a2",
+    "visual_hash": "4217a1cd2e0d87d1087839cbc8e1e69fd73422b1d4f6b3f0f4e8f441aac85718",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.96901612501824,
+  "load_seconds": 2.2521768329897895,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2748252160,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1196,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f8505dce82fa30b0b4d5f084",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0583.jpg",
+    "canvas_id": "ark:/61561/85a8cf83a4426ba2d758b7b8e61696e5/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-85a8cf83a4426ba2d758b7b8e61696e5/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-85a8cf83a4426ba2d758b7b8e61696e5",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "CARION, JOSEPHINE"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0583.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/f8505dce82fa30b0b4d5f084.jpg",
+      "sha256": "930cc886f0578439a0e4474f1cbd75964dd3a4d0638bb919ec1ad74514fb470f",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.135056,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f62cfb4c283733df2b8d7e0602f9648ae51c400cb5d0b938d4061aeb74c93059",
+      "visual_hash": "51474d385b3133fa5d14f17473761b18a1d3cf8a4f39976d2f9f16329c0493b7",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "930cc886f0578439a0e4474f1cbd75964dd3a4d0638bb919ec1ad74514fb470f",
+    "bytes": 1052043,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8cd22e32fe11012fc25b79f3.png",
+    "page_id": "8cd22e32fe11012fc25b79f3",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4305,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/f8505dce82fa30b0b4d5f084.jpg",
+    "crop_sha256": "69971bb85ee29275d8f0e1befcac7aaa14924549e0472589b227972f77c4fb4b"
+  }
+}

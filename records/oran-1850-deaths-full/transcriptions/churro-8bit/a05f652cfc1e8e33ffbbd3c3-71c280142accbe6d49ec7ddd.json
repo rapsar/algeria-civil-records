@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "df38bbac7cdcb6db9639376a712578110added2331ba1f4f48cbc453c63a017e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "71c280142accbe6d49ec7ddd",
+  "page_id": "a05f652cfc1e8e33ffbbd3c3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page from a French notarial register, likely from the 19th century, detailing marriage or birth records.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1235</Line>\n        <Line>françois</Line>\n        <Line>Bextra</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L’an mil huit Cent Cinquante et Vingt</Line>\n          <Line>trois Novembre à Neuf heures du Matin, <Emphasis type=\"underline\">Devant</Emphasis></Line>\n          <Line>nous. Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de maire d’officier</Line>\n          <Line>de l’Etat civil de la Ville d’Oran, sont comparus</Line>\n          <Line>les Sieurs Louis Sol, âgé de Vingt neuf Ans, domicilié</Line>\n          <Line>et demeurant à Baguentah, faubourg d’Oran, Maison</Line>\n          <Line>et François Gibbal, âgé de Quarante six Ans, Cuisinier,</Line>\n          <Line>demeurant à Oran, Place du Marché</Line>\n          <Line>lesquels nous ont déclaré que le nommé françois</Line>\n          <Line>Bextra, âgé de Vingt un Ans, Nativité</Line>\n          <Line>d’Alby (Tarn) Tailleur de pierres, Veuf d’anne, nom</Line>\n          <Line>patronymique inconnu, est décédé aujourd’hui à Une</Line>\n          <Line>heure du matin, en son domicile à Baguentah.</Line>\n          <Line>Et lecture faite du présent acte de Décès, les comparants</Line>\n          <Line>ayant dit ne savoir signer à l’exception</Line>\n          <Line>du premier, Nous officier de l’Etat civil avons signé</Line>\n          <Line>avec le second.</Line>\n          <Line>L’adjoint délégué</Line>\n          <Line>Gibbal M. Edouard</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1236</Line>\n        <Line>Joseph</Line>\n        <Line>Röel</Line>\n        <Line>=</Line>\n        <Line>Français</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L’an mil huit Cent cinquante et Vingt</Line>\n          <Line>trois Novembre à Neuf heures et quart du Matin,</Line>\n          <Line>Devant nous Pierre Nicolas Edouard David, Ad-</Line>\n          <Line>joint délégué pour remplir les fonctions de maire</Line>\n          <Line>et d’officier de l’Etat civil de la Ville d’Oran, sont</Line>\n          <Line>comparus les Sieurs Auguste Désiré Equiroli, âgé</Line>\n          <Line>de trente Un Ans, domicilié, et demeurant à</Line>\n          <Line>Oran, Philippe (me) et Jacques Léopold Ferdinand</Line>\n          <Line>Thiery, âgé de Vingt sept Ans tous deux Employés</Line>\n          <Line>à l’hôpital civil d’Oran, le second y demeurant,</Line>\n          <Line>lesquels nous ont déclaré que le nommé Joseph</Line>\n          <Line>Röel, Cultivateur, célibataire, âgé de Quarante</Line>\n          <Line>six Ans, Nativité de Lareine (Vosges) fils de</Line>\n          <Line>Joseph et de Catherine Germain, est décédé hier</Line>\n          <Line>Vingt deux courant à l’hôpital Suredit.</Line>\n          <Line>Et lecture faite les déclarants ont signé</Line>\n          <Line>avec nous officier de l’Etat civil.</Line>\n          <Line>L’adjoint délégué</Line>\n          <Line>A. Equiroli</Line>\n          <Line>J. Thiery</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/a05f652cfc1e8e33ffbbd3c3.png",
+    "sha256": "df38bbac7cdcb6db9639376a712578110added2331ba1f4f48cbc453c63a017e",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.186035,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "8c1820d1589bed28ca8b59e96d4bc0b777a03d63dff077d34b0c03de08bc4527",
+    "visual_hash": "7baf3a561c11e3ed9591e55016a47b689fa064cbba80174ee82b90d8bfe49251",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.563460832985584,
+  "load_seconds": 2.247474708012305,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2639495168,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1084,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "1000604eb4fba1d7537de7c7",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0656.jpg",
+    "canvas_id": "ark:/61561/ca1a5baefe3f3fc88737f3a49bd842d5/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ca1a5baefe3f3fc88737f3a49bd842d5/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ca1a5baefe3f3fc88737f3a49bd842d5",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "NOEL, JOSEPH"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0656.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/1000604eb4fba1d7537de7c7.jpg",
+      "sha256": "50c96a403d73cac59d37479b0d507cd8994ee80823b29ac135285bb77a087029",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.167877,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "933f4699e65e680c36c6db49ea6f0c4f237a5aa78d01ac768644511b997f8540",
+      "visual_hash": "085b3db4080d0a4a6befe39af005d34e25a6ee9283f06877e87ff256da0d38d6",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "50c96a403d73cac59d37479b0d507cd8994ee80823b29ac135285bb77a087029",
+    "bytes": 1156121,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/a05f652cfc1e8e33ffbbd3c3.png",
+    "page_id": "a05f652cfc1e8e33ffbbd3c3",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/1000604eb4fba1d7537de7c7.jpg",
+    "crop_sha256": "df38bbac7cdcb6db9639376a712578110added2331ba1f4f48cbc453c63a017e"
+  }
+}

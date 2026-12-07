@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0a930cb0c88a91f429ff668d64ebfc846f90e77faf9a1ac42b2560d4dae06950",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e7a92c40821a63dac752b892",
+  "page_id": "c70da6ee844a562dfa70a156",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of marriage banns from a 19th-century French parish register, detailing individuals and their families.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1519.</Line>\n        <Line>Martin</Line>\n        <Line>Torres.</Line>\n        <Line>---</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line><Initial type=\"simple\">L</Initial>'An Mil huit cent quarante neuf, le</Line>\n          <Line>vingt neuf Octobre, a deux heures quinze minutes</Line>\n          <Line>du soir, devant Monsieur Felix Renaud Eleon</Line>\n          <Line>Marie de la Ville, V<Emphasis type=\"underline\">e</Emphasis> Oran Algérie, officier de</Line>\n          <Line>l'etat Civil, son Compain, les Jeunes Joachim</Line>\n          <Line>Mas, Journalier, âgé trente six ans, domicilié et</Line>\n          <Line>demeurant à Oran, rue Lisbonne, et Francisca Pares</Line>\n          <Line>âgée dix m<Emphasis type=\"underline\">t</Emphasis>s neuf ans Journalier, domiciliée et demeu-</Line>\n          <Line>rant place de l'hôpital; lesquels nous ont déclaré</Line>\n          <Line>que aujourd'hui, à neuf heures du matin, le</Line>\n          <Line>nommé Martin Torres, âgé de Soixante quatorze</Line>\n          <Line>ans Journalier, né a Elbue (Espagne) communauté</Line>\n          <Line>la Paluie, V<Emphasis type=\"underline\">e</Emphasis> de Maria Campillo, est décédé en son</Line>\n          <Line>domicile Soud<Emphasis type=\"underline\">t</Emphasis>. Et lesquels faits en présence desdits</Line>\n          <Line>les déclarans ont cru ne savoir rien, Nous, d'Etat</Line>\n          <Line>Civil avons Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>D. E. Renaud (Elbou</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1520.</Line>\n        <Line>Zerda</Line>\n        <Line>Darmon.</Line>\n        <Line>---</Line>\n        <Line>Israëlite</Line>\n        <Line>---</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line><Initial type=\"simple\">E</Initial>n mil huit cent quarante neuf le vingt neuf octobre</Line>\n          <Line>à deux heures vingt minutes de l'après midi, devant</Line>\n          <Line>jeune fille Renée Léon, Ménage de la ville d'Oran</Line>\n          <Line>(Algérie) officier de l'ordre civil, son Compain, bon</Line>\n          <Line>homme Joseph Chonkouss, âgé de vingt ans, ouvrier,</Line>\n          <Line>à Kapouez, et Eliane Darmon, âgée de soixante ans</Line>\n          <Line>marchand de grains, demeurant à Kapouez la</Line>\n          <Line>quelle nous ont déclaré que la jeune Nomnée Zerda</Line>\n          <Line>Bout Darmon, fille de Aaray Darmon (son autre</Line>\n          <Line>nom ignoire) est décédée ce jour à une heure</Line>\n          <Line>du matin au domicile du deuxième déclarant à Kapouez</Line>\n          <Line>à l'age de quarante cinq ans, en laissant un</Line>\n          <Line>projet de dèclarer les déclarants, par leur femme</Line>\n          <Line>une déclarée en son nom et non pas de</Line>\n          <Line>l'Etat civil comme supr.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>D. E. Renaud (Elbou</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c70da6ee844a562dfa70a156.png",
+    "sha256": "0a930cb0c88a91f429ff668d64ebfc846f90e77faf9a1ac42b2560d4dae06950",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.124069,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d2385dcc8251f9ac14642f4025f657564b8ab10c216c8d9ea55c731de79be189",
+    "visual_hash": "5c2aa0589b387f24698bbc7a586e6ef46d1fd512f319dd14563eac246c3c2861",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.80546891700942,
+  "load_seconds": 2.107188333000522,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1659076608,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1065,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8a7f509197c8d49aae62938c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0652.jpg",
+    "canvas_id": "ark:/61561/93177742098fb05043f1180646891375/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-93177742098fb05043f1180646891375/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-93177742098fb05043f1180646891375",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "TORRES, MARTIN"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0652.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/8a7f509197c8d49aae62938c.jpg",
+      "sha256": "d9fd52519ffa7fd0c1447fa0c90ce2ff9fcf120922d48c86029205775a8560b3",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.139877,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "24c9d5ac7f87931cfa03a790d436c83c90576a5d257ba811e141c600b84bac8d",
+      "visual_hash": "07e02af11df1f55502e239649f8d30940bfc59a873bf6ef521fcaad4b260bd23",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d9fd52519ffa7fd0c1447fa0c90ce2ff9fcf120922d48c86029205775a8560b3",
+    "bytes": 1038759,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c70da6ee844a562dfa70a156.png",
+    "page_id": "c70da6ee844a562dfa70a156",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/8a7f509197c8d49aae62938c.jpg",
+    "crop_sha256": "0a930cb0c88a91f429ff668d64ebfc846f90e77faf9a1ac42b2560d4dae06950"
+  }
+}

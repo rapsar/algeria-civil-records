@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5cc2d1db044efa90e2b083ab4611cef83f5d92c4d5d5f86e169f5327917e2617",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3cf2febcf22c3bc44ac735ea",
+  "page_id": "644d1afb81d1221f8999f3be",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two marriage declaration records from Oran, Algeria, dated October 19, 1849, and October 24, 1849, recorded by Jean Felix Renard, Maire de Sétif.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N° 183</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 802</Line>\n        <Line>Jean Baptiste</Line>\n        <Line>Frederic Joseph</Line>\n        <Line>Buis</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-19\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le quinze Octobre</Line>\n          <Line>à deux heures et demie du soir, devant nous Jean Felix Renard</Line>\n          <Line>Maire de Sétif d'Oran (Algérie) officier de l'état civil, a comparu</Line>\n          <Line>le sieur Joseph Buis, Negociant, âgé de trente six ans, domicilié et</Line>\n          <Line>demeurant à Oran rue de l'arsenal, lequel nous a déclaré qu'il</Line>\n          <Line>enfant du sexe masculin, qu'il nous présente et auquel il auroit</Line>\n          <Line>déclaré donner le prénom de Jean Baptiste, Frederic Joseph</Line>\n          <Line>Reclavant Savoir, et de dame Anne Françoise Catherine</Line>\n          <Line>Héritier, sans profession, âgé de vingt trois ans, son épouse</Line>\n          <Line>demeurant avec lui. Les dettes présentation et déclaration</Line>\n          <Line>faits en présence des sieurs Henry D'Almont, âgé de trente</Line>\n          <Line>quatre ans, architecte, demeurant à Oran, rue de l'arsenal, et</Line>\n          <Line>Eugène Frédéric Colotte, âgé de trente cinq ans, Conducteur</Line>\n          <Line>de Ponts et Chaussées, demeurant au même lieu, tous deux</Line>\n          <Line>domicilié à Oran. Et lettres faite du présent acte de</Line>\n          <Line>Matrimoine, en son parage ont signé avec nous officier</Line>\n          <Line>de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. Buis H. d'Almont</Line>\n          <Line>Colotte</Line>\n          <Line>Le Maire</Line>\n          <Line>J. P. Renard</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 803</Line>\n        <Line>Victor Henry</Line>\n        <Line>Leneprev</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-24\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le quinze Octobre, à</Line>\n          <Line>trois heures un quart du soir, devant nous Jean Felix Renard</Line>\n          <Line>Maire de Sétif d'Oran (Algérie) a comparu Victor Leneprev, âgé de vingt huit ans, artiste dramatique,</Line>\n          <Line>domicilié et demeurant à Oran, Square Philippe, lequel nous</Line>\n          <Line>a déclaré que aujourd'hui, à trois heures et demie du matin il</Line>\n          <Line>en a né en son domicile un enfant du sexe masculin, qu'il</Line>\n          <Line>auroit présenté, et auquel il déclare vouloir donner les prénoms</Line>\n          <Line>de Victor Henry. déclarant l'avoir eu de dame</Line>\n          <Line>Mathilde Audébert, âgée de vingt quatre ans, modiste,</Line>\n          <Line>demeurant avec lui. Les dettes présentation et déclaration</Line>\n          <Line>faits en présence des sieurs Jean Emile Sauché, âgé de trente trois</Line>\n          <Line>ans, artiste dramatique demeurant à Oran, rue Napoléon,</Line>\n          <Line>et Augustin Dandignac, âgé de vingt huit ans, artiste</Line>\n          <Line>dramatique demeurant même rue, tous deux domicilié à Oran.</Line>\n          <Line>Et lettres faite du présent acte de naissance en son parage ont</Line>\n          <Line>signé avec nous officier de l'état civil, approuvé la valeur</Line>\n          <Line>d'un mot en marge. Officiers de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>V. Leneprev Emile Sauché</Line>\n          <Line>Dandignac</Line>\n          <Line>Le Maire</Line>\n          <Line>J. P. Renard</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/644d1afb81d1221f8999f3be.png",
+    "sha256": "5cc2d1db044efa90e2b083ab4611cef83f5d92c4d5d5f86e169f5327917e2617",
+    "width": 2319,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.156433,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0d5f713b474c66cee5e64e595babe31c481f96c64b921cd933fed700bac7f12f",
+    "visual_hash": "b56168d51f2d0e953dfc89f9ad75241f43acdeb893beaedaf6bb3c2e08707b6c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.289970416983124,
+  "load_seconds": 2.168762874964159,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 2110521344,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1292,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b421a72f4db1136f90fef8a0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0299.jpg",
+    "canvas_id": "ark:/61561/f15dd941ad55405a62069e9034a8d333/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f15dd941ad55405a62069e9034a8d333/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f15dd941ad55405a62069e9034a8d333",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "LENEPVEU, VICTOR, HENRY"
+    },
+    "declared_width": 4478,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0299.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4478,
+    "info_height": 3104,
+    "width": 4478,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/b421a72f4db1136f90fef8a0.jpg",
+      "sha256": "b2f26f04a6b291011687282a60f33aa879e2b190003c56241df897c8f8a48641",
+      "width": 4478,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.097275,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f4801115fa9d03b1cba4525d2790580b2de8471eca9b100ec4b1a02316b26451",
+      "visual_hash": "159c24e189fcaa64d84f6ebff96292df8abf0de13918b949906a2a7c8a1d19c9",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b2f26f04a6b291011687282a60f33aa879e2b190003c56241df897c8f8a48641",
+    "bytes": 1151315,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/644d1afb81d1221f8999f3be.png",
+    "page_id": "644d1afb81d1221f8999f3be",
+    "side": "right",
+    "crop_box": [
+      2159,
+      0,
+      4478,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/b421a72f4db1136f90fef8a0.jpg",
+    "crop_sha256": "5cc2d1db044efa90e2b083ab4611cef83f5d92c4d5d5f86e169f5327917e2617"
+  }
+}

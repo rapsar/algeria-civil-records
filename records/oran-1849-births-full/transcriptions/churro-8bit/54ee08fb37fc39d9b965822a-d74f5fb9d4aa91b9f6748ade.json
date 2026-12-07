@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a45d126f51b648c0e030467e294b9439396125f2f8505951f59b421c39a9c837",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d74f5fb9d4aa91b9f6748ade",
+  "page_id": "54ee08fb37fc39d9b965822a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage declaration records from Oran, Algeria, dated April 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N° 321</Line>\n        <Line>Dolores</Line>\n        <Line>Soler</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-04-16\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le seize avril, à</Line>\n          <Line>huit heures trois quarts du matin, devant nous Jean Felix</Line>\n          <Line>Benaud lebon, maire de la ville d'Oran, (algerie) officier de</Line>\n          <Line>l'état civil a comparu le sieur Gaspar SHER, journalier, -</Line>\n          <Line>âgé de quarante cens, journalier, domicilié et demeurant à Oran</Line>\n          <Line>rue de Berlin, lequel nous a déclaré que le quatorze du courant</Line>\n          <Line>à deux heures et demie du matin, il est né dans son domicile,</Line>\n          <Line>un enfant du sexe féminin qu'il nous présente, et auquel</Line>\n          <Line>il déclare vouloir donner le prénom de Dolores, déclarant</Line>\n          <Line>s'avoir eu de Dame Josefa Alonso, ménagère, âgée de</Line>\n          <Line>trente cinq ans, son épouse, demeurant avec eux. Les</Line>\n          <Line>ditres déclaration en présentation faite en présence des</Line>\n          <Line>sieurs Tomas Espiralles, âgé de trente quatre ans, jour-</Line>\n          <Line>nalier, demeurant plateau de l'arsenal, et Juan Castano</Line>\n          <Line>âgé de trente sept ans, journalier, demeurant à Kergunthak,</Line>\n          <Line>faubourg d'Oran, tous deux domiciliés en cette ville, et lecture</Line>\n          <Line>faite du présent acte de naissance, les comparans ont déclaré,</Line>\n          <Line>ne savoir écrire, nous officier de l'état civil avons signé</Line>\n          <Line>avec le sieur Salas interprète de cette Ville.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salas</Line>\n          <Line>J P Renucci (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>- N° 322</Line>\n        <Line>Khaira</Line>\n        <Line>Ali</Line>\n        <Line>Maure</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-04-19\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le seize avril à neuf</Line>\n          <Line>heures du matin, devant nous Jean Felix Benaud lebon, maire</Line>\n          <Line>de la ville d'Oran, officier de l'état civil, a comparu,</Line>\n          <Line>le sieur Hassida Kasouhda, capelier, âgé de trente ans, domici-</Line>\n          <Line>lié à oran, rue mouthabor, lequel nous a déclaré, que le</Line>\n          <Line>quatorze du mois courant à onze heures du soir, la nommée</Line>\n          <Line>Fabrita arbi, sans profession, épouse légitime du sieur Keddour,</Line>\n          <Line>ali, maure, journalier, domicilié et demeurant à oran</Line>\n          <Line>rue mouthabor, en ce moment en voyage, est accoudee au domi-</Line>\n          <Line>cile conjugal d'un enfant du sexe féminin, qui nous est présent</Line>\n          <Line>et auquel en déclare vouloir donner le prénom de Khaira,</Line>\n          <Line>les dites présentation et déclaration faites en présence des sieurs khamad</Line>\n          <Line>ouzid, âgé de vingt cinq ans, marchand d'étoffes demeurant rue</Line>\n          <Line>mouthabor, et Isaac Sultani, âgé de vingt six ans, sellier, demeurant place</Line>\n          <Line>Blanche, tous deux domiciliés à oran. Et lecture faite du présent</Line>\n          <Line>acte de naissance, le premier tourain a dit ne savoir écrire, son autre</Line>\n          <Line>comparans ont signé avec nous officier de l'état civil, tous parlent français.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Isaac Soltan</Line>\n          <Line>J P Renucci (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/54ee08fb37fc39d9b965822a.png",
+    "sha256": "a45d126f51b648c0e030467e294b9439396125f2f8505951f59b421c39a9c837",
+    "width": 2323,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.220016,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f0f99847f07822616ea06de82b27f2be5e1cf2ec1ca222c0df94748c6233a655",
+    "visual_hash": "5a345a962dcd77fc055cf3f35c8dda386439c700575c9528dc8ba44ccce761ab",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.81189495901344,
+  "load_seconds": 2.0637165420339443,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1354743808,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1240,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "37e2bee40ea0c58af56b0528",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0174.jpg",
+    "canvas_id": "ark:/61561/75c36eba73a69a50e0a64fc08286df8f/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-75c36eba73a69a50e0a64fc08286df8f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-75c36eba73a69a50e0a64fc08286df8f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "SOLER, DOLORES"
+    },
+    "declared_width": 4487,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0174.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4487,
+    "info_height": 3104,
+    "width": 4487,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/37e2bee40ea0c58af56b0528.jpg",
+      "sha256": "dadcf39aa7beee8fa292324862cc4668e101f7d3ddd74fcdaebb62f868816e9b",
+      "width": 4487,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.209442,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "76e0b2390f6decd0ac07bfc148ba0e8784413bffc0afb60062d741acb64ca084",
+      "visual_hash": "1ee8132d4c8496729279ed9b65fc70c243f41fd5459d862ad02d24fae8f01a82",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "dadcf39aa7beee8fa292324862cc4668e101f7d3ddd74fcdaebb62f868816e9b",
+    "bytes": 1410313,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/54ee08fb37fc39d9b965822a.png",
+    "page_id": "54ee08fb37fc39d9b965822a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2323,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/37e2bee40ea0c58af56b0528.jpg",
+    "crop_sha256": "a45d126f51b648c0e030467e294b9439396125f2f8505951f59b421c39a9c837"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "fb6317e5c45656e5d058c3ba696e555d841893a484a9ce32d38cdc313b89cfa6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "845538a0d1eb3492e5587e68",
+  "page_id": "1631c3aef9aa7e5466e3154c",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before the notary P. G. Renaud in Orléans, dated October 24, 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>60</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°234</Line>\n        <Line>Auguste.</Line>\n        <Line>Caloise.</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-24\">\n        <Paragraph>\n          <Line>En mil huit cent quarante neuf le Vingt quatre octobre</Line>\n          <Line>a Sept heures un quart du matin. Devant nous Jean Felix</Line>\n          <Line>Renaud lebon, maire de la Ville d'Oran, officier de l'état civil,</Line>\n          <Line>sont comparus les Suivrs Auguste Squarli agé de trente un</Line>\n          <Line>ans, employé domicilié à Oran rue Philippe X Jacques Léopold Ferdinand</Line>\n          <Line>Thiery agé de Vingt sept ans, tout deux employés a l'hôpital civil</Line>\n          <Line>le second y demeurant. A qui nous ont déclaré que le nommé</Line>\n          <Line>Auguste Caloise ébéniste, agé de quarante cinq ans</Line>\n          <Line>charpentier, né à Fontenay les Loups (Oise) sans autres</Line>\n          <Line>renseignements, est décédé le jour hier Vingt trois Octobre</Line>\n          <Line>a huit heures un quart du matin, a l'hôpital civil d'Oran.</Line>\n          <Line>Et lecture faite du présent acte de deces les déclarants</Line>\n          <Line>ont signé avec nous officier de l'état civil.</Line>\n          <Line>Le Maire</Line>\n          <Line>P. G Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 285.</Line>\n        <Line>Françisco</Line>\n        <Line>Josabert</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-24\">\n        <Paragraph>\n          <Line>A. Squarli A. Thiery</Line>\n          <Line>Au mil huit cent quarante neuf le Vingt quatre</Line>\n          <Line>octobre à Sept heures Vingt minutes du matin.</Line>\n          <Line>Devant nous Jean Felix Renaud lebon, maire de la Ville</Line>\n          <Line>d'Oran, officier de l'état civil, sont comparus les Suivrs Auguste</Line>\n          <Line>désiré Squarli agé de trente un ans, employé a domicilié</Line>\n          <Line>a Oran rue Philippe, et Jacques Ferdinand Léopold Thiéry</Line>\n          <Line>agé de Vingt sept ans, employé domicilié a l'hôpital</Line>\n          <Line>civil d'Oran, lesquels nous ont déclaré que le nommé francisco</Line>\n          <Line>Josabert, profession de manœuvre Espagnol sans autres</Line>\n          <Line>renseignements, est décédé a l'hôpital civil d'Oran ce jour</Line>\n          <Line>Thiers, Vingt trois Octobre courant a une heure et demie du</Line>\n          <Line>matin. Et lecture faite du présent acte de deces les déclarants</Line>\n          <Line>ont signé avec nous, officier de l'état civil.</Line>\n          <Line>A. Squarli A. Thiery</Line>\n          <Line>Le Maire</Line>\n          <Line>P. G Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/1631c3aef9aa7e5466e3154c.png",
+    "sha256": "fb6317e5c45656e5d058c3ba696e555d841893a484a9ce32d38cdc313b89cfa6",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.159851,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ace413025ce0b23cb7d5d4d8d653f16721cd5b747f1335509ae861e40180e594",
+    "visual_hash": "465a9481ac89414067e3e8d0266c91d8ce3a787070a6419a7139bd6a1f50753e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.485412541020196,
+  "load_seconds": 2.1507155839935876,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 1239908352,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1031,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c7caf3e0503507a81acba2c6",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0107.jpg",
+    "canvas_id": "ark:/61561/98a02d2bc1e4525d5b5c84487071aea0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-98a02d2bc1e4525d5b5c84487071aea0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-98a02d2bc1e4525d5b5c84487071aea0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "CALOISE, AUGUSTE"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0107.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/c7caf3e0503507a81acba2c6.jpg",
+      "sha256": "be13143041068cb220f995356fe45b7c2d33bdf08d0b59b3457234cf0472ff64",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.136444,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "40d8d0f4b03a315fe2accc205d1a76c8af0d3aae357543f416bb8067f6f6fb5d",
+      "visual_hash": "e68fdae341fb33214a3fb8a097c34fed578cbc052b6c574fd3c78a51e2b296b2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "be13143041068cb220f995356fe45b7c2d33bdf08d0b59b3457234cf0472ff64",
+    "bytes": 1186082,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/1631c3aef9aa7e5466e3154c.png",
+    "page_id": "1631c3aef9aa7e5466e3154c",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4302,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/c7caf3e0503507a81acba2c6.jpg",
+    "crop_sha256": "fb6317e5c45656e5d058c3ba696e555d841893a484a9ce32d38cdc313b89cfa6"
+  }
+}

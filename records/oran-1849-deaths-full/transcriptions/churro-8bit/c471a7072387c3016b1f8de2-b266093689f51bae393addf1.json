@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "dc8eb686c51f53802854fbbe93b73c2aa2944cc37f8465418c5e790938fa21fc",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b266093689f51bae393addf1",
+  "page_id": "c471a7072387c3016b1f8de2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two court records from January 1859, detailing witness testimonies and declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 52</Line>\n        <Line>Antonio Adolfo</Line>\n        <Line>De Bargas</Line>\n        <Line>y Machura</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-01-13\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le treize jan=</Line>\n          <Line>vier, à huit heures du matin, devant nous Jean Felix</Line>\n          <Line>Renaud, (Lieutenant) Maire de la ville d'Oran (Algérie) Off=</Line>\n          <Line>iciers de l'état Civil, Sous compars les Dames Jean Danie</Line>\n          <Line>Louis Mannel, âgée de trente ans, Négociant, domicilié et</Line>\n          <Line>demeurant à Oran, Boulevard Oudinot; et Jean Alain</Line>\n          <Line>âgé de trente ans, Concierge de la prison militaire de cette</Line>\n          <Line>ville, y demeurant, lesquels nous ont déclaré que le doux</Line>\n          <Line>jeune Antonio Adolfo de Bargas y Machura, né à</Line>\n          <Line>Carthagène (Espagne) Fils de Joaquin, et de Joaquina Baldaura, en</Line>\n          <Line>décédé dans l'habitation de sa mère à l'âge de huit ans. Et lesquels</Line>\n          <Line>faits du présent acte de décès, les comparant enregistrer avec</Line>\n          <Line>Nous Officiers de l'état Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. Renaud</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 53</Line>\n        <Line>Victor Hubert</Line>\n        <Line>Cabissot</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-01-12\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, à dix heures</Line>\n          <Line>du matin, le douze janvier dernier, Nous Jean Felix</Line>\n          <Line>Renaud, Lieutenant Maire de la ville d'Oran (Algérie)</Line>\n          <Line>Officiers de l'état Civil, Sous compars les Dames Louis</Line>\n          <Line>Cabissot, âgée de trente quatre ans, tailleur, domicilié et</Line>\n          <Line>demeurant à Montbéliard, rue Philipoix; lesquels nous ont dé=</Line>\n          <Line>clarés que le douze janvier courant, à onze du soir, le</Line>\n          <Line>nommé Victor Hubert Cabissot, né à Digne, département</Line>\n          <Line>des Alpes, fils du premier déclarant, et de Marie</Line>\n          <Line>Clotilde Autrup, âgée de trente trois ans; en décédé dans</Line>\n          <Line>l'habitation de ses parents à l'âge de six ans.</Line>\n          <Line>Et lesquels faits du présent acte de décès, les comparant</Line>\n          <Line>enregistrer avec Nous Officiers de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. Renaud</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c471a7072387c3016b1f8de2.png",
+    "sha256": "dc8eb686c51f53802854fbbe93b73c2aa2944cc37f8465418c5e790938fa21fc",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.217484,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e2c7b2c9aab41ed3b028c5a90759e3d1bebeb8e6685345704574cc7cb90cbe38",
+    "visual_hash": "229ef8ebd75292bf7b2882aac09fb91544189060a5be3a4c0885358b4fe99f1e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.30688754096627,
+  "load_seconds": 2.1295222910121083,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2606006272,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 955,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3d7e543bd5caf8ab2439051e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0041.jpg",
+    "canvas_id": "ark:/61561/9b9eaa7ae8b15293dd18c8e3e09c25ff/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9b9eaa7ae8b15293dd18c8e3e09c25ff/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9b9eaa7ae8b15293dd18c8e3e09c25ff",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MULLER, GEORGES"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0041.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/3d7e543bd5caf8ab2439051e.jpg",
+      "sha256": "d2139b32930051dcae11dcd6c8ee9326ac937ae47eca608e849c7d8dd30f705f",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.205246,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "41e696d1933977327071bec3ecb458e2a3d9d7a270718cef1aed88555811aeca",
+      "visual_hash": "254e2c9ba12444a6c9f7c7518457652e5b7704cd78221987f4f84f9cec9c48f6",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d2139b32930051dcae11dcd6c8ee9326ac937ae47eca608e849c7d8dd30f705f",
+    "bytes": 1395710,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c471a7072387c3016b1f8de2.png",
+    "page_id": "c471a7072387c3016b1f8de2",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/3d7e543bd5caf8ab2439051e.jpg",
+    "crop_sha256": "dc8eb686c51f53802854fbbe93b73c2aa2944cc37f8465418c5e790938fa21fc"
+  }
+}

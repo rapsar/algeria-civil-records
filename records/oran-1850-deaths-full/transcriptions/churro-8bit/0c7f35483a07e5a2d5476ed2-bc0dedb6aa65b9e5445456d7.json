@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e14d91ce8326a9eeded4c34a847839c6ee5f75a91f703ab268052cb2e84052d1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "bc0dedb6aa65b9e5445456d7",
+  "page_id": "0c7f35483a07e5a2d5476ed2",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page from a French notarial register, likely from the 19th century, detailing legal declarations or acts.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>40</PageNumber>\n    </Header>\n    <Body>\n      <RecordEntry>\n        <Heading>\n          <Line>N. 1321.</Line>\n          <Line>Marquis</Line>\n          <Line>Hernandes</Line>\n          <Line>=</Line>\n          <Line>Espiagnol</Line>\n          <Line>=</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L'un mil huit Cent cinquante et le Six</Line>\n          <Line>Décembre à Dix heures treize, devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de maire L'officier</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Manuel Asnar, âgé de trente</Line>\n          <Line>sept ans, Charretier, domicilié à Oran,</Line>\n          <Line>Francisca Vivent, âgé de trente deux ans, Charretier,</Line>\n          <Line>domicilié à Oran, Boulevard ou-</Line>\n          <Line>divol ; lesquels nous ont déclaré que le nom-</Line>\n          <Line>mé Pasquito Hernandes, âgé de Vingt sept ans,</Line>\n          <Line>Natif de Villa Jorosa (Espagne) fils d'auteurs inconnus,</Line>\n          <Line>ayant Charcutier du premier déclarant, est décédé</Line>\n          <Line>hier cinq courant à neuf heures du soir, en son domi-</Line>\n          <Line>cile à Marguentah Sudil. Et lecture faite, les</Line>\n          <Line>Comparants ayant dit ne savoir Signer, Nous</Line>\n          <Line>Officier de l'Etat civil avons Signé avec l'Interprète.</Line>\n          <Line>L'adjoint délégué.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Heading>\n          <Line>N. 1322</Line>\n          <Line>Jean</Line>\n          <Line>Gaillard</Line>\n          <Line>=</Line>\n          <Line>Français</Line>\n          <Line>=</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L'un mil huit Cent cinquante et le Sept</Line>\n          <Line>Décembre à Dix heures du matin, devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de maire L'officier</Line>\n          <Line>de la Ville d'Oran, sont comparus les Sieurs</Line>\n          <Line>Auguste Lésire Squiroli, âgé de trente un ans,</Line>\n          <Line>Domicilié à Oran Rue Philippe</Line>\n          <Line>Jacques Léopold Ferdinand Thierry, âgé de vingt</Line>\n          <Line>sept ans, tous deux employés à l'hôpital civil</Line>\n          <Line>d'Oran, le Second y demeurant ; lesquels nous ont</Line>\n          <Line>déclaré que le nommé Jean Gaillard, âgé de</Line>\n          <Line>Vingt huit ans, Natif de Barbise, Département de</Line>\n          <Line>la Loire, fils de Jean, et de Marie Aubry, Domestique céliba-</Line>\n          <Line>taire, est décédé aujourd'hui à huit heures du matin au</Line>\n          <Line>dit Hôpital. Et lecture faite du présent acte de décès,</Line>\n          <Line>les Comparants ont Signé avec nous Officier de</Line>\n          <Line>l'Etat Civil. de l'Etat civil.</Line>\n          <Line>L'adjoint délégué.</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/0c7f35483a07e5a2d5476ed2.png",
+    "sha256": "e14d91ce8326a9eeded4c34a847839c6ee5f75a91f703ab268052cb2e84052d1",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.184998,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "8201dd01d3bfd534569c7af9e703cc86ab8125049485a8ebb5389f4af1366d4e",
+    "visual_hash": "293119ad9b609dca6255165358e82b65316c4cfd3b994b69d7f3a8739c3a7e0c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.622761332999744,
+  "load_seconds": 2.0412736250000307,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2527379456,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1034,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6a8658fecc14e8bbc1818d76",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0677.jpg",
+    "canvas_id": "ark:/61561/350bfa7b647e3e4094feecab191d1dcf/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-350bfa7b647e3e4094feecab191d1dcf/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-350bfa7b647e3e4094feecab191d1dcf",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "SIBILLE, CHARLES"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0677.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/6a8658fecc14e8bbc1818d76.jpg",
+      "sha256": "5e67996ded8de72581f6c81cc0699508e6aeb2cd8b348079cdaa5282ab8a6dad",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.19194,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "b8129a0ba31fb5ae7456907b644623ef48bd34694ac1ebf0556b935d524c20dd",
+      "visual_hash": "f4e18d631f1b9c0419b7ff6929487e4510083f4afe48522ec2673d2b868639e1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5e67996ded8de72581f6c81cc0699508e6aeb2cd8b348079cdaa5282ab8a6dad",
+    "bytes": 1163719,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/0c7f35483a07e5a2d5476ed2.png",
+    "page_id": "0c7f35483a07e5a2d5476ed2",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4302,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/6a8658fecc14e8bbc1818d76.jpg",
+    "crop_sha256": "e14d91ce8326a9eeded4c34a847839c6ee5f75a91f703ab268052cb2e84052d1"
+  }
+}

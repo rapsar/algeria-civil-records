@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b6b076c508f19c133b9a081712707f111adf2cc97283f7423aea637603fc70af",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "cb6aa7311b259479ae89e694",
+  "page_id": "036aa8ca6f3747af0d259c80",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from 19th-century France, detailing civil records.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated October 1849, recorded by notary Léopold Bernhardt.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>141.</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1413.</Line>\n        <Line>Léopold</Line>\n        <Line>Bernhardt</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le Vingt</Line>\n          <Line>neuf Octobre, à une heure et demie du soir, devant</Line>\n          <Line>notre Seigneur Félix Renaud (Libon) Maire de la ville</Line>\n          <Line>d'Oran (Algérie) officier de l'état civil, Present</Line>\n          <Line>Paris, les Sieurs Léopold Helling, âgé de trente huit</Line>\n          <Line>ans, tailleur de pource, domicilié et demeurant à Oran, rue</Line>\n          <Line>Mont Chabor, et Ferdinand Winter, âgé de trente</Line>\n          <Line>ans, menuisier, domicilié et demeurant à Oran, rue</Line>\n          <Line>Mont Chabor, lesquels, parlant français, nous ont</Line>\n          <Line>déclaré que ce jour d'un vingt Sept Octobre, à</Line>\n          <Line>deux heures du matin, le nommé Léopold Ber=</Line>\n          <Line>nhardt, né à Oran, fils légitime du sieur Jean</Line>\n          <Line>Bernhardt, âgé de quarante dix ans, tailleur d'habits,</Line>\n          <Line>domicilié et demeurant à Oran, rue Vagrass, et de Dame</Line>\n          <Line>Madeleine Kuntz décédé, est décédé au domicile de</Line>\n          <Line>son père à l'âge de quinze mois. Et lecture faite</Line>\n          <Line>du present acte de décès, les déclarans ont signé</Line>\n          <Line>avec nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Winter. bibliss</Line>\n          <Line>Léopold</Line>\n          <Line>Bernhardt</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1414.</Line>\n        <Line>Joaquin</Line>\n        <Line>Martinez</Line>\n        <Line>=</Line>\n        <Line>Epouse de</Line>\n        <Line>Joaquin Diaz</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le Vingt Sept</Line>\n          <Line>Octobre, à une heure trois quarts de relevée, devant nous</Line>\n          <Line>Jean Felix Renaud, Maire de la Ville d'Oran,</Line>\n          <Line>l'Algérie / officier de l'état civil / sont comparus</Line>\n          <Line>les Sieurs Joaquin Diaz, âgé de trente neuf ans Jour=</Line>\n          <Line>nalier, demeurant à Oran, à la marine, et Francisco Garcia</Line>\n          <Line>âgé de quarante ans, tailleur d'habits, demeurant à</Line>\n          <Line>Oran, Rue Trobriand, lesquels nous ont déclaré que ce</Line>\n          <Line>jour d'hui, à sept heures du matin, la nommée Antonia</Line>\n          <Line>Martinez, née à Aspe (Espagne) Epouse du pre=</Line>\n          <Line>mier déclarant, est décédée dans la maison conjugal,</Line>\n          <Line>à l'âge de trente cinq ans.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Et lecture faite du present acte de décès,</Line>\n          <Line>les Comparants ont déclaré ne savoir</Line>\n          <Line>signer de ce regim, nous officier de l'état</Line>\n          <Line>civil, avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/036aa8ca6f3747af0d259c80.png",
+    "sha256": "b6b076c508f19c133b9a081712707f111adf2cc97283f7423aea637603fc70af",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.225662,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "799088cd3599fdd41193e30b801622ed17065aa8055a2de9f00e6575a0bc65fc",
+    "visual_hash": "0f4947f9c3e07319c48e88d870174bafba4cda226647b3d0e8ffd6078f23e057",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.3994714160217,
+  "load_seconds": 2.416869000007864,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 2142289920,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1195,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "01b58068690523a87c4b96ea",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0411.jpg",
+    "canvas_id": "ark:/61561/0109100458b9be43b856351675365571/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0109100458b9be43b856351675365571/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0109100458b9be43b856351675365571",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "KALIFA, SADIA"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0411.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4314,
+    "info_height": 3168,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/01b58068690523a87c4b96ea.jpg",
+      "sha256": "b3871e3e2d2518facc68c5674659c1c7424b314a3d141bab9a42cf418eed6016",
+      "width": 4314,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.246094,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "598d700078fd35e6e553311261dd05dd505ce955f0ac5f6d0856b504dae8f894",
+      "visual_hash": "2e38c42654f7e2dbc103c56ff877a48864820d990278e8e6e05e66ee7513a141",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b3871e3e2d2518facc68c5674659c1c7424b314a3d141bab9a42cf418eed6016",
+    "bytes": 1321853,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/036aa8ca6f3747af0d259c80.png",
+    "page_id": "036aa8ca6f3747af0d259c80",
+    "side": "right",
+    "crop_box": [
+      2077,
+      0,
+      4314,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/01b58068690523a87c4b96ea.jpg",
+    "crop_sha256": "b6b076c508f19c133b9a081712707f111adf2cc97283f7423aea637603fc70af"
+  }
+}

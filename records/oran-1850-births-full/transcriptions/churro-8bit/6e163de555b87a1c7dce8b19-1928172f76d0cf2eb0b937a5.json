@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "693e5a17ce05a4a08291e13b68add4113d4de3cf45862a78b0e49255ac4afaef",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1928172f76d0cf2eb0b937a5",
+  "page_id": "6e163de555b87a1c7dce8b19",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a notary's book.</PhysicalDescription>\n    <Description>Record of two marriage declarations made before notary P. H. Renaud in Oran, Algeria, on April 25, 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>98</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE IMPERIAL 1F 25c. REPUBLIQUE FRANCAISE\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 377.</Line>\n        <Line>Prudencio</Line>\n        <Line>Barra.</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-25\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante Cinq et un après à huit heures</Line>\n          <Line>du matin, devant nous Jean Felix Bernard Lebon, chevalier de l'ordre</Line>\n          <Line>d'honneur, maire de la ville d'Oran, algérie, officier de l'etat civil, est</Line>\n          <Line>apparu le sieur Onnas Parja, natif de la province d'Alger</Line>\n          <Line>(Espagne) journalier, âgé de trente cinq ans, domicilié à Oran</Line>\n          <Line>avenue Montalier, lequel nous a déclaré que le jour d'hier vingt huit</Line>\n          <Line>avril courant, à six heures du soir, il est venu dans son habitation</Line>\n          <Line>en son masculin, qu'il nous présenta de lui déclarant et de dame</Line>\n          <Line>Antonio Maestre, natife du même lieu et de la declaree, âgé de</Line>\n          <Line>Quinze ans, sans profession, son épouse légitime demeurant avec</Line>\n          <Line>lui, il disait vouloir donner à l'enfant Prudencio, en présence</Line>\n          <Line>et déclaration faite au préposé du sieur Pierre Barthélémy, cultivateur,</Line>\n          <Line>âgé de trente huit ans, domicilié à Oran rue d'Amsterdam</Line>\n          <Line>François Soay, journalier, âgé de trente six ans, domicilié et demeurant</Line>\n          <Line>à la Marquise de St Barqueta, faubourg d'Oran, et le leur faire</Line>\n          <Line>du présent acte de mariage, en comparant par lui Francisco Garcia,</Line>\n          <Line>avoué, notaire de l'etat civil, à l'exemption du déclarant qui a dit</Line>\n          <Line>en avoir écrivé le journal de</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Pierre Barthélémy</Line>\n          <Line>Francisco Garcia</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 378.</Line>\n        <Line>Antonio</Line>\n        <Line>Campos</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-25\">\n        <Paragraph>\n          <Line>C'est à neuf heures trente minutes du matin, devant nous Jean Felix Bernard</Line>\n          <Line>Lebon, chevalier de l'ordre d'honneur, maire de la ville d'Oran,</Line>\n          <Line>algérie, officier de l'etat civil, est comparu le sieur Antonio</Line>\n          <Line>Campos, natif du nord de l'Espagne, journalier, âgé de quarante</Line>\n          <Line>ans, domicilié et demeurant à Oran, place de l'arsenal, lequel</Line>\n          <Line>nous a déclaré que le vingt sept avril courant à neuf heures du</Line>\n          <Line>soir, il est venu dans son habitation en son masculin,</Line>\n          <Line>qu'il nous présenta de lui déclarant et de dame Francisco Garcia,</Line>\n          <Line>nature du même lieu que le déclarant, âgé de trente six ans,</Line>\n          <Line>sans profession et son épouse légitime demeurant avec lui,</Line>\n          <Line>il disait vouloir donner à l'enfant Prudencio de Antonio,</Line>\n          <Line>en présence et déclaration faite au préposé du sieur</Line>\n          <Line>José Lopez, journalier, âgé de vingt six ans, domicilié et demeurant</Line>\n          <Line>à Oran, place d'Orléans, et</Line>\n          <Line>lui faire faire le présent acte de mariage, les comparant avec</Line>\n          <Line>lui par le sieur Joseph Salas, interprète recruté major</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J H Renaud (Lecuyer)</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/6e163de555b87a1c7dce8b19.png",
+    "sha256": "693e5a17ce05a4a08291e13b68add4113d4de3cf45862a78b0e49255ac4afaef",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.178818,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f394c671a621d8681ecb3b91d7c3a8b23cd308a46326137a4027041540d002ec",
+    "visual_hash": "4a11723f1806449dd6e287f5b2ddef45485deec6911da5ad839e5e945f80f041",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.296902499998396,
+  "load_seconds": 2.0868169579989626,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1780056064,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1309,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d668ff6e62b5f9640197b4a2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0685.jpg",
+    "canvas_id": "ark:/61561/600994eff1ec379d34edaf6338fb8e36/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-600994eff1ec379d34edaf6338fb8e36/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-600994eff1ec379d34edaf6338fb8e36",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "MEZIN, CHARLES, EUGENE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0685.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/d668ff6e62b5f9640197b4a2.jpg",
+      "sha256": "3ce95a278242b052c3f5bf090ba845847ac586bd3e3e9e7bd3a97aff265996b7",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.159988,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "65fb31da3496089bf907b1782d2c08e633573d04fc2d389c369209ed3958198c",
+      "visual_hash": "60ef5a30be058550eba9ee629431a8e04d8d486d6716253ad2a12cabf67e71ea",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "3ce95a278242b052c3f5bf090ba845847ac586bd3e3e9e7bd3a97aff265996b7",
+    "bytes": 1387943,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/6e163de555b87a1c7dce8b19.png",
+    "page_id": "6e163de555b87a1c7dce8b19",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/d668ff6e62b5f9640197b4a2.jpg",
+    "crop_sha256": "693e5a17ce05a4a08291e13b68add4113d4de3cf45862a78b0e49255ac4afaef"
+  }
+}

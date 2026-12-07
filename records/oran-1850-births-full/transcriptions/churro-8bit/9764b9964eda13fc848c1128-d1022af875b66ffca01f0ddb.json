@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "111535718e44c328b7fa755f800656102a9c8587bea3db9dff27af8e9d67e359",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d1022af875b66ffca01f0ddb",
+  "page_id": "9764b9964eda13fc848c1128",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two police reports from Marseille, dated April 1853.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 313.</Line>\n        <Line>Farhi</Line>\n        <Line>Mabor</Line>\n        <Line>Indulte</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1853-04-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante trois avril à huit heures du</Line>\n          <Line>matin, devant Monsieur Henri Thérouand-Lebon, chevalier de la Légion</Line>\n          <Line>d'honneur, maire de la ville d'Avignon, officier de l'état civil, en</Line>\n          <Line>comparution devant Dard Madot, notaire d'Avignon, secrétaire,</Line>\n          <Line>âgé de vingt huit ans, domicilié à Avignon, rue Montthabor, lequel</Line>\n          <Line>aussi a déclaré que le premier avril couvrait à six heures du matin, il</Line>\n          <Line>est venu dans son habitation un enfant du sexe féminin, qu'il nous a présenté</Line>\n          <Line>Delivré Pichon, âgé de vingt et un ans, sans profession, son épouse</Line>\n          <Line>légitime demeurant à Paris, âgée de vingt ans, sans profession, et déclarant</Line>\n          <Line>se présenter à la police pour enlever son enfant. Le prévenu de Farhi, en</Line>\n          <Line>présence de l'enfant, a déclaré que celui-ci est le fils de son épouse et de son</Line>\n          <Line>confrère Pichon, âgé de vingt et un ans, domicilié à Avignon, rue Montthabor.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 314.</Line>\n        <Line>Rafael</Line>\n        <Line>Pasqual.</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1853-04-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante trois avril à huit heures</Line>\n          <Line>quarante minutes du matin, devant Monsieur Henri Thérouand-Lebon,</Line>\n          <Line>chevalier de la Légion d'honneur, maire de la ville d'Avignon, officier de l'état civil, et</Line>\n          <Line>comparu devant Antonio Masia, notaire de Pétro (Espagne) Charron, âgé de quarante</Line>\n          <Line>trois ans, domicilié à Avignon, rue de Médine, lequel a venu à</Line>\n          <Line>déclaré que le jour d'hier dernier, en couchant à six heures du soir,</Line>\n          <Line>il a eu dans son habitation un enfant du sexe masculin,</Line>\n          <Line>qu'il nous présente Delivré Pasqual, âgé de vingt quatre ans, sans</Line>\n          <Line>profession, son épouse légitime demeurant à Paris, et déclarant</Line>\n          <Line>se présenter à la police pour enlever son enfant. Le prévenu de Pasqual,</Line>\n          <Line>en présence de l'enfant, a déclaré que celui-ci est le fils de son épouse et de son</Line>\n          <Line>confrère Pasqual, âgé de quarante ans, domicilié à Avignon, rue de Médine.</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/9764b9964eda13fc848c1128.png",
+    "sha256": "111535718e44c328b7fa755f800656102a9c8587bea3db9dff27af8e9d67e359",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.177948,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "99951e2eb75ab1bad4dc6e235d8166cfc9b0409a2ac18bcea5466c9e58296b97",
+    "visual_hash": "9d161514af93188fca2ae99ed6a427e7e9977c9eb44a6476bb2d1821d5d433d4",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.183035833997565,
+  "load_seconds": 2.0842793750016426,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2479439872,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 960,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "46c8ed86b1ae087aa2f3af99",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0666.jpg",
+    "canvas_id": "ark:/61561/31e9f786569661f8f8501e2ba666c7e2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-31e9f786569661f8f8501e2ba666c7e2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-31e9f786569661f8f8501e2ba666c7e2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "HABOT, FARHI"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0666.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/46c8ed86b1ae087aa2f3af99.jpg",
+      "sha256": "6bb3770695271095620905a78c315cc4fee67bd4312a42585cd24cf79bd16d34",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.169907,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8ca5c0e6688f5f99749251e5d560df67642a51935df2bfef8f725e95b3076f72",
+      "visual_hash": "2a68021f7cd166ec365961e00f7543730dd9235ad73ea1fffa11be6a4a5bf085",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "6bb3770695271095620905a78c315cc4fee67bd4312a42585cd24cf79bd16d34",
+    "bytes": 1386932,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/9764b9964eda13fc848c1128.png",
+    "page_id": "9764b9964eda13fc848c1128",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/46c8ed86b1ae087aa2f3af99.jpg",
+    "crop_sha256": "111535718e44c328b7fa755f800656102a9c8587bea3db9dff27af8e9d67e359"
+  }
+}

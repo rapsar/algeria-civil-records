@@ -1,0 +1,129 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d71855bded03387e58077ebcb3ae7a2bbe9d1700455164061da5a1f07de3c1d5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "27669027c1bf4a6d9a179007",
+  "page_id": "b7fc17b7528396da4b2d6a8f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Page from a handwritten register, paper, good condition.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, dated June 29, 1878, concerning a dispute involving André Frère and other parties.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>133</PageNumber>\n      <FolioNumber>14</FolioNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 1F 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 545</Line>\n        <Line>Marie</Line>\n        <Line>Aglaé</Line>\n        <Line>Darnis</Line>\n        <Line>pour</Line>\n        <Line>François</Line>\n        <Line>Frère</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-06-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit deux Juin à neuf heures du-</Line>\n          <Line>soixante dix-neuf nous André Frère, premier adjoint au maire de la ville d'Oran</Line>\n          <Line>Algérie, délégué par le Conseil de Prud'hommes de l'Etat en</Line>\n          <Line>comparait devant François Darnis, notaire de province, et bureau</Line>\n          <Line>supérieur, demeurant, 2, rue de la Quatrième, à Oran, rue</Line>\n          <Line>Corbière, lequel nous a déclaré que le jour d'hier vingt huit Juin</Line>\n          <Line>au matin, il est venu dans son habitation en compagnie de</Line>\n          <Line>ses soixante enfants qu'il nous présente de lui entourer. Eté dame Flora</Line>\n          <Line>Valman, notaire à Oran, et âgée de trente quatre ans, genre</Line>\n          <Line>professeur, son épouse légitime demeurant à Paris, et disparaissant</Line>\n          <Line>donnerait l'enfant le prénom de Marie Aglaé, en présence de</Line>\n          <Line>ses parents, François Gérald, portugais, âgé de vingt et un ans, domicilié à</Line>\n          <Line>Oran, et Jean Joaquin, marquis d'Algarine, et François Gérald, portugais, âgé</Line>\n          <Line>de quarante six ans, domicilié à Oran, père de</Line>\n          <Line>l'enfant le président Prouvin, et l'auprès fait de présents</Line>\n          <Line>deuxième, le comparant en signant avec nous les parties suivantes</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Larniz</Line>\n          <Line>Gibboff</Line>\n          <Line>Delage</Line>\n          <Line>Bar</Line>\n          <Line>Le Maire</Line>\n          <Line>Le adjoint Belgué</Line>\n          <Line>A. Pereire</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Et au mil huit cent cinquante huit deux Juin à midi et demie devant</Line>\n          <Line>moi André Frère, premier adjoint au maire de la ville d'Oran,</Line>\n          <Line>algérien, officier de l'Etat civil, délégué par le Conseil de</Line>\n          <Line>Prud'hommes, et comparant le sieur Manuel Amela, notaire à</Line>\n          <Line>Oran, plaidant à l'ordre, lequel nous a déclaré que le jour d'hier</Line>\n          <Line>vingt deux Juin courant à sept heures du matin, il est venu dans</Line>\n          <Line>son habitation en compagnie de ses soixante enfants qu'il nous</Line>\n          <Line>présente de lui entourer et a donné à l'un d'eux le prénom de</Line>\n          <Line>Maria Antonia, en présence de ses parents Placino Bies, portugais, âgé de</Line>\n          <Line>vingt et un ans, genre professeur, son épouse légitime demeurant</Line>\n          <Line>à Oran, et Joaquin Ramon, charretier, âgé de vingt quatre ans, domicilié à</Line>\n          <Line>Oran, plaidant à l'ordre, et l'auprès fait de présents de</Line>\n          <Line>deuxième, le comparant est en la même, non signé de l'un</Line>\n          <Line>des autres signataires, et les parties suivantes</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Alban</Line>\n          <Line>Le Maire</Line>\n          <Line>Le adjoint Belgué</Line>\n          <Line>P. Pereire</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/b7fc17b7528396da4b2d6a8f.png",
+    "sha256": "d71855bded03387e58077ebcb3ae7a2bbe9d1700455164061da5a1f07de3c1d5",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.068344,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "88bf89c7e98663265cfb592e68b3a012576049505a0f77fca29e84b6801cfba4",
+    "visual_hash": "6e4d8b6c5eeb59d6e4a678522233b20862a215f62b2e9dd886f56db39acfbfc7",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.259964625001885,
+  "load_seconds": 2.1374372920035967,
+  "peak_mlx_bytes": 6090606049,
+  "process_peak_rss_bytes": 1938718720,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1242,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7a3a54ceafde4305ebd697bc",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0008.jpg",
+    "canvas_id": "ark:/61561/ab3e56cd235a7ce10ae214840b70fddd/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ab3e56cd235a7ce10ae214840b70fddd/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ab3e56cd235a7ce10ae214840b70fddd",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "PENALVA, AUGUSTINA",
+      "Nom secondaire": "RICCA, AUGUSTINA"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0008.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/7a3a54ceafde4305ebd697bc.jpg",
+      "sha256": "51222daed9a98617138077de3d9d20f0eef52f3486ba4454895b6402504b932f",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.066299,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e0e7f746307f8481546c150c6c6b3ada863a48496c9c2ab8f473e569f65a2762",
+      "visual_hash": "f0cca5bc2c0997e4ca44c32cfd3e9d7f601d0f9ab8fc8c34d7e9e81c1f01c5ba",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "51222daed9a98617138077de3d9d20f0eef52f3486ba4454895b6402504b932f",
+    "bytes": 829708,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/b7fc17b7528396da4b2d6a8f.png",
+    "page_id": "b7fc17b7528396da4b2d6a8f",
+    "side": "right",
+    "crop_box": [
+      2161,
+      0,
+      4483,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/7a3a54ceafde4305ebd697bc.jpg",
+    "crop_sha256": "d71855bded03387e58077ebcb3ae7a2bbe9d1700455164061da5a1f07de3c1d5"
+  }
+}

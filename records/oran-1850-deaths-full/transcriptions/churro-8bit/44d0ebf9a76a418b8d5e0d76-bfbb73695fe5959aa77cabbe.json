@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7eba8489a18709cb3fc7c3f58a7c762b10815a7794a39c9d697bc02f645c60a9",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "bfbb73695fe5959aa77cabbe",
+  "page_id": "44d0ebf9a76a418b8d5e0d76",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, 1 page.</PhysicalDescription>\n    <Description>Record of a transcription of a death certificate for Marie Josephine Cheuvesse, dated December 9, 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N° 1369</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Marie Josephine</Line>\n        <Line>Cheuvesse.</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit Cent Cinquante a le dix Sept</Line>\n        <Line>Décembre à une heure et trois quarts de relevée,</Line>\n        <Line>Nous Pierre Nicolas Edouard David, Adjoint</Line>\n        <Line>délégué pour remplir les fonctions de maire et</Line>\n        <Line>d'Officier de l'Etat civil de la Ville d'Oran, avons</Line>\n        <Line>prouvé à la transcription de l'acte de décès</Line>\n        <Line>dont la teneur suit, qui nous a été trans-</Line>\n        <Line>mis par Monsr. le Directeur de la Colonie de</Line>\n        <Line>Sr. Louis (Boufatis), et qui nous est parvenu</Line>\n        <Line>avant hier, quinze Décembre Courant. =</Line>\n        <Line>Extrait des Registres de l'Etat civil de la Com-</Line>\n        <Line>mune de St. Louis, Boufatis. = L'an mil</Line>\n        <Line>huit Cent Cinquante, le Sept Octobre, à</Line>\n        <Line>une heure du matin, devant nous Jean</Line>\n        <Line>Arme Eloi Millioux, Capitaine du Génie,</Line>\n        <Line>Directeur de la Colonie de St. Louis, serant</Line>\n        <Line>fonctions d'Officier de l'Etat Civil en la</Line>\n        <Line>Commune de St. Louis (Boufatis), sont</Line>\n        <Line>comparus les Sieurs henry Calixte Cheuves-</Line>\n        <Line>se, Natif d'Alps, Département de l'Ardèche,</Line>\n        <Line>âgé de trente cinq ans, et Joseph Delauzun,</Line>\n        <Line>Natif de St. Jean de St. Jean, Département</Line>\n        <Line>de l'Ardèche, âgé de huit de deux ans, tous</Line>\n        <Line>deux Colons, domiciliés à Assiben Aka</Line>\n        <Line>Commune de St. Louis, lesquels nous ont</Line>\n        <Line>déclaré que le jour d'hier Six Octobre, à deux</Line>\n        <Line>heures de l'après midi, la nommée Marie</Line>\n        <Line>Josephine Cheuvesse, Naine d'Oran (Algérie)</Line>\n        <Line>fille légitime du premier déclarant, est décédée</Line>\n        <Line>dans l'habitation de ses auteurs, à l'âge de</Line>\n        <Line>Quinze mois Dix jours. Et l'uture faite, les com-</Line>\n        <Line>parants ont Signé avec nous officier de l'Etat</Line>\n        <Line>civil. = Signé: Cheuvesse, Delauzun, et</Line>\n        <Line>Millioux. Pour Extrait conforme ; Le Direc-</Line>\n        <Line>teur du Centre de St. Louis, serant fonction-</Line>\n        <Line>nair d'officier de l'Etat civil ; Signé Millioux.</Line>\n        <Line>Et de cette transcription, nous avons dressé le pré-</Line>\n        <Line>sent acte, que nous avons Signé.</Line>\n        <Line>L'adjoint délégué</Line>\n        <Line>Pierre Nicolas Edouard David</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/44d0ebf9a76a418b8d5e0d76.png",
+    "sha256": "7eba8489a18709cb3fc7c3f58a7c762b10815a7794a39c9d697bc02f645c60a9",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.163193,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3a1639a150d08272c146b4306f215710ea6e96881baf0765e63a4b81e9e2f262",
+    "visual_hash": "871aa433994fbab5ca8ad334a0fe2442299e903be27ee16cef9a3fdb657d21c0",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.89991408400056,
+  "load_seconds": 2.0381516670004203,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2867445760,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1019,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e8df1876766374e0e7538602",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0008.jpg",
+    "canvas_id": "ark:/61561/ba35b57309aedc21c7afc34c45e0c283/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ba35b57309aedc21c7afc34c45e0c283/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ba35b57309aedc21c7afc34c45e0c283",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "SEIDA, MIGUEL"
+    },
+    "declared_width": 4315,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0008.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4315,
+    "info_height": 3168,
+    "width": 4315,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/e8df1876766374e0e7538602.jpg",
+      "sha256": "37217129926aeeff291216597608cdb9038293f188f19200d9d47a54f6d23cc1",
+      "width": 4315,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.167328,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d00efbc1aa663ecb0285246de895cccd52e16b94d83da933fac161c9b9840126",
+      "visual_hash": "ae01611204a6798b9b3114f55c0c224ac84c483e645c7e77b006416e82b5eb86",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "37217129926aeeff291216597608cdb9038293f188f19200d9d47a54f6d23cc1",
+    "bytes": 1163827,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/44d0ebf9a76a418b8d5e0d76.png",
+    "page_id": "44d0ebf9a76a418b8d5e0d76",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/e8df1876766374e0e7538602.jpg",
+    "crop_sha256": "7eba8489a18709cb3fc7c3f58a7c762b10815a7794a39c9d697bc02f645c60a9"
+  }
+}

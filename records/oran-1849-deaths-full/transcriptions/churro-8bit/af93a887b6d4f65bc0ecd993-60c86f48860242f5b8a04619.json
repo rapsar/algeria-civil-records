@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ebc121a6119ac94ecaf894873b4ea034ce064d006ca00b88c79f0a2b54718e94",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "60c86f48860242f5b8a04619",
+  "page_id": "af93a887b6d4f65bc0ecd993",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from the Prud'hommes Court records.</PhysicalDescription>\n    <Description>Record of a hearing dated November 18, 1871, concerning a complaint by Jean Feliz Renald Ribon against Felipe Gonzales and Francisco Garcia, and a related entry from November 18, 1872.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>18e f°</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1681.</Line>\n        <Line>Lorenzo.</Line>\n        <Line>Lledol.</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1871-11-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le premier</Line>\n          <Line>Novembre, a neuf heures trente minutes du matin,</Line>\n          <Line>Devant nous Jean Feliz Renald Ribon, Maire de la</Line>\n          <Line>ville d'Oran (Algérie) officier d'état civil, Sous</Line>\n          <Line>Comparauss les Ducs Felipe Gonzales, âgé de</Line>\n          <Line>vente et un ans; et Francisco Garcia, âgé de</Line>\n          <Line>Vingt quatre ans, tous deux domiciliés à Oran, lesquels</Line>\n          <Line>nous ont déclaré que le nommé Lorenzo Lledol</Line>\n          <Line>âgé de quarante cinq ans, né à Alicante (Espagne)</Line>\n          <Line>épouse le nommé Des Ronnons, Caturla, Centinale</Line>\n          <Line>est décédé en son domicile, rue de la Marine,</Line>\n          <Line>le trente et un octobre, à onze heures du matin.</Line>\n          <Line>Et lecture faite, les comparons aux juges avec</Line>\n          <Line>l'ours officier d'état civil.</Line>\n          <Line>J. Garin. J. Ribon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1682.</Line>\n        <Line>Jean</Line>\n        <Line>Leclerc.</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1872-11-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le premier novembre</Line>\n          <Line>a neuf heures trente cinq minutes du matin, devant</Line>\n          <Line>Jean Feliz Renald Ribon maire en l'absence de son adjoint</Line>\n          <Line>Sous Compagny, Monseigneur Commissaire d'outre le Rhin, âgé</Line>\n          <Line>de quarante ans, domicilié et demeurant à Oran, et Francisco</Line>\n          <Line>Garcia, âgé de vingt huit ans, Bordonnier demeurant et</Line>\n          <Line>domicilié à Oran, lesquels parleurs, nous ont</Line>\n          <Line>déclaré avoir trouvé dans une maison dans la rue du Jujubier</Line>\n          <Line>à Oran le cadavre d'un individu qu'on a reconnu celui</Line>\n          <Line>du sieur Jean Leclerc, âgé de soixante ans, professeur</Line>\n          <Line>de domestiques, natif de Limoges, (Limoges) qui nous a été</Line>\n          <Line>exhibé par M. le Commissaire d'outre le Rhin, qui est mort</Line>\n          <Line>depuis trois jours, Le ducanier a déclaré avoir</Line>\n          <Line>ayant le corps en présence de l'écriture de son nom</Line>\n          <Line>et signé de ses mains.</Line>\n          <Line>J. Garin.</Line>\n          <Line>J. Ribon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/af93a887b6d4f65bc0ecd993.png",
+    "sha256": "ebc121a6119ac94ecaf894873b4ea034ce064d006ca00b88c79f0a2b54718e94",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.165649,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "eb88e5155ec70c3da9884b1f3f9e4fe5017a6fbfc91bd2e3194fd72e5415c485",
+    "visual_hash": "fed448ce30a64e45a94ab9d31b2972974affd7b10b1404721de0a5d7966797e1",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.8701472079847,
+  "load_seconds": 2.58590450003976,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1044561920,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1027,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ed483fcbcd3bcc5d802895b0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0006.jpg",
+    "canvas_id": "ark:/61561/db28fd7eed6e2794f5baa84304faeda5/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-db28fd7eed6e2794f5baa84304faeda5/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-db28fd7eed6e2794f5baa84304faeda5",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "LLEDA, LORENSO"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0006.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/ed483fcbcd3bcc5d802895b0.jpg",
+      "sha256": "2b2ee6db4c43fa66d85c2291f8474d7bc706ddfe49267ea8ab30e7b6a18f9a01",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.171829,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "eef812458a72c9b6727cbf3e6cc68e9962abacd6912a5b025111c5e37de6dfde",
+      "visual_hash": "67ca00d4961ec3276735540744d0a146f3477d5221189335d0dea908d8615be1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2b2ee6db4c43fa66d85c2291f8474d7bc706ddfe49267ea8ab30e7b6a18f9a01",
+    "bytes": 1120551,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/af93a887b6d4f65bc0ecd993.png",
+    "page_id": "af93a887b6d4f65bc0ecd993",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/ed483fcbcd3bcc5d802895b0.jpg",
+    "crop_sha256": "ebc121a6119ac94ecaf894873b4ea034ce064d006ca00b88c79f0a2b54718e94"
+  }
+}

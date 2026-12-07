@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "379c9e259d3989bff9eb0d7956a0ca3498d0114f4125f64ce9e1eaade2f38b62",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e455abba64f59cf84a5ff776",
+  "page_id": "56d1dd9821860e02f8d8de7a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book. Page 207.</PhysicalDescription>\n    <Description>Record of declarations made before the notary in Oran, Algeria, on December 2, 1849, concerning deaths.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>207</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°818</Line>\n        <Line>Mathurin</Line>\n        <Line>Dorgans</Line>\n        <Line>Français,</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 1F 25c SEINE ET MARNE\"/>\n      <RecordEntry date=\"1849-12-02\">\n        <Paragraph>\n          <Line><Initial type=\"simple\">A</Initial>an mil huit cent quarante neuf, le deux decembre à huit heures</Line>\n          <Line>du matin: Devant nous Jean Felix Renaud Lebon, Maire de la ville</Line>\n          <Line>d'oran, Algérie, officier de l'Etat civil, Sont comparus les lieux Georges Victor,</Line>\n          <Line>Bonastre, âgé de vingt quatre ans, Caporal Insirnier, major à l'hôpital mili-</Line>\n          <Line>taire d'oran et Charles Robert, âgé de vingt Cinq ans, Caporal Insirnier</Line>\n          <Line>Major audit hôpital, tous deux y demeurant, lesquels nous ont déclaré que</Line>\n          <Line>le nommé Dozgnans, Mathurin, âgé de trente ans, né à Pau, Département</Line>\n          <Line>des Basses Pyrénées, profession de journalier, est décédé à l'hôpital militaire d'oran,</Line>\n          <Line>le jour d'hier premier décembre courant à une heure du matin. Et lecture</Line>\n          <Line>faite du present acte de décès, les comparants ont Signé avec</Line>\n          <Line>nous, Officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°819</Line>\n        <Line>Jean</Line>\n        <Line>Cotton</Line>\n        <Line>Français.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-12-02\">\n        <Paragraph>\n          <Line><Initial type=\"simple\">A</Initial>an mil huit cent quarante neuf, le deux decembre à huit heures</Line>\n          <Line>Cinq minutes du Matin; Devant nous Jean, Felix Renaud Lebon, Maire</Line>\n          <Line>de la ville d'oran, Algérie, officier de l'Etat civil, Sont comparus les lieux</Line>\n          <Line>Auguste Désiré Siquiroli, âgé de trente un ans, employé, domicilié à oran</Line>\n          <Line>rue Philippe et Jacques, Léopold Ferdinand Thiéry, âgé de vingt Sept ans,</Line>\n          <Line>employé et domicilié à l'hôpital civil d'oran, lesquels nous ont déclaré que</Line>\n          <Line>le nommé Cotton, Jean, âgé de cinquante un ans, marié, né à</Line>\n          <Line>Thimadiette, Département de l'Isère, profession de tailleur, Sans autres</Line>\n          <Line>renseignemens, est décédé à l'hôpital civil d'oran, le jour d'hier premier</Line>\n          <Line>décembre courant à trois heures du matin; Et lecture faite du present</Line>\n          <Line>acte de décès, les comparants ont Signé avec nous, Officier de</Line>\n          <Line>l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L. Thiéry Le Maire.</Line>\n          <Line>J. F Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/56d1dd9821860e02f8d8de7a.png",
+    "sha256": "379c9e259d3989bff9eb0d7956a0ca3498d0114f4125f64ce9e1eaade2f38b62",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.131409,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "4d47bc6e01420d82a1f9088a0311d4f13f05ca6c8e5b274dd7d7ac3a37a5c5d8",
+    "visual_hash": "29ab73a6632f2236f2801f9e6e5a7fc096a986e3da286523180d42fcf5d276f3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.76832795800874,
+  "load_seconds": 2.0526505829766393,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2265399296,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1058,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ef65c86a0f116821772a394f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0254.jpg",
+    "canvas_id": "ark:/61561/2a663b9032c66013cc1e79a3ae35a80c/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2a663b9032c66013cc1e79a3ae35a80c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2a663b9032c66013cc1e79a3ae35a80c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "COTTON, JEAN"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0254.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/ef65c86a0f116821772a394f.jpg",
+      "sha256": "dc7cb84b110e1fc5e760d9e9ff6b9509c783bae63a137c2994720607c65276b5",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.108215,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c463a9e92bce6e3745d4e0aed4c8bbc29a32946b6da54dc33a06267cb49abb3c",
+      "visual_hash": "a74116d3beb09c06b820b3b9c69f5c39bf63e8366534cfdf7ceb71675e3ac9bb",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "dc7cb84b110e1fc5e760d9e9ff6b9509c783bae63a137c2994720607c65276b5",
+    "bytes": 1026162,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/56d1dd9821860e02f8d8de7a.png",
+    "page_id": "56d1dd9821860e02f8d8de7a",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/ef65c86a0f116821772a394f.jpg",
+    "crop_sha256": "379c9e259d3989bff9eb0d7956a0ca3498d0114f4125f64ce9e1eaade2f38b62"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8919f798bf2fa67f40ec1fbe0f34f7830c230f6b2cb084c95438bf5ea4e564e5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8140f1ebfae99df1b7241e49",
+  "page_id": "208fd06d1b05eb2f956de5e0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Two entries from a register, likely from Oran, Algeria, dated 1849. The first entry concerns the death of Jean Baptiste Duckracker. The second entry concerns the death of Pierre Lacroix.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N°322</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"Circular stamp: TIMBRE ROYAL 25c. with central motif of a seated figure (possibly a queen or allegorical figure) holding scales and a sword, surrounded by text 'FRANCE' and 'TIMBRE ROYAL'.\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Jean Baptiste</Line>\n        <Line>Duckracker</Line>\n        <Line>Belge</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-04-12\">\n        <Paragraph>\n          <Line>Par mil huit cent quarante neuf le douze avril à trois</Line>\n          <Line>heures du soir, devant nous Jean Felix Renaud Lebon,</Line>\n          <Line>maire de la ville d'Oran (Algérie) officier de l'état civil</Line>\n          <Line>sont comparus les sieurs Pierre Buffeteau, agé de</Line>\n          <Line>trente trois ans, Elève d'administration à l'hôpital</Line>\n          <Line>militaire d'Oran, y demeurant, et Pierre augustin Leroux</Line>\n          <Line>âgé de vingt sept ans, Sergent infirmier à Major</Line>\n          <Line>à l'hôpital militaire d'Oran y demeurant; lesquels</Line>\n          <Line>nous ont déclaré que le neuf avril Courant à</Line>\n          <Line>cinq heures du soir le nommé Jean Baptiste</Line>\n          <Line>Duckracker, né à Everghem (Belgique) fusilier</Line>\n          <Line>à la troisième Compagnie du premier bataillon du</Line>\n          <Line>premier régiment de la légion Etrangère; fils de</Line>\n          <Line>sidacus et de Caroline Thebet; est décédé à l'hôpital</Line>\n          <Line>militaire d'Oran à l'âge de trente deux ans. Et lecture</Line>\n          <Line>faite du présent acte de décès les déclarans ont signé</Line>\n          <Line>avec nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Buffeteau</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°323</Line>\n        <Line>Pierre</Line>\n        <Line>Lacroix</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-04-12\">\n        <Paragraph>\n          <Line>Par mil huit cent quarante neuf le douze avril</Line>\n          <Line>à trois heures et demie du soir, devant nous Jean</Line>\n          <Line>Félix Renaud (Lebon) maire de la ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état civil, sont comparus les sieurs Pierre</Line>\n          <Line>Buffeteau agé de trente trois ans, Elève d'administration</Line>\n          <Line>à l'hôpital militaire d'Oran y demeurant, et Pierre</Line>\n          <Line>Augustin Leroux, âgé de vingt sept ans, Sergent</Line>\n          <Line>infirmier Major à l'hôpital militaire d'Oran</Line>\n          <Line>y demeurant. Lesquels nous ont déclaré que</Line>\n          <Line>le dix avril courant à une heure du soir le nommé Pierre</Line>\n          <Line>Lacroix, né à Ger, canton de Pontacq, département des Basses-</Line>\n          <Line>Tyrolés chasseur de deuxième classe au cinquième Escadron</Line>\n          <Line>du deuxième régiment de chasseurs d'Afrique, fils de Jean et de</Line>\n          <Line>Jeanne Herran; est décédé à l'hôpital militaire d'Oran à l'âge de vingt-six</Line>\n          <Line>ans. Et lecture faite du présent acte de décès les déclarans ont signé</Line>\n          <Line>avec nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Buffeteau</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/208fd06d1b05eb2f956de5e0.png",
+    "sha256": "8919f798bf2fa67f40ec1fbe0f34f7830c230f6b2cb084c95438bf5ea4e564e5",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.144241,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1091f2e7adab12cec50fed878079ee2f5c14e19c08d7af5a42825c42779fd73a",
+    "visual_hash": "a50e7bb79e53142cdcd96d645fa46799f69387d8941cb3c65db2bd7079e67ca0",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.0830639579799,
+  "load_seconds": 2.141827874991577,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2406612992,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1221,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "fd9c03ed421d3b5165abce2c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0495.jpg",
+    "canvas_id": "ark:/61561/f70f52221bfd8cb0eb4a6c71088d500a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f70f52221bfd8cb0eb4a6c71088d500a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f70f52221bfd8cb0eb4a6c71088d500a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "KOENIG, FRANCOIS"
+    },
+    "declared_width": 4299,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0495.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4299,
+    "info_height": 3168,
+    "width": 4299,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/fd9c03ed421d3b5165abce2c.jpg",
+      "sha256": "4b0607e620e4667bd49991b80fbc20893eab6088d8ec5019fddcc9fdb1b76378",
+      "width": 4299,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.119492,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fe6431ce6afb4994a98e86eb2380c257bc92620a5fb8d9d13d3c7a60ea4ba74a",
+      "visual_hash": "6d91fe0b0ffa12320397ce37d96f51b5966a4f4ffc95ab050e254127b9e2f4a9",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4b0607e620e4667bd49991b80fbc20893eab6088d8ec5019fddcc9fdb1b76378",
+    "bytes": 1003007,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/208fd06d1b05eb2f956de5e0.png",
+    "page_id": "208fd06d1b05eb2f956de5e0",
+    "side": "right",
+    "crop_box": [
+      2069,
+      0,
+      4299,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/fd9c03ed421d3b5165abce2c.jpg",
+    "crop_sha256": "8919f798bf2fa67f40ec1fbe0f34f7830c230f6b2cb084c95438bf5ea4e564e5"
+  }
+}

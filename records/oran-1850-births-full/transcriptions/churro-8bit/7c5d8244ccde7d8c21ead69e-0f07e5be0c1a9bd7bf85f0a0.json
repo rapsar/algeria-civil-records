@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8f0715291382506286218f2f5d7096913edd113b40255511575358ca3a538331",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0f07e5be0c1a9bd7bf85f0a0",
+  "page_id": "7c5d8244ccde7d8c21ead69e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a legal proceeding or announcement from Algiers, dated March 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <Paragraph>\n        <Line>que l'espérant aurait donné justice qu'il est ni de ce mariage</Line>\n        <Line>3 de la première amie qui a soulevé la libération.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Par ces motifs lesquels <Emphasis type=\"underline\">concerne</Emphasis>, mesieurs, de l'admettre</Line>\n        <Line>à pouvoir tant par titre que par Reins. 1° qu'il est né</Line>\n        <Line>en faveur Judas Léon Ben Durand &amp; de dame Mejman</Line>\n        <Line>dite Chaba, fille de Adrien Oscar Obaulter, 2° qu'il est né</Line>\n        <Line>le vingt quatre septembre mil huit cent vingt à Oran.</Line>\n        <Line>Devant dite faite procès et l'acte qui en sera dressé lui</Line>\n        <Line>servir &amp; valoir en toute occasion comme acte de mariage</Line>\n        <Line>regulièrement dressé &amp; expédié Conformément aux dispositions</Line>\n        <Line>du code civil, &amp; vous ferez justice.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Alger le neuf mars mil huit cent Cinquante.</Line>\n        <Line>Signé Jourdis. Soit Communiqué à Monsieur le</Line>\n        <Line>Procureur de la République, pour être fait rapport par nous</Line>\n        <Line>à statut en suite en que de droit. neuf mars mil huit cent</Line>\n        <Line>Cinquante. Signé Louis de Poutan d'Amicourt.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>En m'empêcher, conseilant toutefois à ce que le dit</Line>\n        <Line>jugement ne soit point transcrit sur les registres de l'Etat civil.</Line>\n        <Line>Ce premier mars mil huit cent Cinquante. Pour</Line>\n        <Line>le procureur de la République. Signé E. Ledieu, substitut</Line>\n        <Line>Cendrano procureur du tribunal civil d'Alger, du</Line>\n        <Line>vingt trois mars mil huit cent Cinquante.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Comme procureur de l'Etat d'Amicourt et avocat</Line>\n        <Line>de la Légion d'honneur président, Courangin de Brisjard,</Line>\n        <Line>Guillamet &amp; Lefrançois juges, en présence de Monsieur Ledieu</Line>\n        <Line>substitut du procureur de la république assisté de M. Dajour</Line>\n        <Line>Commissaire. Vouloir juger en autre forme signé Jourdis</Line>\n        <Line>Defendant, l'ordonnance de son Commissaire. &amp; la conclusion</Line>\n        <Line>faite du ministre public en l'audience et après en avoir délibéré.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Considérant qu'il est bien d'obtenir la preuve offerte.</Line>\n        <Line>Par ce motif, le tribunal autorise le sieur David Durand</Line>\n        <Line>à faire procéder à son mariage pour toutes raisons du devoir</Line>\n        <Line>à l'audience du Vendredi cinq avril prochain.</Line>\n        <Line>ainsi fait et donné à l'audience publique les jours, mois</Line>\n        <Line>et an que dessus.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Signé Dajour de Louis de Poutan d'amicourt</Line>\n        <Line>Enregistré à Alger le deux mars mil huit cent</Line>\n        <Line>Cinquante folio Cent Soixante deux quatre recu</Line>\n      </Paragraph>\n      <Stamp description=\"TIMBRE\"/>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/7c5d8244ccde7d8c21ead69e.png",
+    "sha256": "8f0715291382506286218f2f5d7096913edd113b40255511575358ca3a538331",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.1492,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "73ef3dad820fe3263e59dfc129775e1f02ed66ef76e7bd239b83e66935ab5af5",
+    "visual_hash": "5bf5a10c90eedecaab42cffb61abf500392e55fca26e5779d27f44cb5148ee0b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 88.72620216699943,
+  "load_seconds": 3.126397874999384,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2620178432,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1052,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b394de6d0e1b2b1dc5ad9f0a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0699.jpg",
+    "canvas_id": "ark:/61561/f0183a6ef200ed1084a5162b26cbe55f/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f0183a6ef200ed1084a5162b26cbe55f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f0183a6ef200ed1084a5162b26cbe55f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "DURAND, DAVID"
+    },
+    "declared_width": 4300,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0699.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4300,
+    "info_height": 3168,
+    "width": 4300,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/b394de6d0e1b2b1dc5ad9f0a.jpg",
+      "sha256": "a6167b84158517f82749636a62957f444ce2602765a1b7ab60a61775cc84a83c",
+      "width": 4300,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.158966,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "5f64a490895fae13e9d4451742512b5d10fe170bd44da3833b51a1089c97c909",
+      "visual_hash": "2b4645bb8594e264de2812c8c37848a9febf5c32f2be4df0724d0c27452e56d0",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "a6167b84158517f82749636a62957f444ce2602765a1b7ab60a61775cc84a83c",
+    "bytes": 1279765,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/7c5d8244ccde7d8c21ead69e.png",
+    "page_id": "7c5d8244ccde7d8c21ead69e",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/b394de6d0e1b2b1dc5ad9f0a.jpg",
+    "crop_sha256": "8f0715291382506286218f2f5d7096913edd113b40255511575358ca3a538331"
+  }
+}

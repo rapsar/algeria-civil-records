@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "57d1e8ad1b12679a1530195e11ddffbeb370628300b4e7b01dce3d572046a8e0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "08f2f8489af7a901c1e1614d",
+  "page_id": "4af933d074b0ffe320bc8df8",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, dated September 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 732.</Line>\n        <Line>Salomon</Line>\n        <Line>ben haïm</Line>\n        <Line>Président,</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-09-24\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit septembre à neuf heures</Line>\n          <Line>du soir, devant nous Pierre Nicolas Edouard David, adjoint au maire</Line>\n          <Line>de la ville d'Oran (Algérie) délégué pour remplir les fonctions d'officier de la</Line>\n          <Line>Haute justice, par empruntement du ministre, en comparant le sieur Haskel</Line>\n          <Line>ben haïm, natif d'Oran, âgé de soixante deux ans, secrétaire,</Line>\n          <Line>domicilié 8 de la rue de Rothschild à Paris, et la veuve</Line>\n          <Line>de Salomon ben haïm, âgée de trente huit ans, sans profession, pour</Line>\n          <Line>une question de vie et de mort, envers le sieur Haskel ben haïm,</Line>\n          <Line>demeurant 8 de la rue de Rothschild à Paris, et la veuve de Salomon</Line>\n          <Line>Simone Ismedia, notaire</Line>\n          <Line>d'Alger, âgée de trente huit ans, sans profession, pour juger les</Line>\n          <Line>intérêts de Salomon en présence des déclarations faites au préjudice du sieur</Line>\n          <Line>Yannos Choubianok, âgé de trente huit ans, marchand de tissus, domicilié</Line>\n          <Line>8 de la rue de Rothschild à Paris, et de la veuve de ce dernier, et Mardochée ben</Line>\n          <Line>haïm, non parvenu à déclarer, âgé de vingt sept ans, domicilié, demeurant 8</Line>\n          <Line>de la rue de Rothschild, et lecteur faites au préjudice de la comparante</Line>\n          <Line>par empruntement du ministre, en comparant le sieur Haskel ben haïm,</Line>\n          <Line>natif d'Oran, âgé de soixante deux ans, propriétaire, domicilié 8 de la rue de</Line>\n          <Line>Rothschild à Paris, et la veuve de ce dernier, âgée de trente huit ans, sans</Line>\n          <Line>profession, pour juger les intérêts de Salomon en présence des déclarations</Line>\n          <Line>faites au préjudice du sieur Yannos Choubianok, âgé de trente huit ans,</Line>\n          <Line>marchand de tissus, domicilié 8 de la rue de Rothschild à Paris, et de la</Line>\n          <Line>veuve de ce dernier, et Mardochée ben haïm, non parvenu à déclarer, âgé de</Line>\n          <Line>vingt sept ans, sans profession, pour juger les intérêts de Salomon.</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 733.</Line>\n        <Line>Eliane</Line>\n        <Line>ben haïm</Line>\n        <Line>Président,</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-09-24\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante, le vingt quatre septembre à neuf heures et demie</Line>\n          <Line>du soir, devant nous Pierre Nicolas Edouard David, adjoint au maire</Line>\n          <Line>de la ville d'Oran, Calquons délégués pour remplir les fonctions d'officier de la</Line>\n          <Line>Haute justice, par empruntement du ministre, en comparant le sieur Haskel ben haïm,</Line>\n          <Line>natif d'Oran, âgé de soixante deux ans, propriétaire, domicilié 8 de la rue de</Line>\n          <Line>Rothschild à Paris, et la veuve de ce dernier, âgée de trente huit ans, sans</Line>\n          <Line>profession, pour juger les intérêts de Salomon en présence des déclarations</Line>\n          <Line>faites au préjudice du sieur Yannos Choubianok, âgé de trente huit ans,</Line>\n          <Line>marchand de tissus, domicilié 8 de la rue de Rothschild à Paris, et de la</Line>\n          <Line>veuve de ce dernier, et Mardochée ben haïm, non parvenu à déclarer, âgé de</Line>\n          <Line>vingt trois ans, sans profession, pour juger les intérêts de Salomon.</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/4af933d074b0ffe320bc8df8.png",
+    "sha256": "57d1e8ad1b12679a1530195e11ddffbeb370628300b4e7b01dce3d572046a8e0",
+    "width": 2319,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.091461,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1109fc551eb243da0463af03bc9ec108a2e5647719dbbb8a6f3a34b845bc9be7",
+    "visual_hash": "d29c47106d5bfaa4f6f833d0fe216df11215c23ab0532721d5a23bab0091a59c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.23034375000134,
+  "load_seconds": 2.038372207993234,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 955777024,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1322,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "108585e570ce4cb4cd7e34e3",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0066.jpg",
+    "canvas_id": "ark:/61561/846a1b04e0024b8dedd3d15170a34fc1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-846a1b04e0024b8dedd3d15170a34fc1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-846a1b04e0024b8dedd3d15170a34fc1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "BEN HAIM, SALOMON"
+    },
+    "declared_width": 4478,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0066.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4478,
+    "info_height": 3104,
+    "width": 4478,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/108585e570ce4cb4cd7e34e3.jpg",
+      "sha256": "132bee73f0fb4c3b55ff45341381d426ac34a006d9950aa4c967f1d65e674a29",
+      "width": 4478,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.068176,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3d121cb459c203f6a64763e9d4d75579407c33897267dfd08d1dff1b53f3904a",
+      "visual_hash": "f55ea30eb443bc91742e12297160a4d2238e2e3617e9e3988188e52bf683d652",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "132bee73f0fb4c3b55ff45341381d426ac34a006d9950aa4c967f1d65e674a29",
+    "bytes": 752981,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/4af933d074b0ffe320bc8df8.png",
+    "page_id": "4af933d074b0ffe320bc8df8",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2319,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/108585e570ce4cb4cd7e34e3.jpg",
+    "crop_sha256": "57d1e8ad1b12679a1530195e11ddffbeb370628300b4e7b01dce3d572046a8e0"
+  }
+}

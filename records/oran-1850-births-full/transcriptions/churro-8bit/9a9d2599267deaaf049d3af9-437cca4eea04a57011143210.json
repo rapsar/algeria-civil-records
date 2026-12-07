@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "75917d46b4923dc0a77315dceebf47a4c3710fad18113a1e907c4947ba8c1e97",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "437cca4eea04a57011143210",
+  "page_id": "9a9d2599267deaaf049d3af9",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Declaration of Maria Manella regarding her pregnancy, dated July 25, 1858, in Oran, Algeria.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 584</Line>\n        <Line>Maria</Line>\n        <Line>Manella</Line>\n        <Line>Idio</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 585</Line>\n        <Line>Noël</Line>\n        <Line>Yver</Line>\n        <Line>Francis</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'avons huit Cinqhuit du vingt deux Juillet</Line>\n        <Line>à huit heures Demie du matin devant nous Pierre</Line>\n        <Line>Renard Lebon, chevalier de la Légion d'honneur, avoué</Line>\n        <Line>de la ville d'Oran, algérie, officier de la Légion d'honneur,</Line>\n        <Line>le père François Solano de Orqueta</Line>\n        <Line>(Espagne) portefoin, âgé de quarante quatre ans,</Line>\n        <Line>domicilié et demeurant à Oran rue houssoul, lequel</Line>\n        <Line>nous a dit avoir eu aujourd'hui vingt deux Juillet, un</Line>\n        <Line>enfant du nom de Maria Leonis, née le dix huit du</Line>\n        <Line>mois de mars, âgé de quarante six mois, sous profession ouvrière</Line>\n        <Line>chez Prouvencourt, avoué, et dix huit jours à l'enfant les</Line>\n        <Line>prénoms de Maria Manella, en présentation</Line>\n        <Line>et déclaration faite en présence du sieur Jose Navarro, journalier,</Line>\n        <Line>âgé de trente quatre ans, domicilié et demeurant à Oran, place blanche</Line>\n        <Line>et Comas Olmos, boulanger, âgé de vingt sept ans, domicilié</Line>\n        <Line>et demeurant à Oran rue de l'angle de la rue de l'Epine, 3,</Line>\n        <Line>lui a fait supprimer cette déclaration et a remis au sieur</Line>\n        <Line>Navarro, son officier de l'état civil, avec le dit enfant</Line>\n        <Line>valable en se prétendant mère</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>J P Lebon</Line>\n        <Line>M Valentin</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'avons huit Cinqhuit du vingt deux Juillet à huit heures demie du matin devant</Line>\n        <Line>nous Pierre Renard Lebon, chevalier de la Légion d'honneur, avoué</Line>\n        <Line>de la ville d'Oran, algérie, officier de la Légion d'honneur,</Line>\n        <Line>le père François Solano de Orqueta</Line>\n        <Line>(Espagne) portefoin, âgé de quarante quatre ans,</Line>\n        <Line>domicilié et demeurant à Oran rue houssoul, lequel</Line>\n        <Line>nous a dit avoir eu aujourd'hui vingt deux Juillet, un</Line>\n        <Line>enfant du nom de Maria Leonis, née le dix huit du</Line>\n        <Line>mois de mars, âgé de quarante six mois, sous profession ouvrière</Line>\n        <Line>chez Prouvencourt, avoué, et dix huit jours à l'enfant les</Line>\n        <Line>prénoms de Maria Manella, en présentation</Line>\n        <Line>et déclaration faite en présence du sieur Jose Navarro, journalier,</Line>\n        <Line>âgé de trente quatre ans, domicilié et demeurant à Oran, place blanche</Line>\n        <Line>et Comas Olmos, boulanger, âgé de vingt sept ans, domicilié</Line>\n        <Line>et demeurant à Oran, rue de l'angle de la rue de l'Epine, 3,</Line>\n        <Line>lui a fait supprimer cette déclaration et a remis au sieur</Line>\n        <Line>Navarro, son officier de l'état civil, avec le dit enfant</Line>\n        <Line>valable en se prétendant mère</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>J P Lebon</Line>\n        <Line>M Valentin</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/9a9d2599267deaaf049d3af9.png",
+    "sha256": "75917d46b4923dc0a77315dceebf47a4c3710fad18113a1e907c4947ba8c1e97",
+    "width": 2319,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.05777,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "da0cf3131da7575f4924d3de416b53204bbf72c03cfc004774fd4f22e7901256",
+    "visual_hash": "3a1c469ed23bd324959a9c27919f95a54701de23bea8aeb0c40a157adc8538c8",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.98607924999669,
+  "load_seconds": 2.2412816249998286,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1126907904,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1200,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c4b877609ebe35560c904464",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0027.jpg",
+    "canvas_id": "ark:/61561/ef60989b1fb512b321467f9f93bb8973/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ef60989b1fb512b321467f9f93bb8973/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ef60989b1fb512b321467f9f93bb8973",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "SOTO, MARIA, MANUELLA"
+    },
+    "declared_width": 4479,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0027.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4479,
+    "info_height": 3104,
+    "width": 4479,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/c4b877609ebe35560c904464.jpg",
+      "sha256": "7fc8c2cdc048c207e6b3ccf125d6a37ec92c1628a2a6bd61bdc68796d029d639",
+      "width": 4479,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.050308,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "78d2c9c381ef4523b26d5edba7cb386a94d7bf82e7300b3d972cdb5d6df2a3c5",
+      "visual_hash": "6c78b0d1597aa80d540fdcf2fcf8680a6011c607e617106dde5da0f888eca1ff",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "7fc8c2cdc048c207e6b3ccf125d6a37ec92c1628a2a6bd61bdc68796d029d639",
+    "bytes": 734819,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/9a9d2599267deaaf049d3af9.png",
+    "page_id": "9a9d2599267deaaf049d3af9",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2319,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/c4b877609ebe35560c904464.jpg",
+    "crop_sha256": "75917d46b4923dc0a77315dceebf47a4c3710fad18113a1e907c4947ba8c1e97"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "c695f1741531ac6fc0ae791ba452f839252e449c2bc263d62d9bbf7be1f243e3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "18efed935b9e3601ece7ed63",
+  "page_id": "509a6af1f62d523b21b408ec",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of marriage applications or proceedings from Oran, Algeria, dated 1862.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1937.</Line>\n        <Line>Pierre Auguste</Line>\n        <Line>Cousinet C.</Line>\n        <Line>un</Line>\n        <Line>français</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L’An Mil huit cent quarante neuf, le douze</Line>\n          <Line>Novembre, à sept heures dix minutes du matin,</Line>\n          <Line>devant Monsieur Jean Felix Renaud Lebon, Maire de la ville</Line>\n          <Line>d’Oran (Algerie) Officier de l’état Civil, Sous Comparant</Line>\n          <Line>les Sieurs Joseph Parié Forgeon, âgé de vingt huit</Line>\n          <Line>ans, domicilié et demeurant à Oran rue Ruisepanse,</Line>\n          <Line>et Alexandre Durand, Cantinier, âgé de vingt</Line>\n          <Line>huit ans, domicilié et demeurant également à Oran rue</Line>\n          <Line>Ruisepanse, lesquels nous ont déclaré que le nommé</Line>\n          <Line>Pierre Auguste Cousinet, fils légitime de Joseph</Line>\n          <Line>Cousinet et de dame Anne Gizard, Son épouse, en deuil</Line>\n          <Line>hier onze Novembre courant, à sept heures du matin, au domicile</Line>\n          <Line>de ses parents, a l’âge de neuf ans, rue Ruisepanse, Et les</Line>\n          <Line>faits du présent acte de décès, le premier Comparant à seul</Line>\n          <Line>Signé avec Mon Officier de l’état Civil le second a dit ne les avoir</Line>\n          <Line>approuvé la surcharge du mot ans. Le Maire</Line>\n          <Line>Paré</Line>\n          <Line>J. J. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1938.</Line>\n        <Line>Mariano.</Line>\n        <Line>un</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L’an mil huit Cent quarante neuf le douze Novembre</Line>\n          <Line>à sept heures vingt minutes du matin, devant nous</Line>\n          <Line>Mon Felix Renaud Lebon, Maire de la Ville d’Oran, algérien</Line>\n          <Line>officier du l’état civil, Sous Comparant les Sieurs Nicolas Sobres</Line>\n          <Line>Journalier, âgé de trente cinq ans, Domicilié et demeurant à</Line>\n          <Line>Oran, rue de la marine; et Sieur Cosi, Journalier, âgé</Line>\n          <Line>de vingt et un ans, demeurant à Oran, rue Monthabor, les</Line>\n          <Line>quels nous ont déclaré que le nommé Mariano, (premier</Line>\n          <Line>comparant âgé de quinze ans) professeur de charbonnier, est décédé</Line>\n          <Line>à la mosquée, hier, onze novembre courant à trois heures</Line>\n          <Line>du soir, Et les deux faits du présent acte de décès les deux</Line>\n          <Line>Comparants, partant français, ont déclaré ne savoir</Line>\n          <Line>Signer, ce Consigneur, nous officier de l’état civil avons</Line>\n          <Line>Soumis rempli cette formalité.</Line>\n          <Line>Le Maire</Line>\n          <Line>J. J. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Par Juge de Paix</Line>\n        <Line>de Oran du 17 mai</Line>\n        <Line>1862, l’acte de mariage</Line>\n        <Line>ci-contre a été rectifié</Line>\n        <Line>et il a été décidé que</Line>\n        <Line>le défunt s’appelait</Line>\n        <Line>Mariano Diez, fils</Line>\n        <Line>de Diez et de Rosa</Line>\n        <Line>Brotoura, marié de</Line>\n        <Line>Clara Marcelina Rico</Line>\n        <Line>qu’il était âgé de 32</Line>\n        <Line>ans et né à Petril</Line>\n        <Line>Province d’Albeante</Line>\n        <Line>pour Mentionner</Line>\n        <Line>le Cité qu’il a</Line>\n        <Line>éduqué</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/509a6af1f62d523b21b408ec.png",
+    "sha256": "c695f1741531ac6fc0ae791ba452f839252e449c2bc263d62d9bbf7be1f243e3",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.202698,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6a1f47b2f6627d3832999df0617e69b1e958526dc9acc4fa72e169bf21040a9a",
+    "visual_hash": "3a6907532b266d75cd4b19d56e298026c643b7dd7b7b88002e71b68bda80b70b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.513030542002525,
+  "load_seconds": 2.0578604170004837,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 1463451648,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1256,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "132dcf65935c6105a0c3abbf",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0071.jpg",
+    "canvas_id": "ark:/61561/fe39a0f42b98d2de38c5849e208fe6ee/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-fe39a0f42b98d2de38c5849e208fe6ee/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-fe39a0f42b98d2de38c5849e208fe6ee",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "SIDON, ABRAHAM"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0071.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4314,
+    "info_height": 3168,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/132dcf65935c6105a0c3abbf.jpg",
+      "sha256": "4ba8bc7cb1a5b1e3a5646451bfec253ceb64c3b39a067c04cd4114e8c5718eb3",
+      "width": 4314,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.204269,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "67a340a9938882120e68fe1b77b7891869c33b0f5e69b32ad4a1b4173cea10d1",
+      "visual_hash": "ed6e91ae354d7e3f1d59f83745219aa872b9bf5e33aab74c481c02b6a280f74e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4ba8bc7cb1a5b1e3a5646451bfec253ceb64c3b39a067c04cd4114e8c5718eb3",
+    "bytes": 1208041,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/509a6af1f62d523b21b408ec.png",
+    "page_id": "509a6af1f62d523b21b408ec",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/132dcf65935c6105a0c3abbf.jpg",
+    "crop_sha256": "c695f1741531ac6fc0ae791ba452f839252e449c2bc263d62d9bbf7be1f243e3"
+  }
+}

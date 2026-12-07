@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8559813f0e496e6cae782dfe54ca1254d20eb2d0d28fb5d9b49d4d0c565f245d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c7da28d3dd8cdeb85d2cf946",
+  "page_id": "4f94e3998a3308c8813c5ee7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of marriage declarations from Orléans, dated October 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>ville mairie.</Line>\n        <Line>J. Trico</Line>\n        <Line>P. Gaillard</Line>\n        <Line>Le Maire,</Line>\n        <Line>N° 1054.</Line>\n        <Line>Quente</Line>\n        <Line>Arrandax.</Line>\n        <Line>épouse</Line>\n        <Line>de</Line>\n        <Line>Madalena</Line>\n        <Line>Cabrera.</Line>\n        <Line>~</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-10-08\">\n        <Paragraph>\n          <Line>ans, Propriétaire Domicilié et Demeurant</Line>\n          <Line>à Oran, place Kleber, et Jean Pierre Gaillard</Line>\n          <Line>âgé de Vingt Sept ans, Capitaine domicilié</Line>\n          <Line>et Demeurant à Oran, Boulevard Ordinot lesquels</Line>\n          <Line>nous ont déclaré que aujourd'hui, dix huit</Line>\n          <Line>Octobre, à huit heures du matin, la nommée</Line>\n          <Line>Cathérine Faccio, Vaur du premier Déclarant</Line>\n          <Line>et <Deletion>épouse</Deletion> du Seconde, née à Vigo, (Espagne)</Line>\n          <Line>Sans profession domicilié et demeurant à</Line>\n          <Line>Oran, rue <Deletion>du</Deletion> Boulevard Ordinot, épouse</Line>\n          <Line>legitime du Seigneur Joseph Paradis, âgé de</Line>\n          <Line>Cinquante ans, Propriétaire domicilié et</Line>\n          <Line>Demeurant à Oran, Sur le Boulevard, est</Line>\n          <Line>décidé au domicile conjugal, a l'âge de</Line>\n          <Line>trente ans. Et <Deletion>les</Deletion> <Addition>les</Addition> <Deletion>actes</Deletion> <Addition>actes</Addition> de décès, les déclarant ont signé avec</Line>\n          <Line>nous officier de l'état civil, approuver</Line>\n          <Line>la relation de deux mots.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Faccio P. Gaillard</Line>\n          <Line>J P. <Illegible reason=\"scribbled\" extent=\"signature\"/></Line>\n          <Line>Le Maire,</Line>\n          <Line>J P. <Illegible reason=\"scribbled\" extent=\"signature\"/></Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1848-10-08\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante neuf, le dix</Line>\n          <Line>huit Octobre, à quatre heures du soir, devant</Line>\n          <Line>nous Jean Félix Renard (Lebon) Maire de la</Line>\n          <Line>Ville d'Oran (Algérie) officier de l'état</Line>\n          <Line>civil, Vous comparauss les Sieurs Juan arrandax</Line>\n          <Line>âgé de Vingt trois ans, maçon, domicilié et</Line>\n          <Line>Demeurant à Oran, placeau del'asual;</Line>\n          <Line>et Manuel Perez âgé de Vingt quatre</Line>\n          <Line>ans, journalier, domicilié et demeurant à</Line>\n          <Line>Oran, rue de Madrid, lesquels nous ont</Line>\n          <Line>déclaré que aujourd'hui dix huit octobre,</Line>\n          <Line>à onze heures du matin, la nommée Vicente</Line>\n          <Line>arrandax, frère du premier déclarant, né</Line>\n          <Line>à Talon, Provence de Valence (Espagne)</Line>\n          <Line>Conquetur, domicilié et demeurant à Oran</Line>\n          <Line>avec Son frère, fils legitimes du Sieur</Line>\n          <Line>Juan arrandax, et de Dame Catalina</Line>\n          <Line>Cabrera, en ce moment en Espagne, est</Line>\n          <Line>décidé au domicile de son dit frère</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/4f94e3998a3308c8813c5ee7.png",
+    "sha256": "8559813f0e496e6cae782dfe54ca1254d20eb2d0d28fb5d9b49d4d0c565f245d",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.25946,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "28938fedd2f60631212629cd544947e0662546f62389398f58cacba644d34f86",
+    "visual_hash": "d1746f1130c9c9c29ac09b3ed9cdeb80a418d04a909a87cba56d39ce447e7bf4",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.80060620902805,
+  "load_seconds": 2.1699399590143003,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2168061952,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1155,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "cbd49d5b3b0a75bda49b38bc",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0320.jpg",
+    "canvas_id": "ark:/61561/fccb69fed55e593d455e2e6627acde8e/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-fccb69fed55e593d455e2e6627acde8e/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-fccb69fed55e593d455e2e6627acde8e",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "PLANTIER, JOSEPH"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0320.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/cbd49d5b3b0a75bda49b38bc.jpg",
+      "sha256": "e99d1bcd8a8f8757114316b2cac1afd6bd82b244cd216ee15d48236c200311c4",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.251816,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "56a25e091004d86b6cc966e0076830313d6b90ae42782b51b18a25daf48f405a",
+      "visual_hash": "951233c0b0ed68fee518b09ed3613ccd80aeabc2cf047f3308150704bb62048c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e99d1bcd8a8f8757114316b2cac1afd6bd82b244cd216ee15d48236c200311c4",
+    "bytes": 1501629,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/4f94e3998a3308c8813c5ee7.png",
+    "page_id": "4f94e3998a3308c8813c5ee7",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/cbd49d5b3b0a75bda49b38bc.jpg",
+    "crop_sha256": "8559813f0e496e6cae782dfe54ca1254d20eb2d0d28fb5d9b49d4d0c565f245d"
+  }
+}

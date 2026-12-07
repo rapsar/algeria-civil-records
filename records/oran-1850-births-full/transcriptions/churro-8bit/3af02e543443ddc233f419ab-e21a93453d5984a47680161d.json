@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4546c379edef738a8d85511a3e7a3112883bb276c4db988825fd7c78fcc2446a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e21a93453d5984a47680161d",
+  "page_id": "3af02e543443ddc233f419ab",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single page from a handwritten register, ink on paper.</PhysicalDescription>\n    <Description>Record of two legal proceedings from the Prud'hommes Court, Paris, dated March 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 403.</Line>\n        <Line>Pedro.</Line>\n        <Line>Luis</Line>\n        <Line>Corregis. a.</Line>\n        <Line>Geogral.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-18\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante huit, au mois et a une heure</Line>\n          <Line>de l'aprèsmidi, devant nous Jean filip Renard Lebon, chevalier</Line>\n          <Line>de la Légion d'honneur, maire de la ville d'Oran, algérie, officier</Line>\n          <Line>de l'Etat civil et Comparu la mineur Ventura Grasis, sage</Line>\n          <Line>femme, âgé de Cinquante dix huit ans, épouse de Pasqual Simon</Line>\n          <Line>domicilié et demeurant à Oran rue de Feuville, laquelle nous a déclaré</Line>\n          <Line>que le quatre mai courant a eu lieux du jour la naissance Marie</Line>\n          <Line>Congrosa, native de Nador (Espagne), célibataire, couturière,</Line>\n          <Line>âgé de vingt huit ans, domiciliée et demeurant à Oran, rue de la</Line>\n          <Line>rencontre, est encore bien en son habitation d'enfant du Sieur <Gap reason=\"illegible\" extent=\"ca. 1 word\"/> qui</Line>\n          <Line>nous est présenté et juge en personne, l'argent en dehors de laquelle</Line>\n          <Line>donne le prénom de Pedro Luis, en présentant ses déclarations</Line>\n          <Line>faites en présence de Sieurs Diego Bolina, journalier, âgé de vingt</Line>\n          <Line>huit ans, domicilié et demeurant à Oran rue du maréchal Foch, 10, Bernard</Line>\n          <Line>Gale, peintre, âgé de vingt huit ans, domicilié et demeurant à Oran</Line>\n          <Line>rue du Feuville, et l'autre faites en présence de moi faiseur</Line>\n          <Line>La comparant et l'enfant en question, nous affranchis de tout doute</Line>\n          <Line>avec l'enfant Joseph Solas et en présence de l'enfant</Line>\n          <Line>\n            <Emphasis type=\"other\">P. Renard Lebon</Emphasis>\n          </Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 404.</Line>\n        <Line>Marthe</Line>\n        <Line>Sophie</Line>\n        <Line>Solange</Line>\n        <Line>Perrihon</Line>\n        <Line>Françoise</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-18\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante huit au mois et a une heure</Line>\n          <Line>de l'aprèsmidi, devant nous Jean filip Renard Lebon, chevalier</Line>\n          <Line>de la Légion d'honneur, maire de la ville d'Oran, algérie, officier de</Line>\n          <Line>l'Etat civil et Comparu le Sieur François Perrihon,</Line>\n          <Line>natif de Vallées (Cannes) provence, âgé de Trente cinq ans, domicilié et</Line>\n          <Line>demeurant à la mosquée de Baguatale, faubourg d'Oran, lequel</Line>\n          <Line>nous a déclaré que le quatre mai courant a eu lieux du jour la</Line>\n          <Line>naissance Marie Françoise Sophie Solange, son enfant, qui</Line>\n          <Line>nous présente et lui déclarant et se donne Louis filiste catholique</Line>\n          <Line>bon corps, nature de la nature, et âgé de vingt sept ans,</Line>\n          <Line>mais professer son mépris légitime d'aucun Dieu, et déclare</Line>\n          <Line>donner à l'enfant le prénom de Marthe. Sophie</Line>\n          <Line>Solange ; en présence de l'enfant et de ses parents et de moi</Line>\n          <Line>faiseur, les comparant et l'enfant en question, nous affranchis de tout doute</Line>\n          <Line>avec l'enfant Perrihon Françoise</Line>\n          <Line>\n            <Emphasis type=\"other\">P. Renard Lebon</Emphasis>\n          </Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/3af02e543443ddc233f419ab.png",
+    "sha256": "4546c379edef738a8d85511a3e7a3112883bb276c4db988825fd7c78fcc2446a",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.206497,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "328e53266ae8675cc93f1dff81e2225401a890d80f0c9d724fd47e7b1ca39753",
+    "visual_hash": "16946d9467e479a34a899464e2b08937db0c33b9c14211ed5f4f35c78c961249",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 73.33094033299858,
+  "load_seconds": 2.0764169579997542,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2616164352,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1249,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "678fa3c24008f5a2e9c20f33",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0693.jpg",
+    "canvas_id": "ark:/61561/32ba7df6a823fef7093bfa19271b8410/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-32ba7df6a823fef7093bfa19271b8410/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-32ba7df6a823fef7093bfa19271b8410",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "PERRICHON, MARTHE, SOPHIE, SOLANGE"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0693.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/678fa3c24008f5a2e9c20f33.jpg",
+      "sha256": "fca181241c835a7cc5a85722e0a57a1c7a54a8f42bd4c4661235cb40a28d46c1",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.183731,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "999b6807d6c8849d98f78322b3d97dd96ce94b1225b3b35051f070e3614d9f77",
+      "visual_hash": "4a5e10f02b67230e78c4a875f95ac8fb5ca6e04be7201d2ab5a9b7b3a028d5e2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fca181241c835a7cc5a85722e0a57a1c7a54a8f42bd4c4661235cb40a28d46c1",
+    "bytes": 1472582,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/3af02e543443ddc233f419ab.png",
+    "page_id": "3af02e543443ddc233f419ab",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/678fa3c24008f5a2e9c20f33.jpg",
+    "crop_sha256": "4546c379edef738a8d85511a3e7a3112883bb276c4db988825fd7c78fcc2446a"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4a488287e7d093fce7034cefbd21723ee4f72a27671cc359d28445d5df8c9631",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "dd388c757fa9b130f4df59bb",
+  "page_id": "349e3e3629364573f77001b3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Page from a handwritten register, paper, good condition.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, concerning Honoré Jacques Marius and Frasquito Valero.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>76</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 290.</Line>\n        <Line>Honoré Jacques</Line>\n        <Line>Marius</Line>\n        <Line>Jeantier</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c. REPUBLIQUE FRANCAISE. SARTHE ET SARTHE.\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>François</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Lundi huit et Jeudi vingt neuf mars à neuf heures demain</Line>\n          <Line>devant vous François Renaud-Lebon, échevin de la Légion d'honneur,</Line>\n          <Line>maire de la rue d'Oran, algérie, officier de l'Etat civil, en comparant le sieur</Line>\n          <Line>Joseph Frantier, ouvrier débitant, à personne connue, âgé de</Line>\n          <Line>cinquante huit ans, domicilié rue d'Oran, boulevard Exelmans,</Line>\n          <Line>lequel nous a déclaré que le jeudi dix huit mars courant à</Line>\n          <Line>cinq heures et demie du matin, il est né dans son logement</Line>\n          <Line>un enfant du nom de <Deletion>Marie</Deletion> Honoré Jacques</Line>\n          <Line>Marius ; en présence de <Deletion>deux</Deletion> <Addition>trois</Addition> témoins, faites en présence des</Line>\n          <Line>sieur Maurice Arnoux, cuisinier, âgé de trente huit ans,</Line>\n          <Line>domicilié 8, rue d'Oran, rue de la Sabotière, et Jules Boyé,</Line>\n          <Line>tailleur de lingerie, demeurant 10, rue de la Sabotière, demeurant</Line>\n          <Line>à Oran, rue du Mendien ; A lecture faite du présent acte de</Line>\n          <Line>naissance le Comparant a reçu les mains de l'officier de l'Etat civil</Line>\n          <Line>et ménur, a signé la rupture d'un contrat</Line>\n          <Line>de travail</Line>\n          <Line>de Frantier J. Boyé Arnoux</Line>\n          <Line>J. P. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 291.</Line>\n        <Line>Frasquito</Line>\n        <Line>Valero,</Line>\n        <Line>Espejo</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Lundi huit et Jeudi vingt neuf mars</Line>\n          <Line>à neuf heures de l'après-midi, devant vous François Renaud-Lebon, é-</Line>\n          <Line>chevin de la Légion d'honneur en chef de la ville d'Alger, algérie, officier de l'Etat civil,</Line>\n          <Line>en comparant le sieur Joseph Carterie Gaspar Valero, ouvrier débitant</Line>\n          <Line>provisoirement déclaré sans domicile fixe, âgé de vingt six ans, domicilié rue</Line>\n          <Line>de la muguette à Bargemont, faubourg d'Oran, lequel nous a déclaré le</Line>\n          <Line>jour d'hier, vingt huit mars courant à dix heures du matin, il est né</Line>\n          <Line>dans son logement en son logis du sieur Marcelin, qu'il nous présente</Line>\n          <Line>de lui déclarant et Edouard Maria Asuncion Ballazaro Dura,</Line>\n          <Line>cuisinier d'Elbeuf, âgé de vingt six ans, demeurant 10, rue d'Oran, rue de la Sabotière,</Line>\n          <Line>à laquelle il a fait la déclaration faite en présence de Frasquito ; en présence des témoins</Line>\n          <Line>et de maîtres Joseph Valero, journalier, âgé de vingt quatre</Line>\n          <Line>ans, domicilié à Barcelone, et de Constante Pastor,</Line>\n          <Line>journalier, âgé de vingt deux ans, domicilié 8, rue d'Oran, rue de la Sabotière,</Line>\n          <Line>maître de maison, que le présent acte de naissance faites en présence d'elles</Line>\n          <Line>le Comparant a reçu les mains de l'officier de l'Etat civil et a signé</Line>\n          <Line>le présent acte.</Line>\n          <Line>L. Lebon</Line>\n          <Line>J. P. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/349e3e3629364573f77001b3.png",
+    "sha256": "4a488287e7d093fce7034cefbd21723ee4f72a27671cc359d28445d5df8c9631",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.196701,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "e8c2c9c7841b3fece64f33df2ac3b68b6ddad15fa3aaaa201fce75cd31f2ed78",
+    "visual_hash": "52b5d97a2a88bef9ff711409030dacaca55758b67096134033c3127a0d00ebaf",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.45231533399783,
+  "load_seconds": 1.9918255000011413,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1781972992,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1308,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8e8cb9beed0c2c8cfea6fe41",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0661.jpg",
+    "canvas_id": "ark:/61561/1cd7fd05687acdd1d7b49aae1d6693a4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-1cd7fd05687acdd1d7b49aae1d6693a4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-1cd7fd05687acdd1d7b49aae1d6693a4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "CAMPOS, JOSE"
+    },
+    "declared_width": 4316,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0661.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4316,
+    "info_height": 3168,
+    "width": 4316,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/8e8cb9beed0c2c8cfea6fe41.jpg",
+      "sha256": "39fd57f4522153dbdecf4e1f3ee1bdc0653b8367f319dee9b36f20ce8b73ecac",
+      "width": 4316,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.198563,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "39c7db9234a98dc0dfda07f3634b32d74b5b1c13cbd587dfb3acc66c5d10ddc1",
+      "visual_hash": "4c380fd0011dc2cb0b163d84ba5d504a55a4baeab462b39cbf4514f53d7841ce",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "39fd57f4522153dbdecf4e1f3ee1bdc0653b8367f319dee9b36f20ce8b73ecac",
+    "bytes": 1484297,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/349e3e3629364573f77001b3.png",
+    "page_id": "349e3e3629364573f77001b3",
+    "side": "right",
+    "crop_box": [
+      2078,
+      0,
+      4316,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/8e8cb9beed0c2c8cfea6fe41.jpg",
+    "crop_sha256": "4a488287e7d093fce7034cefbd21723ee4f72a27671cc359d28445d5df8c9631"
+  }
+}

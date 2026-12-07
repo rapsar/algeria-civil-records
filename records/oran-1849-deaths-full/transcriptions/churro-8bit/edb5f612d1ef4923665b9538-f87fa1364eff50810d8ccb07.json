@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0bdc475493c71475b18120f04ff3fcea540af571cc171a5eab04961ffa5d53ab",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f87fa1364eff50810d8ccb07",
+  "page_id": "edb5f612d1ef4923665b9538",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of marriage declarations from Oran, Algeria, dated December 18, 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 221</Line>\n        <Line>Emile Antoine</Line>\n        <Line>Lara</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>M. 226.</Line>\n        <Line>Charles françois</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-18\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante huit, le Dix huit Décem-</Line>\n          <Line>bre, à une heure après midi, Devant nous Jean felix Bonaud</Line>\n          <Line>Labon, Maire de la Ville d'Oran, Algérie, officier de l'Etat Civil,</Line>\n          <Line>sont comparus les Sieurs Emile Delamie, fabricant,</Line>\n          <Line>âgé de Vingt deux ans, domicilié à demeurant à Mont Plaisir,</Line>\n          <Line>boulisse d'Oran, et Bertrand Larjan, Mecanicien, âgé de qua-</Line>\n          <Line>rante huit ans, domicilié et demeurant au même lieu que le</Line>\n          <Line>précédent, lesquels nous ont déclaré que le Dix sept du mois</Line>\n          <Line>de Décembre courant, à trois heures du soir, le nommé Emile</Line>\n          <Line>Antoine Lara fil légitime de Jean Lara et de Marie Campins,</Line>\n          <Line>né à Oran, est décédé à l'âge de trois mois et dix huit jours, au</Line>\n          <Line>Domicile de Ses Père et mère, à Mont Plaisir, boulisse d'Oran ;</Line>\n          <Line>Et lecture faite du présent acte de décès, les Compa-</Line>\n          <Line>rants ont Signé avec nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Danpan</Line>\n          <Line>de Sainy</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaux (Clerc)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1858-12-18\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante neuf le Dix huit Décembre</Line>\n          <Line>à une heure trente minutes après midi, devant nous Jean felix</Line>\n          <Line>Bonaud Labon Maire de la Ville d'Oran, Algérie, officier de l'Etat</Line>\n          <Line>Civil, sont comparus les Sieurs Léon frédéric Groult, Infanterie</Line>\n          <Line>Majour, âgé de Vingt cinq ans, domicilié et demeurant à l'hôpital</Line>\n          <Line>Militaire d'Oran, et Louis Gauché, Soldat de première Classe, âgé</Line>\n          <Line>de Vingt six ans, domicilié et demeurant au même lieu que le pré-</Line>\n          <Line>cédent, lesquels nous ont déclaré, que le dix huit du mois d'octobre</Line>\n          <Line>dernier, à onze heures du matin, le nommé Charles françois</Line>\n          <Line>Pascal Boutier, Chasseur au premier Bataillon d'Infanterie légère</Line>\n          <Line>d'Algérie, fils légitime de Pierre Elói, et de Jeanne Helene Chement</Line>\n          <Line>né à Belloy en Santones, Canton de Chaulnes (Somme) est décédé à l'hôpital</Line>\n          <Line>Militaire d'Oran, à l'âge de trente quatre ans ; Et lecture faite du présent</Line>\n          <Line>acte de décès, les Comparants ont Signé avec nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Groult</Line>\n          <Line>L. Gauché</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaux (Clerc)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/edb5f612d1ef4923665b9538.png",
+    "sha256": "0bdc475493c71475b18120f04ff3fcea540af571cc171a5eab04961ffa5d53ab",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.15332,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "cf64a9b8acc60aa05cc6e54971806c345f4793328662beeb6db43c044881d6e3",
+    "visual_hash": "1b46dba0720ee3277172b839638bb278fdfb6d9596afce142c5d979c7ec7109f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.15237949998118,
+  "load_seconds": 2.824036290985532,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 921862144,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1169,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "527ebbfd7349562d334d3a17",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0142.jpg",
+    "canvas_id": "ark:/61561/fa90f11114427de76c04181b1916704f/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-fa90f11114427de76c04181b1916704f/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-fa90f11114427de76c04181b1916704f",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "LARA, EMILE, ANTONIE"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0142.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/527ebbfd7349562d334d3a17.jpg",
+      "sha256": "b2a152cec07ed55b53e8eeed472b0ab26ae50f7c24b11a0664202369d34aca9b",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.146057,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "12a1dd0dd7b00aef2bc141bc49fe33cd6872b18106abceb78d7526aae9439695",
+      "visual_hash": "123e645c2c5b64136b8b15b53eee0eb20e6be179f03624a6f35afe298c2662e2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b2a152cec07ed55b53e8eeed472b0ab26ae50f7c24b11a0664202369d34aca9b",
+    "bytes": 992805,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/edb5f612d1ef4923665b9538.png",
+    "page_id": "edb5f612d1ef4923665b9538",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/527ebbfd7349562d334d3a17.jpg",
+    "crop_sha256": "0bdc475493c71475b18120f04ff3fcea540af571cc171a5eab04961ffa5d53ab"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "289ec30b23490a44fbf2bfd5391acf5b019cfab04bd68cf167821d5d48748cb8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "db82b050f76ba611d9f0ac66",
+  "page_id": "96040c6299c99056774b5f72",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a register, likely from the Prud'hommes Court records for the Textile Industry in Paris, dated December 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry date=\"1858-12-10\">\n        <Heading type=\"other\">\n          <Line>N. 1935.</Line>\n        </Heading>\n        <Paragraph>\n          <Line>Luis Molina</Line>\n          <Line>=</Line>\n          <Line>Espagnol</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Lundi neuf Cent cinquante huit Décembre, à trois heures de relevée, devant nous</Line>\n          <Line>Seigneur Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et d'officier</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Diego Molina, âgé de trente six ans,</Line>\n          <Line>journalier, domicilié et demeurant à Oran, rue</Line>\n          <Line>d'Uelians, et Veuve Falcon, âgé de cinquante six</Line>\n          <Line>ans, Maison, domicilié et demeurant à Karsou-</Line>\n          <Line>lah, faubourg d'Oran, lesquels nous ont Déclaré</Line>\n          <Line>que le nommé Luis Molina, âgé de quarante</Line>\n          <Line>vingt jours, natif d'Oran, fils du premier déclarant, et</Line>\n          <Line>de Marie Colon, son épouse, demeurant avec lui,</Line>\n          <Line>est décédé aujourd'hui à huit heures du matin, au</Line>\n          <Line>domicile de ses auteurs. Lecture faite, les compa-</Line>\n          <Line>rants ayant dit ne savoir signer, nous officier de</Line>\n          <Line>l'Etat civil avons signé avec l'Interprète.</Line>\n          <Line>L'adjoint délégué</Line>\n          <Line>M Vatine</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Edouard David</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-08\">\n        <Heading type=\"other\">\n          <Line>N. 1936</Line>\n        </Heading>\n        <Paragraph>\n          <Line>Esphraïm Ben</Line>\n          <Line>Hamiach</Line>\n          <Line>=</Line>\n          <Line>Israëlite</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Lundi neuf Cent cinquante huit Décembre</Line>\n          <Line>à Sept heures du matin, devant nous Seigneur</Line>\n          <Line>Nicolas Edouard David, adjoint délégué pour</Line>\n          <Line>remplir les fonctions de Maire et d'officier de</Line>\n          <Line>l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Abraham Hamiach, âgé de quar-</Line>\n          <Line>ante ans, marchand de Manufactures, domicilié et</Line>\n          <Line>demeurant à Oran, Place Blanche, et Eliaou Isha-</Line>\n          <Line>lifa, âgé de vingt quatre ans, Maguignon, do-</Line>\n          <Line>micilié et demeurant à Oran, rue Mustapha,</Line>\n          <Line>lesquels nous avons Déclaré que le nommé Esphraïm</Line>\n          <Line>Ben Hamiach, Israëlite, âgé de dix huit</Line>\n          <Line>ans, natif de Tlemcen, neveu du premier déclarant,</Line>\n          <Line>et son garson, fils de feu David et de Hannah</Line>\n          <Line>Ben Hamiach, sa Veuve demeurant à Tlemcen, est dé-</Line>\n          <Line>cédé hier dix courant, à cinq heures du soir au domicile</Line>\n          <Line>de son Oncle susdit. Lecture faite, les comparants ayant</Line>\n          <Line>dit ne savoir signer, nous officier de l'Etat civil avons</Line>\n          <Line>signé avec l'Interprète. L'adjoint délégué.</Line>\n          <Line>M Vatine</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Edouard David</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/96040c6299c99056774b5f72.png",
+    "sha256": "289ec30b23490a44fbf2bfd5391acf5b019cfab04bd68cf167821d5d48748cb8",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.177078,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "58d2b58efc4e4db7835e739dfd83d8cd7f1f5af15aab9a2144e88595fd665ba9",
+    "visual_hash": "5a55c11d653243a0175d0c8768c858e07f0a0047ff9309ec07ab1d37c4564911",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.92894266700023,
+  "load_seconds": 1.9593220829997335,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2527248384,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1183,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2aaf951fdc1fdb976cb782dd",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0681.jpg",
+    "canvas_id": "ark:/61561/d550d118c878b464cf4db4a98fceac64/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d550d118c878b464cf4db4a98fceac64/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d550d118c878b464cf4db4a98fceac64",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "HAMIASCH, EPHRAIM"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0681.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4314,
+    "info_height": 3168,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/2aaf951fdc1fdb976cb782dd.jpg",
+      "sha256": "3b1427eeeb6a8facc09830127775d3f907e9ee8c6afd5aa7da5f9e80cfee21f0",
+      "width": 4314,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.189545,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "b06c62d6bad31811a4d95a47e9fd9079804dcdd5726a0515cce8839078af2043",
+      "visual_hash": "cb337e8846534433a9859edeb8bdfae3c53cdaee8a78738bd7a60b4c38c4537d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "3b1427eeeb6a8facc09830127775d3f907e9ee8c6afd5aa7da5f9e80cfee21f0",
+    "bytes": 1134064,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/96040c6299c99056774b5f72.png",
+    "page_id": "96040c6299c99056774b5f72",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/2aaf951fdc1fdb976cb782dd.jpg",
+    "crop_sha256": "289ec30b23490a44fbf2bfd5391acf5b019cfab04bd68cf167821d5d48748cb8"
+  }
+}

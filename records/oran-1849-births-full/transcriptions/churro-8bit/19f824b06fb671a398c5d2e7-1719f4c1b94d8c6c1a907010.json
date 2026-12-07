@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "dcb21bee6dbaa16d0ef36eb4d25013aca43ca2fe98a5dc340c50d0990fda93c5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1719f4c1b94d8c6c1a907010",
+  "page_id": "19f824b06fb671a398c5d2e7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1859, recorded by Jean Félix Renaud Ribou, Maire d'Oran.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>183</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 606.</Line>\n        <Line>Marie Angélique</Line>\n        <Line>Ribou</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-08-09\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le six Août à neuf</Line>\n          <Line>heures un quart du matin, devant nous, Jean Félix Renaud</Line>\n          <Line>Ribou, Maire de la Ville d'Oran (Algérie) Officier de l'Etat</Line>\n          <Line>Marié, a comparu le sieur Jean Ribou, âgé de vingt</Line>\n          <Line>neuf ans, marin, domicilié et demeurant à Oran, Plateau</Line>\n          <Line>de l'arsenal, lequel nous a déclaré, que le quatre Août</Line>\n          <Line>courant, à huit heures du soir, il eut né en son domicile</Line>\n          <Line>un enfant du sexe féminin qu'il nous présente, et</Line>\n          <Line>auquel il déclare vouloir donner les prénoms de Marie</Line>\n          <Line>Angelique, Délaisant l'avoir vu de dame Angela</Line>\n          <Line>Boche, Sans profession, âgé de vingt trois ans, son épouse</Line>\n          <Line>demeurant avec lui, les dites présentation et déclaration faite</Line>\n          <Line>en présence des sieurs Eva Raphaël, âgé de vingt huit ans</Line>\n          <Line>maçon, demeurant à Oran, rue de l'arsenal, et Joseph Passar</Line>\n          <Line>âgé de vingt cinq ans, marin demeurant à Oran, rue des</Line>\n          <Line>Pènes, tous deux domiciliés en cette Ville. Et, les uns</Line>\n          <Line>faits du présent acte de naissance, les comparans</Line>\n          <Line>ont déclaré ne savoir écrire, nous l'officier de</Line>\n          <Line>l'état civil, avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J F Renaud Ribou</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 607.</Line>\n        <Line>Antonio Francesco</Line>\n        <Line>Miguele</Line>\n        <Line>Sposito</Line>\n        <Line>Italien</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-08-09\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le six Août à</Line>\n          <Line>quatre heures du soir, devant nous, Jean Félix Renaud Ribou, Maire</Line>\n          <Line>de la ville d'Oran (Algérie) Officier de l'état civil, a comparu,</Line>\n          <Line>le sieur Domenego Sposito, âgé de huit neuf ans, marin</Line>\n          <Line>domicilié et demeurant à Oran, Plateau de l'arsenal, lequel</Line>\n          <Line>nous a déclaré, que ce jour d'hui, à une heure</Line>\n          <Line>du matin, il est né dans son domicile, un enfant du sexe</Line>\n          <Line>masculin qu'il nous présente et auquel il déclare vouloir</Line>\n          <Line>donner les prénoms de Antonio Francesco, Miguele</Line>\n          <Line>délaisant l'avoir vu de dame Theresa Bartoloni, Sans</Line>\n          <Line>profession, âgé de vingt huit ans, marin,</Line>\n          <Line>demeurant à Oran, rue de l'arsenal, et Jose Sabuco, âgé de vingt quatre</Line>\n          <Line>ans, Coulanger, demeurant à Oran, rue de Medine, tous deux domiciliés à</Line>\n          <Line>Oran. Et les uns faits du présent acte de naissance, les comparans ont déclaré ne</Line>\n          <Line>savoir écrire à l'exception du premier témoin qui a signé avec nous, officier</Line>\n          <Line>de l'état civil, tous parlant français.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J F Renaud Ribou</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/19f824b06fb671a398c5d2e7.png",
+    "sha256": "dcb21bee6dbaa16d0ef36eb4d25013aca43ca2fe98a5dc340c50d0990fda93c5",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.160233,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "126605d9b87d378165fc1d936405b76a635380f8d3515b9249397dc9f25c759d",
+    "visual_hash": "7dcc0fea9f83df9c815275ce8591d3ef01818b3b6bd32e81cda6696a488588cf",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.56990591698559,
+  "load_seconds": 2.3829515829565935,
+  "peak_mlx_bytes": 6090611950,
+  "process_peak_rss_bytes": 1583726592,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1224,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f4efc4b65d41347b3ff9f553",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0248.jpg",
+    "canvas_id": "ark:/61561/0959b482cfda1a0730943d109d193686/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0959b482cfda1a0730943d109d193686/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0959b482cfda1a0730943d109d193686",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "HERNANDEZ, ANTONIO, DOMINGO"
+    },
+    "declared_width": 4481,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0248.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4481,
+    "info_height": 3104,
+    "width": 4481,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/f4efc4b65d41347b3ff9f553.jpg",
+      "sha256": "fcfe0323115fcc8e2e29513728fde415f122448a3100dd47a44a6acaa76cf10e",
+      "width": 4481,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.214981,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "86d9f5fce95bcf357245fa5a549a6d4a8c7de64032ff23e0727a0dd58b22f4b8",
+      "visual_hash": "4d5786f4027d2435acb7199db4c92f13bf85f616525f27f88dff44ad7ea13465",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fcfe0323115fcc8e2e29513728fde415f122448a3100dd47a44a6acaa76cf10e",
+    "bytes": 1315930,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/19f824b06fb671a398c5d2e7.png",
+    "page_id": "19f824b06fb671a398c5d2e7",
+    "side": "right",
+    "crop_box": [
+      2160,
+      0,
+      4481,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/f4efc4b65d41347b3ff9f553.jpg",
+    "crop_sha256": "dcb21bee6dbaa16d0ef36eb4d25013aca43ca2fe98a5dc340c50d0990fda93c5"
+  }
+}

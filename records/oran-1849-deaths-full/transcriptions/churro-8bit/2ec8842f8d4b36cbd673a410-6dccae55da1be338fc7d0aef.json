@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7ff5382f1bdeceb9b2dc0390327f21a037cfa27386acdd2a72189d21b9e0244d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6dccae55da1be338fc7d0aef",
+  "page_id": "2ec8842f8d4b36cbd673a410",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a legal declaration made by Francisco Albaseté in Paris, dated October 29, 1828, concerning his marriage to Antonia Navarro.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>9</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 152</Line>\n        <Line>Franciscol</Line>\n        <Line>Planelles.</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1828-10-29\">\n        <DateLine>\n          <Line>Paris, Mil huit cent quarante neuf, le vingt neuf</Line>\n          <Line>octobre, à deux heures quarante cinq minutes du soir</Line>\n        </DateLine>\n        <Paragraph>\n          <Line>Etant débitat Civil Jean felix Renaud Edon, Maire</Line>\n          <Line>de la ville d'Oran Algérie officier de l'état Civil, sont</Line>\n          <Line>Comparus les suivis Joseph Salas, âgé dix huit ans</Line>\n          <Line>interprète en cette Maison y demeurant; et Manuel</Line>\n          <Line>Planelles, âgé dix huit ans, Chairetier, domicilié</Line>\n          <Line>et demeurant à Oran, rue d'Oran; lesquels parlant</Line>\n          <Line>français, nous ont déclaré que cependant huit, à deux heures</Line>\n          <Line>du soir le nommé Francisco Planelles, né à Oran, fils legitime</Line>\n          <Line>de Francisco Planelles, Charretier, domicilié et demeurant à Oran</Line>\n          <Line>et de Donnée Maria Antoniá Fuentes, Son épouse</Line>\n          <Line>est décédé au domicile de ses père et mère, à l'âge de neuf ans. Et lecture</Line>\n          <Line>faite du présent acte de ceuis, le second déclarant oule de l'enfant à dire</Line>\n          <Line>ne savoir écrire, Nous officier de l'état Civil, avons signé avec le</Line>\n          <Line>premier et approuvé la lecture de quatre mois. J. Renaud (Edon)</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le vingt neuf Octobre à deux</Line>\n          <Line>heures cinquante de l'après midi. Devant nous Jean felix</Line>\n          <Line>Renaud (Edon) Maire de la ville d'Oran (Algérie) officier</Line>\n          <Line>de l'Etat Civil, sont comparus, les suivis Albaseté Andres</Line>\n          <Line>âgé de trente cinq ans, et journaler, domicilié et demeurant</Line>\n          <Line>à la Mosquée faubourg d'Oran, et Antonia Navarro, âgé de</Line>\n          <Line>trente quatre ans, journalier, domicilié et demeurant, même lieu</Line>\n          <Line>que le premier déclarant. Lesquels nous ont déclaré que le nommé</Line>\n          <Line>Francisco Albaseté, âgé de Douze ans, fils du premier</Line>\n          <Line>déclarant et de Francisco Devara, natif d'Almeria (province</Line>\n          <Line>de Almeria Grenade) est décédé à jour d'hui à une heure du matin</Line>\n          <Line>au domicile de ses père et mère. Et lecture faite du</Line>\n          <Line>présent acte de décès les déclarants parlant français, ont dit ne</Line>\n          <Line>savoir signer. Nous officier de l'Etat Civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Approuvé deux mots rayés nuls.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Monize</Line>\n          <Line>J. F. Renaud Edon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 153.</Line>\n        <Line>Francisco</Line>\n        <Line>Albaseté.</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/2ec8842f8d4b36cbd673a410.png",
+    "sha256": "7ff5382f1bdeceb9b2dc0390327f21a037cfa27386acdd2a72189d21b9e0244d",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.18251,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3cdfd745c7b6b27b538450d5c0cff8b9c4ecc57d2d165db0c59a8f4d2d7bf33d",
+    "visual_hash": "55ed0da06a6916cf45e930683dad5cbc12739f70550d6632e04e46071586aa43",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.777288332988974,
+  "load_seconds": 2.2139001669711433,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 918568960,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1119,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e698fcb6a845f99a237ec028",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0653.jpg",
+    "canvas_id": "ark:/61561/79bb44466f0026710ba26b7d38293dc7/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-79bb44466f0026710ba26b7d38293dc7/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-79bb44466f0026710ba26b7d38293dc7",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "TORREGROSA, MARIA"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0653.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/e698fcb6a845f99a237ec028.jpg",
+      "sha256": "6509d2b55ad44ec0c193fd38dd8b7125d0fb12ea1b55f949f5b44f9d05a57ada",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.181885,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0883f9ae0019de17ef21da487a69b67d999a3cdf9c275bdb84d7678a2f3e3aba",
+      "visual_hash": "8a91b23fb4555a9607553ddff4cd993697a5fb198dc678973929c50fc7555eac",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "6509d2b55ad44ec0c193fd38dd8b7125d0fb12ea1b55f949f5b44f9d05a57ada",
+    "bytes": 1165110,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/2ec8842f8d4b36cbd673a410.png",
+    "page_id": "2ec8842f8d4b36cbd673a410",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/e698fcb6a845f99a237ec028.jpg",
+    "crop_sha256": "7ff5382f1bdeceb9b2dc0390327f21a037cfa27386acdd2a72189d21b9e0244d"
+  }
+}

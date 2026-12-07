@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "958755616505a1ae3b407b1adc3d5bf1cfbadf0e818c54455c2c32f803c7c165",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e7d9bf6ecbe0726bb14b261d",
+  "page_id": "8bdd5c8af80306ee7a5d720e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from 1849.</PhysicalDescription>\n    <Description>Record of declarations made before Jean Felizien Lebon, Maire d'Oran, concerning the death of Louis Frédéric Groult and other individuals.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <FolioNumber>14</FolioNumber>\n      <PageNumber>23</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 78.</Line>\n        <Line>Réné</Line>\n        <Line>Mathein</Line>\n        <Line>français.</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 79.</Line>\n        <Line>Louis Joseph</Line>\n        <Line>Damour</Line>\n        <Line>français.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-22\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf et les vingt deux octobre,</Line>\n          <Line>à huit heures du matin, devant nous Jean Felizien Lebon,</Line>\n          <Line>Maire de la Ville d'Oran (Algérie) Officier de l'Etat Civil, sont comp-</Line>\n          <Line>ares les Sieurs Léon frédéric Groult, âgé de vingt cinq ans, sergent infir-</Line>\n          <Line>mier major à l'hôpital militaire d'Oran, et Louis Galbé, âgé de vingt sept</Line>\n          <Line>ans, Caporal infirmier major au dit hôpital, tous deux y demeurants, –</Line>\n          <Line>lesquels, nous ont déclaré que le nommé <Emphasis type=\"underline\">Réné Mathein</Emphasis>, fils</Line>\n          <Line>de françois et de Marguerite Thérèse Martin né le vingt huit Janvier mil</Line>\n          <Line>huit cent vingt cinq à la Ronde, Canton de Metz (Moselle) Lieutenant</Line>\n          <Line>d'Etat major attaché à l'Etat major de la subdivision est décédé à</Line>\n          <Line>l'hôpital militaire d'Oran, hier le vingt un octobre courant à trois</Line>\n          <Line>heures du soir. Et lecture faite du présent acte, les déclarants ont signé</Line>\n          <Line>avec nous, Officiers de l'Etat Civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire.</Line>\n          <Line>Groult Gauvin</Line>\n          <Line>D. F. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1849-10-22\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf les vingt deux octobre à huit</Line>\n          <Line>heures cinq minutes du matin, devant nous Jean Felizien Lebon,</Line>\n          <Line>Maire de la ville d'Oran, (Algérie) Officier de l'Etat Civil, sont comparus</Line>\n          <Line>les Sieurs Léon frédéric Groult, âgé de vingt sept</Line>\n          <Line>ans Caporal infirmier major au dit hôpital, tous deux y demeurants, lesquels,</Line>\n          <Line>nous ont déclaré que le nommé <Emphasis type=\"underline\">Louis Joseph Damour</Emphasis>, fils</Line>\n          <Line>de feu Auguste et d'Adelaïde Delassous, né le vingt huit avril</Line>\n          <Line>mil huit cent vingt un à Habareg Canton de Benimat les Loges.</Line>\n          <Line>(Pas de Calais) Chasseur au premier escadron du Deuxième régiment</Line>\n          <Line>des Chasseurs d'Afrique, est décédé à l'hôpital militaire d'Oran, hier</Line>\n          <Line>vingt un octobre courant à six heures du matin. Et lecture faite</Line>\n          <Line>du présent acte, les comparants, ont signé avec nous</Line>\n          <Line>Officiers de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>Groult Gauvin</Line>\n          <Line>D. F. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8bdd5c8af80306ee7a5d720e.png",
+    "sha256": "958755616505a1ae3b407b1adc3d5bf1cfbadf0e818c54455c2c32f803c7c165",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.15329,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "4c90e7075a38c7901045cc123d300a3c9181a92813ba8621a320eaa61e2ae43b",
+    "visual_hash": "674cd3c6f6f9d9b0b89b038d15ece95228ef739336d0531fed61bce90bbe242b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.99541458400199,
+  "load_seconds": 2.1032938330317847,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 2525708288,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1147,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "67714712ad14f730712b9fa8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0070.jpg",
+    "canvas_id": "ark:/61561/6ad5a273e43976079bb9abc6a3ab6599/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-6ad5a273e43976079bb9abc6a3ab6599/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-6ad5a273e43976079bb9abc6a3ab6599",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "DAMOUR, LOUIS, JOSEPH"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0070.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/67714712ad14f730712b9fa8.jpg",
+      "sha256": "93e45c08b2eef881d0fa318c436ca1fd9a26328ea2b988e1aad19f756976e89c",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.108124,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "bbeb42dad7505a9996bd0e5a49e5dfcd310d519c0ae0738c6b3ed53be84edaec",
+      "visual_hash": "54ec6e6cce08b508e68f4efba8084682b2099c6e073564a5bcdf08be66f2d312",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "93e45c08b2eef881d0fa318c436ca1fd9a26328ea2b988e1aad19f756976e89c",
+    "bytes": 1043780,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8bdd5c8af80306ee7a5d720e.png",
+    "page_id": "8bdd5c8af80306ee7a5d720e",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4312,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/67714712ad14f730712b9fa8.jpg",
+    "crop_sha256": "958755616505a1ae3b407b1adc3d5bf1cfbadf0e818c54455c2c32f803c7c165"
+  }
+}

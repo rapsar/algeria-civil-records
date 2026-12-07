@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "419b3fe55ceacf5ad2e232911a4f0a135bababb42fbb8d331a4d2c7c8b69f96f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "27af0ea34f17ce93aee6c7c7",
+  "page_id": "d1c93ec1fae2378dc9d608e3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a birth declaration or similar official act, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>58</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 970</Line>\n        <Line>Nissim</Line>\n        <Line>Bou Mendil</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Isaillit, natif d'Oran, âgé de vingt-cinq ans,</Line>\n        <Line>tailleur, domicilié et demeurant à Oran, rue</Line>\n        <Line>Wagram, lequel nous a déclaré que le vingt-quatre</Line>\n        <Line>Décembre courant, à deux heures du matin, il est</Line>\n        <Line>né dans son habitation un enfant du sexe masculin</Line>\n        <Line>qu'il nous présente de lui déclarant et de dame</Line>\n        <Line>Zara Guindouz, Israëlite, native d'Alger, âgée de</Line>\n        <Line>Vingt-cinq ans, sans profession, son épouse légitime.</Line>\n        <Line>Il donne à l'enfant le prénom de Fred. Cette</Line>\n        <Line>présentation et déclaration faite en présence</Line>\n        <Line>des suivrs Toudas Bedok, âgé de vingt trois ans</Line>\n        <Line>propriétaire, demeurant rue d'austritz, et Mahmin</Line>\n        <Line>Chemla, âgé de quarante huit ans, Rabbin</Line>\n        <Line>demeurant rue Wagram, tous deux domiciliés</Line>\n        <Line>à Oran. Et, après lecture du présent acte de</Line>\n        <Line>naissance, le père du nouveau né a déclaré</Line>\n        <Line>ne savoir ni lire, ni écrire, les témoins ont signé avec</Line>\n        <Line>nous, officiers de l'état civil, et le sieur Joseph</Line>\n        <Line>Salaz, Interprète en cette Mairie.</Line>\n        <Line>Monsieur Zedas Bedouk</Line>\n        <Line>Salisz</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>P P Renard (de bou)</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante huit</Line>\n        <Line>soix Décembre à deux heures un quart du Soir,</Line>\n        <Line>devant nous, Jean Felix Renaud (Lebon) Maire</Line>\n        <Line>de la ville d'Oran (Algérie) Officier de l'état</Line>\n        <Line>civil, est comparu le sieur Israël Bou Mendil</Line>\n        <Line>Israëlite, natif d'Oran, âgé de trente ans, maçon</Line>\n        <Line>domicilié et demeurant à Oran, rue d'austritz</Line>\n        <Line>lequel nous a déclaré que le vingt-quatre</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1848-births-full/d1c93ec1fae2378dc9d608e3.png",
+    "sha256": "419b3fe55ceacf5ad2e232911a4f0a135bababb42fbb8d331a4d2c7c8b69f96f",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.139297,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b9d69dadbaaf2c12a2dfc414831577aed1e2ee6468d77b7658c22101c8578149",
+    "visual_hash": "387268a15e45c7b7b29076f0dea1c4dd1caace3e918aff69fbe5b1992aa069cb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.0849297909881,
+  "load_seconds": 2.139584749995265,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 1096761344,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 827,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3b25582e13cb322e6afbadbe",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0410.jpg",
+    "canvas_id": "ark:/61561/d22bd143903aa4b62716a75af3311dda/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d22bd143903aa4b62716a75af3311dda/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d22bd143903aa4b62716a75af3311dda",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1848",
+      "Nom principal": "COHEN, SIMHA"
+    },
+    "declared_width": 4480,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0410.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4480,
+    "info_height": 3104,
+    "width": 4480,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1848-births-full/3b25582e13cb322e6afbadbe.jpg",
+      "sha256": "53633a57d1c85c1a4904ba910830e975c2b5e452d296e67287a91ae5294d114b",
+      "width": 4480,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.128143,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "66c07523e98e9add9c5c8fa2b86b189068559721a48753fd5bbc407eb294967a",
+      "visual_hash": "2b5a5da1e0b0123dcdb45263ab059276c39731f3286fd6992c0baffac27e4190",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "53633a57d1c85c1a4904ba910830e975c2b5e452d296e67287a91ae5294d114b",
+    "bytes": 1011088,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1848-births-full/d1c93ec1fae2378dc9d608e3.png",
+    "page_id": "d1c93ec1fae2378dc9d608e3",
+    "side": "right",
+    "crop_box": [
+      2160,
+      0,
+      4480,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1848-births-full/3b25582e13cb322e6afbadbe.jpg",
+    "crop_sha256": "419b3fe55ceacf5ad2e232911a4f0a135bababb42fbb8d331a4d2c7c8b69f96f"
+  }
+}

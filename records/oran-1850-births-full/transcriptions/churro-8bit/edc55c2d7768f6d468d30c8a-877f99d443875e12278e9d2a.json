@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a1634d3473d871e22f073e42b3e577d5ee03fd7415495a8e3380706bf41ef75b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "877f99d443875e12278e9d2a",
+  "page_id": "edc55c2d7768f6d468d30c8a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two birth records from Oran, Algeria, dated January 23, 1852, concerning Estreia and Zora Saer.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 81.</Line>\n        <Line>Estreia</Line>\n        <Line>Israélite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1852-01-23\">\n        <Paragraph>\n          <Line>En mil huit cent cinquante le vingt trois janvier à une heure du</Line>\n          <Line>soir, devant nous Jean Félix Renaud Lebon, maire de la ville</Line>\n          <Line>d’Oran (Algérie) officier de l’état-civil, Chevalier de la légion</Line>\n          <Line>d’honneur, est comparu le sieur Meersond Akris, âgé de trente</Line>\n          <Line>sept ans, négociant, domicilié et demeurant à Oran rue d’Aus=</Line>\n          <Line>terlitz, lequel nous a déclaré que hier vingt deux Janvier à</Line>\n          <Line>quatre heures du soir, il est né dans son habitation un</Line>\n          <Line>enfant du sexe féminin qu’il nous présent de lui décla=</Line>\n          <Line>rant et de dame Rebia Atchouz, âgée de vingt sept ans</Line>\n          <Line>sans profession son épouse légitime demeurant avec lui.</Line>\n          <Line>Il d’eclore vouloir donner à l’enfant le prénom de</Line>\n          <Line>Estreia. Ces présentation et déclaration faites en présence</Line>\n          <Line>des sieurs, César Martine, âgé de trente neuf ans, employé aux</Line>\n          <Line>ponts et Chaussées, demeurant à Oran rue Barano, et Schelomo</Line>\n          <Line>Ziman, âgé de vingt cinq ans, garçon de magasin demeurant</Line>\n          <Line>à Oran impasse d’Ulm, tous deux domiciliés à Oran. Et</Line>\n          <Line>lecture faite du présent acte de naissance le déclarant et le</Line>\n          <Line>prenuoir témoin ont signé avec nous officier de l’état-civil</Line>\n          <Line>le second témoin au dit ne savoir écrire. tous parlent français</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N<Emphasis type=\"underline\">o</Emphasis> 82.</Line>\n        <Line>Zora</Line>\n        <Line>Saer</Line>\n        <Line>Israélite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1852-01-23\">\n        <Paragraph>\n          <Line>En mil huit cent cinquante le vingt trois Janvier à une</Line>\n          <Line>heure et demie du soir, devant nous Jean Félix Renaud (Lebon)</Line>\n          <Line>maire de la ville d’Oran (Algérie) officier de l’état-civil, chevalier</Line>\n          <Line>de la Légion d’honneur, est comparu le sieur David Saer, âgé</Line>\n          <Line>de quarante ans, boucher, domicilié et demeurant à Oran rue</Line>\n          <Line>de Zurich; lequel nous a déclaré que le vingt un Janvier à quatre</Line>\n          <Line>heures du soir, il est né dans son habitation un enfant du</Line>\n          <Line>sexe féminin qu’il nous présente de lui déclarant et de dame</Line>\n          <Line>Merciem Robet, âgée de vingt six ans, sans profession son épouse</Line>\n          <Line>légitime demeurant avec lui. Il déclare vouloir donner</Line>\n          <Line>à l’enfant le prénom de Zora. Ces présentation et déclara=</Line>\n          <Line>tion faites en présence des sieurs David Maïoun, âgé de</Line>\n          <Line>trente cinq ans, boucher, demeurant à Oran rue de Zurich et</Line>\n          <Line>Scholomo Ziman, âgé de vingt cinq ans, garçon de magasin,</Line>\n          <Line>demeurant à Oran rue impasse d’Ulm; tous deux domiciliés</Line>\n          <Line>à Oran. Et lecture faite du présent acte de naissance, les témoins</Line>\n          <Line>ont dit ne savoir écrire, nous officier de l’état-civil avons signé</Line>\n          <Line>avec le déclarant. Tous parlent français approuvé la lecture</Line>\n          <Line>de deux mots.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/edc55c2d7768f6d468d30c8a.png",
+    "sha256": "a1634d3473d871e22f073e42b3e577d5ee03fd7415495a8e3380706bf41ef75b",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.240646,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "0c99bdec8c3a9a075251f07a7a0845c926aa3b78efa47b8c26d55d24415fb2f9",
+    "visual_hash": "201eea1900891c277423c7ef0f6c29f7e9164337c20969833b017807785d30ab",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.70906533300149,
+  "load_seconds": 2.035860332995071,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2318385152,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1304,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "cddd30261a8936fa916a715f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0605.jpg",
+    "canvas_id": "ark:/61561/5369e274d3b9d5ef291a1539ab326102/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5369e274d3b9d5ef291a1539ab326102/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5369e274d3b9d5ef291a1539ab326102",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "AKRIS, ESTREIA"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0605.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/cddd30261a8936fa916a715f.jpg",
+      "sha256": "8164d418966e0eaf7422f000c0b3f017452e4a2c05a6ee721794869e19591f95",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.199722,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "96ee3d05eb83401309e9271a8ff14b09a41f91aa608edb696c462dbdf71cbcd9",
+      "visual_hash": "cf01004b6e8f2a3fd024e84962311ff433ff4bc58fef5b20e0bf7bc7e3c6eac2",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "8164d418966e0eaf7422f000c0b3f017452e4a2c05a6ee721794869e19591f95",
+    "bytes": 1433475,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/edc55c2d7768f6d468d30c8a.png",
+    "page_id": "edc55c2d7768f6d468d30c8a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/cddd30261a8936fa916a715f.jpg",
+    "crop_sha256": "a1634d3473d871e22f073e42b3e577d5ee03fd7415495a8e3380706bf41ef75b"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "701d92f74b197721746c78e729f21e0dde8371b116fb004d8237de8f7492d6e2",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "986e9a7d103964501f54b908",
+  "page_id": "ab9a18de85020b35c36c9d62",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Paris, dated November 1851.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1207</Line>\n        <Line>Josefa Caiguelas</Line>\n        <Line>Epouse Esclaves</Line>\n        <Line>=</Line>\n        <Line>Espagnole</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1851-11-21\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante et Vingt un</Line>\n          <Line>Novembre à sept heures et demie du matin, devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, adjoint</Line>\n          <Line>délégué pour remplir les fonctions de Maire et</Line>\n          <Line>d'officier de l'Etat civil de la Ville d'Oran, sont com-</Line>\n          <Line>parus les nommés Gregorio Esclaves, âgé de cinquante</Line>\n          <Line>et un ans, Journalier et Lorenzo Blanca, âgé de</Line>\n          <Line>quarante deux ans, Marchand de fruits, tous</Line>\n          <Line>deux domiciliés et demeurant à Oran, rue de la</Line>\n          <Line>marine, lesquels nous ont déclaré que la nommée</Line>\n          <Line>Josefa Caiguelas Epouse Esclaves, âgée</Line>\n          <Line>de trente six ans, native d'Elche Espagnol, Epouse</Line>\n          <Line>de Jaime Esclaves, en ce moment, à Tlemcen, est</Line>\n          <Line>écédée hier vingt courant à huit heures du soir</Line>\n          <Line>au domicile conjugal, Rue de la marine. Et</Line>\n          <Line>lecture faite du présent acte de décès, les comparants</Line>\n          <Line>ayant dit ne savoir signer, nous officier de l'Etat</Line>\n          <Line>civil avons signé avec l'Interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>M Valentin</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Elaboré</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Elaboré</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1208</Line>\n        <Line>Enfant mort nés de</Line>\n        <Line>Josefa Esclaves</Line>\n        <Line>=</Line>\n        <Line>Espagnole</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1851-11-22\">\n        <Paragraph>\n          <Line>L'An mil huit Cent cinquante, et Vingt un</Line>\n          <Line>Novembre, à huit heures du matin, devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et d'officier</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Gregorio Esclaves, âgé de cinquante</Line>\n          <Line>et un ans, Journalier et Lorenzo Blanca, Marchand de</Line>\n          <Line>fruits, âgé de quarante deux ans, tous deux domi-</Line>\n          <Line>ciliés et demeurant à Oran, rue de la marine, lesquels,</Line>\n          <Line>nous ont déclaré que la Dame Josefa Esclaves</Line>\n          <Line>née Caiguelas, âgée de trente six ans, native</Line>\n          <Line>d'Elche, Espagnol Epouse de Jaime Esclaves, est</Line>\n          <Line>accouchée d'un enfant mort né du sexe féminin,</Line>\n          <Line>hier vingt courant à sept heures du soir, en son</Line>\n          <Line>domicile, rue de la marine, son mari étant</Line>\n          <Line>en ce moment à Tlemcen. Lecture faite, les</Line>\n          <Line>Comparants ayant dit ne savoir signer, nous</Line>\n          <Line>Officier de l'Etat civil avons signé avec l'In-</Line>\n          <Line>terprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>M Valentin</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Elaboré</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Elaboré</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/ab9a18de85020b35c36c9d62.png",
+    "sha256": "701d92f74b197721746c78e729f21e0dde8371b116fb004d8237de8f7492d6e2",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.190445,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "74215925a8cdd177c2647a8c366de9fa3e7be157fe45bc6c148260e12c250451",
+    "visual_hash": "f1a0f5dd855af8512b47b7e6e95686dca62c76cb026a84794af6398f1fe8d03e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.931094209023286,
+  "load_seconds": 3.301750082988292,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2229288960,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1276,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "fc6d60e0ab714f9d6465f49b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0649.jpg",
+    "canvas_id": "ark:/61561/90bd2020cff01e1f17ac83c499316e35/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-90bd2020cff01e1f17ac83c499316e35/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-90bd2020cff01e1f17ac83c499316e35",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "ESCLAPES, [SANS]"
+    },
+    "declared_width": 4312,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0649.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4312,
+    "info_height": 3168,
+    "width": 4312,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/fc6d60e0ab714f9d6465f49b.jpg",
+      "sha256": "e26381f428f9bc8fbfa6a6714d9ca1e019c15ae44744d8b3716724d10f69136d",
+      "width": 4312,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.18074,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "91c5547a95f322886c5a27645a115809ceb32fcec883f8d9447aad47931de599",
+      "visual_hash": "cc2874c2857fc503bc2d2902c82bcdd85baf471c5fa5070bb3a5ec21743e0de5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e26381f428f9bc8fbfa6a6714d9ca1e019c15ae44744d8b3716724d10f69136d",
+    "bytes": 1195824,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/ab9a18de85020b35c36c9d62.png",
+    "page_id": "ab9a18de85020b35c36c9d62",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/fc6d60e0ab714f9d6465f49b.jpg",
+    "crop_sha256": "701d92f74b197721746c78e729f21e0dde8371b116fb004d8237de8f7492d6e2"
+  }
+}

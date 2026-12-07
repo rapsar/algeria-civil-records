@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "98d54cb4d0ac21aafdb4b609454fa5d72a24d478c33afe63e507e627affb302e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "acd5d0e86fb46ee8ae4a4f7f",
+  "page_id": "3bcb786ac1830d567c6a28ca",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1402</Line>\n        <Line>Jacques Combe</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-29\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante et le Vingt</Line>\n          <Line>Sept Decembre à huit heures du Matin, <Emphasis type=\"underline\">Venant</Emphasis></Line>\n          <Line>nous, Pierre Nicolas Edouard David, Adjoint</Line>\n          <Line>délégué pour remplir les fonctions de maire</Line>\n          <Line>d'Officier de l'Etat civil de la Ville d'Oran,</Line>\n          <Line>sont comparus les nommés Joseph Causse</Line>\n          <Line>âgé de trente un ans, serrurier, et Pierre</Line>\n          <Line>Darière, âgé de cinquante ans, maçon, tous</Line>\n          <Line>deux domiciliés et demeurant à Oran, rue de</Line>\n          <Line>Bresse; lesquels nous ont déclaré que le</Line>\n          <Line>nommé Jacques Combe, âgé de trente quatre</Line>\n          <Line>ans, né à St Vincent, Canton de St Paulin (Haute Loire)</Line>\n          <Line>fils de feu Jean, de feu Françoise Maurice, célibataire,</Line>\n          <Line>forgeron, est décédé hier à midi en son domicile, Rue de</Line>\n          <Line>Bresse. Et lecture faite, les comparants ont signé</Line>\n          <Line>avec nous officier de l'Etat civil :</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Causse</Line>\n          <Line>David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1403</Line>\n        <Line>François Marzal</Line>\n        <Line>=</Line>\n        <Line>Espagnol</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-12-29\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante et le Vingt Sept</Line>\n          <Line>Decembre, à Dix heures du Matin, <Emphasis type=\"underline\">Venant</Emphasis></Line>\n          <Line>nous Pierre Nicolas Edouard David, Adjoint</Line>\n          <Line>délégué pour remplir les fonctions de</Line>\n          <Line>maire et d'Officier de l'Etat civil de la Ville</Line>\n          <Line>d'Oran, sont comparus les Sieurs Auguste</Line>\n          <Line>Desiré Aguiroli, âgé de trente un ans, domi-</Line>\n          <Line>cilié et demeurant à Oran, rue Philippe</Line>\n          <Line>Jacques Léopold Ferdinand Thiery, âgé de</Line>\n          <Line>vingt sept ans, tous deux Employés à</Line>\n          <Line>l'hôpital civil d'Oran, le Second y demeu-</Line>\n          <Line>rant, lesquels nous ont déclaré que le nom-</Line>\n          <Line>mé François Marzal, Journalier, céliba-</Line>\n          <Line>taire, âgé de quinze ans, né à Escalon (Espagne)</Line>\n          <Line>fils de Lorenzo et de Françoise Marti, est décédé</Line>\n          <Line>aujourd'hui, à Six heures du matin au dit hôpi-</Line>\n          <Line>tal. Et lecture faite du présent acte de décès,</Line>\n          <Line>les déclarants ont signé avec nous officier de</Line>\n          <Line>l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Aguiroli</Line>\n          <Line>Thiery</Line>\n          <Line>David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/3bcb786ac1830d567c6a28ca.png",
+    "sha256": "98d54cb4d0ac21aafdb4b609454fa5d72a24d478c33afe63e507e627affb302e",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.177338,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "2c9497cad4436855c747acf81ac496a13c666a8b60253f8b779b028b7daeb0c2",
+    "visual_hash": "3a17bf7ae349f54765c9bc1373c27dec0bc5c034b2d8b8f8af9457dd4acb6f64",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.67757524999979,
+  "load_seconds": 2.051312833999873,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2688991232,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1127,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6b098ac62a98fa9ac4917d99",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0018.jpg",
+    "canvas_id": "ark:/61561/3861f10be6793db06a89e5774f3ed6b2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3861f10be6793db06a89e5774f3ed6b2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3861f10be6793db06a89e5774f3ed6b2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "THOMAS, JOSE"
+    },
+    "declared_width": 4300,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0018.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4300,
+    "info_height": 3168,
+    "width": 4300,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/6b098ac62a98fa9ac4917d99.jpg",
+      "sha256": "c3cc873d357ad1cc615f555fb2c2fe50d72bab4c0246af2639c8a7e7c5301908",
+      "width": 4300,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.179779,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3e40f65438ce37ba71377895ad7e789201c3bf5781dc1e574d0df24d34f6dee8",
+      "visual_hash": "760b0b3f2cb8436a6a5a24d98e1b7efe367c964bad6302a5446e1d945d932192",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c3cc873d357ad1cc615f555fb2c2fe50d72bab4c0246af2639c8a7e7c5301908",
+    "bytes": 1181608,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/3bcb786ac1830d567c6a28ca.png",
+    "page_id": "3bcb786ac1830d567c6a28ca",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/6b098ac62a98fa9ac4917d99.jpg",
+    "crop_sha256": "98d54cb4d0ac21aafdb4b609454fa5d72a24d478c33afe63e507e627affb302e"
+  }
+}

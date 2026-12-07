@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "607285795a76078629382096e41641d290f21545599e84cfa3c26d41046f0686",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "26a9af08eddcecde1c97c76e",
+  "page_id": "42c49104661aa730bb804c59",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page from a French notarial register, likely from the 19th century, detailing marriage applications and other legal acts.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>119</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 448</Line>\n        <Line>Rose-Blanche</Line>\n        <Line>Aussenat</Line>\n        <Line>Grainaise</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Lundi huit Cinq et Vingt trois mai à neuf heures</Line>\n          <Line>de midi devant moi, le Sieur Jean Julien Renaud-Leloup, Chevalier</Line>\n          <Line>de la Légion d'honneur, maire de la ville d'Oran, algérie, officier de l'Etat</Line>\n          <Line>civil, et Comparant le Sieur Jean Antoine Marie Eugène Aussenat</Line>\n          <Line>avocat, âgé de quarante &amp; un ans, notaire de Castres, département du Tarn;</Line>\n          <Line>domicilié à Oran aux Joli-Loges, lequel accuse à déclarer que</Line>\n          <Line>le vingt dix mai Courant à dix heures du matin, il a eu avec son</Line>\n          <Line>habitation un enfant du sexe féminin, qu'il a nommé et dénommé</Line>\n          <Line>et de dame Emilie Palier, née à Douarnenez le dudit jour et</Line>\n          <Line>en sa compagnie, sans profession, son épouse légitime demeurant</Line>\n          <Line>avec lui; il déclare vouloir donner à l'enfant le prénom de Marie-</Line>\n          <Line>Rose-Blanche ; en représentation de dites Parties fera un parrain de</Line>\n          <Line>Sieur Dominique Louis Durand, âgé de quarante-cinq ans</Line>\n          <Line>domicilié à Oran rue Touler n°6 ; et Alexandre André,</Line>\n          <Line>Employé, âgé de quarante deux ans, domicilié à Oran, boulevard Oudinot, et</Line>\n          <Line>autres feilds du présent acte de mariage</Line>\n          <Line>les Comparans ont signé avec messeigneurs de l'Etat civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Renaud Leloup</Line>\n          <Line>Notaire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 449.</Line>\n        <Line>Ali</Line>\n        <Line>Ould Hadj</Line>\n        <Line>Portugis.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Lundi huit Cinq et Vingt trois mai, à neuf heures et demie</Line>\n          <Line>devant moi, le Sieur Jean Julien Renaud-Leloup, Chevalier de la Légion d'honneur,</Line>\n          <Line>maire de la ville d'Oran, algérie, officier de l'Etat civil, et Comparant le</Line>\n          <Line>Sieur Mustapha Ould Hadj Ali, né à Tlemcen, Cerdanin, âgé</Line>\n          <Line>de vingt-cinq ans, domicilié à Oran rue de la Mosquée, ligne</Line>\n          <Line>n°10, et de Marie Jeanne, âgée de dix-huit ans, son épouse légitime demeurant</Line>\n          <Line>avec lui, il déclare vouloir donner à</Line>\n          <Line>l'enfant le prénom de Fatima ; en représentation de dites Parties</Line>\n          <Line>faire un parrain de Sieur Mustapha Charif, âgé de quarante huit ans,</Line>\n          <Line>domicilié à Oran, même rue que le</Line>\n          <Line>déclarant, et une mère de dix-huit ans, coiffeur, domicilié à Oran, et demeurant</Line>\n          <Line>chez moi, et une sœur de dix-huit ans, et demeurant chez moi</Line>\n          <Line>et autres feilds du présent acte de mariage</Line>\n          <Line>les Comparans ont signé avec messeigneurs de l'Etat civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Renaud Leloup</Line>\n          <Line>Notaire</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/42c49104661aa730bb804c59.png",
+    "sha256": "607285795a76078629382096e41641d290f21545599e84cfa3c26d41046f0686",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.216675,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "74e1d9e372c8f9fd4dbe9c7348c38a46026142c95ef00a31f60024b8970e119f",
+    "visual_hash": "0c0a7a7aa4d95f6bfe5b2ac7c6f409d1de97c769e4afe00b2c46aa757fbebbbb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 114.30626074999964,
+  "load_seconds": 2.145302124998125,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2295283712,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1174,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7dabbf91436fdff2f955a421",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0705.jpg",
+    "canvas_id": "ark:/61561/4ac0f3962330c3fbf1febc600334ebb3/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4ac0f3962330c3fbf1febc600334ebb3/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4ac0f3962330c3fbf1febc600334ebb3",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "AICH, MERIEM"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0705.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/7dabbf91436fdff2f955a421.jpg",
+      "sha256": "f4df180742a2cd05654b06a87d438ba5d4b141db144b5ed9c9d142dc0b429306",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.175293,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "cfa6b73e116e572479c2d21cc8aaa4defdeca63a8d968a3e8a19a4987eb55bfa",
+      "visual_hash": "6c5b702ff6938d21b49eebcd4ba0b6e267f69b07ec3671c8a6ac9676008f79ad",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f4df180742a2cd05654b06a87d438ba5d4b141db144b5ed9c9d142dc0b429306",
+    "bytes": 1394662,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/42c49104661aa730bb804c59.png",
+    "page_id": "42c49104661aa730bb804c59",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/7dabbf91436fdff2f955a421.jpg",
+    "crop_sha256": "607285795a76078629382096e41641d290f21545599e84cfa3c26d41046f0686"
+  }
+}

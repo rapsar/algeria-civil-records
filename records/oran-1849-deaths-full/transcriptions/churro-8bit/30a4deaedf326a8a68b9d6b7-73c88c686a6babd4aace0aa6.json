@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0915922f727cbeaa3fb8ce2f7430bbc5624e0f2f8a25ef1f6ed05b23faa5e92e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "73c88c686a6babd4aace0aa6",
+  "page_id": "30a4deaedf326a8a68b9d6b7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Marriage records from Oron, dated 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>42</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2043.</Line>\n        <Line>Georges</Line>\n        <Line>Hirtzel</Line>\n        <Line>Français</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-11-23\">\n        <Paragraph>\n          <Line>L'An mil huit cent quarante neuf, le</Line>\n          <Line>vingt trois novembre, à huit heures vingt</Line>\n          <Line>minutes du matin, devant nous Jean Felix</Line>\n          <Line>Renard-Lebon, maire de la Ville d'Oron, Algérie</Line>\n          <Line>Officier de l'Etat civil, Sont comparus les sieurs Léon</Line>\n          <Line>Fredric Groult, infirmier-major, âgé de vingt cinq</Line>\n          <Line>ans; et Louis Panché, soldat de première classe,</Line>\n          <Line>âgé de Vingt-six ans, tous les deux domiciliés et</Line>\n          <Line>demeurant à l'hôpital militaire d'Oran, lesquels nous</Line>\n          <Line>ont déclaré que le Nommé Georges, hirtzel, Chasseur</Line>\n          <Line>de division dans au quatrième Escadron du deuxième</Line>\n          <Line>Régiment de Chasseurs d'Algérie, fils de peu innocent</Line>\n          <Line>et Elisabeth, hirtzel, née Kutzenthaler, bas Rhin, est décédé à</Line>\n          <Line>l'âge de trente quatre ans, le quatorze octobre dernier, à neuf heures</Line>\n          <Line>du matin, à l'hôpital militaire d'Oran, et le tout facteur du premier</Line>\n          <Line>acte de décès en comparant ont signé avec nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Gaucret Groult</Line>\n          <Line>P. J. Renard (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2044.</Line>\n        <Line>François,</Line>\n        <Line>Jayac.</Line>\n        <Line>Français</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-11-26\">\n        <Paragraph>\n          <Line>L'An mil huit cent quarante neuf, le vingt</Line>\n          <Line>sept novembre, à huit heures trente minutes du matin,</Line>\n          <Line>devant nous Jean Felix Renard-Lebon, maire de la</Line>\n          <Line>Ville d'Oran, Algérie, Officier de l'Etat-civil, Sont</Line>\n          <Line>comparus les sieurs Léon Fredric Groult, infirmier-major,</Line>\n          <Line>âgé de vingt cinq ans; et Louis Panché, soldat de</Line>\n          <Line>première Classe, âgé de vingt Six ans, tous les deux</Line>\n          <Line>domiciliés et demeurant à l'hôpital d'Oran, lesquels</Line>\n          <Line>nous ont déclaré que le Nommé François</Line>\n          <Line>Jayac, fils légitime de Jean Jayac et de Marguerite</Line>\n          <Line>Tabard, née Le palais (honte Vienne) est</Line>\n          <Line>décédé à l'âge de vingt cinq ans, le quatorze</Line>\n          <Line>Octobre dernier à Six heures du matin</Line>\n          <Line>à l'hôpital militaire d'Oran, et le tout facteur</Line>\n          <Line>du premier acte de décès en comparant ont signé avec nous</Line>\n          <Line>officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Gaucret Groult</Line>\n          <Line>P. J. Renard (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/30a4deaedf326a8a68b9d6b7.png",
+    "sha256": "0915922f727cbeaa3fb8ce2f7430bbc5624e0f2f8a25ef1f6ed05b23faa5e92e",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.130127,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d77d0a2d25901e70aba2bb490c4e196b8035e92bd24f6bf40661ab6a45dca289",
+    "visual_hash": "44035ff9207c77300def1d1b124dd167267504bc7cf5a5fef90ccb9c1f5127ef",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.34132004104322,
+  "load_seconds": 2.2301786249736324,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1096826880,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1128,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "958f35e2f9ccf0bb5f6b472c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0097.jpg",
+    "canvas_id": "ark:/61561/f06b2b130d6907b8806a5bd145cc716b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f06b2b130d6907b8806a5bd145cc716b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f06b2b130d6907b8806a5bd145cc716b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "YAYAC, FRANCOIS"
+    },
+    "declared_width": 4303,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0097.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4303,
+    "info_height": 3168,
+    "width": 4303,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/958f35e2f9ccf0bb5f6b472c.jpg",
+      "sha256": "08fc0b4dc3560755d44fc5641b0dfc68809ff9888ce35205e7f760602bc7602c",
+      "width": 4303,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.127716,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "30720dbad621e4f7ce1e149a4e877daf0e0e9176e4ba8d8d967f549ede2a8905",
+      "visual_hash": "2b8709fffe3285ea94f59ae200aec5966d39336c9364fac0d9c8a9b352f5441e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "08fc0b4dc3560755d44fc5641b0dfc68809ff9888ce35205e7f760602bc7602c",
+    "bytes": 991855,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/30a4deaedf326a8a68b9d6b7.png",
+    "page_id": "30a4deaedf326a8a68b9d6b7",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4303,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/958f35e2f9ccf0bb5f6b472c.jpg",
+    "crop_sha256": "0915922f727cbeaa3fb8ce2f7430bbc5624e0f2f8a25ef1f6ed05b23faa5e92e"
+  }
+}

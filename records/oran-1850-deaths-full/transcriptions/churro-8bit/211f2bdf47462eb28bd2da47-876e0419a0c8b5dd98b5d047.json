@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f48bb7270068c94b7c61276580707933de27e9184d33621516bf6d35db45bdd1",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "876e0419a0c8b5dd98b5d047",
+  "page_id": "211f2bdf47462eb28bd2da47",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Orléans, dated December 1850.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1319</Line>\n        <Line>Mort né. Jeminin de</Line>\n        <Line>Antonio Garcia</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1850-12-06\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le six Décem-</Line>\n          <Line>bre, à une heure du soir, devant nous Pierre</Line>\n          <Line>Nicolas Edouard David, adjoint délégué pour</Line>\n          <Line>remplir les fonctions de maire à l'officier de</Line>\n          <Line>l'Etat civil de la ville d'Oran, sont comparus</Line>\n          <Line>les nommés Antonio Garcia, âgé de trente</Line>\n          <Line>sept ans, Journalier, domicilié demeurant</Line>\n          <Line>à Oran, rue de Madrid, et Yldefonso Hernandez</Line>\n          <Line>âgé de trente trois ans, maçon, domicilié demeu-</Line>\n          <Line>rant à Oran, rue Pontesba, lesquels nous ont dé-</Line>\n          <Line>claré que la Dame françoise Garcia, née</Line>\n          <Line>Sorda, âgée de vingt ans, native de Crevillente (Es-</Line>\n          <Line>pagne) Epouse du premier déclarant, demeurant avec lui,</Line>\n          <Line>est accouchée hier à cinq heures du soir, au domicile conju-</Line>\n          <Line>gal, d'un enfant mort né féminin. Et lecture</Line>\n          <Line>faite du présent acte de décès, les comparants ayant</Line>\n          <Line>dit ne savoir signer, nous officier de l'Etat civil avons</Line>\n          <Line>signé avec l'Interprète. L'adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>M Valentin</Line>\n        <Line>Le</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1320</Line>\n        <Line>Charles Sibille</Line>\n        <Line>=</Line>\n        <Line>Délye</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1850-12-06\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante et le six</Line>\n          <Line>Décembre à une heure et demie du soir, devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de maire à l'officier</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les Sieurs Antoine Benoist, âgé de vingt cinq</Line>\n          <Line>ans, Sergent Infirmier major à l'hôpital</Line>\n          <Line>militaire d'Oran, Georges Victor Bonartee,</Line>\n          <Line>âgé de vingt quatre ans, Caporal Infirmier</Line>\n          <Line>major à l'hôpital susdit, tous deux y de-</Line>\n          <Line>meurant, lesquels nous ont déclaré que le</Line>\n          <Line>nommé Charles Sibille, âgé de trente deux</Line>\n          <Line>ans, né à Prosper (Belgique) fils de Jeanno</Line>\n          <Line>de Genétive Chontraine, fusilier au 1er Régiment</Line>\n          <Line>de la Légion Etrangère, 1er Bataillon, 2me Comp.</Line>\n          <Line>est décédé le trois Décembre courant à Oran hameç</Line>\n          <Line>du matin à l'hôpital militaire susdit. Et</Line>\n          <Line>lecture faite, les comparants ont signé avec nous</Line>\n          <Line>officier de l'Etat civil. L'adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Bonartee</Line>\n        <Line>Le</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"right_margin\">\n        <Line>Le</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/211f2bdf47462eb28bd2da47.png",
+    "sha256": "f48bb7270068c94b7c61276580707933de27e9184d33621516bf6d35db45bdd1",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.188538,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a312752f721e281f2724fc80866a99af996d3a855af4cf17d7c62d38b58f96d2",
+    "visual_hash": "a43e7d589dabf0b6fd0602541599c4f752e2dacf33d73e23f36a14f80cd0a7e0",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.49975891699978,
+  "load_seconds": 2.0412736250000307,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2527379456,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1175,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6a8658fecc14e8bbc1818d76",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0677.jpg",
+    "canvas_id": "ark:/61561/350bfa7b647e3e4094feecab191d1dcf/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-350bfa7b647e3e4094feecab191d1dcf/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-350bfa7b647e3e4094feecab191d1dcf",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "SIBILLE, CHARLES"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0677.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/6a8658fecc14e8bbc1818d76.jpg",
+      "sha256": "5e67996ded8de72581f6c81cc0699508e6aeb2cd8b348079cdaa5282ab8a6dad",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.19194,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "b8129a0ba31fb5ae7456907b644623ef48bd34694ac1ebf0556b935d524c20dd",
+      "visual_hash": "f4e18d631f1b9c0419b7ff6929487e4510083f4afe48522ec2673d2b868639e1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5e67996ded8de72581f6c81cc0699508e6aeb2cd8b348079cdaa5282ab8a6dad",
+    "bytes": 1163719,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/211f2bdf47462eb28bd2da47.png",
+    "page_id": "211f2bdf47462eb28bd2da47",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/6a8658fecc14e8bbc1818d76.jpg",
+    "crop_sha256": "f48bb7270068c94b7c61276580707933de27e9184d33621516bf6d35db45bdd1"
+  }
+}

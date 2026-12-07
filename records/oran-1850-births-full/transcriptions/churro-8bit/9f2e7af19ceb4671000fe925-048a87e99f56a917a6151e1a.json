@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4f744be30ffab7129611750a3507642808880930566a4a2702b9655d5a54e018",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "048a87e99f56a917a6151e1a",
+  "page_id": "9f2e7af19ceb4671000fe925",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, dated September 28, 1877.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>189</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 738.</Line>\n        <Line>Jose</Line>\n        <Line>Cazorla</Line>\n        <Line>en</Line>\n        <Line>Espagne</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1877-09-28\">\n        <Paragraph>\n          <Line>Parmit hier cent cinquante le vingt huit septembre à deux heures trente dix</Line>\n          <Line>devant monsieur Pierre Nicolas Edouard David, adjoint au maire de la ville</Line>\n          <Line>d'Oran (Algérie) délégué pour remplir les fonctions d'officier de l'état</Line>\n          <Line>civil, parmi plusieurs d'entre eux, est comparu le sieur Bautista Cazorla</Line>\n          <Line>natif de nosdites Espagne, âgé de vingt quatre ans, domicilié demeurant</Line>\n          <Line>à Oran rue de Madine, lequel nous a déclaré que le vingt dix huit</Line>\n          <Line>septembre au cours de dix heures du soir, il avait dans son habitation</Line>\n          <Line>un enfant de sexe masculin, qui devons présenter celui d'Isidore <Gap reason=\"illegible\" extent=\"ca. 1 word\"/></Line>\n          <Line>de dame Antonia Pastor, natale de même langue et d'origine,</Line>\n          <Line>et Pierre Lefrançois de <Emphasis type=\"underline\">JOSÉ</Emphasis>, en présence de déclarations</Line>\n          <Line>faites en présence de messeurs Jean Cusinet, âgé de vingt trois ans, <Gap reason=\"illegible\" extent=\"ca. 1 word\"/></Line>\n          <Line>Condamné, domicilié, demeurant à Oran rue de Moscou, et</Line>\n          <Line>Francisca Penares, âgé de quarante ans, domicilié, demeurant à Oran rue de la merana, et</Line>\n          <Line>lui a fait connaître que les comparans parlant français ont été ne savaient</Line>\n          <Line>pas, offensé de l'état civil avec un signe.</Line>\n          <Line>Par Joints délégués</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 739.</Line>\n        <Line>Farhi</Line>\n        <Line>Joaillier</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1877-09-28\">\n        <Paragraph>\n          <Line>Par mit hier cent cinquante le vingt huit septembre à deux heures</Line>\n          <Line>de relevé, devant monsieur Pierre Nicolas Edouard David, adjoint</Line>\n          <Line>au maire de la ville d'Oran (Algérie) délégué pour remplir les</Line>\n          <Line>fonctions d'officier de l'état civil, est comparu le sieur Mondil</Line>\n          <Line>Brun Schrau, natalé de Chineaux, province Oran, âgé de vingt</Line>\n          <Line>cinq ans, bijoutier, domicilié, demeurant à Oran rue d'Antin, 52,</Line>\n          <Line>lequel nous a déclaré que le vingt huit septembre courant à deux</Line>\n          <Line>heures du soir, il avait dans son habitation avec un jeune</Line>\n          <Line>jeune fille, qu'il nous présente celui d'Isidore <Gap reason=\"illegible\" extent=\"ca. 1 word\"/></Line>\n          <Line>Paris Cohen, natalé d'Oran, âgé de dix huit ans, sans</Line>\n          <Line>profession, non épouse légitime, demeurant avec lui, et demeurant</Line>\n          <Line>à Paris rue de Farhi, en présence de messeurs Joseph Benoist, âgé de vingt</Line>\n          <Line>quatre ans, marchand colporteur, domicilié, demeurant à Oran rue</Line>\n          <Line>du Mont-joth, 2, Isaac Schabest, âgé de vingt quatre ans,</Line>\n          <Line>bijoutier, domicilié, demeurant à Oran rue de fleurs, 8, et une</Line>\n          <Line>suite de présent avec la tenue parlant français, et d'après</Line>\n          <Line>ceux-ci, ne connaissant le signe français, et sans signe</Line>\n          <Line>avec nous offensé de l'état civil.</Line>\n          <Line>Par adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n    <Footer>\n      <SignatureMark>13.1 L.1000 2/2</SignatureMark>\n    </Footer>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/9f2e7af19ceb4671000fe925.png",
+    "sha256": "4f744be30ffab7129611750a3507642808880930566a4a2702b9655d5a54e018",
+    "width": 2324,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.061447,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "7b80b9ec653e1fcb9799c1695a65368917ccca74e2610f44025a30b33237d0b7",
+    "visual_hash": "bf13fbeb821cea4f8a554f184e837d8f987b60a467bf5b69d5243df327abbfbc",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.027523333003046,
+  "load_seconds": 2.040599166000902,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 984907776,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1321,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "591bb0af4e805854c9cb4439",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0067.jpg",
+    "canvas_id": "ark:/61561/02973bd79a99e48b69d29ac55f7570a3/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-02973bd79a99e48b69d29ac55f7570a3/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-02973bd79a99e48b69d29ac55f7570a3",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "MUNOZ, PEDRO"
+    },
+    "declared_width": 4487,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0067.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4487,
+    "info_height": 3104,
+    "width": 4487,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/591bb0af4e805854c9cb4439.jpg",
+      "sha256": "53e388bae623184f4f7c79be162cb2d893d8b7089e8b885125e17602ab51d735",
+      "width": 4487,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.062485,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "f853e49c1b098a1ede0ae4e48b5c71559ca84ab47e8cbef1790ad85461e519ae",
+      "visual_hash": "c734c37b7a553ba96b52c7b2a6d587c8a7e27e2a288f5723ec04295599c0ab9f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "53e388bae623184f4f7c79be162cb2d893d8b7089e8b885125e17602ab51d735",
+    "bytes": 723486,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/9f2e7af19ceb4671000fe925.png",
+    "page_id": "9f2e7af19ceb4671000fe925",
+    "side": "right",
+    "crop_box": [
+      2163,
+      0,
+      4487,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/591bb0af4e805854c9cb4439.jpg",
+    "crop_sha256": "4f744be30ffab7129611750a3507642808880930566a4a2702b9655d5a54e018"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "fb480b215cf67db6476c8a7f8409ecfd86254003ba3dadf0277aa01422e149a6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a21861255642a7e74c7ef448",
+  "page_id": "4bddc38835ae6694d916ac9f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Page from a handwritten register, likely from the Prud'hommes Court records.</PhysicalDescription>\n    <Description>Record of two labor dispute cases (No. 646 and No. 647) dated August 24, 1878, from the Prud'hommes Court in Paris.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>166</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 646</Line>\n        <Line>Maurice</Line>\n        <Line>Dolores</Line>\n        <Line>Fernandez</Line>\n        <Line>Espagnoles.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-08-24\">\n        <Paragraph>\n          <Line>Le dit M. Maurice Espagnoles, Cuisinier le vingt août à vingt heures</Line>\n          <Line>soixante vingt, devant nous François Renaud-Leloup, chevalier de</Line>\n          <Line>la Légion d'honneur, maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>l'ordre civil, en comparant le sieur César Fernandez, notaire</Line>\n          <Line>à Oran (Espagne) âgé de quarante ans, célibataire, demeurant à Oran, dans la ville au numéro cent, lequel</Line>\n          <Line>nous a déclaré qu'aujourd'hui vingt quatre heures du matin, la nommée Catarina Mateo, native du</Line>\n          <Line>même lieu quels sont, âgé de vingt ans, célibataire, sans</Line>\n          <Line>profession, domicilié et demeurant au dit numéro, et accompagnée</Line>\n          <Line>de lui disant se reconnaissant en état d'ivresse, et donne à</Line>\n          <Line>l'enfant le prénom Marie. De l'ordre de comparution</Line>\n          <Line>et déclarations faites en présence du sieur César Fernandez,</Line>\n          <Line>âgé de vingt neuf ans, journalier, et Jeanne Rabier, âgée</Line>\n          <Line>de vingt sept ans, journalier, tous les deux domiciliés et</Line>\n          <Line>travailleurs à Oran, consentant le dit enfant à</Line>\n          <Line>l'acte de comparution, les comparant les uns</Line>\n          <Line>pour avoir écrit, nous, officier de l'état civil, avons signé avec</Line>\n          <Line>le sieur Maurice Valentin, la secrétaire du Maire.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>M. Valentin</Line>\n          <Line>P. F. Renaud-Leloup</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 647.</Line>\n        <Line>Adelphine</Line>\n        <Line>Martin.</Line>\n        <Line>Françoise</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-08-24\">\n        <Paragraph>\n          <Line>Le dit M. Maurice Espagnoles, Cuisinier le vingt quatre août à vingt heures dix</Line>\n          <Line>devant nous François Renaud-Leloup, chevalier de la Légion d'honneur,</Line>\n          <Line>maire de la ville d'Oran, l'Algérie officier de l'ordre civil, en comparant le</Line>\n          <Line>sieur Jean Martin, natif de Saint Siste (Algérie) âgé de</Line>\n          <Line>vingt sept ans, marié, domicilié à Oran rue d'Amsterdam,</Line>\n          <Line>lequel nous a déclaré qu'il était ivre, vingt et un heures à dix et</Line>\n          <Line>semaine qu'il avait présenté de lui disant et de dame Eulalie</Line>\n          <Line>Ferrez, natalité Rouvillers (France) âgée de vingt</Line>\n          <Line>huit ans, sans profession, non mariée, âgée de vingt</Line>\n          <Line>huit ans, demeurant avec lui, il disant donner à l'enfant le prénom de Adelphine, en</Line>\n          <Line>réparation de déclarations faites en présence de sieurs, Jean Barbé</Line>\n          <Line>sans profession, âgé de trente ans, domicilié et demeurant à Oran</Line>\n          <Line>rue de la Marne, et Bernard Lupien, âgé de trente cinq ans,</Line>\n          <Line>travailleur, domicilié demeurant à Oran, place Kedjenou, et lesquels font</Line>\n          <Line>de présent acte, en comparant nous officier de</Line>\n          <Line>l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Martin Jean</Line>\n          <Line>Barbé</Line>\n          <Line>Lupien</Line>\n          <Line>P. F. Renaud-Leloup</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/4bddc38835ae6694d916ac9f.png",
+    "sha256": "fb480b215cf67db6476c8a7f8409ecfd86254003ba3dadf0277aa01422e149a6",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.075089,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1e5ff136d14b3842cd3a42bf1439007e829f49d1e6abf22ace624ae3d4273402",
+    "visual_hash": "f275083845edf47267aeded7fed2d0b12d1de7e5b043af1fd56aa47592c51ed1",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.030673166998895,
+  "load_seconds": 2.3564770000011777,
+  "peak_mlx_bytes": 6090605971,
+  "process_peak_rss_bytes": 1528315904,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1299,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "765a510c05ba3044d449a3ab",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0043.jpg",
+    "canvas_id": "ark:/61561/dc7d5156f1fa07634ff514cba2668bf1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-dc7d5156f1fa07634ff514cba2668bf1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-dc7d5156f1fa07634ff514cba2668bf1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "BEN AZAN, ABRAHAM"
+    },
+    "declared_width": 4480,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0043.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4480,
+    "info_height": 3104,
+    "width": 4480,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/765a510c05ba3044d449a3ab.jpg",
+      "sha256": "ef422813a13ce394db43ba11f67da4599dd9e045cd0533898bb93ec4ddee78d7",
+      "width": 4480,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.075699,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "06d5be0bdcc698dbf0a8864096aa9846102d38544fd624adf35cfeedf8929247",
+      "visual_hash": "86886b42f57b625dd0bc9c326766ef541c9e0a5a9db924b5e02258f7305fa52f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ef422813a13ce394db43ba11f67da4599dd9e045cd0533898bb93ec4ddee78d7",
+    "bytes": 826776,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/4bddc38835ae6694d916ac9f.png",
+    "page_id": "4bddc38835ae6694d916ac9f",
+    "side": "right",
+    "crop_box": [
+      2160,
+      0,
+      4480,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/765a510c05ba3044d449a3ab.jpg",
+    "crop_sha256": "fb480b215cf67db6476c8a7f8409ecfd86254003ba3dadf0277aa01422e149a6"
+  }
+}

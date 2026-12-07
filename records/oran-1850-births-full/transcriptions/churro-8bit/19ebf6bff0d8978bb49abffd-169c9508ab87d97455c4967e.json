@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "1bacf7e98bb36241411256968c7b31d96edf5ab0c7bff1c500bf66361bdca547",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "169c9508ab87d97455c4967e",
+  "page_id": "19ebf6bff0d8978bb49abffd",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of two declarations made before notary P. F. Renard (de Boury) in Orléans, dated January 15, 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°157.</Line>\n        <Line>Laurenza florenzia</Line>\n        <Line>Cotilla.</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-01-15\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante et quinze fevrier à une</Line>\n          <Line>heure de la premiere, Devant nous François Renard Libraire</Line>\n          <Line>et Maître de la Ligue d'honneur, maire de la Ville d'Orleans, algérien,</Line>\n          <Line>officier de l'etat civil, est comparu le sieur Eustenio Cotilla,</Line>\n          <Line>journalier, agé de trente deux ans, domicilié &amp; demeurant à</Line>\n          <Line>Oran place d'Orléans, lequel nous a declaré qu'il est question</Line>\n          <Line>par lui courant d'midi, d'un enfant par le absent et non se faire</Line>\n          <Line>en son sémisier, qu'il nous présente de lui, declarant &amp; de</Line>\n          <Line>donc Peuvoir danser, sans profession, son époque légiti-</Line>\n          <Line>que de vingt dix ans, demeurant avec lui, et declare donner</Line>\n          <Line>à l'enfant des prenoms de Laurenza florenzia, en présence</Line>\n          <Line>de declarations faites en presence des sieurs Ramon Sagaro,</Line>\n          <Line>journalier, agé de vingt quatre ans, domicilié à Oran place</Line>\n          <Line>d'Orléans &amp; Domingo miralès, sportif, agé de quarante cinq ans,</Line>\n          <Line>domicilié &amp; demeurant à Oran rue Napoleon, et lettres faites du premier</Line>\n          <Line>avec des raisons, le Comparant par le sieur François Renard</Line>\n          <Line>officier de l'etat civil a son seil Signé</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. F. Renard (de Boury)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°158.</Line>\n        <Line>Jean Marius</Line>\n        <Line>Reimbaud</Line>\n        <Line>Français.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-01-15\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante, le quinze fevrier à deux heures</Line>\n          <Line>et demie de la premiere, Devant nous François Renard (Libraire</Line>\n          <Line>et Maître de la Ligue d'honneur, maire de la Ville d'Orleans, algérien,</Line>\n          <Line>officier de l'etat civil, est comparu le sieur Vincent Rembaud,</Line>\n          <Line>seulanger, agé de quarante quatre ans, domicilié &amp; demeurant à</Line>\n          <Line>Oran, rue philippe, lequel nous a declaré qu'il question</Line>\n          <Line>par lui courant à trois heures du matin, il est ni dans</Line>\n          <Line>son sémisier, ni enfant du sieur Marius, et qu'il</Line>\n          <Line>nous présente de lui declarant de Pierre Marie</Line>\n          <Line>Magne, sans profession, son épouse légitieme, agée de</Line>\n          <Line>trente quatre ans, demeurant avec lui, et declare donner</Line>\n          <Line>à l'enfant des prenoms de Jean Marius, en presence</Line>\n          <Line>de declarations faites en presence des sieurs Jean Pire, chapelier,</Line>\n          <Line>agé de trente quatre ans, domicilié &amp; demeurant à Oran</Line>\n          <Line>rue philippe, &amp; Henry Cloire, infirmier, agé de vingt cinq</Line>\n          <Line>ans, domicilié &amp; demeurant même rue que le premier. On</Line>\n          <Line>dit une fois au présent acte du mariage les Comparants</Line>\n          <Line>ont signé comme nous officier de l'etat civil, à l'occasion</Line>\n          <Line>que par de l'enfant qui a dit ne savoir le faire,</Line>\n          <Line>approuvé la renseigne du mot quinze</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. P. Prolhens</Line>\n          <Line>P. Meire</Line>\n          <Line>P. F. Renard (de Boury)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/19ebf6bff0d8978bb49abffd.png",
+    "sha256": "1bacf7e98bb36241411256968c7b31d96edf5ab0c7bff1c500bf66361bdca547",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.233032,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "534b850da6b34936afa2eb45259b8c36c1f9d5d7393c6f1d67abb4cfc368ad02",
+    "visual_hash": "43972cd44cf6444b130794823d56181f549b3e22abeac1e6b685e6a6bdf102d4",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 54.63429545799954,
+  "load_seconds": 2.5853034579995438,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1700986880,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1284,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "4e7e79567487af68555c828d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0626.jpg",
+    "canvas_id": "ark:/61561/afc545b16cafc3a981e9294e611d498a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-afc545b16cafc3a981e9294e611d498a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-afc545b16cafc3a981e9294e611d498a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "COTILLA, LAURENZA, FLORENZIA"
+    },
+    "declared_width": 4314,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0626.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4314,
+    "info_height": 3168,
+    "width": 4314,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/4e7e79567487af68555c828d.jpg",
+      "sha256": "3df273e177a16e933b95e6dfdd4cb8b7cce1ec8febfc1a113cd59224288192f5",
+      "width": 4314,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.172806,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "cc41c1db4dbdd62a157ab4ada08f26ef0139798576f5a93d867f62632f8d9656",
+      "visual_hash": "7d233cc1d49b70af4cec0d37e7dd5ce20a2ae4c4c8d09758d16c934938c19c76",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "3df273e177a16e933b95e6dfdd4cb8b7cce1ec8febfc1a113cd59224288192f5",
+    "bytes": 1377769,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/19ebf6bff0d8978bb49abffd.png",
+    "page_id": "19ebf6bff0d8978bb49abffd",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2237,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/4e7e79567487af68555c828d.jpg",
+    "crop_sha256": "1bacf7e98bb36241411256968c7b31d96edf5ab0c7bff1c500bf66361bdca547"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0bb3089a0b084d16aff888cf31772ad2abb03c06ab13c32e176328c535f2d2d5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2d4e8f0ea8e92f2686650310",
+  "page_id": "3794b293fa40fbf9ec56ae2f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page 35 of a French marriage register, detailing entries N°136 and N°137.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>35</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 136</Line>\n        <Line>Joseph</Line>\n        <Line>Rivière</Line>\n        <Line>français.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante et sept, à onze heures et</Line>\n          <Line>demi du soir, devant nous Jean Jules Charraud Chevalier, Maire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état civil et comparant</Line>\n          <Line>la dame Marquillan, demeurant à Oran, à vingt et un ans,</Line>\n          <Line> domicilié et demeurant à Oran, Marquise Faubourg d'Oran</Line>\n          <Line>Laquelle avait à déclaré que le cinq février courant à</Line>\n          <Line>une heure du matin sa nommée Joséphine Redière,</Line>\n          <Line>âgée de trente un ans, sans profession, célibataire, est venue</Line>\n          <Line>dans son habitation à Larquetats faubourg d'Oran, y avoir</Line>\n          <Line>néant. De son enfant Marcelin qu'elle ne conçoivent pas et</Line>\n          <Line>qu'elle déclare donner au premier de Joseph,</Line>\n          <Line>né de père inconnu et de mère inconnue à la dite habitation et déclarant</Line>\n          <Line>faire en présence de Sieurs Julien Chevallier, âgé de</Line>\n          <Line>quarante ans, maçon, domicilié à Oran, demeurant à Larquetats</Line>\n          <Line>Faubourg d'Oran et Antoine Farquez, âgé de trente un ans</Line>\n          <Line>journalier, domicilié à Larquetats, sur lequel nous avons fait</Line>\n          <Line>du présent acte de naissance et les beaux-enfils de son</Line>\n          <Line>faire, nous officiers de l'état civil avons signé sur la déclaration</Line>\n          <Line>apposé le notre Jusqu'ici.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>MM. Chevallier</Line>\n          <Line>J. F. Chevallier</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°137.</Line>\n        <Line>Maklouf</Line>\n        <Line>ben Aimé</Line>\n        <Line>Borziès.</Line>\n        <Line>Institut.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante, le neuf février à une heure</Line>\n          <Line>heures de l'après midi, devant nous Jean Jules Charraud</Line>\n          <Line>Chevalier, maire de la ville d'Oran, algérien, officier de l'état civil, et comparant</Line>\n          <Line>le sieurs Aimé Bazis, marchand de Carottes, âgé de vingt et</Line>\n          <Line>un ans, domicilié et demeurant à Oran rue Mustapha lequel</Line>\n          <Line>nous a déclaré que le sept du mois de février courant à trois heures</Line>\n          <Line>de l'après midi, il est né dans son domicile un enfant du</Line>\n          <Line>nom masculin qu'il nous présente, de lui déclarent et de dame</Line>\n          <Line>Elther ben Gigoz, il est le seul parent de l'enfant le</Line>\n          <Line>premier de Maklouf, des dits parents et déclarant</Line>\n          <Line>faute en présence des frères Messaoud ben Zakar, boucher,</Line>\n          <Line>âgé de vingt et un ans, domicilié et demeurant à Oran rue Marjeha</Line>\n          <Line>et Abraham ben Hervé, boulanger, âgé de vingt trois ans</Line>\n          <Line>domicilié et demeurant à Oran, rue du Pugrain, et les autres</Line>\n          <Line>faute du présent acte de naissance, les témoins par la main</Line>\n          <Line>français ont déclaré ne pas en écrire, nous officiers de l'état</Line>\n          <Line>civil avons signé</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Chevallier</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/3794b293fa40fbf9ec56ae2f.png",
+    "sha256": "0bb3089a0b084d16aff888cf31772ad2abb03c06ab13c32e176328c535f2d2d5",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.210037,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "7c52b44f91cf934626cc2c61442e01262e3e59ad506807ac4ce5a7676e1deede",
+    "visual_hash": "9e4b25aa8c9a18b54110253d2218639846a22edbfaa26662ac0c859229ba4037",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.59586541700264,
+  "load_seconds": 2.158785583997087,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1825439744,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1232,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ba636f716ffd7524750330a8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0620.jpg",
+    "canvas_id": "ark:/61561/06ffe502591f7ef80422a71c66ac04e6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-06ffe502591f7ef80422a71c66ac04e6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-06ffe502591f7ef80422a71c66ac04e6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "GINER, BLAYA"
+    },
+    "declared_width": 4315,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0620.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4315,
+    "info_height": 3168,
+    "width": 4315,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/ba636f716ffd7524750330a8.jpg",
+      "sha256": "1483da351f8977e6c1dd359f5fda5a8ecec17c7f4c1ad8750257efe769329c8e",
+      "width": 4315,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.172318,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6fb6acf20d6ff9bc16a4806a0e707ed48e90bf5c03879137fd6519f154180684",
+      "visual_hash": "0c70e5cb5338dc1741cec7b07a9d9e11dd7fe2ca9aec9620bc41cb939de91006",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1483da351f8977e6c1dd359f5fda5a8ecec17c7f4c1ad8750257efe769329c8e",
+    "bytes": 1388925,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/3794b293fa40fbf9ec56ae2f.png",
+    "page_id": "3794b293fa40fbf9ec56ae2f",
+    "side": "right",
+    "crop_box": [
+      2077,
+      0,
+      4315,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/ba636f716ffd7524750330a8.jpg",
+    "crop_sha256": "0bb3089a0b084d16aff888cf31772ad2abb03c06ab13c32e176328c535f2d2d5"
+  }
+}

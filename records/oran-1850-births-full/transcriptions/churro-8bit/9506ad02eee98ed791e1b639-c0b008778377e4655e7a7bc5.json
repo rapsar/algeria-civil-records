@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "2b584c937bbd85d7c0333b8189cf2e5f223785bc3f222087dcbb280e9243b940",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c0b008778377e4655e7a7bc5",
+  "page_id": "9506ad02eee98ed791e1b639",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of two marriage declarations made before notary P. F. Renard-Liberon in Oran, Algeria, on June 10, 1853.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 493.</Line>\n        <Line>Joaquin</Line>\n        <Line>Garcia</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1853-06-10\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le dix juin à neuf</Line>\n          <Line>heures du matin, devant nous Pauflin Renard-Liberon,</Line>\n          <Line>chauvins de la digue d'Oran, et Comparses Jose</Line>\n          <Line>Garcia, natif de murcia (Espagne) et domicilié à Oran</Line>\n          <Line>âgé de trente Rois ans, domicilié 8, de dame Maria martinez,</Line>\n          <Line>nature de murcia (Espagne) âgé de trente ans, sans profession</Line>\n          <Line>son épouse ayant le titre de servante, et de dame Maria martinez,</Line>\n          <Line>âgé de vingt deux ans, domicilié à Oran, épouse</Line>\n          <Line>de l'enfant le premier de Joaquin Garcia, et présentement</Line>\n          <Line>declarations faites en présence du sieur Pierre Cierdo, boulanger,</Line>\n          <Line>âgé de trente deux ans, domicilié 8, de dame Maria martinez,</Line>\n          <Line>et que les présentes, et futures faites en présence des</Line>\n          <Line>Comparses ont dit en avoir écrit, et nous officiers de l'état civil</Line>\n          <Line>avons signé avec les sieurs Joseph Salas interprète en cette mairie</Line>\n          <Line>P F Renard-Liberon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 494.</Line>\n        <Line>Camillo</Line>\n        <Line>Ansot</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1853-06-10\">\n        <Paragraph>\n          <Line>Le maitre Pauflin Renard-Liberon le dix juin à neuf</Line>\n          <Line>heures du matin, devant nous Pauflin Renard-Liberon,</Line>\n          <Line>chauvins de la digue d'Oran, et Comparses Camillo</Line>\n          <Line>Ansot, natif de Murcia (Espagne) âgé de trente</Line>\n          <Line>et un ans, domicilié 8, de dame Maria martinez,</Line>\n          <Line>âgé de trente et un ans, sans profession</Line>\n          <Line>son épouse ayant le titre de servante, et de dame Maria martinez,</Line>\n          <Line>âgé de vingt deux ans, domicilié à Oran, épouse</Line>\n          <Line>de l'enfant le premier de Camillo Ansot, et présentement</Line>\n          <Line>declarations faites en présence du sieur Pierre Cierdo, boulanger,</Line>\n          <Line>âgé de trente deux ans, domicilié 8, de dame Maria martinez,</Line>\n          <Line>et que les présentes, et futures faites en présence des</Line>\n          <Line>Comparses ont dit en avoir écrit, et nous officiers de l'état civil</Line>\n          <Line>avons signé avec les sieurs Joseph Salas interprète en cette mairie</Line>\n          <Line>P F Renard-Liberon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/9506ad02eee98ed791e1b639.png",
+    "sha256": "2b584c937bbd85d7c0333b8189cf2e5f223785bc3f222087dcbb280e9243b940",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.185089,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b5d06a26ae14dc99587457be95c852f70d83f062d5808076ece532cb9bc27b29",
+    "visual_hash": "69a6cb62281dc0da165b3430ee0825368fb5926df8f47db1417e249102064f47",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.68469404200005,
+  "load_seconds": 2.1562032919973717,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2844950528,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 995,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "968b1ecfa8b4a86db1c1fb71",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0716.jpg",
+    "canvas_id": "ark:/61561/e3fc6dfddaa10cea188a313b38cde8e5/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e3fc6dfddaa10cea188a313b38cde8e5/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e3fc6dfddaa10cea188a313b38cde8e5",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "GARCIA, JOAQUIN"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0716.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/968b1ecfa8b4a86db1c1fb71.jpg",
+      "sha256": "3a5def76a3f6dcb8b0482a465a0c7dbea0ed68a9edee8b2d07b5490c7dd6125c",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.184998,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "db5809163f081a31feb4c08b7531fbb48d4411e409f6218578e387979aa7b632",
+      "visual_hash": "8ed42119062f8e6a3e404e079b514631f469dcb1a983e77e7d9389b77f120fe7",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "3a5def76a3f6dcb8b0482a465a0c7dbea0ed68a9edee8b2d07b5490c7dd6125c",
+    "bytes": 1366375,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/9506ad02eee98ed791e1b639.png",
+    "page_id": "9506ad02eee98ed791e1b639",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2231,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/968b1ecfa8b4a86db1c1fb71.jpg",
+    "crop_sha256": "2b584c937bbd85d7c0333b8189cf2e5f223785bc3f222087dcbb280e9243b940"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "21365917ab83f4ce105261880073dcaae8c5c4a509385c6c76f0c47d8c602994",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "71ee1f23c748be17cd2e3755",
+  "page_id": "bf49b6e18d1cc2f8f53643da",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before notaries in Oran, Algeria, concerning the birth of children.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>128</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 495.</Line>\n        <Line>Maria</Line>\n        <Line>Hernandez</Line>\n        <Line>Espagnole.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'aumil huit Cent Cinquante le onze Juin à huit heures du matin, devant nous Jean</Line>\n          <Line>Felix Rebou, chevalier de la Légion d'honneur, maire de la ville d'Oran, algérie, officier d'Etat</Line>\n          <Line>civil, et Comparu le sieur Antonio Hernandez, natif de Bogales (Espagne) journalier, âgé de</Line>\n          <Line>vingt cinq ans, domicilié et demeurant à la mosquée de Marguerite faubourg d'Oran, lequel nous a</Line>\n          <Line>dit avoir eu le nom de jeune Ouvrant à dix heures du matin, il est né dans la</Line>\n          <Line>localisation un enfant du sexe féminin, qu'il nous présente de lui</Line>\n          <Line>déclarant et de dame Francisca Pano, native de Corrobulo (Espagne)</Line>\n          <Line>âgée de dix sept ans, sans profession, son épouse légitime demeurant</Line>\n          <Line>avec lui; il dit avoir voulu donner à l'enfant le prénom de Maria;</Line>\n          <Line>Comparant et déclarations faites en présence du sieur Franco</Line>\n          <Line>Martinez, journalier, âgé de vingt quatre ans, et Juan Navarro,</Line>\n          <Line>journalier, âgé de vingt quatre ans, l'un et l'autre domiciliés et</Line>\n          <Line>demeurant à la mosquée de Marguerite faubourg d'Oran, et toutes</Line>\n          <Line>suites en présence d'un notaire, la comparant ont dit ne savoir rien,</Line>\n          <Line>non, officier de l'état civil avec le sieur Joseph Salas</Line>\n          <Line>interprète en cette manière</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. J. Alhass (Rebou)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 496</Line>\n        <Line>Jose</Line>\n        <Line>Alonso</Line>\n        <Line>Espagnol.</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'aumil huit Cent Cinquante le onze Juin à huit heures trente minutes</Line>\n          <Line>du matin, devant nous Jean Felix Rebou, chevalier de la Légion</Line>\n          <Line>d'honneur, maire de la ville d'Oran, algérie, officier d'Etat civil et</Line>\n          <Line>Comparant le sieur Antonio Alonso, natif d'Elche (Espagne) journalier,</Line>\n          <Line>âgé de trente quatre ans, domicilié et demeurant à la mosquée de Marguerite</Line>\n          <Line>faubourg d'Oran, lequel nous a dit avoir eu l'enfant le jour et</Line>\n          <Line>à deux heures du matin, il nous présente de lui déclarant</Line>\n          <Line>un enfant du sexe masculin qu'il nous présente de lui déclarant</Line>\n          <Line>et de dame Mercedis Caladecos, native du même bourg que le</Line>\n          <Line>said dit, âgé de vingt neuf ans, sans profession, son épouse légitime demeurant</Line>\n          <Line>avec lui; il dit avoir voulu donner à l'enfant le prénom de Jose.</Line>\n          <Line>Comparant et déclarations faites en présence du sieur Augustin</Line>\n          <Line>Guilabert, journalier, âgé de vingt huit ans, domicilié et demeurant</Line>\n          <Line>à la mosquée de Barcelone, journalier, âgé</Line>\n          <Line>de vingt neuf ans, domicilié et demeurant à la même localisation</Line>\n          <Line>et toutes faites en présence d'un notaire, les Comparants</Line>\n          <Line>ont dit ne savoir rien, nous officier de l'état civil avec le sieur</Line>\n          <Line>Joseph Salas interprète en cette manière</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. J. Alhass (Rebou)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/bf49b6e18d1cc2f8f53643da.png",
+    "sha256": "21365917ab83f4ce105261880073dcaae8c5c4a509385c6c76f0c47d8c602994",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.174042,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "36923ba31d0128c5f808ff6979826964ee75d20520021582af43eda2599828f7",
+    "visual_hash": "207383f78d3b0f59bc0e9b8882ac08c37ba8c8939ec32a570349c606df952f00",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.710882250001305,
+  "load_seconds": 2.1562032919973717,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2844950528,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1249,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "968b1ecfa8b4a86db1c1fb71",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0716.jpg",
+    "canvas_id": "ark:/61561/e3fc6dfddaa10cea188a313b38cde8e5/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e3fc6dfddaa10cea188a313b38cde8e5/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e3fc6dfddaa10cea188a313b38cde8e5",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "GARCIA, JOAQUIN"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0716.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/968b1ecfa8b4a86db1c1fb71.jpg",
+      "sha256": "3a5def76a3f6dcb8b0482a465a0c7dbea0ed68a9edee8b2d07b5490c7dd6125c",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.184998,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "db5809163f081a31feb4c08b7531fbb48d4411e409f6218578e387979aa7b632",
+      "visual_hash": "8ed42119062f8e6a3e404e079b514631f469dcb1a983e77e7d9389b77f120fe7",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "3a5def76a3f6dcb8b0482a465a0c7dbea0ed68a9edee8b2d07b5490c7dd6125c",
+    "bytes": 1366375,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/bf49b6e18d1cc2f8f53643da.png",
+    "page_id": "bf49b6e18d1cc2f8f53643da",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4302,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/968b1ecfa8b4a86db1c1fb71.jpg",
+    "crop_sha256": "21365917ab83f4ce105261880073dcaae8c5c4a509385c6c76f0c47d8c602994"
+  }
+}

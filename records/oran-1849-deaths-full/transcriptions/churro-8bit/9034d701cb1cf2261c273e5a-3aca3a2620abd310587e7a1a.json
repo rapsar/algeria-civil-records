@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "483a63a74f472a5d549544bbc30af1d912c88d606770414594b998219d9746c9",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3aca3a2620abd310587e7a1a",
+  "page_id": "9034d701cb1cf2261c273e5a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage declaration from Oran, Algeria, dated January 13, 1858, concerning Maria Philomène Cudina and Jean Félix Renaud Lebouy.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>9</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 5</Line>\n        <Line>François Emile</Line>\n        <Line>Dupuis.</Line>\n      </MarginalNote>\n      <MarginalNote placement=\"left_margin\">\n        <Line>François Emile</Line>\n        <Line>Jean Garcia Salas</Line>\n        <Line>J. F Renaud Lebouy</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-01-13\">\n        <Paragraph>\n          <Line>Du janvier courant, à onze heures du soir, la d<Emphasis type=\"underline\">e</Emphasis>moisine</Line>\n          <Line>Maria Philomène Cudina, nata<Emphasis type=\"underline\">re</Emphasis> de Montagutun</Line>\n          <Line>province d'Oran, fille légitime du premier déclarant</Line>\n          <Line>et de dame Juana Allala, nata<Emphasis type=\"underline\">re</Emphasis> de Mina sur diz</Line>\n          <Line>agir de m<Emphasis type=\"underline\">e</Emphasis> huit ans, s<Emphasis type=\"underline\">a</Emphasis>m profess<Emphasis type=\"underline\">on</Emphasis> son épouse; en</Line>\n          <Line>décid<Emphasis type=\"underline\">on</Emphasis> dans l'habitation de sa m<Emphasis type=\"underline\">e</Emphasis> a<Emphasis type=\"underline\">ge</Emphasis> de un</Line>\n          <Line>an, trois mois. Et le m<Emphasis type=\"underline\">e</Emphasis> fait du présent mat<Emphasis type=\"underline\">e</Emphasis> de</Line>\n          <Line>d<Emphasis type=\"underline\">u</Emphasis>s le second comparant ad<Emphasis type=\"underline\">ir</Emphasis> ne savoir céd<Emphasis type=\"underline\">ir</Emphasis> nous</Line>\n          <Line>Officier de l'état civil signé avec le</Line>\n          <Line>premier, tous deux parle<Emphasis type=\"underline\">nt</Emphasis> français.</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F Renaud Lebouy</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le</Line>\n          <Line>trois janvier, a deux heures et demie de relevé, dans</Line>\n          <Line>le bour Jean Félix Renaud Lebouy, Mari de la ville</Line>\n          <Line>d'Oran (Algérie) Officier de l'etat civil, Sous</Line>\n          <Line>comp<Emphasis type=\"underline\">on</Emphasis> les diens Joseph Salas, ag<Emphasis type=\"underline\">é</Emphasis> de m<Emphasis type=\"underline\">e</Emphasis></Line>\n          <Line>Enigam, employé en cette M<Emphasis type=\"underline\">a</Emphasis>ine y demeurant,</Line>\n          <Line>et Francisco Pavia, ag<Emphasis type=\"underline\">é</Emphasis> de trente huit ans, tailleur</Line>\n          <Line>demeurant r<Emphasis type=\"underline\">on</Emphasis> de Madrid, tous deux domiciliés à</Line>\n          <Line>Oran; lesquels nous ont déclaré que ce jour huit</Line>\n          <Line>trois janvier à neuf heures du mat<Emphasis type=\"underline\">e</Emphasis>, le nommé</Line>\n          <Line>Dupuis, nati<Emphasis type=\"underline\">re</Emphasis> de Bordeaux, département de la Gironde,</Line>\n          <Line>fils de Martial Dupuis, ag<Emphasis type=\"underline\">é</Emphasis> de cinquante un ans</Line>\n          <Line>ouvrier, domicilié et demeurant au Hôtel province</Line>\n          <Line>d'Oran, et de Jeanne Tanchaux ag<Emphasis type=\"underline\">é</Emphasis> de quarante ans</Line>\n          <Line>Son épouse légitime demeurant momentanément à</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/9034d701cb1cf2261c273e5a.png",
+    "sha256": "483a63a74f472a5d549544bbc30af1d912c88d606770414594b998219d9746c9",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.206573,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "58b85c744e4c1aba7f63f3e1a8fcb711af566b4535e3af708917238160622ad7",
+    "visual_hash": "94cc87a9775306c6689030601cf83fdbc1f6ee1a9e75d2c7975faba44217ee67",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.118329958990216,
+  "load_seconds": 2.9384940409800038,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1079476224,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1145,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "616bf056d21523d2f1ae389f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0025.jpg",
+    "canvas_id": "ark:/61561/2721b1d25ff53cf8d27ee73c2e024845/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2721b1d25ff53cf8d27ee73c2e024845/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2721b1d25ff53cf8d27ee73c2e024845",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MUNOZ, MARIA, CONCEPTION"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0025.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4301,
+    "info_height": 3168,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/616bf056d21523d2f1ae389f.jpg",
+      "sha256": "b314637bf330b750c3a2ee41ef6318f2b5e702e28406dbfebafb57553cb68674",
+      "width": 4301,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.183044,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "772117a0a144b8b4c43a7ca59e33550efccb94a066c1d6789d0be46bdee8872a",
+      "visual_hash": "da778b6fedfb4b0e5dc08e6615296636eb44906faf43207ffdf2ad3bb23a6b45",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b314637bf330b750c3a2ee41ef6318f2b5e702e28406dbfebafb57553cb68674",
+    "bytes": 1240952,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/9034d701cb1cf2261c273e5a.png",
+    "page_id": "9034d701cb1cf2261c273e5a",
+    "side": "right",
+    "crop_box": [
+      2070,
+      0,
+      4301,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/616bf056d21523d2f1ae389f.jpg",
+    "crop_sha256": "483a63a74f472a5d549544bbc30af1d912c88d606770414594b998219d9746c9"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "304fa750ae75604695fafc750e2aae615ca4a4495756dfc4e748d6821cdc9026",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0131fe3e3ec60de9fa5f9ae4",
+  "page_id": "3fad031546933629880e7e3a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page from a notarial record book.</PhysicalDescription>\n    <Description>Notarial record entries from Oran, Algeria, dated 1849, concerning birth declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>43</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 247</Line>\n        <Line>Salvador</Line>\n        <Line>Gonsalves</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-01-22\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt deux, à</Line>\n          <Line>Deux heures et demie du soir, devant nous, Jean Felix</Line>\n          <Line>Renaud (Libon) Maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>l'état civil, a comparu le sieur, Felipe Gonsalves, journalier, âgé</Line>\n          <Line>de vingt neuf ans, domicilié et demeurant hors ville, route de La Senia,</Line>\n          <Line>lequel nous a déclaré que c<Emphasis type=\"underline\">e</Emphasis>jour d<Emphasis type=\"underline\">u</Emphasis> hui, à trois heures du matin, il est</Line>\n          <Line>né en son domicile, un enfant du sexe masculin qu'il nous présente</Line>\n          <Line>et, auquel il déclare vouloir donner le prénom de Salvador</Line>\n          <Line>déclarant l'avoir eu de dame Maria Dolores Curby, âgée de</Line>\n          <Line>Vingt quatre ans, Sans profession, son épouse, demeurant avec lui.</Line>\n          <Line>Les dites présentation et déclaration faites en présence des sieurs</Line>\n          <Line>Salvador Planelles, âgé de trente trois ans, voiturier, demeurant</Line>\n          <Line>rue d'Orléans, et Jose Soler, âgé de huit ans, journalier, demeurant</Line>\n          <Line>rue d'Orléans, tous deux domiciliés à Oran. Et lecture faite du</Line>\n          <Line>présent acte de naissance le second témoin a déclaré ne savoir</Line>\n          <Line>en rien, les autres comparans ont signé avec nous, officier de</Line>\n          <Line>l'état civil et le sieur Joseph Salas, intitulé en cette Maison.</Line>\n          <Line>Salvador Planelles</Line>\n          <Line>F. J. Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 248</Line>\n        <Line>MordKai</Line>\n        <Line>achah</Line>\n        <Line>Braille Indigène</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-01-22\">\n        <Paragraph>\n          <Line>Le Mairie</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1849-01-22\">\n        <Paragraph>\n          <Line>Par mil huit cent quarante neuf le vingt un Mars, à</Line>\n          <Line>Deux heures trois quarts du soir, devant nous Jean Felix Renaud (Libon)</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil, a comparu le sieur</Line>\n          <Line>Messahra Bouti, marchand d'étoffes Maklouf Achah, marchand</Line>\n          <Line>d'étoffes, âgé d<Emphasis type=\"underline\">u</Emphasis> vingt huit ans, domicilié et demeurant à Oran, rue de Plumes,</Line>\n          <Line>lequel nous a déclaré vouloir donner le prénom de MordKai, âgé de trente</Line>\n          <Line>un ans, marchand d'étoffes, demeurant à Oran, et Joseph</Line>\n          <Line>Henadjé, âgé de trente cinq ans, marchand d'étoffes demeurant</Line>\n          <Line>rue d'austritsy, tous deux domiciliés à Oran. Et lecture faite des</Line>\n          <Line>présent acte de naissance les comparans partant promis ont</Line>\n          <Line>signé avec nous, officier de l'état civil, approuvé Six mots</Line>\n          <Line>ayés nuls</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/3fad031546933629880e7e3a.png",
+    "sha256": "304fa750ae75604695fafc750e2aae615ca4a4495756dfc4e748d6821cdc9026",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.175812,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1a382363ab57a14a2e570ba18c9bd909fe26f2840da545898a09c296d48b056f",
+    "visual_hash": "7a08791d2c4004c7d899af06d09072be67ae7fc27e0a26f1a5734b4cfc2a8cfb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.99522129201796,
+  "load_seconds": 2.496071417001076,
+  "peak_mlx_bytes": 6090605971,
+  "process_peak_rss_bytes": 1676689408,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1177,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e23898ffcc1000c412975a5f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0154.jpg",
+    "canvas_id": "ark:/61561/6d6714280f760a67065e8c9a0574a307/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-6d6714280f760a67065e8c9a0574a307/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-6d6714280f760a67065e8c9a0574a307",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "JUAN, JOSEFA, ANTONIA"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0154.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/e23898ffcc1000c412975a5f.jpg",
+      "sha256": "eaf9c2ed44b35273e8781ab46c34b4345129952b2fa4f688d0f6b98ac4e5b0f3",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.161362,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "94946fcba1dd477dd578c59fb89efcde13e9874c5aafbb44490f414cc8b2fb01",
+      "visual_hash": "4c4d9e2c8a5f8a4a3cda701db5bb788be24a35b1f54666904b3ce8f90a7aab07",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "eaf9c2ed44b35273e8781ab46c34b4345129952b2fa4f688d0f6b98ac4e5b0f3",
+    "bytes": 1227822,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/3fad031546933629880e7e3a.png",
+    "page_id": "3fad031546933629880e7e3a",
+    "side": "right",
+    "crop_box": [
+      2161,
+      0,
+      4483,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/e23898ffcc1000c412975a5f.jpg",
+    "crop_sha256": "304fa750ae75604695fafc750e2aae615ca4a4495756dfc4e748d6821cdc9026"
+  }
+}

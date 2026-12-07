@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8c980d2bf609a4f7bdd2a21dc2081bef0c2701379e1ef30952ac32aaae870bf6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "7ee4a7004dab0e4ee50d8298",
+  "page_id": "3e8b626f546ce1a41a63100e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound volume, paper.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>73</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1781.</Line>\n        <Line>Maklouf</Line>\n        <Line>ben Jacob</Line>\n        <Line>Saïd.</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c. MINISTRE DE LA GUERRE\"/>\n      <RecordEntry date=\"1859-11-02\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le trois Novembre, à</Line>\n          <Line>une heure quarante minutes du soir, Devant nous Jean Félix</Line>\n          <Line>Renard Lebon, maire de la Ville d'Oran (Algérie) officier de l'Etat</Line>\n          <Line>civil, Sont comparus les Sires <Emphasis type=\"underline\">Jhaab ben Saïd</Emphasis>, Cigareur, demeurant</Line>\n          <Line>à Oran, rue du Bampart, et <Emphasis type=\"underline\">Zacharie Ben Jehou</Emphasis>, Imprimeur</Line>\n          <Line>âgé de Trente ans, demeurant à Oran, Rue de Milan; les</Line>\n          <Line>quels ont déclaré que le nommé <Emphasis type=\"underline\">Maklouf Ben</Emphasis></Line>\n          <Line><Emphasis type=\"underline\">Jacob Ben Saïd</Emphasis>, âgé de Dix huit mois, fils</Line>\n          <Line>légitime de <Emphasis type=\"underline\">Jacob Ben Saïd</Emphasis>, et de <Emphasis type=\"underline\">Zora Cohen</Emphasis>, est</Line>\n          <Line>décédé chez ses auteurs, rue du Bampart, le deux novembre</Line>\n          <Line>courant à onze heures du soir. Et lecture faite, les</Line>\n          <Line>Comparants parlant français, ont déclaré en savoir</Line>\n          <Line>signer; En conséquence, Nous officier de l'Etat civil avons</Line>\n          <Line>leur Signé le présent Acte.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Notaire</Line>\n          <Line>J. F. Renard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 1782</Line>\n        <Line>Parji</Line>\n        <Line>Yba.</Line>\n        <Line>Epouse de Abou.</Line>\n        <Line>Israëlite</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-02\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le trois Novembre</Line>\n          <Line>à une heure cinquante minutes de relevé. Devant nous</Line>\n          <Line>Jean Félix Renard Lebon Maire de la ville d'Oran (Algérie)</Line>\n          <Line>Officier de l'Etat Civil. Sont comparus, les Sires</Line>\n          <Line><Emphasis type=\"underline\">Mouachi Abou</Emphasis>, âgé de quarante six ans, Marchand</Line>\n          <Line>d'Etoffes domicilié et demeurant à Oran rue d'Austerlitz;</Line>\n          <Line><Emphasis type=\"underline\">A Mouachi Bebeul</Emphasis> âgé de trente ans, journalier,</Line>\n          <Line>domicilié et demeurant à Oran même rue; Lesquels nous ont</Line>\n          <Line>déclaré qu'il nommé <Emphasis type=\"underline\">Yba Parji</Emphasis>, âgé de vingt cinq</Line>\n          <Line>ans, né à Oran, Epouse légitime du premier déclarant,</Line>\n          <Line>est décédé hier à dix heures du soir par demeure</Line>\n          <Line>conjugal. Et lecture faite du présent acte de</Line>\n          <Line>décès les déclarants, parlant français, ont dit ne savoir</Line>\n          <Line>écrire Nous officier de l'Etat Civil avons Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/3e8b626f546ce1a41a63100e.png",
+    "sha256": "8c980d2bf609a4f7bdd2a21dc2081bef0c2701379e1ef30952ac32aaae870bf6",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.154648,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6fd944d234bfd8123d34f9a711e961793259a7c73ee140539fbdceb018693b31",
+    "visual_hash": "dbb5c81e11c60ac21ef1467881ccdffb00a158eba592b001acda958c9db3da58",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.2596079169889,
+  "load_seconds": 2.263379249954596,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2390999040,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1156,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8e674b561ecc1a1c031b0713",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0031.jpg",
+    "canvas_id": "ark:/61561/d00db3f8fbc343e8fc3b6f568c69366b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d00db3f8fbc343e8fc3b6f568c69366b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d00db3f8fbc343e8fc3b6f568c69366b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "CAMUSON, BEDARA"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0031.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/8e674b561ecc1a1c031b0713.jpg",
+      "sha256": "de059a2a8f767760df354b7ce5b1f921de3d36576444873a0cc4c97fa9961fe3",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.162994,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4579042b67f3688f0baa56080b5aeb9108cc287183ad23ea4872c60b9eba1e6e",
+      "visual_hash": "9b046b599c88c2606296a787dc36c2b664e530d0168ce33b3a7b036b140a6325",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "de059a2a8f767760df354b7ce5b1f921de3d36576444873a0cc4c97fa9961fe3",
+    "bytes": 1060794,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/3e8b626f546ce1a41a63100e.png",
+    "page_id": "3e8b626f546ce1a41a63100e",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/8e674b561ecc1a1c031b0713.jpg",
+    "crop_sha256": "8c980d2bf609a4f7bdd2a21dc2081bef0c2701379e1ef30952ac32aaae870bf6"
+  }
+}

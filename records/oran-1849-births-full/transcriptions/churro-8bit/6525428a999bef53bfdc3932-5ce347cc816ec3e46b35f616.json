@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d08f2f0c76d52d30e8338fd14ed90a9470ff5530fc04382ba3b55704cffa2f39",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5ce347cc816ec3e46b35f616",
+  "page_id": "6525428a999bef53bfdc3932",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page from a French marriage register, dated January 2, 1848, detailing a declaration by Antonio Gibernau regarding his pregnancy.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>2</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2</Line>\n        <Line>Antonio</Line>\n        <Line>Renders</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante huit, le deux</Line>\n        <Line>janvier à midi, devant nous Jean Felix Renaud</Line>\n        <Line>(Libon) Maire de la ville d'Oran, (Algérie) Officier</Line>\n        <Line>de l'état civil, est comparu le sieur Antonio Gibernau,</Line>\n        <Line>âgé de vingt quatre ans, Cigareux, domicilié et</Line>\n        <Line>demeurant à Oran, rue des Marins; lequel</Line>\n        <Line>nous a déclaré, que l'huissier premier janvier à onze</Line>\n        <Line>heures trois quarts du soir, la nommée Teresa Lobis,</Line>\n        <Line>native de Novelda, province d'Albacete (Espagne)</Line>\n        <Line>âgée de vingt sept ans, Cigareuse, domicilié et</Line>\n        <Line>demeurant à Oran, rue Montebelo, épouse de</Line>\n        <Line>Tomas Rendero, natif de Novelda, âgé de</Line>\n        <Line>vingt six ans, journalier, domicilié et demeurant</Line>\n        <Line>à Novelda; est accouchée dans son habitation d'un</Line>\n        <Line>enfant d'usage masculin qui nous est présenté, et auquel</Line>\n        <Line>on donne le prénom de Antonio. Les présentations</Line>\n        <Line>et déclarations faites en présence des Sieurs Manuel</Line>\n        <Line>Fontes, âgé de vingt cinq ans, Couvreur de tabacs</Line>\n        <Line>demeurant rue des Marins, et Pedro Juan,</Line>\n        <Line>âgé de vingt trois ans, ménuisier, demeurant rue de</Line>\n        <Line>la Douane, tous deux domiciliés à Oran. Et</Line>\n        <Line>luttes faites du présent acte de main en plies com-</Line>\n        <Line>parant, par l'un français, ont dit ne savoir écrire, Nous</Line>\n        <Line>Officier de l'état civil paroisse Figuié. J. P. Bellaccez Libon</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante huit, le</Line>\n        <Line>deux janvier, à onze heures dix, devant</Line>\n        <Line>le Maire</Line>\n        <Line>P. P. Renaud (Libon)</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 3</Line>\n        <Line>Manuel</Line>\n        <Line>Fontes</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/6525428a999bef53bfdc3932.png",
+    "sha256": "d08f2f0c76d52d30e8338fd14ed90a9470ff5530fc04382ba3b55704cffa2f39",
+    "width": 3086,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.205139,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "8604aecd1524884cdb5a121c455b13b041392bc28a2191fc270652992623f6ac",
+    "visual_hash": "676732445db0a62df545d02be5e32659d5873f3e037e3604291ec3ba11157f8b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.9898455410148,
+  "load_seconds": 2.9399228749680333,
+  "peak_mlx_bytes": 6102064338,
+  "process_peak_rss_bytes": 732872704,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 849,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d14fb1b426f9bdb9411d696f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0081.jpg",
+    "canvas_id": "ark:/61561/306c9301c75b4bbcc45377a48aedb4ad/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-306c9301c75b4bbcc45377a48aedb4ad/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-306c9301c75b4bbcc45377a48aedb4ad",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "RENAUD, ADOLPHE, SEBASTIEN"
+    },
+    "declared_width": 6012,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0081.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 6012,
+    "info_height": 3104,
+    "width": 6012,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/d14fb1b426f9bdb9411d696f.jpg",
+      "sha256": "1d5e94c38beb0a1b8766aea1a67ae77a4357207be6ba5b3a770a216d2edd1e89",
+      "width": 6012,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.721207,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "74ed01a06ec84d99e569ada6cde8ee045862ea3fd69a31f9396be2f168dcbc13",
+      "visual_hash": "d3f0dee7a32cc12988fa43808746717213715a5d9f6c1865a57f2e0f0a012389",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1d5e94c38beb0a1b8766aea1a67ae77a4357207be6ba5b3a770a216d2edd1e89",
+    "bytes": 1496844,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/6525428a999bef53bfdc3932.png",
+    "page_id": "6525428a999bef53bfdc3932",
+    "side": "right",
+    "crop_box": [
+      2926,
+      0,
+      6012,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/d14fb1b426f9bdb9411d696f.jpg",
+    "crop_sha256": "d08f2f0c76d52d30e8338fd14ed90a9470ff5530fc04382ba3b55704cffa2f39"
+  }
+}

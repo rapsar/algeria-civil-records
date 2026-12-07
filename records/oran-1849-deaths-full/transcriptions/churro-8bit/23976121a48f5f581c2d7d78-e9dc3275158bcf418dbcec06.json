@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "e14ff076b380c7f7193372dc0ee4d7b506dd0aa55bf9f5591b4e27ff759ac8f0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e9dc3275158bcf418dbcec06",
+  "page_id": "23976121a48f5f581c2d7d78",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a French historical register, likely from the 19th century, detailing military personnel and their status.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 54</Line>\n        <Line>Georges</Line>\n        <Line>Muller</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'An mil huit Cent quarante neuf, le onze</Line>\n          <Line>janvier à neuf heures derelevier, devant Nous Jean Felix</Line>\n          <Line>Renard Lebon, Maior dela ville d'Oran (Algérie) Officier</Line>\n          <Line>de l'état civil, Son comparus les Sieurs Pierre Buffetaut</Line>\n          <Line>âgé de trente trois ans, Eleve d'administration à l'hôpital</Line>\n          <Line>militaire d'Oran, y demeurant; et Pierre Augustin Leroux,</Line>\n          <Line>âgé de vingt Sept ans, Sergent Infirmer et Major</Line>\n          <Line>à l'hôpital militaire d'Oran y demeurant; Lesquels</Line>\n          <Line>nous ont déclaré que le Six janvier courant à trois heures</Line>\n          <Line>du Soir, le nommé Georges Muller, né à Maquenau,</Line>\n          <Line>arrondissement de Strasbourg, département du Bas-Rhin,</Line>\n          <Line>Colon, fils de Georges et de Catherine Morel, est décédé</Line>\n          <Line>à l'hôpital militaire d'Oran, à l'âge de quatorze</Line>\n          <Line>ans. Et Electeur fait du présent acte de décès, les com-</Line>\n          <Line>parauss ont signé avec Nous Officier de l'état civil</Line>\n          <Line>Buffetaut Leroux</Line>\n          <Line>F. J. Renard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 55</Line>\n        <Line>Etienne</Line>\n        <Line>Bouty</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'An mil huit Cent quarante neuf, le treize</Line>\n          <Line>janvier, à neuf heures derelevier, devant Nous</Line>\n          <Line>Jean Felix Renard Lebon, Maior dela ville d'Oran</Line>\n          <Line>(Algérie) Officier del'état civil, Son comparus les Sieurs</Line>\n          <Line>Pierre Buffetaut, âgé de trente trois ans, Eleve d'administration</Line>\n          <Line>à l'hôpital militaire d'Oran, y demeurant; et Pierre Augustin</Line>\n          <Line>Leroux, âgé de vingt Sept ans, Sergent Infirmer et Major,</Line>\n          <Line>à l'hôpital militaire d'Oran, y demeurant Lesquels nous ont</Line>\n          <Line>déclaré que le onze janvier courant à deux heures du soir</Line>\n          <Line>le nommé Etienne Bouty, né à Saint Léonard, département</Line>\n          <Line>de la Haute Vienne, Chasun à la dix huitième compagnie</Line>\n          <Line>du deuxième bataillon du Douzième regimient d'Infanterie</Line>\n          <Line>Legère, fils de Léonard, et de Jeanne Benatous; est décédé au dit</Line>\n          <Line>hôpital, pal'âge de vingt quatre mois. Et Electeur fait</Line>\n          <Line>du présent acte de décès, les comparauss ont signé avec Nous Officier de l'état</Line>\n          <Line>civil Buffetaut Leroux</Line>\n          <Line>F. J. Renard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/23976121a48f5f581c2d7d78.png",
+    "sha256": "e14ff076b380c7f7193372dc0ee4d7b506dd0aa55bf9f5591b4e27ff759ac8f0",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.227722,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b531eac2a1893cf4cf7fabde17cf4d68f0260d34548b1516ebaa99ccb4415a6a",
+    "visual_hash": "80526a1b6a7293e1ea6057881d9ee480dff7e3492a7caa5abc524d4c97c0cbe0",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.887651500001084,
+  "load_seconds": 2.1295222910121083,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2606006272,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1024,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "3d7e543bd5caf8ab2439051e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0041.jpg",
+    "canvas_id": "ark:/61561/9b9eaa7ae8b15293dd18c8e3e09c25ff/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-9b9eaa7ae8b15293dd18c8e3e09c25ff/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-9b9eaa7ae8b15293dd18c8e3e09c25ff",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MULLER, GEORGES"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0041.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/3d7e543bd5caf8ab2439051e.jpg",
+      "sha256": "d2139b32930051dcae11dcd6c8ee9326ac937ae47eca608e849c7d8dd30f705f",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.205246,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "41e696d1933977327071bec3ecb458e2a3d9d7a270718cef1aed88555811aeca",
+      "visual_hash": "254e2c9ba12444a6c9f7c7518457652e5b7704cd78221987f4f84f9cec9c48f6",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d2139b32930051dcae11dcd6c8ee9326ac937ae47eca608e849c7d8dd30f705f",
+    "bytes": 1395710,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/23976121a48f5f581c2d7d78.png",
+    "page_id": "23976121a48f5f581c2d7d78",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/3d7e543bd5caf8ab2439051e.jpg",
+    "crop_sha256": "e14ff076b380c7f7193372dc0ee4d7b506dd0aa55bf9f5591b4e27ff759ac8f0"
+  }
+}

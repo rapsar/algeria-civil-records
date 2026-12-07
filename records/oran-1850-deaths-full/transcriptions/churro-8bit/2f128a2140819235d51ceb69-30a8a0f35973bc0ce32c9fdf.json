@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "67c9732ff06d1b3db75a627e4d47913bc7af5ba61cef8c4fb9bc4739fc740008",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "30a8a0f35973bc0ce32c9fdf",
+  "page_id": "2f128a2140819235d51ceb69",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Page from a marriage register, likely from Oran, Algeria, dated 1855.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1315</Line>\n        <Line>Charles Auguste</Line>\n        <Line>Clorget</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'An mil huit Cent Cinquante, treize Décembre</Line>\n          <Line>à une heure après midi, devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, adjoint délégué pour remplir les</Line>\n          <Line>fonctions de Maire et officier de l'Etat civil de la</Line>\n          <Line>Ville d'Oran, sont comparus les Sieurs Auguste Désiré</Line>\n          <Line>Squirli, âgé de trente un ans, domicilié et demeu-</Line>\n          <Line>rant à Oran, rue Philippe, et Jacques Lépisto Ferdi-</Line>\n          <Line>nand Thiers, âgé de vingt sept ans, tous deux em-</Line>\n          <Line>ployés à l'hôpital civil d'Oran, le second y demeurant,</Line>\n          <Line>lesquels nous ont déclaré que le nommé Charles</Line>\n          <Line>Auguste Clorget, âgé de trente sept ans,</Line>\n          <Line>Garçon de ferme, célibataire, Nattif de Versailles</Line>\n          <Line>(Vosges) fils de Jean Baptiste et de Claude Elisabeth</Line>\n          <Line>Juilliard, est né à ce matin à quatre heures au dit</Line>\n          <Line>Hôpital. Et lecture faite, les Comparants</Line>\n          <Line>ont signé avec nous officier de l'Etat civil.</Line>\n          <Line>L'adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1316</Line>\n        <Line>Nakia bent</Line>\n        <Line>Ben Aouna</Line>\n        <Line>=</Line>\n        <Line>yndigène</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Ad. Squirli J. Thiers</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'An mil huit Cent cinquante, treize Décembre</Line>\n          <Line>à neuf heures du matin, devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, adjoint délégué pour remplir les</Line>\n          <Line>fonctions de Maire et d'officier de l'Etat civil de la</Line>\n          <Line>Ville d'Oran, sont comparus les nommés Ben</Line>\n          <Line>Aouna, âgé d'environ trente ans, Bordonnier,</Line>\n          <Line>de Salem et Blençani, âgé d'environ trente cinq</Line>\n          <Line>ans, Chaouch du Caire des Nègres, tous deux musul-</Line>\n          <Line>mans, domiciliés et demeurant au Village des</Line>\n          <Line>Nègres près Oran, lesquels nous ont déclaré que</Line>\n          <Line>la nommée Nakia bent Ben Aouna, âgée</Line>\n          <Line>de trois ans, née à Ouled Ali, Province d'Oran,</Line>\n          <Line>fille du premier déclarant, et de son Epouse Jathma</Line>\n          <Line>ben Kaddour, demeurant avec lui, est décédée</Line>\n          <Line>hier à cinq heures du soir au domicile sus indiqué</Line>\n          <Line>de ses auteurs. Et lecture faite, les Comparants</Line>\n          <Line>ayant dit ne savoir signer, nous officier de</Line>\n          <Line>l'Etat civil avons signé avec l'interprète.</Line>\n          <Line>L'adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>M. Valentin</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Edouard David</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/2f128a2140819235d51ceb69.png",
+    "sha256": "67c9732ff06d1b3db75a627e4d47913bc7af5ba61cef8c4fb9bc4739fc740008",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.19548,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b6b7e98cb4739577c635c2a079cb0aceed6b12837f40d244c4954469cba83e7d",
+    "visual_hash": "8e7b08988eeefe397e8813f99c7b2a7cc3649d042173eebf32582c0af5c1ad4e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.17468008299966,
+  "load_seconds": 1.9993085410001186,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2366914560,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1114,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f1b53cd38799817c576a15cd",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0676.jpg",
+    "canvas_id": "ark:/61561/822b1219d6ff16cc9eccff75dd416b37/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-822b1219d6ff16cc9eccff75dd416b37/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-822b1219d6ff16cc9eccff75dd416b37",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "RAKIA BENT BEN AOUNA"
+    },
+    "declared_width": 4317,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0676.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4317,
+    "info_height": 3168,
+    "width": 4317,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/f1b53cd38799817c576a15cd.jpg",
+      "sha256": "0173896f1dfa8e97b9db78926dbe4e16989f6078ba158220c9d5c13ac34b9798",
+      "width": 4317,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.190781,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7f93ae022d4d3022ac3b14716186747d59fa0700111332377ee572ff585eebe7",
+      "visual_hash": "02c3851067b7b4684019356534258ae91f49806fbf82c0fecebfa46f30d447b8",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "0173896f1dfa8e97b9db78926dbe4e16989f6078ba158220c9d5c13ac34b9798",
+    "bytes": 1171402,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/2f128a2140819235d51ceb69.png",
+    "page_id": "2f128a2140819235d51ceb69",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2238,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/f1b53cd38799817c576a15cd.jpg",
+    "crop_sha256": "67c9732ff06d1b3db75a627e4d47913bc7af5ba61cef8c4fb9bc4739fc740008"
+  }
+}

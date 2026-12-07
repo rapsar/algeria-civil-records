@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "456ae8351a35f0fb178a13d9652b2807d34f1efa8dcc15c8961585819be212c0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b6a79ee2eab4cc1bcde7cdcb",
+  "page_id": "9a0f5b40fcdbe4a0912ddfec",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Page from a French civil register, likely from Oran, detailing birth and death records from 1853.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>56</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1384</Line>\n        <Line>Enfant mort né</Line>\n        <Line>masculin de</Line>\n        <Line>Jacques Mercolli</Line>\n        <Line>Italien</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1853-12-23\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante et Vingt trois</Line>\n          <Line>Decembre à Dix heures du Matin, Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délé-</Line>\n          <Line>gué pour remplir les fonctions de maire et d'offi-</Line>\n          <Line>ciers de l'Etat civil de la Ville d'Oran, sont</Line>\n          <Line>comparus les nommés Jacques Mercolli,</Line>\n          <Line>âgé de trente ans, maçon, domicilié et demeurant</Line>\n          <Line>à Karguentah, Jabouy d'Oran, et Jean Baptiste</Line>\n          <Line>Gardela, Chapelier, âgé de quarante quatre ans,</Line>\n          <Line>domicilié et demeurant à Oran, Plateau de l'ar-</Line>\n          <Line>senal, lesquels nous ont déclaré, que la nom-</Line>\n          <Line>mée Constance Garzoli, âgée de Vingt uns ans,</Line>\n          <Line>nativé de Borgiole près Gênes (Etats Sardes), Epouse du</Line>\n          <Line>premier déclarant est accouchée hier Soir à huit heures, au Do-</Line>\n          <Line>micile conjugal, d'un Garçon mort né. Lecture faite du</Line>\n          <Line>présent Acte, les comparants ont Signé avec nous</Line>\n          <Line>officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J Mercolli</Line>\n          <Line>Edouard Léon</Line>\n          <Line>Giò Batta Gardela</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1385</Line>\n        <Line>Enfant mort né</Line>\n        <Line>de</Line>\n        <Line>Virginie Herard</Line>\n        <Line>=</Line>\n        <Line>française</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1853-12-23\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante et Vingt trois</Line>\n          <Line>Decembre, à Une heure après Midi, Devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, Adjoint</Line>\n          <Line>délégué pour remplir les fonctions de maire</Line>\n          <Line>et d'officiers de l'Etat civil de la Ville d'Oran,</Line>\n          <Line>sont comparus les Sieurs Auguste Désiré</Line>\n          <Line>Squioli, âgé de trente un ans, domicilié et</Line>\n          <Line>demeurant à Oran, rue Philippe, et Jacques</Line>\n          <Line>Léopold Ferdinand Thiery, âgé de Vingt sept</Line>\n          <Line>ans, tous deux Employés à l'hôpital civil</Line>\n          <Line>d'Oran, le Second y demeurant, lesquels nous</Line>\n          <Line>ont déclaré que la Dame Virginie Herard,</Line>\n          <Line>Artiste, Célibataire, âgée de Vingt deux ans, natiue de</Line>\n          <Line>Pongyv (moselle) fille de Gaspard et Adèle Gugaud, est</Line>\n          <Line>accouchée le Vingt deux courant, à onze heures du matin à</Line>\n          <Line>l'hôpital Suidil, d'un Garçon mort né. Et lecture</Line>\n          <Line>faite du présent Acte de décès, les déclarants ont</Line>\n          <Line>Signé avec nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L. Thiery</Line>\n          <Line>Edouard Léon</Line>\n          <Line>D. Squioli</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/9a0f5b40fcdbe4a0912ddfec.png",
+    "sha256": "456ae8351a35f0fb178a13d9652b2807d34f1efa8dcc15c8961585819be212c0",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.181183,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "09391633e2bde30d6a6928a146158d855d0dbf468f95a537ac8a14a4f372493c",
+    "visual_hash": "956d481f4eae698e51901d9541ce02da606931a2343e1e1d39554f2c01dc5233",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.444392207999954,
+  "load_seconds": 2.1177154590004648,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2605088768,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1188,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e1e0fc5a710d955cd6741689",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0013.jpg",
+    "canvas_id": "ark:/61561/64d89e3d917ce4223a0d7a5fdf152b68/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-64d89e3d917ce4223a0d7a5fdf152b68/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-64d89e3d917ce4223a0d7a5fdf152b68",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "MERCOLLI, [SANS]"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0013.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/e1e0fc5a710d955cd6741689.jpg",
+      "sha256": "ce715cd9343c47842e3ecf16aa48d12d24992eee647f7c4c6eadadb14546a499",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.163803,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "042efbb969fb42e6bb8d32cc1b19991d0713f5eb182c4a4217f54bda2b3f3d51",
+      "visual_hash": "2ec7d84239856127435922edfb40ab26cc97619c83f4a6b7614dfd52296aa5df",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ce715cd9343c47842e3ecf16aa48d12d24992eee647f7c4c6eadadb14546a499",
+    "bytes": 1154023,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/9a0f5b40fcdbe4a0912ddfec.png",
+    "page_id": "9a0f5b40fcdbe4a0912ddfec",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/e1e0fc5a710d955cd6741689.jpg",
+    "crop_sha256": "456ae8351a35f0fb178a13d9652b2807d34f1efa8dcc15c8961585819be212c0"
+  }
+}

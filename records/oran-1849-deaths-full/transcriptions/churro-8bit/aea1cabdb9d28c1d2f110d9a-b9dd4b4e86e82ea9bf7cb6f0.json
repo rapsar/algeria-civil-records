@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "27336ce1f97eea322c7d1d18f6ff30aa23bb9a70e93e0d4e54d6e173216bd07f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b9dd4b4e86e82ea9bf7cb6f0",
+  "page_id": "aea1cabdb9d28c1d2f110d9a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated October 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 978</Line>\n        <Line>Louise Marie</Line>\n        <Line>Bayol</Line>\n        <Line>Française</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-10-16\">\n        <Paragraph>\n          <Line><Initial type=\"simple\">E</Initial>an mil huit cent quarante neuf, le seize Octobre à</Line>\n          <Line>huit heures du matin, devant nous Jean Félix Renaud</Line>\n          <Line>Lebon, Maire de la ville d'Oran (Algérie) officier de l'état civil,</Line>\n          <Line>sont comparus les Sieurs Jean Bounraud, négociant, âgé</Line>\n          <Line>de trente quatre ans, domicilié et demeurant à Oran, rue d'Orléans</Line>\n          <Line>et Bienvenue Baudoin, négociant, âgé dixquante ans,</Line>\n          <Line>domicilié et demeurant au même lieu; lesquels nous ont</Line>\n          <Line>déclarés que ce jour huit, à quatre heures du matin, la nommée</Line>\n          <Line>Louise Marie Bayol, native d'Oran, fille légitime du Sieur</Line>\n          <Line>Louis Bayol et de dame Joséphine Carion d'indie, domicilié et</Line>\n          <Line>demeurant à Oran rue Philippe professeur de mathé boulange;</Line>\n          <Line>et décédée au domicile paternel à l'age de deux ans dix mois.</Line>\n          <Line>Et A cette faite du présent acte de deces les déclarans ont</Line>\n          <Line>signé avec nous officier de l'état civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Bounraud</Line>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 979</Line>\n        <Line>Maria Antonia</Line>\n        <Line>Pomares</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-10-16\">\n        <Paragraph>\n          <Line><Initial type=\"simple\">E</Initial>an mil huit cent quarante neuf le seize Octobre à</Line>\n          <Line>huit heures un quart du matin devant, nous Jean</Line>\n          <Line>Félix Renaud (Lebon) Maire de la ville d'Oran (Algérie) officier</Line>\n          <Line>de l'état-civil sont comparus les Sieurs Antonio Pomares, -</Line>\n          <Line>âgé de trente-cinq ans, journalier, domicilié et demeurant -</Line>\n          <Line>à Oran rue de pologne et Jean Baptiste Amseme, -</Line>\n          <Line>âgé de vingt-cinq ans maçon domicilié et demeurant -</Line>\n          <Line>à Oran rue de pologne; lesquels, parlant français,</Line>\n          <Line>nous ont déclaré que hier quinze Octobre à trois heures</Line>\n          <Line>du soir la nommée Maria Antonia Pomares,</Line>\n          <Line>née à Santa Pola, province de valence (Espagne)</Line>\n          <Line>fille légitime du premier déclarant et de dame Josefa</Line>\n          <Line>Cerda âgée de trente-cinq ans sans profession domicilié</Line>\n          <Line>est décédée au domicile de ses père et mère à l'âge</Line>\n          <Line>onze ans. Et le tout faite du présent acte de deces</Line>\n          <Line>les déclarans ont dit ne savoir écrire nous officier de</Line>\n          <Line>l'état-civil avons signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 980</Line>\n        <Line>Francisco</Line>\n        <Line>Maten</Line>\n        <Line>Espagnol,</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-10-16\">\n        <Paragraph>\n          <Line><Initial type=\"simple\">E</Initial>an mil huit cent quarante neuf le seize Octobre</Line>\n          <Line>à huit heures et demie du matin, devant nous Jean</Line>\n          <Line>Félix Renaud, Lebon, Maire de la ville d'Oran (Algérie)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/aea1cabdb9d28c1d2f110d9a.png",
+    "sha256": "27336ce1f97eea322c7d1d18f6ff30aa23bb9a70e93e0d4e54d6e173216bd07f",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.147888,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "beeffb8bfd63332ff948cbeff793a5706c56cdc8376efec2bec2731799d5cf7d",
+    "visual_hash": "3d652a4997ad61ee21e7d2bf3bc1b754355f66b1cbb6bb81b74923cae3f4854c",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.311818291957024,
+  "load_seconds": 2.0237317500286736,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2679209984,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1264,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "426061bfff694274da6e37c8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0301.jpg",
+    "canvas_id": "ark:/61561/8eb54df97d68dc7596a25c6c0e62e384/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8eb54df97d68dc7596a25c6c0e62e384/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8eb54df97d68dc7596a25c6c0e62e384",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BELLO, PEDRO"
+    },
+    "declared_width": 4317,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0301.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4317,
+    "info_height": 3168,
+    "width": 4317,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/426061bfff694274da6e37c8.jpg",
+      "sha256": "f51dce3d637d7d25b294966ac529b5020ee90d73ae57dc27db8bfa0971116497",
+      "width": 4317,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.172318,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "441ac820ea3f8927b14b51d8f3d5964764251430ab8436a843112d3c86ba8b33",
+      "visual_hash": "b3603928766c9a0863f679def248f56c07eb9e00d1f40515c6a2b5631536e463",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "f51dce3d637d7d25b294966ac529b5020ee90d73ae57dc27db8bfa0971116497",
+    "bytes": 1230935,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/aea1cabdb9d28c1d2f110d9a.png",
+    "page_id": "aea1cabdb9d28c1d2f110d9a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2238,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/426061bfff694274da6e37c8.jpg",
+    "crop_sha256": "27336ce1f97eea322c7d1d18f6ff30aa23bb9a70e93e0d4e54d6e173216bd07f"
+  }
+}

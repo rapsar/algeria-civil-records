@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "cf55f8f0e4702815d621ae88f7da575036fa0b2b6fd2ccb26782ca062fe63e42",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "f79157c138401a2a07b01639",
+  "page_id": "97b340f0b5d1348587ddba50",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Page from a register of deaths or similar administrative records from Oran, Algeria, dated 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 164</Line>\n        <Line>Jean François</Line>\n        <Line>Renard</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-02-13\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le douze février</Line>\n          <Line>à deux heures un quart du soir, devant nous Jean Felix</Line>\n          <Line>Renard, Lebon, Maire de la Ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état civil, sont comparus, Les sieurs Pierre</Line>\n          <Line>Buffeteau, âgé de trente trois ans, Elève d'administration à</Line>\n          <Line>l'hôpital militaire d'Oran y demeurant et Pierre Augustin</Line>\n          <Line>Leroux, âgé de vingt sept ans, sergent Infirmier Major</Line>\n          <Line>à l'hôpital militaire d'Oran y demeurant; lesquels nous ont</Line>\n          <Line>déclaré que le neuf février à huit heures du matin le</Line>\n          <Line>nommé Jean François Renard, né à Nancy département</Line>\n          <Line>de la Meurthe, fils de françois et de Jeanne Poiré; —</Line>\n          <Line>Célibataire, Enfils; venant de la Montagne des Lions; est</Line>\n          <Line>décédé à l'hôpital militaire d'Oran à l'âge de quarante</Line>\n          <Line>un ans; Et lecture faite du présent acte de décès les</Line>\n          <Line>déclarans ont signé avec nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P Buffeteau</Line>\n          <Line>Le Maire</Line>\n          <Line>JF Renard (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 165</Line>\n        <Line>François Alexis</Line>\n        <Line>Bonnival</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-02-13\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le douze février</Line>\n          <Line>à deux heures et demie, du soir, devant nous Jean Felix</Line>\n          <Line>Renard, Lebon, Maire de la ville d'Oran (Algérie) officier</Line>\n          <Line>de l'état civil, sont comparus les sieurs Pierre Buffeteau</Line>\n          <Line>âgé de trente trois ans, Elève d'administration à l'hôpital</Line>\n          <Line>militaire d'Oran y demeurant, et Pierre Augustin Leroux</Line>\n          <Line>âgé de vingt sept ans, sergent Infirmier Major à l'hôpi=</Line>\n          <Line>tal militaire d'Oran y demeurant; lesquels nous</Line>\n          <Line>ont déclaré que le dix février courant à midi</Line>\n          <Line>le nommé François Alexis Bonnival, né</Line>\n          <Line>à Tullins, département de l'Isère; Céliba=</Line>\n          <Line>taire, fils de françois et de Marianne Gaillard;</Line>\n          <Line>est décédé à l'hôpital militaire d'Oran à l'âge</Line>\n          <Line>de trente neuf ans. Et lecture faite du présent</Line>\n          <Line>acte de décès les déclarans ont signé avec</Line>\n          <Line>nous officier de l'état civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P Buffeteau</Line>\n          <Line>Le Maire</Line>\n          <Line>JF Renard (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 166</Line>\n        <Line>Paul</Line>\n        <Line>Rooelen</Line>\n        <Line>Belge</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-02-13\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le douze</Line>\n          <Line>février à trois heures du soir, devant nous</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/97b340f0b5d1348587ddba50.png",
+    "sha256": "cf55f8f0e4702815d621ae88f7da575036fa0b2b6fd2ccb26782ca062fe63e42",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.144302,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "130c9b35502a12037e7418a5857fbeb5607e4155b104301429dd629c4ba51686",
+    "visual_hash": "824b09084f802f2d12ce6b2aadf60ebb928fe5d190a2a8405f75869b95eb2829",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.43148354196455,
+  "load_seconds": 2.2235286249779165,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 2141454336,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1183,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d2bba9346dced5bc819458a2",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0456.jpg",
+    "canvas_id": "ark:/61561/ee7d2e5a209563f82f0205e0263340e6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ee7d2e5a209563f82f0205e0263340e6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ee7d2e5a209563f82f0205e0263340e6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BONNIVAL, FRANCOIS, ALEXIS"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0456.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/d2bba9346dced5bc819458a2.jpg",
+      "sha256": "8f80d32738d8300dfabb540c9b524e6da893214f10282f0ad9528abd3201eb00",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.130264,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "db39afdb2c3ed1ec8b75e6b77505f29ec4952bb936459bf8324ce54a1e505d2b",
+      "visual_hash": "ce60d240e9f3769ea503aa8b3904dd4712d6a2a2dc4976daaf11d103bcd17203",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "8f80d32738d8300dfabb540c9b524e6da893214f10282f0ad9528abd3201eb00",
+    "bytes": 1042832,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/97b340f0b5d1348587ddba50.png",
+    "page_id": "97b340f0b5d1348587ddba50",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/d2bba9346dced5bc819458a2.jpg",
+    "crop_sha256": "cf55f8f0e4702815d621ae88f7da575036fa0b2b6fd2ccb26782ca062fe63e42"
+  }
+}

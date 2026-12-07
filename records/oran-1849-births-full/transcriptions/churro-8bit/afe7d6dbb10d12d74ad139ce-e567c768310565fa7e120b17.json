@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "963e53d783997fb2c09acda1d22ad8b9afa307cb3f36be0aeba82ff35f2d4240",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e567c768310565fa7e120b17",
+  "page_id": "afe7d6dbb10d12d74ad139ce",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or proceedings from Oran, Algeria, dated January 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 75</Line>\n        <Line>Marie Caroline</Line>\n        <Line>Bernard</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>au télégraphe, domicilié à Fidébel, abbés, demeurant</Line>\n          <Line>à Oran, rue du Rempart, le premier, témoin domicilié à</Line>\n          <Line>Oran, et encore le sieur Gabriel Humbert, agé de quarante</Line>\n          <Line>sept ans, employé du télégraphe, domicilié et demeurant</Line>\n          <Line>à Oran rue de Sienne N°2. Et, après lecture du premier</Line>\n          <Line>acte de naissance les comparans ont signé avec nous</Line>\n          <Line>officiers de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>G. Humbert</Line>\n          <Line>Le Main</Line>\n          <Line>J. P. Bernard</Line>\n          <Line>Calbouy</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 76</Line>\n        <Line>Antonis Andreu</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-01-26\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, trente six Janvier</Line>\n          <Line>à neuf heures du matin, devant nous, Jean Fils Renaud Libon,</Line>\n          <Line>Maire de la ville d'Oran (Algérie) officier de l'état civil, en comparant</Line>\n          <Line>le sieur François Bernard, agé de vingt six ans, soldat</Line>\n          <Line>à la deuxième compagnie d'ouvrure d'administration, domicilié et</Line>\n          <Line>demeurant à Oran, promenade de l'étang, lequel nous a</Line>\n          <Line>déclaré que le jour d'avant hier, à six heures du soir, la nommée</Line>\n          <Line>Madeleine Albert, agée de vingt sept ans, cantinière, sa</Line>\n          <Line>littéime épouse, est accouché dans son domicile, d'un enfant</Line>\n          <Line>du sexe féminin qu'il nous présente, et auquel il donne les</Line>\n          <Line>pénoms de Marie Caroline. Au présentation d'declaration</Line>\n          <Line>faite en présence des sieurs Xavier Mouries, agé de</Line>\n          <Line>quarante trois ans, sans profession, demeurant promenade de</Line>\n          <Line>l'étang, et Joseph-Filix Boyé, agé de vingt huit ans,</Line>\n          <Line>tailleur de pierre, demeurant Boulevard Oudinot, tous deux</Line>\n          <Line>domiciliés à Oran. Et après lecture du présent acte de</Line>\n          <Line>naissance, les comparans ont signé avec nous, officiers de l'état civil,</Line>\n          <Line>approuvé le mot déclaration surchargé. et le mot Boyé</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Antonis Andreu</Line>\n          <Line>Bernard Mouries</Line>\n          <Line>Boyé</Line>\n          <Line>Le Main</Line>\n          <Line>J. P. Bernard</Line>\n          <Line>Calbouy</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/afe7d6dbb10d12d74ad139ce.png",
+    "sha256": "963e53d783997fb2c09acda1d22ad8b9afa307cb3f36be0aeba82ff35f2d4240",
+    "width": 2319,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.139542,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "abc0a6e3889a2548475f58e42e6f0bac4b1ba67030c580e31b1ca8e4083f8c25",
+    "visual_hash": "502cdcdbaaeb54942623d24d78dd5f557d27cb7c4a8553df3e89c7c1bcba056a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.42478195799049,
+  "load_seconds": 2.150960041966755,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 1069137920,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 982,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "18320260bf33a355b0c1546e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0106.jpg",
+    "canvas_id": "ark:/61561/3f389ddf5a44a9a7bdd3d764471a75ac/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3f389ddf5a44a9a7bdd3d764471a75ac/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3f389ddf5a44a9a7bdd3d764471a75ac",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "LENTE, ANNA, LOUISE, BEATRIX"
+    },
+    "declared_width": 4479,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0106.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4479,
+    "info_height": 3104,
+    "width": 4479,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/18320260bf33a355b0c1546e.jpg",
+      "sha256": "cb8491d86090b6d8e64cf1f36e08d30dd59a2fc5931446e87e5c92a01de05cab",
+      "width": 4479,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.129639,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8597370f278b5bf2f84f582ce97b0e5c71284b4396926065089ee29530201707",
+      "visual_hash": "306402df60fb9e369949634856305df4173a86252eb93013b409779386104a9d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "cb8491d86090b6d8e64cf1f36e08d30dd59a2fc5931446e87e5c92a01de05cab",
+    "bytes": 1062157,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/afe7d6dbb10d12d74ad139ce.png",
+    "page_id": "afe7d6dbb10d12d74ad139ce",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2319,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/18320260bf33a355b0c1546e.jpg",
+    "crop_sha256": "963e53d783997fb2c09acda1d22ad8b9afa307cb3f36be0aeba82ff35f2d4240"
+  }
+}

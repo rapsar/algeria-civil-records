@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6e85d19e4f3dc9a493a11b6faa722d96249a0fd69bea5f070e451e2d0ac7e248",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3852911f781849ac88d0e43f",
+  "page_id": "7bb14be5a3d7b81eabb79f2d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with official stamps.</PhysicalDescription>\n    <Description>Record of testimony from the Prud'hommes Court, Paris, concerning Felix Bonon and Jean Malayrat, dated November 21, 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>22</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1249.</Line>\n        <Line>Felix</Line>\n        <Line>bonon</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-21\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante, vingt cinq</Line>\n          <Line>Novembre à Dix heures du matin, Devant Nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et d'officier</Line>\n          <Line>de l'Etat civil, de la Ville d'Oran, Sont comparus</Line>\n          <Line>les Sieurs Antonio Benoui, âgé de Vingt cinq</Line>\n          <Line>ans, sergent Infirmier Major à l'hôpital</Line>\n          <Line>militaire d'Oran, et Georges Victor Bonastre,</Line>\n          <Line>âgé de Vingt quatre ans, Caporal Infirmier Ma-</Line>\n          <Line>jor au dit Hôpital, tous deux y demeurant,</Line>\n          <Line>lesquels nous ont déclaré que le nommé Felix</Line>\n          <Line>Bonon, âgé de Vingt cinq ans, né à Charente (Charente)</Line>\n          <Line>Inférieur au troisième huitième d' ligne, troisième</Line>\n          <Line>Bataillon, Deuxième Compagnie, fils de Joseph</Line>\n          <Line>de Christine Colom-Tacher, est décédé le Vingt Un</Line>\n          <Line>courant à Sept heures du soir au dit Hôpital. Et</Line>\n          <Line>lecture faite les Comparants ont signé avec nous</Line>\n          <Line>Officier de l'Etat civil. L'adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1250</Line>\n        <Line>Jean Malayrat.</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-21\">\n        <Paragraph>\n          <Line>L'An mil huit Cent cinquante à vingt cinq</Line>\n          <Line>Novembre à Dix heures et demie du matin, Devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, Adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et d'officier de</Line>\n          <Line>l'Etat civil de la Ville d'Oran, Sont comparus les</Line>\n          <Line>Sieurs Antonio Benoui, âgé de Vingt cinq ans</Line>\n          <Line>Sergent Infirmier Major à l'hôpital Militaire d'</Line>\n          <Line>Oran, et Georges Victor Bonastre, âgé de Vingt</Line>\n          <Line>quatre ans, Caporal Infirmier Major au</Line>\n          <Line>dit Hôpital, tous deux y demeurant; lesquels</Line>\n          <Line>nous ont déclaré que le nommé Jean Malayrat</Line>\n          <Line>âgé de Vingt trois ans, natif de Saint Engel</Line>\n          <Line>Département de la Corrèze, fils de François et de</Line>\n          <Line>Catherine Janicot, Deuxième Servant au cinquième</Line>\n          <Line>Régiment d'artillerie, quinzième Batterie, est décédé</Line>\n          <Line>le Vingt Deux courant à Sept heures du soir au dit</Line>\n          <Line>Hôpital. Et lecture faite du présent acte de décès,</Line>\n          <Line>les Comparants ont signé avec nous Officier de</Line>\n          <Line>l'Etat civil. L'adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>P. Benoui</Line>\n        <Line>Edouard David</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/7bb14be5a3d7b81eabb79f2d.png",
+    "sha256": "6e85d19e4f3dc9a493a11b6faa722d96249a0fd69bea5f070e451e2d0ac7e248",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.218948,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a8d668ba22ffb4cbc661837be426c3b2a6f6c3cd50d4788f731915e8314b9c5a",
+    "visual_hash": "eb189f2c0980796472c22d6adc089c616755d5edcc89c4b0a402295b8ecfbc32",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.419439125,
+  "load_seconds": 2.230690416000016,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 3200122880,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1162,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "52b2c1e598f2fa49a2363265",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0659.jpg",
+    "canvas_id": "ark:/61561/ef869dfbab8210f1ab6217e022ea19cc/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ef869dfbab8210f1ab6217e022ea19cc/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ef869dfbab8210f1ab6217e022ea19cc",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "LEBRE, PIERRE, VICTOR"
+    },
+    "declared_width": 4302,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0659.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4302,
+    "info_height": 3168,
+    "width": 4302,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/52b2c1e598f2fa49a2363265.jpg",
+      "sha256": "34fa70e7880e98ca84a234407af52f137018cf6fd87636376445d5fb1799375f",
+      "width": 4302,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.219742,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ec2042f1cfcc3a0257b16e04d888f8524301e0943be2fd438b76b933d5b62c33",
+      "visual_hash": "17b0051341ac0f88ebc002afa5569ec911e95cd7fe8e178d98d270bb9c099438",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "34fa70e7880e98ca84a234407af52f137018cf6fd87636376445d5fb1799375f",
+    "bytes": 1304445,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/7bb14be5a3d7b81eabb79f2d.png",
+    "page_id": "7bb14be5a3d7b81eabb79f2d",
+    "side": "right",
+    "crop_box": [
+      2071,
+      0,
+      4302,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/52b2c1e598f2fa49a2363265.jpg",
+    "crop_sha256": "6e85d19e4f3dc9a493a11b6faa722d96249a0fd69bea5f070e451e2d0ac7e248"
+  }
+}

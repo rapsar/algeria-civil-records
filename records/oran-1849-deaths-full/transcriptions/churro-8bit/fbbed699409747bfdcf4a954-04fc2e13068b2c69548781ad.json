@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b13f1366d0173fe3305e8d7d84690491860ae907d1ef289e38f18971b2f86a37",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "04fc2e13068b2c69548781ad",
+  "page_id": "fbbed699409747bfdcf4a954",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated May 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>94</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 437</Line>\n        <Line>Raron</Line>\n        <Line>haïch</Line>\n        <Line>traité</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Mansano, âgé de trente ans, journalier, domicilié et</Line>\n          <Line>demeurant à Kerganthah faubourg d'Oran, et Juan Santa</Line>\n          <Line>âgé de trente-un ans, journalier, domicilié et demeurant</Line>\n          <Line>à Kerganthah surdit ; lesquels nous ont déclaré, que</Line>\n          <Line>hier vingt-neuf mai à cinq heures du soir le nommé</Line>\n          <Line>François Désiré Torres, né à Oran fils de père</Line>\n          <Line>inconnu et de Josefa Torres, agée de dix huit ans, célibataire,</Line>\n          <Line>Domestique, domiciliée et demeurant à Kerganthah ; ont</Line>\n          <Line>décédé au domicile de sa mère à l'âge de dix-huit</Line>\n          <Line>jours. Et lecture faite du présent acte de décès les</Line>\n          <Line>déclarans ont dit ne savoir écrire, nous affirme de</Line>\n          <Line>l'état-civil avons signé avec le sieur Joseph Salas</Line>\n          <Line>Interprète en cette maison. Approuvé les mots Kerganthah et</Line>\n          <Line>décédé surchargés</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>F. F. <Emphasis type=\"underline\">Nouel</Emphasis> <Emphasis type=\"underline\">Calbouy</Emphasis></Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 438</Line>\n        <Line>Enfant mortelé</Line>\n        <Line>de Volores</Line>\n        <Line>Gonzalez</Line>\n        <Line>et paquela</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Dans mil huit cent quarante neuf le trente mai</Line>\n          <Line>à neuf heures du matin, devant nous Jean Félix Renaud</Line>\n          <Line>Lebon, maire de la ville d'Oran (Algérie) officier de</Line>\n          <Line>l'état-civil sont comparus, les sieurs Jouda Haïch</Line>\n          <Line>âgé de trente-deux ans, Marchand d'Etoffes, domicilié</Line>\n          <Line>et demeurant à Oran rue Wagram n°7. et Kalifa Leboul</Line>\n          <Line>âgé de trente quatre ans, propriétair, domicilié et</Line>\n          <Line>demeurant à Oran même maison ; lesquels, parlant</Line>\n          <Line>français, nous ont déclaré, que hier vingt-neuf mai</Line>\n          <Line>à dix heures du matin le nommé Aaron Maïch,</Line>\n          <Line>né à Oran, fils légitime du premier déclarant et de</Line>\n          <Line>Joan Leboul agée de dix huit ans, sans profession son</Line>\n          <Line>épouse ; ont décédé au domicile de ses père et mère</Line>\n          <Line>à l'âge de dix mois. Et lecture faite du présent</Line>\n          <Line>acte de décès les déclarans ont dit ne savoir écrire</Line>\n          <Line>nous affirme de l'état-civil avons signé. Le second</Line>\n          <Line>déclarant non parent du défunt. Approuvé le mot Jouda</Line>\n          <Line>surchargé</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>F. F. <Emphasis type=\"underline\">Renaud</Emphasis> <Emphasis type=\"underline\">Calbouy</Emphasis></Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/fbbed699409747bfdcf4a954.png",
+    "sha256": "b13f1366d0173fe3305e8d7d84690491860ae907d1ef289e38f18971b2f86a37",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.146133,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "7c46c646c29572a6a311497647e37713712f9035f1401aaef68f32e82572577b",
+    "visual_hash": "34558d73bf8140aa0bfb64b967fc470b2b798115fbf5f04ea72f7bcda12be348",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.97198216698598,
+  "load_seconds": 2.74414941604482,
+  "peak_mlx_bytes": 6067194549,
+  "process_peak_rss_bytes": 920141824,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1137,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ce8929aa11f13761690e2abf",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0524.jpg",
+    "canvas_id": "ark:/61561/6117da7cbdc08c81c5b1914e803fe1c0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-6117da7cbdc08c81c5b1914e803fe1c0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-6117da7cbdc08c81c5b1914e803fe1c0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "HAICH, AARON"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0524.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/ce8929aa11f13761690e2abf.jpg",
+      "sha256": "c79d896152f1289e2fa600e00d56250bd80c00b9e65f1a3c554b55062fe67548",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.156204,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "95a7bd9ab13d4386640dd42cd07511e31ac17020efe5f1d8b51b4af14957b720",
+      "visual_hash": "e984522f70dd62249498429ac74bcac2b65ee42c6cbb71148d8fd85034c5f6d3",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c79d896152f1289e2fa600e00d56250bd80c00b9e65f1a3c554b55062fe67548",
+    "bytes": 1126189,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/fbbed699409747bfdcf4a954.png",
+    "page_id": "fbbed699409747bfdcf4a954",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/ce8929aa11f13761690e2abf.jpg",
+    "crop_sha256": "b13f1366d0173fe3305e8d7d84690491860ae907d1ef289e38f18971b2f86a37"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "bee00db610f595ff8467c11c636aec120785c9bc404bc9b62a16cc3b7629a63f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c27da317ad599cdc09d24380",
+  "page_id": "c7f8c074c895a789c62e8846",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two court records from Oran, Algeria, dated August 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry date=\"1878-08-27\">\n        <Heading type=\"other\">\n          <Line>N. 664.</Line>\n        </Heading>\n        <Heading type=\"other\">\n          <Line>Yatma</Line>\n        </Heading>\n        <Heading type=\"other\">\n          <Line>Assen,</Line>\n        </Heading>\n        <Heading type=\"other\">\n          <Line>Marougui.</Line>\n        </Heading>\n        <Paragraph>\n          <Line>Connaissant ce matin vingt sept aout, à deux heures du soir,</Line>\n          <Line>devant nous Pierre Nicolas Edouard David, adjoint au maire de</Line>\n          <Line>la Ville d'Oran, algérien délégué pour remplir les fonctions d'officier</Line>\n          <Line>d'Etat civil par emprunté du service, en comparant le sieur</Line>\n          <Line>Mestapha ben Assen, natif de Tlemcen, province d'Oran, âgé de vingt</Line>\n          <Line>un ans, porteur d'un certificat de naissance, demeurant à Oran rue Touboul, lequel nous a</Line>\n          <Line>déclaré qu'il se trouvait en ce moment, à douze heures du matin,</Line>\n          <Line>et est né dans son habitation en son fief de son père, qu'il nous</Line>\n          <Line>présente de lui déclarant &amp; de dame Kaddoura ben Ali, née</Line>\n          <Line>du même lieu et des mêmes parents, âgée de vingt ans, sans profession, son</Line>\n          <Line>épouse légitime demeurant à ce lieu, et disant donner à l'enfant le prénom</Line>\n          <Line>de Farida, en présentation de ses déclarations faites en présence desdits</Line>\n          <Line>Osmar ben Razali, âgé de vingt huit ans, interprète, domicilié</Line>\n          <Line>demeurant à Oran rue de la mosquée, &amp; Ali ben Assen, non parvenu à</Line>\n          <Line>déclarer, âgé de vingt sept ans, portefeuille, demeurant à Oran rue</Line>\n          <Line>de la ville Casbah, &amp; le tout faites au premier ordre, la comparant par le</Line>\n          <Line>français et son serviteur à l'exception du premier terme qui a signifié</Line>\n          <Line>non officiellement.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué.</Line>\n          <Line>Pierre</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 665.</Line>\n        <Line>Abraham</Line>\n        <Line>Touboul.</Line>\n        <Line>Jérailite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-08-27\">\n        <Paragraph>\n          <Line>Connaissant ce matin vingt sept aout à trois heures du soir,</Line>\n          <Line>devant nous Pierre Nicolas Edouard David, adjoint au maire de la ville</Line>\n          <Line>d'Oran (algérien) délégué pour remplir les fonctions d'officier d'état civil</Line>\n          <Line>par emprunté du service, en comparant le sieur Louis Touboul,</Line>\n          <Line>natif d'Oran, âgé de trente et un ans, demeurant à Oran, rue</Line>\n          <Line>d'Amsterdiz, lequel nous a déclaré, que le jour d'hier, au même heure du soir, il est</Line>\n          <Line>né dans son habitation en son fief de son père, qu'il nous présente de</Line>\n          <Line>lui déclarant &amp; de dame Amara Mhamrougi, natalise d'Oran,</Line>\n          <Line>âgée de vingt six ans, sans profession, son épouse légitime demeurant</Line>\n          <Line>à ce lieu, &amp; d'abord donner à l'enfant le prénom de Abraham,</Line>\n          <Line>en présentation de ses déclarations faites en présence desdits Samuel ben</Line>\n          <Line>Yahia, âgé de vingt sept ans, fabricant, domicilié, demeurant à</Line>\n          <Line>Oran rue de fleurs, &amp; Badas Jouboui, âgé de vingt cinq ans,</Line>\n          <Line>cafeier, domicilié, demeurant à la mosquée de S Bargautah,</Line>\n          <Line>faubourg d'Oran, &amp; le tout faites du premier ordre.</Line>\n          <Line>par suite, le comparant par le français et l'espagnol qui a dit</Line>\n          <Line>non officiellement.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué.</Line>\n          <Line>Pierre</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/c7f8c074c895a789c62e8846.png",
+    "sha256": "bee00db610f595ff8467c11c636aec120785c9bc404bc9b62a16cc3b7629a63f",
+    "width": 2317,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.085953,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "708fde72dda7b1387ed73eef97ad9293b6084f8a245bd220704580e421eeccea",
+    "visual_hash": "aeb1e43cad3d65e0b17945e8dab395f64b69f587d687f1a4e9366285ba40ddc7",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 49.03845916700084,
+  "load_seconds": 2.270077624998521,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2462449664,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1346,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "02633f692a6473a531865659",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0048.jpg",
+    "canvas_id": "ark:/61561/8f187659170f476b4f5e2c4c638c300d/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-8f187659170f476b4f5e2c4c638c300d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-8f187659170f476b4f5e2c4c638c300d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "BEN ASSEN, FATMA"
+    },
+    "declared_width": 4475,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0048.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4475,
+    "info_height": 3104,
+    "width": 4475,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/02633f692a6473a531865659.jpg",
+      "sha256": "db44b9bd33a4a7644610d5ae7536a6d9f08b1058ab8ea91c70c85aea084ba8f9",
+      "width": 4475,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.071167,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3f6b6adb1bf7854b34af564befe1dc1c37af0168339f2c616a9c2a0bc118695b",
+      "visual_hash": "0e31a84cbbd7d4d728ddbe1233d7a1d5f0c80a403fca3d37afbe1169bde37398",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "db44b9bd33a4a7644610d5ae7536a6d9f08b1058ab8ea91c70c85aea084ba8f9",
+    "bytes": 774995,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/c7f8c074c895a789c62e8846.png",
+    "page_id": "c7f8c074c895a789c62e8846",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2317,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/02633f692a6473a531865659.jpg",
+    "crop_sha256": "bee00db610f595ff8467c11c636aec120785c9bc404bc9b62a16cc3b7629a63f"
+  }
+}

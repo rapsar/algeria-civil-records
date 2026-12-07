@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "64b15d61c2519c086966cfba351074e61e04e3d5ea2fd1eae5a043e8961ff4a6",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3dd030c1115930fde4862e10",
+  "page_id": "7eaac82f214e7ea1090a4e41",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a judgment concerning the rectification of birth records for Joseph Antoine Fatté and Marguerite Pintre, and related administrative actions.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>74</PageNumber>\n      <Heading>\n        <Line>9.</Line>\n      </Heading>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c. REPUBLIQUE FRANCAISE\"/>\n      <Paragraph>\n        <Line>de Monsieur le Procureur de la République et les pièces y visées</Line>\n        <Line>Quë Monsieur Favre, juge, en son Rapport. Attendu que la</Line>\n        <Line>demande de rectification faite tant de l'acte de naissance que de l'acte de</Line>\n        <Line>reconnaissance du nommé Joseph antoine Fatté est régulière et bien</Line>\n        <Line>justifiée. Le Tribunal, après en avoir délibéré conformément à la loi.</Line>\n        <Line>Ordonne, 1° que dans l'acte constatant la naissance de Joseph antoine</Line>\n        <Line>Fatté le nom de Marguerite Baptistine Fatté sera substitué à Celui de Mar=</Line>\n        <Line>=guerite Pintre; 2° que dans l'acte de reconnaissance du même Joseph antoi=</Line>\n        <Line>=ne Fatté, le nom de Joseph antoine Fatté sera substitué au nom de</Line>\n        <Line>Joseph antoine Pintre, et celui de Marguerite Baptistine Fatté à</Line>\n        <Line>celui de Marguerite Louise Pintre. Ordonne en outre, que les</Line>\n        <Line>dit rectifications seront faites sur les registres de l'état-civil d'oran</Line>\n        <Line>de l'année dix-huit cent quarante quatre numéro trois cent</Line>\n        <Line>quatre-vingt-quatorze, à savoir, quant au double déposé aux</Line>\n        <Line>archives de la mairie de cette ville, par les soins de Monsieur</Line>\n        <Line>Le Maire, et quant au double déposé au Greffe du tribunal d'oran</Line>\n        <Line>par les soins du greffier de ce tribunal. Ordonne enfin qu'au=</Line>\n        <Line>cune expédition des dits actes de naissance et de reconnaissance</Line>\n        <Line>ne sera délivré qu'avec les rectifications indiquées au présent</Line>\n        <Line>jugement. Ainsi jugé et prononcé en la chambre du Conseil au</Line>\n        <Line>palais de justice à oran le vingt-sept novembre mil huit cent</Line>\n        <Line>quarante neuf.</Line>\n        <Line>Signé: Gandillot et Forcioli Greffier</Line>\n        <Line>La République mande et ordonne à tous huissiers sur ce requis</Line>\n        <Line>de mettre le présent jugement à exécution; aux procureurs</Line>\n        <Line>Généraux et au procureur de la République près les tribunaux</Line>\n        <Line>de première Instance d'y tenir la main; à tous commandants</Line>\n        <Line>et officiers de la force publique d'y prêter main forte lorsqu'ils en</Line>\n        <Line>seront légalement requis.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>en marge est écrit: Enregistré à oran, le trois décembre mil huit cent</Line>\n        <Line>quarante neuf f°: 50 v. 8 rates; Signé Geoffroy.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Pour expédition</Line>\n        <Line>délivré à Monsieur le procureur de la République sur sa réquisition</Line>\n        <Line>Le Greffier du Tribunal d'Oran</Line>\n        <Line>Signé: Forcioli.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Cette transcription terminée, nous avons fait mention de la rectifi=</Line>\n        <Line>=cation ordonnée, en marge des actes rectifiés, et nous en avons dressé</Line>\n        <Line>le présent acte.</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Le Maire</Line>\n        <Line>F. Renaud Calbou</Line>\n      </Paragraph>\n      <MarginalNote placement=\"left_margin\">\n        <Line>approuvé la recture</Line>\n        <Line>de quatre mots</Line>\n        <Line>le mot Joseph Fatté</Line>\n        <Line>archange et</Line>\n        <Line>Le Maire</Line>\n        <Line>J F Renaud Calbou</Line>\n      </MarginalNote>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/7eaac82f214e7ea1090a4e41.png",
+    "sha256": "64b15d61c2519c086966cfba351074e61e04e3d5ea2fd1eae5a043e8961ff4a6",
+    "width": 2323,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.119247,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "cdb73e6e21433d089647a338e2ca4476bc4ebab651bdbbc5287f36f14cc80a35",
+    "visual_hash": "1b72c88d94c35e9c41747a2e3e65ca0d300e4757c659c05f7cb4665716194b1f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.69033833395224,
+  "load_seconds": 2.364735750015825,
+  "peak_mlx_bytes": 6090611950,
+  "process_peak_rss_bytes": 2564947968,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1210,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "263f797f7cc8643c7d48ea6b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0338.jpg",
+    "canvas_id": "ark:/61561/4a4b82101b2aefd75c9cdeefa1ee9bc6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4a4b82101b2aefd75c9cdeefa1ee9bc6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4a4b82101b2aefd75c9cdeefa1ee9bc6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "VALENTI, DOMINGO"
+    },
+    "declared_width": 4485,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0338.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4485,
+    "info_height": 3104,
+    "width": 4485,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/263f797f7cc8643c7d48ea6b.jpg",
+      "sha256": "94ef3b478d6adcbbbcff3a12095911df0de0c5f60fa7424b173e26a87b67cefc",
+      "width": 4485,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.115387,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "17f33de2efd9f3491c79871559730e4c47a37477687ef600741c55a922e3c3e7",
+      "visual_hash": "39ec19cc2aa1fbd87d537c14de645e3331cedbb02e8a2dba31c0e34e40ff5406",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "94ef3b478d6adcbbbcff3a12095911df0de0c5f60fa7424b173e26a87b67cefc",
+    "bytes": 1089337,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/7eaac82f214e7ea1090a4e41.png",
+    "page_id": "7eaac82f214e7ea1090a4e41",
+    "side": "right",
+    "crop_box": [
+      2162,
+      0,
+      4485,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/263f797f7cc8643c7d48ea6b.jpg",
+    "crop_sha256": "64b15d61c2519c086966cfba351074e61e04e3d5ea2fd1eae5a043e8961ff4a6"
+  }
+}

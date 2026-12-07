@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7425e633e61f5c368d8ac2845c70d872401c4512cbea78941196323dea066654",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a8194547d81b38f59353c1e3",
+  "page_id": "0924b54359fac8cd93253ad7",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated October 1857. The first entry concerns Teresa Quesada and Manuel Mauvié. The second entry concerns Alfred Louis Marie Reynaud and Jean Auguste Izard.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N.º 1471.</Line>\n        <Line>Theresa</Line>\n        <Line>Quesada</Line>\n        <Line>—</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-10-29\">\n        <Paragraph>\n          <Line>L'An mil huit Cent quarante neuf, le</Line>\n          <Line>Vingt neuf Octobre, à huit heures du matin</Line>\n          <Line>Présent nous Jean Felix Renaud Lebon, Maire de la Ville</Line>\n          <Line>d'Oran (Algérie) Officier de l'Etat Civil, Sous Comparus</Line>\n          <Line>les Primes Franco Quesada, âgé de quarante Sept ans,</Line>\n          <Line>journalier, domicilié et demeurant à Oran ; et Manuel</Line>\n          <Line>Mauvié, âgé de trente ans, domicilié et demeurant à</Line>\n          <Line>Oran, place de l'Hospital, lesquels parlant français,</Line>\n          <Line>nous ont déclaré qu'ils Voulaient se marier, à</Line>\n          <Line>Six heures du soir, les nommés Teresa Quesada</Line>\n          <Line>fillette légitime du premier déclarant, et Edaine Isabé</Line>\n          <Line>Salgado, âgée de quarante trois ans, Son pro-</Line>\n          <Line>pinquin Son épouse, est décédé au domicile de ses</Line>\n          <Line>père et mère et âgé de dix Sept ans. Et</Line>\n          <Line>lecture faite du présent acte de décès, les décla-</Line>\n          <Line>rants ont dû ne savoir écrire, nous Officier de</Line>\n          <Line>l'Etat Civil avons Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J F Renaud (Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N.º 1472,</Line>\n        <Line>Louis Marie</Line>\n        <Line>Alfred</Line>\n        <Line>Reynaud</Line>\n        <Line>—</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-10-30\">\n        <Paragraph>\n          <Line>L'An mil huit Cent quarante neuf,</Line>\n          <Line>le Vingt Neuf Octobre, à huit heures un quart du</Line>\n          <Line>Matin, Devant nous Jean Felix Renaud Lebon,</Line>\n          <Line>Maire de la Ville d'Oran (Algérie) Officier de l'Etat</Line>\n          <Line>civil, Sous comparus les Sieurs Jean Auguste Izard,</Line>\n          <Line>âgé de quarante deux ans, Commis à l'Intendance Mi-</Line>\n          <Line>litaire, demeurant à Oran, Rue de Medine, et Julien Mallet</Line>\n          <Line>âgé de quarante un ans, Commis à l'Intendance</Line>\n          <Line>militaire, lesquels nous ont déclaré que le</Line>\n          <Line>nommé Alfred Louis Marie Reynaud, âgé de</Line>\n          <Line>Vingt un ans, Natif de Marseille (Algérie)</Line>\n          <Line>fils légitime de François, et de Joséphine de Fontana</Line>\n          <Line>Commis Négociant, est décédé hier Vingt huit Oc-</Line>\n          <Line>tobre courant à Une heure de l'après midi, au domicile de</Line>\n          <Line>ses parents.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Et lecture faite du présent acte de décès, les</Line>\n          <Line>déclarants ont Signé avec nous Officier de l'Etat civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J Izard</Line>\n          <Line>Le Maire.</Line>\n          <Line>J F Renaud (Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/0924b54359fac8cd93253ad7.png",
+    "sha256": "7425e633e61f5c368d8ac2845c70d872401c4512cbea78941196323dea066654",
+    "width": 2229,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.220169,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "cb7b746f58ad02bcc00e87a003f99728f1405153fe1c86161ba3172b74f5f6c7",
+    "visual_hash": "09d681876cbfa4a649a5877e79f692ee87e4413c05ce735851fa41ec7d6a492a",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.36344070802443,
+  "load_seconds": 2.1133162500336766,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2358788096,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1139,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "50968000f9fe38e2de84f6f5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0426.jpg",
+    "canvas_id": "ark:/61561/94decab8f32150145e4e7784ae849210/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-94decab8f32150145e4e7784ae849210/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-94decab8f32150145e4e7784ae849210",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "REYNAUD, ALFRED, LOUIS, MARIE"
+    },
+    "declared_width": 4299,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0426.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4299,
+    "info_height": 3168,
+    "width": 4299,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/50968000f9fe38e2de84f6f5.jpg",
+      "sha256": "4217056332ecaa58a43a667dfb4f9ee5821ec5b7c08e9f50b45feccbf847be58",
+      "width": 4299,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.215927,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "956dc08c6e4d97ba358ad07a5aff5df6336f9446f643dd340fdee7f1504ca0d4",
+      "visual_hash": "380297ce93fa62cd8b8806c3c0a987aaad7689a72b4f833b2b58de825ca59505",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4217056332ecaa58a43a667dfb4f9ee5821ec5b7c08e9f50b45feccbf847be58",
+    "bytes": 1307163,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/0924b54359fac8cd93253ad7.png",
+    "page_id": "0924b54359fac8cd93253ad7",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2229,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/50968000f9fe38e2de84f6f5.jpg",
+    "crop_sha256": "7425e633e61f5c368d8ac2845c70d872401c4512cbea78941196323dea066654"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f236cb84398535a8c6e805b5acad126cf709e5f67b654494578eb2f2b21beca8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "efb6d6c6c32a264ab80fbf9a",
+  "page_id": "24de59b3618943d67b691192",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or proceedings from Oran, Algeria, dated April 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>31</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 309.</Line>\n        <Line>Haim</Line>\n        <Line>Achache</Line>\n        <Line>Prêtre</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-25\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante cinq avril à huit heures du matin, devant</Line>\n          <Line>Monsieur Jean, Sieur Hennard Lebon, chevalier de la légion d'honneur,</Line>\n          <Line>mairie de la ville d'Oran, algérie, officier de l'état civil, est comparu le</Line>\n          <Line>fils Salomon Achache, natif de ce lieu, Provinz d'Oran, portefeuille</Line>\n          <Line>âgé de cinquante six ans, domicilié, demeurant à Oran, place blanche,</Line>\n          <Line>lequel nous a déclaré que le trois avril courant à dix heures du matin</Line>\n          <Line>il avait eu dans son habitation un enfant de son masure qui est</Line>\n          <Line>nommé priante Julien d'herano V. de dame Mefiaoud Abben, rentier de</Line>\n          <Line>thème, âgé de trente six ans, sans profession, son épouse légèrem</Line>\n          <Line>demeurant avec lui, s'est déclaré vouloir donner à l'enfant de haim,</Line>\n          <Line>Présentation et déclaration faite en présence du sieur Mmeoui abben,</Line>\n          <Line>frère de l'ancien sieur, brocanteur, âgé de quarante ans, demeurant</Line>\n          <Line>à Oran, comme recevoir que le déclarant, et d'abord Cetien, rentier, âgé</Line>\n          <Line>de quarante ans, domicilié et demeurant à Oran rue de l'agean, et lecture</Line>\n          <Line>faite de prière et de prière de le déclarant et le dernier sieur Mmeoui</Line>\n          <Line>ont signé avec nous officier de l'état civil, le premier sieur a di</Line>\n          <Line>verses voies, tous portant français, le seconde</Line>\n          <Line>à l'ordre</Line>\n          <Line>P. G. Hennard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°. 310.</Line>\n        <Line>Ramon</Line>\n        <Line>Martinez</Line>\n        <Line>Espejo,</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-25\">\n        <Paragraph>\n          <Line>L'an mil huit cent Cinquante le cinq avril à neuf heures de la matinée</Line>\n          <Line>précédant, devant Monsieur François Hennard Lebon, chevalier de la légion</Line>\n          <Line>d'honneur, mairie de la ville d'Oran, algérie, officier de l'état civil,</Line>\n          <Line>est comparu le sieur Ramon martinez, natif d'Oran, province</Line>\n          <Line>de l'algérie (Espagne) mineur, âgé de vingt six ans, domicilié et demeurant</Line>\n          <Line>à Oran rue de mers et sèches, lequel nous a déclaré que regrettant</Line>\n          <Line>à huit heures du matin, il est venu dans son habitation avec enfant</Line>\n          <Line>de son masure ingénieur et nous a prié de lui déclarer et de</Line>\n          <Line>donner Manuela Lopez, née, de Muriel, Espagne, âgée de dix</Line>\n          <Line>sept ans, sans profession, son épouse légèremment demeurant avec</Line>\n          <Line>lui, il déclare vouloir donner à l'enfant le premier sieur Ramon,</Line>\n          <Line>en présence de nous et déclaration faite en présence de l'espagnol José</Line>\n          <Line>Martinez, mineur, âgé de vingt six ans, domicilié et demeurant</Line>\n          <Line>à Oran, province de l'algérie, et le seconde faite en présence</Line>\n          <Line>des deux officiers comparant avec le dit mineur, et nous officier</Line>\n          <Line>de l'état civil avons signé avec le sieur Lopez, notre intérêt, et</Line>\n          <Line>en sa mairie</Line>\n          <Line>P. G. Hennard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/24de59b3618943d67b691192.png",
+    "sha256": "f236cb84398535a8c6e805b5acad126cf709e5f67b654494578eb2f2b21beca8",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.198807,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3b3f2ae7b71bd0e1bca03e75eba18fc8b16f4002e0668763670d7f1081a3a6cc",
+    "visual_hash": "6d43bcb404b8ef63bea7aa26a5d4f107ba85d89eba2b08d4c4613b79411849d6",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.6110560829984,
+  "load_seconds": 2.083836750000046,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2249785344,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1281,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b321cfbc13206293dc7574ac",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0667.jpg",
+    "canvas_id": "ark:/61561/5523e308885bd7d88ebef6ce86c75f0a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5523e308885bd7d88ebef6ce86c75f0a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5523e308885bd7d88ebef6ce86c75f0a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "THOMAS, JULES"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0667.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/b321cfbc13206293dc7574ac.jpg",
+      "sha256": "5983d4824b5e9c0fdf2cf5147de2bd25dd4bf11035f6ddce1224e84fad3a28c1",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.178757,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "5ba540c651d58a9b3a272bce030d402f23e39f7ef14b788a23bd25ee7aca7132",
+      "visual_hash": "8151de0a133d6c2334e2986bb2fb4bb8bbad764ff3ede1716d68513134e68dc5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5983d4824b5e9c0fdf2cf5147de2bd25dd4bf11035f6ddce1224e84fad3a28c1",
+    "bytes": 1404399,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/24de59b3618943d67b691192.png",
+    "page_id": "24de59b3618943d67b691192",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/b321cfbc13206293dc7574ac.jpg",
+    "crop_sha256": "f236cb84398535a8c6e805b5acad126cf709e5f67b654494578eb2f2b21beca8"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "fbd3c400cf06ea3cf287541c89ca56e0a614dd57b14c01340b57737fbc5d92df",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5db86441f9d113383f356925",
+  "page_id": "2db5c7b08c82ae3a17d96b1b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated March 17, 1859, detailing the presentation of the marriage contract and the declaration of the parties.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>71</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 239</Line>\n        <Line>Louise</Line>\n        <Line>Roensweisich</Line>\n        <Line>allemand</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-03-17\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le dix sept Mars à</Line>\n          <Line>trois heures du soir, devant nous Jean Felix Renaud (Sébon) Maire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état civil, a comparu le sieur</Line>\n          <Line>Elías Roensweisich, peintre en batimens, âgé de trente trois</Line>\n          <Line>ans, célibataire, domicilié et demeurant à Oran, rue d'Oran, n° 19</Line>\n          <Line>lequel nous a déclaré que le jour d'hier, à neuf heures et demie du</Line>\n          <Line>soir, la nommée Cordula Bekman, couturière âgée de vingt</Line>\n          <Line>trois ans, célibataire, domiciliée et demeurant à Oran, même</Line>\n          <Line>rue, est accouchée dans son domicile d'un enfant du sexe</Line>\n          <Line>féminin qu'il nous présente, se reconnaissant pour en être</Line>\n          <Line>le père, et auquel il donne le prénom de Louise. Les dites</Line>\n          <Line>présentation et déclaration faite en présence des sieurs Auguste</Line>\n          <Line>Fal, âgé de vingt cinq ans, peintre en décors, demeurant rue</Line>\n          <Line>Napoléon, et Felix Louis Robertaux, âgé de trente ans, peintre</Line>\n          <Line>en décors demeurant rue de la Mosquée, tous deux domiciliés</Line>\n          <Line>à Oran. Et, lecture faite du présent acte d'naissance, le déclarant</Line>\n          <Line>a dit ne savoir écrire, les témoins ont signé avec nous</Line>\n          <Line>officiers de l'état civil, tous parlant français.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Elias Roensweisich</Line>\n          <Line>Auguste Fal</Line>\n          <Line>Felix Louis Robertaux</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 240</Line>\n        <Line>Jos Maria</Line>\n        <Line>Quadrau</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-03-17\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le dix sept Mars, à</Line>\n          <Line>trois heures et demie du soir, devant nous Jean Felix Renaud</Line>\n          <Line>(Sébon) Maire de la ville d'Oran (Algérie) officier de l'état civil, est</Line>\n          <Line>comparu dame Ramona Eudiano, épouse Martinez, couturière</Line>\n          <Line>âgée de cinquante ans, domiciliée et demeurant à Kergantbah faubourg</Line>\n          <Line>d'Oran, laquelle nous a déclaré que le jour d'hier, à trois heures du soir</Line>\n          <Line>la nommée Rosa Cases, sans profession, âgée de trente ans,</Line>\n          <Line>domiciliée et demeurant à Kergantbah surdit, en ce moment</Line>\n          <Line>en voyage, est accouchée au domicile conjugal d'un enfant du sexe</Line>\n          <Line>masculin qu'il nous en présente et auquel on donne le prénom</Line>\n          <Line>de Jose. Maria. Les dites présentation et déclaration faite en</Line>\n          <Line>présence des sieurs Jose Hernandez, âgé de trente quatre ans,</Line>\n          <Line>tondeur de mulets, demeurant rue Monserrat, et Tomas Paya</Line>\n          <Line>âgé de trente neuf ans, voiturier, demeurant à Kergantbah, tous deux</Line>\n          <Line>domiciliés à Oran. Et lecture faite du présent acte de naissance les</Line>\n          <Line>comparans parlant français ont déclaré ne savoir écrire</Line>\n          <Line>avoir officiers de l'état civil envers signé</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. Hernandez</Line>\n          <Line>J. Hernandez</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/2db5c7b08c82ae3a17d96b1b.png",
+    "sha256": "fbd3c400cf06ea3cf287541c89ca56e0a614dd57b14c01340b57737fbc5d92df",
+    "width": 2318,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.191406,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a2faeca5a71e68a0725e98c710432c7706d2c34b2c2b7d805d8f957c3acc1cb0",
+    "visual_hash": "99de541eac2aff6be88d79702605e06be3d34e76396b673e6b102ddaa0b5bb40",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.52685570897302,
+  "load_seconds": 2.199130958993919,
+  "peak_mlx_bytes": 6090611950,
+  "process_peak_rss_bytes": 1516994560,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1283,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "1b9a60e5826ce6ed678ed4e5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0152.jpg",
+    "canvas_id": "ark:/61561/5fe374b3b8d4818190067679fc47b636/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5fe374b3b8d4818190067679fc47b636/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5fe374b3b8d4818190067679fc47b636",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "LOPEZ, FRANCISCA"
+    },
+    "declared_width": 4475,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0152.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4475,
+    "info_height": 3104,
+    "width": 4475,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/1b9a60e5826ce6ed678ed4e5.jpg",
+      "sha256": "b7eaef6660004f117ef181a390093a25b8299bb8eeb82edf05e88815b089c6c7",
+      "width": 4475,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.178574,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e8d6b5a92d5548d7162e79099f818a6f7410e9c6b7efbead0036be44b2304c95",
+      "visual_hash": "273396b8021ef472c5813f4d083d217a01f4771f4133f96f5aae6fa0968e716d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b7eaef6660004f117ef181a390093a25b8299bb8eeb82edf05e88815b089c6c7",
+    "bytes": 1266238,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/2db5c7b08c82ae3a17d96b1b.png",
+    "page_id": "2db5c7b08c82ae3a17d96b1b",
+    "side": "right",
+    "crop_box": [
+      2157,
+      0,
+      4475,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/1b9a60e5826ce6ed678ed4e5.jpg",
+    "crop_sha256": "fbd3c400cf06ea3cf287541c89ca56e0a614dd57b14c01340b57737fbc5d92df"
+  }
+}

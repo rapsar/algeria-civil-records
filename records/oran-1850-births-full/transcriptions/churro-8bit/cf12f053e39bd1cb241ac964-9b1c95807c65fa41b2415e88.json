@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "38902face287f3cf53763eb9e63322f7c692f2756ca710ec0228b3ca40b87127",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "9b1c95807c65fa41b2415e88",
+  "page_id": "cf12f053e39bd1cb241ac964",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from Oran, Algeria, dated September 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>180</PageNumber>\n      <FolioNumber>24</FolioNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c. REPUBLIQUE FRANCAISE\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 702.</Line>\n        <Line>Jean</Line>\n        <Line>Auguste</Line>\n        <Line>Mourgues</Line>\n        <Line>François</Line>\n        <Line>Pedro</Line>\n        <Line>Jayme</Line>\n        <Line>Posello.</Line>\n        <Line>Espagnolet.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-09-12\">\n        <Paragraph>\n          <Line>L'an neuf huit cent Cinquante le douze septembre à quatre heures du</Line>\n          <Line>soir, devant nous Pierre Nicolas Edouard David, adjoint au maire de la</Line>\n          <Line>ville d'Oran, Algérie, délégué pour remplir les fonctions d'officier de</Line>\n          <Line>l'Etat civil, par emplacement du ministre, en comparution de M<Emphasis type=\"underline\">e</Emphasis></Line>\n          <Line>Mourgues, notaire à Oran (Algérie) âgé de trente ans,</Line>\n          <Line>meunier, domicilié, demeurant à Oran, comparu chatrien avec lequel</Line>\n          <Line>nous a déclaré que le jour d'hier onze septembre à quatre</Line>\n          <Line>heures du soir, il est venu son habitation en compagnie de son</Line>\n          <Line>meunier, qui est venu présenter devant lui les époux Jean Auguste</Line>\n          <Line>Mourgué, âgé de vingt sept ans, natifs de France (Algérie), sans</Line>\n          <Line>profession, sans épouse légitime demeurant ailleurs ; il donne</Line>\n          <Line>à l'enfant les prénoms de Jean Auguste, en inspiration</Line>\n          <Line>et déclaration faite en présence de Pierre Bordes, âgé</Line>\n          <Line>de trente deux ans, chaudronnier, domicilié à Oran, rue Dégines,</Line>\n          <Line>Joseph Martin, âgé de soixante deux ans, débitant de</Line>\n          <Line>boissons, domicilié à Oran, boulevard de l'Etang ;</Line>\n          <Line>Le tout fait en présence de M<Emphasis type=\"underline\">e</Emphasis> Adjoint délégué.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Bordes Martin</Line>\n          <Line>Adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"right_margin\">\n        <Line>180</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-09-12\">\n        <Paragraph>\n          <Line>L'an neuf huit cent cinquante, le dix huit septembre à une heure aprèsmidi,</Line>\n          <Line>devant nous Pierre Nicolas Edouard David, adjoint au maire de la ville d'Oran</Line>\n          <Line>(Algérie) délégué pour remplir les fonctions d'officier d'état civil, par emplacement</Line>\n          <Line>du ministre en comparution de M<Emphasis type=\"underline\">e</Emphasis> Francisco Rosello, natif de Castro</Line>\n          <Line>(Espagne) âgé de vingt neuf ans, journalier, domicilié à Oran, rue</Line>\n          <Line>de la plateaux de l'arsenal, lequel nous a déclaré que le jour d'hier,</Line>\n          <Line>douze septembre dernier à six heures du soir, il est venu son habitation</Line>\n          <Line>en compagnie de son meunier, qui est venu présenter devant lui les époux</Line>\n          <Line>Jayme et Francisca Sanches, natifs de France, âgé de vingt</Line>\n          <Line>neuf ans, sans profession, sans épouse légitime demeurant ailleurs ;</Line>\n          <Line>il donne à l'enfant les prénoms de Pedro Jayme, en inspiration</Line>\n          <Line>et déclaration faite en présence de M<Emphasis type=\"underline\">e</Emphasis> Francisco Guardiola, âgé de</Line>\n          <Line>vingt six ans, journalier, à Oran, rue Dégines, demeurant</Line>\n          <Line>à Oran, en présence de l'arsenal ; Le tout fait en présence de</Line>\n          <Line>ces Comparans ont dit ne savoir en quoi, nous affirme déclarer.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/cf12f053e39bd1cb241ac964.png",
+    "sha256": "38902face287f3cf53763eb9e63322f7c692f2756ca710ec0228b3ca40b87127",
+    "width": 2323,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.0728,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "01f28f535ba7df03c3d2594ecf2281018addcdb092dd4162813d88fc7805b7e8",
+    "visual_hash": "c7d1b3bfc77a4fd7f439056a945fd086e6701ec9ab62dc8fac85915ef5f0aee0",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.75740162500006,
+  "load_seconds": 2.7594437500010827,
+  "peak_mlx_bytes": 6090611950,
+  "process_peak_rss_bytes": 1133182976,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1273,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "f3dc279b49bdfd198773d837",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0058.jpg",
+    "canvas_id": "ark:/61561/e92de66f891fc353175bb39611835fb6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-e92de66f891fc353175bb39611835fb6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-e92de66f891fc353175bb39611835fb6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "SANANES, ZARA"
+    },
+    "declared_width": 4485,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0058.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4485,
+    "info_height": 3104,
+    "width": 4485,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/f3dc279b49bdfd198773d837.jpg",
+      "sha256": "670e5f367fc9604800e84dbe354d4153d29a7e2b0eba181c6026ec338a17f682",
+      "width": 4485,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.083206,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6a851657c0bca851a9dc5b85ab8d8b7de2c9e0aeb3a74de6e2971776675d7844",
+      "visual_hash": "c2088ab729a4704c5ad1e2752b2fa74e60e551c6b2477cf2e6043520cc50b33d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "670e5f367fc9604800e84dbe354d4153d29a7e2b0eba181c6026ec338a17f682",
+    "bytes": 824069,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/cf12f053e39bd1cb241ac964.png",
+    "page_id": "cf12f053e39bd1cb241ac964",
+    "side": "right",
+    "crop_box": [
+      2162,
+      0,
+      4485,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/f3dc279b49bdfd198773d837.jpg",
+    "crop_sha256": "38902face287f3cf53763eb9e63322f7c692f2756ca710ec0228b3ca40b87127"
+  }
+}

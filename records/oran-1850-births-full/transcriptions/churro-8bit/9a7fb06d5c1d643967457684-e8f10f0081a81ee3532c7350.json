@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7c689251c84c52952991acf5e8f653340216d00f1b46f51c5452be0e8065396c",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e8f10f0081a81ee3532c7350",
+  "page_id": "9a7fb06d5c1d643967457684",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two birth records from Oran, Algeria, dated January 29, 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 89.</Line>\n        <Line>Rachel</Line>\n        <Line>Karcenti</Line>\n        <Line>Israëlite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-01-29\">\n        <Paragraph>\n          <Line>dit ne savoir écrire mais officier de l'état civil avons signé</Line>\n          <Line>le déclarant est beau frère de l'accouchée. Approuvé la</Line>\n          <Line>lecture de deux mots</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. G. Heraud (Cheruy)</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le vingt-cinq Janvier à neuf heures</Line>\n          <Line>du matin, devant nous Jean Félix Renard, maire de la</Line>\n          <Line>ville d'Oran (Algérie), officier de l'état-civil, chevalier de la Légion</Line>\n          <Line>d'honneur; est comparu le sieur Roben Karcenti, âgé de vingt-</Line>\n          <Line>trois ans, marchand d'Etoffes domicilié et demeurant à Oran-</Line>\n          <Line>johari (Albanais), lequel nous a déclaré que le vingt trois Janvier cou-</Line>\n          <Line>rant à quatre heures du matin la nommée Fredj Medioni, âgée de</Line>\n          <Line>vingt-sept ans sans profession domiciliée et demeurant à Oran rue</Line>\n          <Line>d'Austerlitz veuve du sieur Aaron Karcenti décédé il y a peu près</Line>\n          <Line>trois mois; est accouchée en son domicile d'un enfant du Sexe</Line>\n          <Line>féminin qu'il nous présente et auquel</Line>\n          <Line>on donne le prénom de Rachel, ces présentation et déclaration</Line>\n          <Line>faites en présence des sieurs Sassoun Hemmann, âgé de</Line>\n          <Line>soixante quarante-six ans, marchand d'Etoffes demeurant à</Line>\n          <Line>Oran rue de vinne et Abraham Millous, âgé de vingt-cinq</Line>\n          <Line>ans, marchand d'Etoffes, demeurant à Oran place blanche,</Line>\n          <Line>tous deux domiciliés à Oran. Et lecture faite du pré-</Line>\n          <Line>sent acte de naissance les Comparans parlant français</Line>\n          <Line>ont signé avec nous officier de l'état civil le déclarant</Line>\n          <Line>est orale du nouveau né. Approuvé la lecture de quatre mots</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. G. Heraud (Cheruy)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 90</Line>\n        <Line>Salvador Ramon</Line>\n        <Line>Gillo</Line>\n        <Line>en paysol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-01-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le vingt-cinq Janvier</Line>\n          <Line>à neuf heures et demie du matin devant nous Jean</Line>\n          <Line>Félix Renard, maire de la ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état-civil, chevalier de la Légion d'honneur;</Line>\n          <Line>est comparu le sieur Silvestre Gillo, âgé de trente-cinq ans,</Line>\n          <Line>journalier, domicilié et demeurant à Oran rue bonscoot, lequel</Line>\n          <Line>nous a déclaré que hier vingt-quatre Janvier à neuf heures et</Line>\n          <Line>demie du soir, il est né dans son habitation un enfant du</Line>\n          <Line>Sexe Masculin qu'il nous présente de lui déclarant</Line>\n          <Line>et de dame Francisca Poveda, âgée de vingt-huit ans</Line>\n          <Line>sans profession son épouse légitime demeurant avec</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/9a7fb06d5c1d643967457684.png",
+    "sha256": "7c689251c84c52952991acf5e8f653340216d00f1b46f51c5452be0e8065396c",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.156921,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "52041da558b96af9a5d36f76d0272bae178f389d1b0f4b602fd92dbc33e25960",
+    "visual_hash": "fda1586e76e58ad66a2986fe877833566226ff92602015fee166562a56800c56",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 51.68162941599985,
+  "load_seconds": 2.559087166999234,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2124972032,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1158,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "62c695a7e05f3ecba6f1605b",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0607.jpg",
+    "canvas_id": "ark:/61561/7bb26abd0e213db9a71f37a56a875c4a/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7bb26abd0e213db9a71f37a56a875c4a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7bb26abd0e213db9a71f37a56a875c4a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "VAILLANT, FRANCOIS"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0607.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/62c695a7e05f3ecba6f1605b.jpg",
+      "sha256": "4b25dab2b25b8dbf7634b737afe5fcf80cc64e629947c64ee96e0c8e10e8a089",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.14534,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9e388a0d95a1dc14e57f3e002def18ca4c718e6cd0d31fd1865a7b34068c42c7",
+      "visual_hash": "2ad3efd285a40e3a4415fbc34ba8e1023229642f7db381bea7cc03d39d60ab35",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4b25dab2b25b8dbf7634b737afe5fcf80cc64e629947c64ee96e0c8e10e8a089",
+    "bytes": 1393697,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/9a7fb06d5c1d643967457684.png",
+    "page_id": "9a7fb06d5c1d643967457684",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/62c695a7e05f3ecba6f1605b.jpg",
+    "crop_sha256": "7c689251c84c52952991acf5e8f653340216d00f1b46f51c5452be0e8065396c"
+  }
+}

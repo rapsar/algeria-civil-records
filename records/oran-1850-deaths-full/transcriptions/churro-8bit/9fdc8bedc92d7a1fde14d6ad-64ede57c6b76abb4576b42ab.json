@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "723871dad1fc87b4dd9849ccdf8a1721595529a150a4dbb0c30d9365b89d0c6b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "64ede57c6b76abb4576b42ab",
+  "page_id": "9fdc8bedc92d7a1fde14d6ad",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated around 1850-1852.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>16</PageNumber>\n    </Header>\n    <Body>\n      <RecordEntry>\n        <Heading>\n          <Line>N° 1225</Line>\n          <Line>Pasquale Vitax</Line>\n          <Line>Napolitain</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L'An mil huit Cent cinquante le Vingt un Novembre</Line>\n          <Line>à quatre heures et quart de relevé, Docteur Pierre</Line>\n          <Line>Nicolas Edouard David, Adjoint délégué pour remplir</Line>\n          <Line>les fonctions de maire et Officier de l'Etat civil de</Line>\n          <Line>la Ville d'Oran, sont comparus les Suivrs Auguste</Line>\n          <Line>Lodière Squiroli, âgé de trente un ans, domicilié et</Line>\n          <Line>demeurant à Oran, rue Philippe, et Jacques Léopold</Line>\n          <Line>Ferdinand Thiers, âgé de vingt sept ans, tous deux Em-</Line>\n          <Line>ployés à l'Hôpital civil d'Oran, le second y demeurant,</Line>\n          <Line>lesquels nous ont déclaré que le nommé Pasquale</Line>\n          <Line>Vitax, âgé de Deux huit ans, célibataire, Musicien,</Line>\n          <Line>natif de Viggiano / Royaume de Naples fils de</Line>\n          <Line>Francesco, et de Catherine Dobian, est décédé ce</Line>\n          <Line>jour d'hui à huit heures du Matin au dit Hôpital</Line>\n          <Line>Civil ; Et lecture faite du présent acte de Décès,</Line>\n          <Line>les Comparants ont Signé avec nous Officier de</Line>\n          <Line>l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Heading>\n          <Line>N° 1226.</Line>\n          <Line>Sadia Ghenoûm</Line>\n          <Line>=</Line>\n          <Line>Israëlite</Line>\n        </Heading>\n        <Paragraph>\n          <Line>A sept heures S. Ehier</Line>\n          <Line>L'An mil huit Cent cinquante, Vingt deux No-</Line>\n          <Line>vembre, à sept heures du matin, Devant nous Pierre</Line>\n          <Line>Nicolas Edouard David, Adjoint délégué pour remplir</Line>\n          <Line>les fonctions de maire et Officier de l'Etat civil de la</Line>\n          <Line>Ville d'Oran, sont comparus les nommés Jacob</Line>\n          <Line>Ghenoûm, âgé de vingt trois ans, Portefais, domicilié</Line>\n          <Line>et demeurant à Oran, rue d'Arzurletz, et Hayem</Line>\n          <Line>Cohen, âgé de vingt trois ans, Bordonnier, domicilié</Line>\n          <Line>et demeurant à Oran, rue Mont Chabor, lesquels</Line>\n          <Line>nous ont déclaré que la nommée Sadia Ghenoûm</Line>\n          <Line>Israëlite, âgée de quatre mois, Nativé d'Oran, fille</Line>\n          <Line>de première déclarant et de son Epouse Meriem</Line>\n          <Line>Cohen, demeurant avec lui, est décédée au Com-</Line>\n          <Line>ble de ses auteurs Surdésigné, hier Vingt un No-</Line>\n          <Line>vembre courant à trois heures du Soir. Et lecture</Line>\n          <Line>faite, les comparants ayant dit ne Savoir</Line>\n          <Line>écrire, nous Officier de l'Etat civil, avons Signé</Line>\n          <Line>avec l'Interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/9fdc8bedc92d7a1fde14d6ad.png",
+    "sha256": "723871dad1fc87b4dd9849ccdf8a1721595529a150a4dbb0c30d9365b89d0c6b",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.219086,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a7ed9945df6391246f7fc4b32ed5b92172f185b0ae9f0fe31eabbbe22d3dcdba",
+    "visual_hash": "748c6a11d8b6541f7d3ca8d59c6bfcad11f5e9dffc22cb93714ed6a3f5f572b8",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.21395191695774,
+  "load_seconds": 2.2740307499771006,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2550104064,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1113,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0c984db7dffc4c37cf55e696",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0653.jpg",
+    "canvas_id": "ark:/61561/63494ccecba5d60d8355570df0a77d07/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-63494ccecba5d60d8355570df0a77d07/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-63494ccecba5d60d8355570df0a77d07",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "ABAD, THOMAS"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0653.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/0c984db7dffc4c37cf55e696.jpg",
+      "sha256": "ab68abb8b1218de10dfaeb5c0321ade104188dbc501a74d0912b3f4a70cf244e",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.215179,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "66de8210518289e36106822e75af90f15e6212b444de3f6c199cd12fda62fc6d",
+      "visual_hash": "a3f6370adf755e5b73d5cf3fe012d74c91b8311212d4ea8c6b8c27af8a601f32",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ab68abb8b1218de10dfaeb5c0321ade104188dbc501a74d0912b3f4a70cf244e",
+    "bytes": 1289584,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/9fdc8bedc92d7a1fde14d6ad.png",
+    "page_id": "9fdc8bedc92d7a1fde14d6ad",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/0c984db7dffc4c37cf55e696.jpg",
+    "crop_sha256": "723871dad1fc87b4dd9849ccdf8a1721595529a150a4dbb0c30d9365b89d0c6b"
+  }
+}

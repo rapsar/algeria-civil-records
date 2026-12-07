@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "cc89cb9ace504b07397ef61231da4388bc3852755cf7d0a67aef079e7b137a5a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "955e61070d8de78971d07e42",
+  "page_id": "7a3a94e716143c8229720dde",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a register, likely from the Prud'hommes Court records, dated November 21, 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry date=\"1858-11-21\">\n        <Heading type=\"other\">\n          <Line>N° 1215</Line>\n          <Line>Pierre</Line>\n          <Line>Lüneschlohs</Line>\n          <Line>Prussien</Line>\n          <Line>=</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L’an mil huit Cent Cinquante et Vingt Un</Line>\n          <Line>Novembre, à midi et demi, Devant nous Pierre Ni-</Line>\n          <Line>colas Edouard David, Adjoint délégué pour remplir</Line>\n          <Line>les fonctions de maire et d’officier de l’Etat Civil</Line>\n          <Line>de la Ville d’Oran, Sont comparus les nommés An-</Line>\n          <Line>toine Renuci, âgé de Vingt cinq ans, sergent In-</Line>\n          <Line>firmer Major à l’hôpital Militaire d’Oran, et</Line>\n          <Line>Georges Victor Bonastre, âgé de Vingt quatre ans,</Line>\n          <Line>Caporal infirmer Major au dit Hôpital, tous</Line>\n          <Line>deux y demeurant, lesquels nous ont déclaré que</Line>\n          <Line>le nommé Pierre Lüneschlohs, âgé de dix</Line>\n          <Line>neuf ans, natif de Wald (Suisse) / fils de Charles et de</Line>\n          <Line>Jeane Marie Voiling, fusilier au premier Régiment</Line>\n          <Line>de la Légion Etrangère, premier Bataillon, quatrième</Line>\n          <Line>Compagnie, est décédé le Dix neuf courant à huit</Line>\n          <Line>heures du matin, au dit Hôpital. Et lecture faite,</Line>\n          <Line>les Comparants ont signé avec nous officier de</Line>\n          <Line>l’Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’Adjoint délégué</Line>\n          <Line>David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1858-11-21\">\n        <Heading type=\"other\">\n          <Line>N° 1216</Line>\n          <Line>Jean Georges</Line>\n          <Line>Schlutz</Line>\n          <Line>=</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L’an mil huit Cent cinquante et le Vingt un</Line>\n          <Line>Novembre, à une heure après midi, Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué</Line>\n          <Line>pour remplir les fonctions de maire et d’officier</Line>\n          <Line>de l’Etat civil de la Ville d’Oran, Sont comparus</Line>\n          <Line>les sieurs Antoine Renuci, âgé de Vingt cinq</Line>\n          <Line>ans, sergent Infirmer Major à l’hôpital</Line>\n          <Line>Militaire d’Oran, et Georges Victor Bonastre</Line>\n          <Line>âgé de Vingt quatre ans, Caporal Infirmer</Line>\n          <Line>Major au dit Hôpital, tous deux y demeurant,</Line>\n          <Line>lesquels nous ont déclaré que le nommé Jean</Line>\n          <Line>Georges <Deletion>Schlutz</Deletion> Schlutz, âgé de trente six ans,</Line>\n          <Line>natif d’Augsbourg (Bavière) / fils de Jean Georges et de</Line>\n          <Line>Louise Muller, Cordonnier, Sont autres renseignements</Line>\n          <Line>est décédé le Dix neuf courant à huit heures et</Line>\n          <Line>demie du matin à l’hôpital Militaire du dit.</Line>\n          <Line>Lecture faite du présent acte décès, les Com-</Line>\n          <Line>parants ont signé avec nous officier de l’Etat</Line>\n          <Line>civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’Adjoint délégué</Line>\n          <Line>David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/7a3a94e716143c8229720dde.png",
+    "sha256": "cc89cb9ace504b07397ef61231da4388bc3852755cf7d0a67aef079e7b137a5a",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.207001,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "8518ac00e9c7df5d66d355be0378910f6f9be50f9d999f5396f110733cfa1f4d",
+    "visual_hash": "1d5a496942e413f8f5232a9216635ad7e50b9ccb78aa5b3cdb4403929fd1b472",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.46789466700284,
+  "load_seconds": 2.2677323750103824,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 3112943616,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1144,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "73b5c06fe9eafb70e574889f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0651.jpg",
+    "canvas_id": "ark:/61561/de74e79b38af21a7f66477d45ae1cd8c/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-de74e79b38af21a7f66477d45ae1cd8c/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-de74e79b38af21a7f66477d45ae1cd8c",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "SCHLUTZ, JEAN, GEORGES"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0651.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/73b5c06fe9eafb70e574889f.jpg",
+      "sha256": "060568e518103ba8f82a808ad6d3eb5608e752d765ce79fb9bde7190534d17c0",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.188446,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d75655e85264795a13e5f3b2e67d0ff200471086e9a0f924d2977770f681c22e",
+      "visual_hash": "d1fdb20df54721f7d34e94f9ac5c6b5feb81742841e0465d9012812c5972a3c1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "060568e518103ba8f82a808ad6d3eb5608e752d765ce79fb9bde7190534d17c0",
+    "bytes": 1240885,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/7a3a94e716143c8229720dde.png",
+    "page_id": "7a3a94e716143c8229720dde",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/73b5c06fe9eafb70e574889f.jpg",
+    "crop_sha256": "cc89cb9ace504b07397ef61231da4388bc3852755cf7d0a67aef079e7b137a5a"
+  }
+}

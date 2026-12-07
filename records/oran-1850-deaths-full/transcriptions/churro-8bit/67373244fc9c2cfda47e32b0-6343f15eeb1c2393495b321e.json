@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d846d5b61306ae3f47fd9cde345c21018eabe93b852d0e671d3372ffccdbe9ea",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6343f15eeb1c2393495b321e",
+  "page_id": "67373244fc9c2cfda47e32b0",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings or registrations from Oran, dated November 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>27</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1269.</Line>\n        <Line>Louis Pierre</Line>\n        <Line>Douine</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-26\">\n        <Paragraph>\n          <Line>L’an mil huit Cent cinquante, le Vingt Six</Line>\n          <Line>Novembre à deux heures et demie de relevée, Devant Nous</Line>\n          <Line>Père Nicolas Edouard David, adjoint délégué pour remplir les</Line>\n          <Line>fonctions de Maire et d’officier de l’Etat civil de la Ville</Line>\n          <Line>d’Oran, Sont comparus les nommés Antoine Bouani,</Line>\n          <Line>âgé de Vingt cinq ans, sergent infirmier major à</Line>\n          <Line>l’hôpital militaire d’Oran, et Georges Victor Dupont,</Line>\n          <Line>âgé de Vingt quatre ans, Caporal infirmier major</Line>\n          <Line>au dit Hospital, tous deux y demeurant, lesquels</Line>\n          <Line>nous ont déclaré que le nommé Louis Pierre</Line>\n          <Line>Douine, âgé de Vingt trois ans, né à Buckera</Line>\n          <Line>(Aube) fils de Pierre, et de Marie Chandellier, José-</Line>\n          <Line>lien au 68me Régiment d’Infanterie de ligne, 3eme</Line>\n          <Line>Bataillon, 3me Comp., est décédé hier Vingt cinq</Line>\n          <Line>courant, à trois heures du matin au dit Hospital</Line>\n          <Line>militaire. Et, lecture faite, les comparants ont</Line>\n          <Line>signé avec nous officier de l’Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’adjoint délégué</Line>\n          <Line>Bonnet</Line>\n          <Line>David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1270</Line>\n        <Line>Joachim</Line>\n        <Line>Gonzalès</Line>\n        <Line>espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-11-26\">\n        <Paragraph>\n          <Line>L’an mil huit Cent cinquante, le Vingt Six Novembre</Line>\n          <Line>à deux heures trois quarts de relevée, Nous Pierre Nicolas Edouard</Line>\n          <Line>David, adjoint délégué pour remplir les fonctions de Maire et</Line>\n          <Line>d’officier de l’Etat civil de la Ville d’Oran, avons procédé à la</Line>\n          <Line>transcription des actes de décès dont la tenue Vûe, qui nous a</Line>\n          <Line>été transmis par M. le Majestéme Commandant de Place de St. Denis</Line>\n          <Line>du 19, y ferant les fonctions de Maire, et qui nous est parvenue hier</Line>\n          <Line>Vingt cinq courant, à deux heures après midi. = Extraits des registres</Line>\n          <Line>des actes de décès de la Place de St. Denis du 19 pour l’année 1858. =</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’an mil huit Cent cinquante le Vingt Novembre à Neuf heures du</Line>\n          <Line>Matin, Rendevû à nous Jean Claude Boirin, Capitaine commandant</Line>\n          <Line>la Place de St. Denis du 19, y remplissant les fonctions d’officier</Line>\n          <Line>de l’Etat civil, ont comparu, les S. V. S. Bapt. Dupont, Colon,</Line>\n          <Line>âgé de quarante deux ans, et Mohammed ben Kaddour, Inter-</Line>\n          <Line>mêle Arabe français, âgé de Vingt cinq ans, lesquels nous</Line>\n          <Line>ont déclaré qu’ils sont à sept heures, est décédé en son domicile,</Line>\n          <Line>chez ses parents, l’enfant Joachim Gonzalès, sans profession,</Line>\n          <Line>âgé de Vingt Mois, né à Oran (Algérie) fils de Manuel et</Line>\n          <Line>de son Epouse légitime Antonia Giménès, lesquels ont, après</Line>\n          <Line>lecture, signé avec nous. Signé : Dupont, Mohammed ben</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/67373244fc9c2cfda47e32b0.png",
+    "sha256": "d846d5b61306ae3f47fd9cde345c21018eabe93b852d0e671d3372ffccdbe9ea",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.190506,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ae3caf96e6a1bd5433de6df8ff7b95f081ce62b5b1e5d5828c00a00d4622a25e",
+    "visual_hash": "9bec5866931e0d822df1ae5ca80ec955f8a12266c357b8b4e98502cab53b86d2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 48.146363458999986,
+  "load_seconds": 2.0803637079998225,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2681372672,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1254,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "af8c409df8ef5f46beb9d24e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0664.jpg",
+    "canvas_id": "ark:/61561/3eb98edb9ddaa1c036c6a5b905c8a9c1/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3eb98edb9ddaa1c036c6a5b905c8a9c1/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3eb98edb9ddaa1c036c6a5b905c8a9c1",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "BURTIN, CHARLES"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0664.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/af8c409df8ef5f46beb9d24e.jpg",
+      "sha256": "98300481234500d29f92dddce3e21a6bfadc38e980105d969826c8f2d685724d",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.196548,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0e1c399aaf8fe6926fb05079589625b033ebd5f9c08d32888fde3d380885c4f4",
+      "visual_hash": "a61ab13a3bbe6885c49d135dd686372889ed450169631d2d5069cddedeee9c61",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "98300481234500d29f92dddce3e21a6bfadc38e980105d969826c8f2d685724d",
+    "bytes": 1208909,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/67373244fc9c2cfda47e32b0.png",
+    "page_id": "67373244fc9c2cfda47e32b0",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/af8c409df8ef5f46beb9d24e.jpg",
+    "crop_sha256": "d846d5b61306ae3f47fd9cde345c21018eabe93b852d0e671d3372ffccdbe9ea"
+  }
+}

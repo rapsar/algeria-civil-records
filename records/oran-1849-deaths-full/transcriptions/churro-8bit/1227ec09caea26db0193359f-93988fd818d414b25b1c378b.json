@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f68499c3d495ff1b5c026f4edd39b64e4f2b31b010c7712edb34df9f1d598cfa",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "93988fd818d414b25b1c378b",
+  "page_id": "1227ec09caea26db0193359f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Page 12 of a larger volume.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated December 1847. Entries N° 2255 and N° 2256.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>12</PageNumber>\n      <FolioNumber>F.48</FolioNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"Circular stamp with a central figure (possibly a deity or allegorical figure) and surrounding text 'TIMBRE 25c'.\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2255.</Line>\n        <Line>Thomas</Line>\n        <Line>Gonzalez</Line>\n        <Line>=</Line>\n        <Line>Espagnole</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-12-23\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante neuf le Vingt Six Décembre, à</Line>\n          <Line>huit heures trente minutes du matin, <Emphasis type=\"underline\">Devant nous</Emphasis> Jean Felix Benoist</Line>\n          <Line>Lebon, maire de la Ville d'Oran, Algérie, officier de l'Etat civil, sont</Line>\n          <Line>comparus les Sieurs Manuel Gonzales Journaux, âgé de trente un ans, domi-</Line>\n          <Line>cilié demeurant à Oran, rue de Medine, et Advertise Grillo Journa-</Line>\n          <Line>lais, âgé de Trente cinq ans, domicilié et demeurant à Oran, rue de</Line>\n          <Line>Buelin, lesquels parlant français, nous ont déclaré, que le Vingt</Line>\n          <Line>quatre Décembre courant, à deux heures de l'après midi, la nommée</Line>\n          <Line>Thomasa Gonzalez, fille légitime du premier déclarant,</Line>\n          <Line>et Dame Josefa Boteilla, née à Oran, est décédée à</Line>\n          <Line>l'âge de trois jours, au domicile de ses Auteurs, rue de</Line>\n          <Line>medine à Oran ; Et lecture faite du présent Acte de</Line>\n          <Line>décès, les déclarants ont dit ne savoir écrire, nous officier</Line>\n          <Line>de l'Etat civil avons, Seul, Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. F. Delbos</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2256.</Line>\n        <Line>Vicente</Line>\n        <Line>Beltran</Line>\n        <Line>=</Line>\n        <Line>Espagnol.</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1847-12-26\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante neuf, le Vingt Sept Décembre</Line>\n          <Line>à huit heures du matin, <Emphasis type=\"underline\">Devant nous</Emphasis> Jean Felix Benoist</Line>\n          <Line>Lebon, maire de la Ville d'Oran, Algérie, officier de l'Etat civil, sont</Line>\n          <Line>comparus les Sieurs Jose Altiti, portefois, âgé de trente ans, domi-</Line>\n          <Line>cilié demeurant à Oran, place de l'arsenal, et Francisco Lopez,</Line>\n          <Line>cigarettier, âgé de vingt deux ans, domicilié demeurant à Oran, rue de la</Line>\n          <Line>Marine, lesquels parlant français nous ont déclaré, que le Vingt</Line>\n          <Line>six Décembre courant, à trois heures du Soir, le nommé Vicente</Line>\n          <Line>Beltran, natif de Morelda l'Espagne célibataire, profession de voie-</Line>\n          <Line>tierier, est décédé à l'âge de quarante huit Ans, au Son domi-</Line>\n          <Line>cile, plateau de l'arsenal à Oran ; Et lecture faite du présent</Line>\n          <Line>Acte de décès, les Comparants ont dit ne savoir</Line>\n          <Line>écrire, nous officier de l'Etat civil, avons Seul rempli</Line>\n          <Line>cette formalité.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>P. F. Delbos</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/1227ec09caea26db0193359f.png",
+    "sha256": "f68499c3d495ff1b5c026f4edd39b64e4f2b31b010c7712edb34df9f1d598cfa",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.1353,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1bf7784fc9571fe1e35c9fd85d4767c2da86f1b98029416faf446ce364f9be0a",
+    "visual_hash": "b7a50f5bedf4ba4e0fad6cac1460caad531f670286d4c9be839be6496cb7c087",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.45984745799797,
+  "load_seconds": 2.321524416038301,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1269317632,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1211,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "77efab52a36431cb921bd1f6",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0152.jpg",
+    "canvas_id": "ark:/61561/53d8ee7d6c2643151aff6850c0ee2fbf/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-53d8ee7d6c2643151aff6850c0ee2fbf/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-53d8ee7d6c2643151aff6850c0ee2fbf",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "GONZALEZ, THOMASA"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0152.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/77efab52a36431cb921bd1f6.jpg",
+      "sha256": "a57037395eafe5cbcb004fe3a8398a316015889db23beb43b62313f7bd9072aa",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.14003,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a79b03907ad4894ef712e97d6c8de85c7d015b41e56a75c951ba583fe820df39",
+      "visual_hash": "8bd70f8aab6e0f08714b383ab9354438506762ffe01925e4b756731ff3225b26",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "a57037395eafe5cbcb004fe3a8398a316015889db23beb43b62313f7bd9072aa",
+    "bytes": 964708,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/1227ec09caea26db0193359f.png",
+    "page_id": "1227ec09caea26db0193359f",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/77efab52a36431cb921bd1f6.jpg",
+    "crop_sha256": "f68499c3d495ff1b5c026f4edd39b64e4f2b31b010c7712edb34df9f1d598cfa"
+  }
+}

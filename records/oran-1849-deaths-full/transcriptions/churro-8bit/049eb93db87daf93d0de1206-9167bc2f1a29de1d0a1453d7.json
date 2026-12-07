@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b7a6006d8b209ab7ba2f9c2323f23058ab658a986ca901b0700c2e161733489d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "9167bc2f1a29de1d0a1453d7",
+  "page_id": "049eb93db87daf93d0de1206",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Record of deaths from November 1849, Oran.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N.º 768</Line>\n        <Line>Charles Emile</Line>\n        <Line>Geney,</Line>\n        <Line>Français.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-18\">\n        <Paragraph>\n          <Line>Le mil huit cent quarante neuf et le dix neuf Novembre</Line>\n          <Line>à huit heures Vingt cinq minutes du matin ; Devant nous Jean</Line>\n          <Line>Félix Renaud Lebon, Maire de la ville d'oran, officier de l'Etat</Line>\n          <Line>civil, sont comparus, les Sieurs Auguste, Désiré Léopold Squiroli,</Line>\n          <Line>âgé de trente un ans, employé, domicilié à Oran, rue Philippe, et Jacques</Line>\n          <Line>Léopold Ferdinand Thiéry, âgé de Vingt Sept ans, employé et domi-</Line>\n          <Line>cilié à l'hôpital civil d'oran, lesquels nous ont déclaré que le nommé</Line>\n          <Line>Geney, Charles Emile, âgé de huitte cinq ans, originaire de St Germain</Line>\n          <Line>en Laye, Département de Seine et Oise, Sans autres renseignemens,</Line>\n          <Line>est décédé à l'hôpital civil d'Oran, le jour d'hier, dix huit novembre</Line>\n          <Line>courant à trois heures du Soir. Et lecture faite du présent acte</Line>\n          <Line>de décès, les comparants ont Signé avec nous officier de</Line>\n          <Line>l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>A. Squiroli J. Thiéry Le Maire</Line>\n          <Line>F. Pham (Lébon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N.º 769</Line>\n        <Line>Edouard</Line>\n        <Line>Renal,</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-18\">\n        <Paragraph>\n          <Line>Le mil huit cent quarante neuf et le dix neuf Novembre,</Line>\n          <Line>à huit heures et demie du matin ; Devant nous Jean Félix,</Line>\n          <Line>Renaud Lebon, Maire de la ville d'oran, officier de l'Etat civil, sont</Line>\n          <Line>comparus, les Sieurs, Auguste, Désiré Squiroli, âgé de trente un ans</Line>\n          <Line>employé domicilié à Oran rue philippe, et Jacques Léopold Ferdinand</Line>\n          <Line>Thiéry, âgé de Vingt Sept ans, employé et domicilié à l'hôpital</Line>\n          <Line>civil d'oran, lesquels nous ont déclaré que le nommé Renal</Line>\n          <Line>Edouard, âgé de deux ans, Sans autres renseignemens, est décédé à</Line>\n          <Line>l'hôpital civil d'oran, le jour d'hier dix huit novembre, à deux</Line>\n          <Line>heures de l'après midi. Et lecture faite du présent acte de décès</Line>\n          <Line>les comparants ont Signé avec nous officier de l'Etat civil,</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>A Squiroli J. Thiéry Le Maire</Line>\n          <Line>F. Pham (Lébon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/049eb93db87daf93d0de1206.png",
+    "sha256": "b7a6006d8b209ab7ba2f9c2323f23058ab658a986ca901b0700c2e161733489d",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.108582,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "2e63ffaeaeb0eac2e4d38344caf6aa5fd61d1e14976404d4933645df90f7f852",
+    "visual_hash": "d91570b8a27ebc4a7eae2c41c84b50a61d758c63fca517ed8d6e658b95bcc42e",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.21525524999015,
+  "load_seconds": 2.073899583017919,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1919008768,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1004,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "9c1684ef8155da63e9cd2a10",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0242.jpg",
+    "canvas_id": "ark:/61561/dfcc253566a260ee2ae7cdb95537ff41/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-dfcc253566a260ee2ae7cdb95537ff41/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-dfcc253566a260ee2ae7cdb95537ff41",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BECKMANN, HENRY"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0242.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/9c1684ef8155da63e9cd2a10.jpg",
+      "sha256": "5fdf6d3ff816fb774efda009ac3cb18171b9b40a1bca2e5c695e5620093c7e5f",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.087906,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "524c8a738673128c35aafee7228f7b8005c18cb579d93d3a8fef8f400ab93232",
+      "visual_hash": "931855c949b9f79abf09db7b75ad38fc5f3e268076552d1ff063769b833a9260",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5fdf6d3ff816fb774efda009ac3cb18171b9b40a1bca2e5c695e5620093c7e5f",
+    "bytes": 998672,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/049eb93db87daf93d0de1206.png",
+    "page_id": "049eb93db87daf93d0de1206",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/9c1684ef8155da63e9cd2a10.jpg",
+    "crop_sha256": "b7a6006d8b209ab7ba2f9c2323f23058ab658a986ca901b0700c2e161733489d"
+  }
+}

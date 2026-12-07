@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "bba2b418ec40b1265cf70d8ce5e6a9315cc444e2416e16b25065df0ba9190af0",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d81d5c3f916f7a4b22d3705b",
+  "page_id": "9e1d8cc31ecab93cce05fca1",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Ink on paper.</PhysicalDescription>\n    <Description>Two entries from a notarial or administrative register from D'Oran, Algeria, dated October 1841. The first entry concerns a declaration by soldiers. The second entry concerns a death declaration.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <FolioNumber>111</FolioNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"Circular stamp: TIMBRE 25c with a central figure and scales.\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 435</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1841-10-31\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf et trente un octobre à</Line>\n          <Line>une heure et un quart du soir, Devant nous Jean felix benaïr</Line>\n          <Line>Lebon Maire de la ville D'oran (Algérie) officier de l'état civil,</Line>\n          <Line>sont comparus les nommés Antoine Renucci âgé de vingt cinq</Line>\n          <Line>ans, sergent infirmier major à l'hospital militaire D'oran</Line>\n          <Line>et George Victor Bonastre âgé de vingt quatre ans, Casporal</Line>\n          <Line>infirmier major au dit hospital militaire, tous deux y</Line>\n          <Line>Demeurant. Lesquels nous ont déclaré que le nommé Louis</Line>\n          <Line>Barrat, âgé de vingt neuf ans, pionier de Compagnie de discipline né à Champagnac (Cantal)</Line>\n          <Line>fils de Martin et de Marie anne soulier, est Décédé hier</Line>\n          <Line>soir à sept heures à l'hospital susdit. Et lecture faite</Line>\n          <Line>du présent acte de décès, les déclarants ont signé avec</Line>\n          <Line>nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. J. Lelarge</Line>\n          <Line>Le Maire</Line>\n          <Line>Bonnet</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 436</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1841-10-31\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le trente un octobre</Line>\n          <Line>à une heure et demie de relevée, Devant nous Jean felix</Line>\n          <Line>Renault Lebon Maire de la ville D'oran (Algérie) officier</Line>\n          <Line>de l'état Civil; sont comparus les nommés Antoine</Line>\n          <Line>Renucci âgé de vingt cinq ans, sergent infirmier major</Line>\n          <Line>à l'hospital militaire, et George Victor Bonastre âgé de</Line>\n          <Line>Vingt quatre ans Casporal infirmier major au dit hospital</Line>\n          <Line>tous deux y demeurant lesquels nous ont déclaré que le nommé</Line>\n          <Line>Jacques Lafouzcade âgé de vingt Deux ans, Chasseur</Line>\n          <Line>de Deuxième Classe au quatrième Escadron du Deuxième régiment</Line>\n          <Line>de Chasseurs d'Afrique né à Serignac Barn et Garonne fils</Line>\n          <Line>de Joseph et Jacquette Busquet, est Décédé hier trente octobre au</Line>\n          <Line>susdit hospital militaire à l'heure de Midi; Et lecture faite du</Line>\n          <Line>présent acte de décès, les déclarants ont signé avec nous officier</Line>\n          <Line>de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. J. Lelarge</Line>\n          <Line>Le Maire</Line>\n          <Line>Bonnet</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/9e1d8cc31ecab93cce05fca1.png",
+    "sha256": "bba2b418ec40b1265cf70d8ce5e6a9315cc444e2416e16b25065df0ba9190af0",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.169434,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "58a229adda04f42a062be591d8dde4d78d123dc6702490738f056583c1157331",
+    "visual_hash": "832fe2ee581158835972325c51fd905ed8f67fff9f1688170fbd7014ba1fc6e5",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.8810891250032,
+  "load_seconds": 1.9293477920000441,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 941637632,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1036,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6ab374a74d7ef6ed8ecbd14f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0158.jpg",
+    "canvas_id": "ark:/61561/b04f21fc5dcb5fdfcdf5e53f89cf4455/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b04f21fc5dcb5fdfcdf5e53f89cf4455/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b04f21fc5dcb5fdfcdf5e53f89cf4455",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BARRAT, LOUIS"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0158.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/6ab374a74d7ef6ed8ecbd14f.jpg",
+      "sha256": "c91d856ad3b7d29dbc5b035499bc12a732e8653f4714d9e8179b4ef443626e0d",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.141464,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "03ccb947f85f50fa7014900c4f11fe1be57eca874b1bc8101beffa545db5da83",
+      "visual_hash": "ffbebaed0e47e93d9b584f4a74ce12704417f4972dfcfc1e0b105ce5d3d3f5bc",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c91d856ad3b7d29dbc5b035499bc12a732e8653f4714d9e8179b4ef443626e0d",
+    "bytes": 1137400,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/9e1d8cc31ecab93cce05fca1.png",
+    "page_id": "9e1d8cc31ecab93cce05fca1",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/6ab374a74d7ef6ed8ecbd14f.jpg",
+    "crop_sha256": "bba2b418ec40b1265cf70d8ce5e6a9315cc444e2416e16b25065df0ba9190af0"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "51a8352c73a7f421cc9c000c994d081c13b5e2e1494a8fcb8110d8638e606aaa",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "daf6026caff9ace109619899",
+  "page_id": "54983c614ce0c721b460d716",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from 1859, likely from Paris, detailing the declaration of marriage and the subsequent registration.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>er. 1475.</Line>\n        <Line>Don</Line>\n        <Line>Esperanza</Line>\n        <Line>Lloret</Line>\n        <Line>=</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-09\">\n        <Paragraph>\n          <Line>L’an mil huit Cent quarante neuf, les vingt</Line>\n          <Line>neuf Octobre, à huit heures cinquante minutes du</Line>\n          <Line>matin, devant nous Jean Felix Renaud (Rebon) maire</Line>\n          <Line>de la ville d’Oran (Algérie) officier de l’état civil</Line>\n          <Line>Sont comparus, les Sieurs Miguel Floret, âgé de</Line>\n          <Line>quarante ans, journalier, domicilié et demeurant à</Line>\n          <Line>Oran, rue de la Mairie; et Francisco Lopez, âgé</Line>\n          <Line>de vingt un ans, Cigareur, domicilié et demeurant</Line>\n          <Line>à Oran, rue d’Orléans; lesquels, parant par la</Line>\n          <Line>main ont déclaré, qu’ainsi Vingt huit Octobre</Line>\n          <Line>à onze heures du matin la nommée Esperanza</Line>\n          <Line>Floret, née à Larida, (Espagne) fille légitime</Line>\n          <Line>du premier déclarant et de danoise Josefa Floret,</Line>\n          <Line>âgée de trente ans, Sans profession, Son épouse</Line>\n          <Line>est décédée au domicile de ses parents et mère à</Line>\n          <Line>l’âge de neuf ans. Et lecture faite des preuves</Line>\n          <Line>aux dits déclarants, les déclarans ont dit n’avoir</Line>\n          <Line>connu nous officier de l’état civil avoir signé</Line>\n          <Line>Le Mari</Line>\n          <Line>J F Renaud (Rebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1476.</Line>\n        <Line>Don</Line>\n        <Line>Josefa</Line>\n        <Line>Martinez</Line>\n        <Line>P. Lardil</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-18\">\n        <Paragraph>\n          <Line>L’an mil huit Cent quarante neuf et le</Line>\n          <Line>Vingt huit Octobre à neuf heures du matin, devant nous</Line>\n          <Line>Jean Felix Renaud Rebon, Maire de la Ville d’Oran,</Line>\n          <Line>l’Algérie) officier de l’état civil, Sont comparus, les Sieurs</Line>\n          <Line>Napolitè Lomnain, Propriétaire âgé de vingt sept</Line>\n          <Line>ans, demeurant à la ferme du Général Reire près d’Oran,</Line>\n          <Line>et le Sr Edouard Riva, âgé de vingt un ans accomplis,</Line>\n          <Line>Commis Courtier, demeurant à Oran, Rue</Line>\n          <Line>Mont Chabor, lesquels ont déclaré que la nommée</Line>\n          <Line>Josefa Martinez Native de Carthagène (Espagne)</Line>\n          <Line>fille d’Antonio Martinez et de Catalina Gomez, Epouse</Line>\n          <Line>de Francisco Lardil, Nativé de Carthagène âgé de quarante</Line>\n          <Line>et deux ans, fermier, demeurant à la campagne du Génie</Line>\n          <Line>Arive ci dessus désignée, est décédée hier à huit heures</Line>\n          <Line>du soir au domicile conjugal à l’âge de quarante trois ans. Et</Line>\n          <Line>lecture faite du présent acte déclarés, les Déclarants</Line>\n          <Line>ont signé avec nous officier de l’état civil, Le Mari</Line>\n          <Line>J F Renaud (Rebon)</Line>\n          <Line>Ed Riva</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/54983c614ce0c721b460d716.png",
+    "sha256": "51a8352c73a7f421cc9c000c994d081c13b5e2e1494a8fcb8110d8638e606aaa",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.209686,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "2bec51b54b02ea9a248a023e75140c24bf75d63fafdf4a3a4be9a0661bc291f4",
+    "visual_hash": "3667f76b7b22be52e16ce2132adfb7c2f2c5a7d71aeb3840f6cf4adea8f78a7d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.076331999967806,
+  "load_seconds": 2.0579457500134595,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2321334272,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1169,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "338e5ea420cfecf10bb01027",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0427.jpg",
+    "canvas_id": "ark:/61561/ed2cf0cad9c54133c3c0fd7e71b65357/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ed2cf0cad9c54133c3c0fd7e71b65357/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ed2cf0cad9c54133c3c0fd7e71b65357",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "MARTINEZ, JOSEFA"
+    },
+    "declared_width": 4305,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0427.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4305,
+    "info_height": 3168,
+    "width": 4305,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/338e5ea420cfecf10bb01027.jpg",
+      "sha256": "65093aa4e326bd3242171b91000a058f296996df9a502187910c22299cf5e5cc",
+      "width": 4305,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.201035,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "eac4bb8df8360026f05c099b33cbba9258f5f4d433bf0bed27c52401acfe7667",
+      "visual_hash": "eade0e26f4d0c756c84e01219d1d585477f54d74ade816ab9675d6bbbf48d176",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "65093aa4e326bd3242171b91000a058f296996df9a502187910c22299cf5e5cc",
+    "bytes": 1248924,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/54983c614ce0c721b460d716.png",
+    "page_id": "54983c614ce0c721b460d716",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/338e5ea420cfecf10bb01027.jpg",
+    "crop_sha256": "51a8352c73a7f421cc9c000c994d081c13b5e2e1494a8fcb8110d8638e606aaa"
+  }
+}

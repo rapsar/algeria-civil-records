@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "bc82371611ea2308a1eb6f5884a5296759bb35453146dc91a6aedc0630e51017",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2600017212eb9793a7ed1d51",
+  "page_id": "959a71cd66f93510a20f5e64",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book. Page 157.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>157</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 618</Line>\n        <Line>Jeann Augustin</Line>\n        <Line>David</Line>\n        <Line>François</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c J. D. S. ET. NAT. ORAN\"/>\n      <RecordEntry date=\"1857-11-05\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, en le dix novembre à huit heures du matin, Devant</Line>\n          <Line>Nous Jean Felix Renard lebon encaisse de la Ville d'Oran (Algérie) officier de l'Etat-</Line>\n          <Line>civil, Sous comparses les Sieurs Georges Victor Donatze, agé de Vingt quatre ans</Line>\n          <Line>Caporal Infirmer Major à l'hôpital Militaire d'Oran, &amp; Charles Robert agé de</Line>\n          <Line>Vingt cinq ans Caporal Infirmer Major au dit hôpital, tous deux demeurant</Line>\n          <Line>lesquels nous ont déclaré que le nommé Jean Augustin David, Bas-</Line>\n          <Line>seur de deuxième classe au deuxième régiment de Chasseurs d'Afrique qua-</Line>\n          <Line>trième escadron, Fils naturel de Marie Jeanne David, née le</Line>\n          <Line>Vingt deux Janvier Mil huit cent Vingt Sept à Paris Canton en dit député-</Line>\n          <Line>ment de la Seine, est décédé à l'hôpital Militaire d'Oran le Jeudi</Line>\n          <Line>d'hier Cinq novembre courant à Sept heures du matin &amp; ledit onze huit du</Line>\n          <Line>présent acte de décès, les Comparans ont Signé avec nous Officiers de</Line>\n          <Line>l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>F. J. Hugues (Cébron)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 619</Line>\n        <Line>Jeann</Line>\n        <Line>Laborie</Line>\n        <Line>François</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-11-05\">\n        <Paragraph>\n          <Line>Dans mil huit cent quarante neuf, le Cinq novembre à huit heures Cinq</Line>\n          <Line>minutes du matin, Devant Nous Jean Felix Renard lebon encaisse de la Ville d'Oran</Line>\n          <Line>(Algérie) Officier de l'Etat-civil, Sous comparses les Sieurs Georges Victor Donatze agé</Line>\n          <Line>de Vingt quatre ans Caporal Infirmer Major à l'hôpital militaire d'Oran et Charles</Line>\n          <Line>Robert agé de Vingt cinq ans Caporal Infirmer Major au dit hôpital tous deux</Line>\n          <Line>demeurant, lesquels nous ont déclaré que le nommé Jean Laborie, est</Line>\n          <Line>Militaire au cinquante Sixième Régiment d'Infanterie de ligne, fils de Pierre</Line>\n          <Line>et de Anne Marie Laborie née le dix Sept Mars mil huit cent Vingt quatre</Line>\n          <Line>à Montrebleau canton dudit Département du Eure, et Sœurne, est décédé à l'hôpital</Line>\n          <Line>Militaire d'Oran le jour d'hier Cinq novembre courant à quatre heures du matin</Line>\n          <Line>et la lecture faite du présent acte de décès les comparans ont Signé avec nous Officiers</Line>\n          <Line>de l'Etat civil. (Approuvé le notaire seul)</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>F. J. Hugues (Cébron)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/959a71cd66f93510a20f5e64.png",
+    "sha256": "bc82371611ea2308a1eb6f5884a5296759bb35453146dc91a6aedc0630e51017",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.151062,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "184542c2a1e276f17083fe23675565bd2f20ed4b4f9a25ad5189d901ee6a1a05",
+    "visual_hash": "d7894e19622dd7922d077562827a842e19016a571a7bb94248783fb346075d46",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 42.59072420798475,
+  "load_seconds": 2.0950424160109833,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2069299200,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1116,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "6cf5aec61d080e354017077d",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0204.jpg",
+    "canvas_id": "ark:/61561/80af861c0a634cae63405fab14ed1c55/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-80af861c0a634cae63405fab14ed1c55/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-80af861c0a634cae63405fab14ed1c55",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "LABORIE, JEAN"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0204.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/6cf5aec61d080e354017077d.jpg",
+      "sha256": "199e231d6f3461700a727f024a803f1b1d1f9804369f2fd03430a8588314a282",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.164078,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c90d0374dd8645383b5f2c54c862708298e668a545c2d9759e5ac3735c0017d9",
+      "visual_hash": "4933bbc0bc782ecb67919e9e0dafac57fe059d311573d6bb781d15664dc41938",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "199e231d6f3461700a727f024a803f1b1d1f9804369f2fd03430a8588314a282",
+    "bytes": 1142879,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/959a71cd66f93510a20f5e64.png",
+    "page_id": "959a71cd66f93510a20f5e64",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4311,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/6cf5aec61d080e354017077d.jpg",
+    "crop_sha256": "bc82371611ea2308a1eb6f5884a5296759bb35453146dc91a6aedc0630e51017"
+  }
+}

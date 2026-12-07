@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "825de88465c5d8e8cac0509733c5d820ad10e3bcb9ede4e5e8e43b5fc2a480ff",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "315fa8f5962bb64eaae54337",
+  "page_id": "35e17eeec8dad2acc25d8faa",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Page 14 of a larger volume.</PhysicalDescription>\n    <Description>Record of two marriage declarations from Oran, Algeria, dated December 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>14</PageNumber>\n      <FolioNumber>f. 73.</FolioNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"Circular stamp: TIMBRE 25c with central figure and text 'REPUBLIQUE FRANCAISE'\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 2123.</Line>\n        <Line>Jean Baptiste</Line>\n        <Line>Théodore</Line>\n        <Line>Guerbois</Line>\n        <Line>Approuvé la</Line>\n        <Line>retour d'un motuel</Line>\n        <Line>J. P. Renaud (Cabo)</Line>\n        <Line>frères</Line>\n        <Line>N. 2124.</Line>\n        <Line>Mariana</Line>\n        <Line>Navarro</Line>\n        <Line>Epouse de</Line>\n        <Line>Jph Estève.</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-12-08\">\n        <Paragraph>\n          <Line>L'Un mil huit Cent quarante Neuf le trois Décembre</Line>\n          <Line>à trois heures du soir, devant nous Jean Jules Renard Lebon,</Line>\n          <Line>Maire de la Ville d'Oran, Algérie, officier de l'Etat civil, sont</Line>\n          <Line>comparus les 1<Above><Emphasis type=\"underline\">er</Emphasis></Above> lieux prédécesseur Geault Joseph Major âgé de</Line>\n          <Line>Vingt six ans, domicilié à Oran, à l'hôpital mi-</Line>\n          <Line>litaire d'Oran, et Louis Gauché, Soldat de première classe,</Line>\n          <Line>âgé de Vingt six ans, domicilié au même</Line>\n          <Line>lieu que le précédent, lesquels nous ont déclaré que le nommé</Line>\n          <Line>Jean Baptiste Théodore Guerbois, pionnier à la première</Line>\n          <Line>Compagnie des pionniers de discipline, fils légitime de Jean Baptiste</Line>\n          <Line>Guerbois et de Mme Jeanne Angélique Dionot, née Gommeout</Line>\n          <Line>Seine et Oise, est décédé à l'âge de vingt sept ans, le seize Octobre dernier à</Line>\n          <Line>Dix heures du matin, à l'hôpital militaire d'Oran ; Et l'utile fait du présent acte</Line>\n          <Line>de décès, les comparants ont signé avec nous officier de l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Jean Baptiste Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1848-12-08\">\n        <Paragraph>\n          <Line>L'Un mil huit Cent quarante Neuf le quatre Décembre</Line>\n          <Line>à huit heures du matin, devant nous Jean Jules Renard</Line>\n          <Line>Lebon, Maire de la Ville d'Oran / Algérie / officier de l'Etat Civil</Line>\n          <Line>sont comparus les lieux Estève Navarro, Journalier, âgé de trente</Line>\n          <Line>ans, domicilié à Oran, rue de l'Abattoir, et Vivante</Line>\n          <Line>Sanchez, Journalier âgé de Vingt cinq ans, domicilié à Oran</Line>\n          <Line>au même lieu que le précédent, lesquels parlant français,</Line>\n          <Line>nous ont déclaré que la nommée Mariana Navarro</Line>\n          <Line>Originaire de Morleda / Espagne / Epouse de légitime de Jo-</Line>\n          <Line>seph Weir, est décédée à l'âge de quarante deux ans,</Line>\n          <Line>hier trois Décembre courant à quatre heures du soir, au domici-</Line>\n          <Line>lile conjugal, rue de la Marine à Oran. Et l'utile fait du</Line>\n          <Line>présent acte de décès, les comparants ont déclaré ne savoir</Line>\n          <Line>rien, nous officier de l'Etat civil avons suel Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. P. Renaud (Cabo)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/35e17eeec8dad2acc25d8faa.png",
+    "sha256": "825de88465c5d8e8cac0509733c5d820ad10e3bcb9ede4e5e8e43b5fc2a480ff",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.183395,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "5558b9145afaae838391b3860d42dbaa57978d724fdd83d875f79cb46b1ccb17",
+    "visual_hash": "6b6bae7e64f53631c498ab5e11f8b7c7c23d716fb832f8c5a486cc1cfc2711be",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.34110675001284,
+  "load_seconds": 2.443307999987155,
+  "peak_mlx_bytes": 6067199802,
+  "process_peak_rss_bytes": 1487306752,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1189,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "4febb60d27ea90cad604c2b9",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0117.jpg",
+    "canvas_id": "ark:/61561/aa91902cd3b585830a6a7d979dbe2c2b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-aa91902cd3b585830a6a7d979dbe2c2b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-aa91902cd3b585830a6a7d979dbe2c2b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "NAVARRO, MARIANA"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0117.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/4febb60d27ea90cad604c2b9.jpg",
+      "sha256": "dc073ffb47074518cff7cfa20bb87e0a7da59968e1b19f77318a1051baf7798a",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.170715,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "918393be3e788ad25dba5c53608d9b1058fd18a1b2b0878dbe76d7ab6baf65ef",
+      "visual_hash": "a9543cf80dd56a3392dc8ef1a27fcd06ec7867ac6cd1d1e2538aa4e3ca272c23",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "dc073ffb47074518cff7cfa20bb87e0a7da59968e1b19f77318a1051baf7798a",
+    "bytes": 1099727,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/35e17eeec8dad2acc25d8faa.png",
+    "page_id": "35e17eeec8dad2acc25d8faa",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/4febb60d27ea90cad604c2b9.jpg",
+    "crop_sha256": "825de88465c5d8e8cac0509733c5d820ad10e3bcb9ede4e5e8e43b5fc2a480ff"
+  }
+}

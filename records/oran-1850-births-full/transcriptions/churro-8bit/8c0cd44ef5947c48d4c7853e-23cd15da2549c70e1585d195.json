@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b106b48d70ac431625ba25c0a5f48c262ca043cb39c5291adec987b862eaaba3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "23cd15da2549c70e1585d195",
+  "page_id": "8c0cd44ef5947c48d4c7853e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of marriage applications from Algérie, dated 1855.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 604.</Line>\n        <Line>Maria</Line>\n        <Line>Rosalie</Line>\n        <Line>Gomez</Line>\n        <Line>Espagnole.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1855-04-03\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le trois Avril à deux</Line>\n          <Line>heures et demie, devant nous Jean filip Renard, Libraire</Line>\n          <Line>et Chevalier de la Légion d'honneur, maire de la ville d'Oran (Algérie)</Line>\n          <Line>officier de l'état civil, est comparue la nommée Theresa</Line>\n          <Line>Garcia, née de Maradias (province de Alicante, Espagne) jeune fille</Line>\n          <Line>âgée de vingt deux ans, domiciliée et résidant à la maison de</Line>\n          <Line>Marguetaki, Laubourg d'Oran, laquelle secrétaire de la maison</Line>\n          <Line>de Jean Vlas à Cinq heures du matin ; La nommée</Line>\n          <Line>Maria Josepha Gomez, née de Nicolas Linares, domiciliée et</Line>\n          <Line>demeurant à la maison de Marguetaki, est accompagnée en sa</Line>\n          <Line>présence d'un enfant de sexe féminin, qui n'est pas encore</Line>\n          <Line>depuis un mois et augure de faire donner les preuves de</Line>\n          <Line>Maria Rosalie, en présence de la notaire et de ses présents</Line>\n          <Line>en Jean Antonio Jind, journalier, âgé de vingt huit ans, et Belascoy</Line>\n          <Line>Martinez, journalier, âgé de quarante deux ans ; tous les deux</Line>\n          <Line>demeurant à la maison de Marguetaki, et dite</Line>\n          <Line>Aletta Lule, sa primeur de la maison Gomez, les Comparans</Line>\n          <Line>ont dit consentir, nous officier de l'état civil avons signé</Line>\n          <Line>le present manuscrit à la présente en cette manière</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>M Valentin</Line>\n          <Line>J F Renaud Chebrey</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 605.</Line>\n        <Line>Jeanne</Line>\n        <Line>Melanie</Line>\n        <Line>française</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1855-04-03\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le trois Avril à deux heures de l'après midi,</Line>\n          <Line>devant nous Jean filip Renard, Libraire de la Légion d'honneur, maire</Line>\n          <Line>de la ville d'Oran officier de l'état civil et comparue la jeune Auguste</Line>\n          <Line>Isidore Squirli, âgée de trente huit ans, employée à l'hôpital civil d'Oran,</Line>\n          <Line>domiciliée et demeurant rue Philippe, lequel nous a déclaré qu'elle</Line>\n          <Line>avait donné à ce jour deux enfants, un garçon et une fille, et que</Line>\n          <Line>le premier a été adopté par le sieur et la dame Victor</Line>\n          <Line>Charles Alexandre Jeanson, colon, et la seconde par le sieur et la dame</Line>\n          <Line>François Hazard, son épouse, sans profession, demeurant</Line>\n          <Line>ensemble au village d'Alfahoussif (Sage) et demeurant rue</Line>\n          <Line>du sieur et de la dame (nom inscrit) qui nous ont présenté l'acte de mariage</Line>\n          <Line>de Jeanne Melanie, en présence de la notaire et de ses présents</Line>\n          <Line>en Jean Louis Bernard, entrepreneur de pompes</Line>\n          <Line>funèbres, âgé de vingt huit ans, domicilié et demeurant à Oran rue</Line>\n          <Line>Philippe, et Moussine Valensin, interprète en cette maison, âgé</Line>\n          <Line>de vingt trois ans, domicilié et demeurant à Oran rue napoléon, à la</Line>\n          <Line>suite de présent acte, les Comparans ont signé avec nous officier de</Line>\n          <Line>l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>M Valentin</Line>\n          <Line>J F Renaud Chebrey</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/8c0cd44ef5947c48d4c7853e.png",
+    "sha256": "b106b48d70ac431625ba25c0a5f48c262ca043cb39c5291adec987b862eaaba3",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.09021,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "81a81db458cdc1de039758477cc1ba31724b08f3f4cb1f289f79161b0d605984",
+    "visual_hash": "337c820e5c942ec481ac78efde31fe72d05d94e8b8f5448bcd0758cbc08240ff",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.65094400000089,
+  "load_seconds": 2.2155540410021786,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 2460958720,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1269,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2c98cdb05df85f23a88cbfb5",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0033.jpg",
+    "canvas_id": "ark:/61561/fca7a0acc0e3aab7ab45e046cd9e8e59/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-fca7a0acc0e3aab7ab45e046cd9e8e59/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-fca7a0acc0e3aab7ab45e046cd9e8e59",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "GOMEZ, MARIA, ROSALIA"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0033.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/2c98cdb05df85f23a88cbfb5.jpg",
+      "sha256": "2b60456146c964c09db0ee41f2d74e43d0e367fd00b28a0e4f308989f393b2f7",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.076126,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e7b2dc7d95461c0ba208f3f673511f6cd4f0453a88281cc2f96f6633e15d5425",
+      "visual_hash": "a271174171b1da2803425edb6da837b18378904c6d7e6ad125c8510f75ed310b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2b60456146c964c09db0ee41f2d74e43d0e367fd00b28a0e4f308989f393b2f7",
+    "bytes": 885496,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/8c0cd44ef5947c48d4c7853e.png",
+    "page_id": "8c0cd44ef5947c48d4c7853e",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2321,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/2c98cdb05df85f23a88cbfb5.jpg",
+    "crop_sha256": "b106b48d70ac431625ba25c0a5f48c262ca043cb39c5291adec987b862eaaba3"
+  }
+}

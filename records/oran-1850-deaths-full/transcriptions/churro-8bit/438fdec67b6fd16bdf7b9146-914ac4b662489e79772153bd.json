@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d16a10b41a830040067ca2962a199bda715a3486441ffcbc77690eac49952d1a",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "914ac4b662489e79772153bd",
+  "page_id": "438fdec67b6fd16bdf7b9146",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Notarial records from Oran, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry date=\"1858-11-21\">\n        <Heading type=\"other\">\n          <Line>N.º 1211</Line>\n        </Heading>\n        <Paragraph>\n          <Line>franisea Aras</Line>\n          <Line>Epouse Burgos</Line>\n          <Line>Espagnole</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'au mil huit Cent cinquante le Vingt un No-</Line>\n          <Line>vembre à Dix heures du matin, Devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et Officier</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés José Mançanérès, âgé de Vingt Six</Line>\n          <Line>ans, domicilié et demeurant à Oran, Plateau</Line>\n          <Line>de l'Arsenal, et Miguel Argudo, âgé de Trente</Line>\n          <Line>huit ans, domicilié et demeurant à Narquen-</Line>\n          <Line>tab, faubourg d'Oran, tous deux Journaliers,</Line>\n          <Line>lesquels nous ont déclaré que la nommée</Line>\n          <Line>franisea Aras Epouse Burgos Silverre,</Line>\n          <Line>âgée de Dix huit ans, natale d'Orchuela (Espagne)</Line>\n          <Line>domiciliée et demeurant au Plateau de l'Arsenal</Line>\n          <Line>avec Son Epoux, est décédée hier Vingt courant à neuf</Line>\n          <Line>heures du Soir au Domicile conjugal. Lecture</Line>\n          <Line>faite, les comparants ayant dit ne savoir Signer</Line>\n          <Line>nous officier de l'Etat civil avons Signé</Line>\n          <Line>avec l'Interprète</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>W. Delaunay</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1858-11-21\">\n        <Heading type=\"other\">\n          <Line>N.º 1212</Line>\n        </Heading>\n        <Paragraph>\n          <Line>Maria Argudo</Line>\n          <Line>=</Line>\n          <Line>Espagnole</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'au mil huit Cent cinquante, le Vingt un No-</Line>\n          <Line>vembre, à Vingt heures du Matin, devant nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire et d'Officier de</Line>\n          <Line>l'Etat civil de la Ville d'Oran, sont comparus les nom-</Line>\n          <Line>més Miguel Argudo, âgé de Trente huit ans, domicilié</Line>\n          <Line>et demeurant à Narquen tab faubourg d'Oran, et José</Line>\n          <Line>Mançanérès, âgé de Vingt Six ans, domicilié et demeu-</Line>\n          <Line>rant à Oran, Plateau de l'Arsenal, tous deux Journa-</Line>\n          <Line>liers, lesquels nous ont déclaré que la nommée Maria</Line>\n          <Line>Argudo, âgée de quatre ans, natale de</Line>\n          <Line>Benissa (Espagne), fille de Miguel, premier</Line>\n          <Line>déclarant et de Dionisia Frances, Son Epouse</Line>\n          <Line>demeurant avec lui, est décédée hier Vingt</Line>\n          <Line>courant à cinq heures du Soir au Domicile de</Line>\n          <Line>ses Auteurs, Sardésigné. Lecture faite, les</Line>\n          <Line>Comparants ayant dit ne savoir Signer, nous</Line>\n          <Line>Officier de l'Etat civil avons Signé avec l'In-</Line>\n          <Line>terprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>W. Delaunay</Line>\n          <Line>Edouard</Line>\n          <Line>Lieut.</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/438fdec67b6fd16bdf7b9146.png",
+    "sha256": "d16a10b41a830040067ca2962a199bda715a3486441ffcbc77690eac49952d1a",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.167831,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "adddc7ff2fb2a2f05962af042d8a19287d7e93639bdb5a68c6289eb1478867c3",
+    "visual_hash": "49fe157a239384c71af34023b244919aa3d8b42423584b4161187e18241fa828",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.81892616703408,
+  "load_seconds": 2.197525625000708,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2303541248,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1183,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "bb9384e769385775107bbfda",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0650.jpg",
+    "canvas_id": "ark:/61561/d73c450d5e9346d43d222b925edd06b3/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-d73c450d5e9346d43d222b925edd06b3/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-d73c450d5e9346d43d222b925edd06b3",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "ARGUDO, MARIA"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0650.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/bb9384e769385775107bbfda.jpg",
+      "sha256": "fc577eefe4353af652acff23af45659e7b2b9e57f0feb382a81e66a80e7b16ea",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.158157,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "3274e07cdff1ad950906b0b1f74ba0e05e9aecf913ef2ae9999659cd19a4a566",
+      "visual_hash": "ea23a9cd171299a5d1b60db40d3a842cd95b4f52e7e258fd417c130d8449965d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fc577eefe4353af652acff23af45659e7b2b9e57f0feb382a81e66a80e7b16ea",
+    "bytes": 1218530,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/438fdec67b6fd16bdf7b9146.png",
+    "page_id": "438fdec67b6fd16bdf7b9146",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/bb9384e769385775107bbfda.jpg",
+    "crop_sha256": "d16a10b41a830040067ca2962a199bda715a3486441ffcbc77690eac49952d1a"
+  }
+}

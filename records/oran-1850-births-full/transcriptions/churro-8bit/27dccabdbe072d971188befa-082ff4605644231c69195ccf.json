@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "147d3e7ffacbe4122c9792af784c3f154d21fa28628aeb4bd63cf92675d2d31e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "082ff4605644231c69195ccf",
+  "page_id": "27dccabdbe072d971188befa",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, page 51.</PhysicalDescription>\n    <Description>Two marriage declarations recorded in Oran, Algeria, on February 21, 1891.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>51</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 191</Line>\n        <Line>Joseph</Line>\n        <Line>Sinino</Line>\n        <Line>Prôtille</Line>\n      </MarginalNote>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <RecordEntry date=\"1891-02-21\">\n        <Paragraph>\n          <Line>L'au mis huit et cinquante huit jours à quinze heures</Line>\n          <Line>au tribunal de la justice de paix de la ville d'Oran</Line>\n          <Line>Algérie, devant le maire de la ville d'Oran</Line>\n          <Line>Algerie, officier de l'état civil, est comparu le sieur Paul</Line>\n          <Line>Sinino, portefeuille, âgé de trente trois ans, domicilié et demeurant</Line>\n          <Line>à Oran rue du Mustapha Témâït, lequel nous a déclaré que</Line>\n          <Line>vingt et un jours courant, à dix heures du soir, il est né dans la</Line>\n          <Line>septante maison d'un seul inconnu, qu'il nommera de</Line>\n          <Line>déclarant et de dame Chubba Tchou, âgé de vingt et un ans,</Line>\n          <Line>sans profession, son épouse légitime demeurant avec lui, il</Line>\n          <Line>déclare avoir deux enfants, l'un Jean de Jeanne de Joseph, en</Line>\n          <Line>présentation et déclarations faites en présence des parents</Line>\n          <Line>Abraham</Line>\n          <Line>gigé, cordonnier, âgé de vingt ans, domicilié et demeurant</Line>\n          <Line>en même maison que le déclarant, et Abraham Cohen, le</Line>\n          <Line>porteur d'eau, âgé de trente cinq ans, domicilié et demeurant</Line>\n          <Line>à Oran, rue de Wagrand, Citoyen faites en présence dudit</Line>\n          <Line>de maisons, les Comparants par la dame Francoise Salas</Line>\n          <Line>ne savais écrire à l'exception du premier témoin qui a signé</Line>\n          <Line>avec nous officier de l'état civil.</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Ramey (Delbous)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 192.</Line>\n        <Line>Francisco</Line>\n        <Line>Pascual.</Line>\n        <Line>Epanger.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1891-02-21\">\n        <Paragraph>\n          <Line>L'au mis huit et cinquante huit jours à quinze heures du soir, à</Line>\n          <Line>Oran, devant le maire de la ville d'Oran, algérie, officier de l'état civil, est comparu le</Line>\n          <Line>sieur Francisco Pascual, journalier, âgé de trente sept ans, domicilié</Line>\n          <Line>et demeurant à la mosquée de St Barquemate, faubourg d'Oran, lequel nous</Line>\n          <Line>a déclaré que le jour d'hier, vingt et un jours courant à onze heures et demie</Line>\n          <Line>du soir, il est né dans son habitation un enfant du sexe masculin et âgé de</Line>\n          <Line>trente ans, sans profession, son épouse légitime, demeurant avec</Line>\n          <Line>lui, il déclare vouloir donner à l'enfant le prénom de Francisco,</Line>\n          <Line>en présentation et déclarations faites en présence des parents</Line>\n          <Line>Antonio Egea, journalier, âgé de trente six ans, et Luiton</Line>\n          <Line>Perez, journalier, âgé de vingt et un ans, tous deux domiciliés</Line>\n          <Line>et demeurant à la mosquée de St Barquemate, faubourg d'Oran</Line>\n          <Line>Les déclarations faites en présence d'un témoin de maîtrise</Line>\n          <Line>les Comparants ont dit ne savoir écrire, nous officier de l'état</Line>\n          <Line>civil avons signé avec le sieur Joseph Salas, interprète en cette</Line>\n          <Line>mairie</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Ramey (Delbous)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/27dccabdbe072d971188befa.png",
+    "sha256": "147d3e7ffacbe4122c9792af784c3f154d21fa28628aeb4bd63cf92675d2d31e",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.160599,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f42f9fb34da1584dbdf9a28d7f5eed04cc7078f7dfe236653fed7d048797f5f5",
+    "visual_hash": "1400c6a5f01384b2ce5c5d3e214d4c5dbc7dd2cb034347e062ed06e089be0107",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 51.25298483299957,
+  "load_seconds": 2.972851833999812,
+  "peak_mlx_bytes": 6067194177,
+  "process_peak_rss_bytes": 1252868096,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1260,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "c7185e1554ae0f2f3cbcc541",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0636.jpg",
+    "canvas_id": "ark:/61561/fbfdc2bad0aa2b4b57dcc72f0ad41912/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-fbfdc2bad0aa2b4b57dcc72f0ad41912/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-fbfdc2bad0aa2b4b57dcc72f0ad41912",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "AZRA, MOISE"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0636.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/c7185e1554ae0f2f3cbcc541.jpg",
+      "sha256": "d5d2bdcc27b62ae5ac972eb9a7e59dd42d0b54b8e590c8e4dee57eff3ea31e90",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.140579,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "a8a00e0ac0799df92e16c858ac928a81f71e57fe38106aa48ab7dfd090f58694",
+      "visual_hash": "78d042d7e42b989722f4cce2695166ec5677e47180e54eeca153269ae2fbe2b7",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d5d2bdcc27b62ae5ac972eb9a7e59dd42d0b54b8e590c8e4dee57eff3ea31e90",
+    "bytes": 1376102,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/27dccabdbe072d971188befa.png",
+    "page_id": "27dccabdbe072d971188befa",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/c7185e1554ae0f2f3cbcc541.jpg",
+    "crop_sha256": "147d3e7ffacbe4122c9792af784c3f154d21fa28628aeb4bd63cf92675d2d31e"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "0c268e39b9588766f30f6b6678d939c9fa9ac8664557b9cbb3190bf599142539",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c34f5fefea77785bf1f05aa5",
+  "page_id": "4f3dd7c859d85c0eb2d2077f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register, ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1699</Line>\n        <Line>Puon Lopez</Line>\n        <Line>VolanoL.</Line>\n        <Line>---</Line>\n        <Line>Espagnol.</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-01\">\n        <Paragraph>\n          <Line>L'An mil huit cent quarante neuf, le</Line>\n          <Line>premier Novembre, a onze heures du matin, devant</Line>\n          <Line>Mons Jean Felix Renaud Lebon, Maire Delaville</Line>\n          <Line>d'Oran, Alguire officier de l'etat civil, Sous Com-</Line>\n          <Line>pains les Sieurs Francisco Garcia, Cordonnier, âgé</Line>\n          <Line>de vingt quatre ans et Francisco Garcia, maçon</Line>\n          <Line>âgé de vingt six ans, tous deux domiciliés et</Line>\n          <Line>demeurant à Oran, lesquels nous ont déclaré, que</Line>\n          <Line>le nommé <Emphasis type=\"underline\">Pero Lopez</Emphasis> né a Balsica</Line>\n          <Line>(Espagne) est décédé le trente et un octobre a dix heures</Line>\n          <Line>du matin, en son domicile à Oran, rue de la Manne,</Line>\n          <Line>Et <Emphasis type=\"underline\">Matilde Garcia</Emphasis> le sieur Francisco Garcia a subi signé avec</Line>\n          <Line>1000, officier de l'etat civil, le deuxième déclarant</Line>\n          <Line>a dit ne savoir le faire.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le maire</Line>\n          <Line>J. F. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1700.</Line>\n        <Line>Pedro</Line>\n        <Line>Vicudes.</Line>\n        <Line>---</Line>\n        <Line>Espagnol.</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-10-31\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, en le</Line>\n          <Line>premier nombre a une heure cinquante minutes</Line>\n          <Line>du Soir, mon sieur felix renard lebon, ancien de</Line>\n          <Line>la ville d'Oran, officier de l'etat civil (algerie) Sous</Line>\n          <Line>Compagny, la Siree Francisco Garcia, âgé de vingt</Line>\n          <Line>trois ans, Cordonnier, domicilié et demeurant, à Oran</Line>\n          <Line>rue tobinard, que <Emphasis type=\"underline\">Pedro Vicudes</Emphasis>, âgé de dixneuf ans</Line>\n          <Line>journalier, demeurant et vivant à Oran, rue de la</Line>\n          <Line>Journalier, fils de Pedro et de Josepha Salenzia</Line>\n          <Line>de madrid, marins, Sujet espagnol, <Deletion>l'autre</Deletion></Line>\n          <Line>que, eluis, décédé dans la journée du trente un octobre</Line>\n          <Line>dernier à cinq heures du Soir. Le premier déclarant</Line>\n          <Line>l'alhany signeur a prétendu faire ou prouver, que le deux</Line>\n          <Line>a signé avec mon officier de l'etat civil et Joseph vicard</Line>\n          <Line>usage de quarante ans, journalier domicilié et demeurant</Line>\n          <Line>à Oran, a l'agalerie, brigadier en l'armée française, nous ont</Line>\n          <Line>obtenu quatre mille neuf cent vingt neuf.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud Lebon,</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/4f3dd7c859d85c0eb2d2077f.png",
+    "sha256": "0c268e39b9588766f30f6b6678d939c9fa9ac8664557b9cbb3190bf599142539",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.16951,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "6ad7117fe89387aa9ea94976367d21613b1336c00fe2e1b364a993a188395fc3",
+    "visual_hash": "e785bda5bcb73f3c5417fe31aeaafcd2ef73103cb7bc2e89c0b7a6b08a3f14e5",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.98621641698992,
+  "load_seconds": 2.2002860410138965,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2316419072,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1095,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "83f2f40f64d5ff4f92232204",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0011.jpg",
+    "canvas_id": "ark:/61561/52c7ae342fe77683daaf8a0724136101/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-52c7ae342fe77683daaf8a0724136101/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-52c7ae342fe77683daaf8a0724136101",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BEN SOUSSEN, ISCHOUA"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0011.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/83f2f40f64d5ff4f92232204.jpg",
+      "sha256": "c1789356789fa9a501b9f1c80645ceb8b74f4fa5cfb28a3851a974146f4bd538",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.174332,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "93d5701c74a7286c9afc8b1313101af6bf1be6f0704bf087797777686f70f572",
+      "visual_hash": "8f06dd4175e028980f772d3aa0d5ada709e1f4ad19c4570a79899eed38f98bad",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c1789356789fa9a501b9f1c80645ceb8b74f4fa5cfb28a3851a974146f4bd538",
+    "bytes": 1150396,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/4f3dd7c859d85c0eb2d2077f.png",
+    "page_id": "4f3dd7c859d85c0eb2d2077f",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/83f2f40f64d5ff4f92232204.jpg",
+    "crop_sha256": "0c268e39b9588766f30f6b6678d939c9fa9ac8664557b9cbb3190bf599142539"
+  }
+}

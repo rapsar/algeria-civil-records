@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5817011e507defe1df216e3540cf89e2eb8dd8c93aa63ad05ee8d9ae7561967b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "aa5c63a74c38a7c0370d4a2b",
+  "page_id": "46858567982579cfe8f4f0d5",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage declaration records from Oran, Algeria, dated January 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 94</Line>\n        <Line>Jose Parres</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-01-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, trente Janvier, à midi,</Line>\n          <Line>devant nous Jean Felix Renaud Lebon, Maire de la ville d'Oran</Line>\n          <Line>(Algérie) officier de l'état civil, est comparu le sieur Francisco</Line>\n          <Line>Parres, âgé de vingt-neuf ans, journalier, domicilié et demeurant</Line>\n          <Line>à Oran, place de l'hôpital, lequel nous a déclaré que</Line>\n          <Line>ayant huit, à sept heures du matin, la nommée Dolores Maestre</Line>\n          <Line>âgée de vingt deux ans, sans profession, sa légitime épouse, est</Line>\n          <Line>accoublée dans son domicile, d'un enfant du sexe masculin</Line>\n          <Line>qu'il nous présente, et auquel il donne le prénom de Jose</Line>\n          <Line>En présentation et déclaration faite en présence des sieurs Luis</Line>\n          <Line>Castaño, âgé trente quatre ans, journalier, demeurant place de</Line>\n          <Line>l'arsenal, et Melchior Amoros, âgé de vingt-neuf</Line>\n          <Line>ans, journalier, domicilié et demeurant hors ville,</Line>\n          <Line>au ravin vert, le premier temoin demeure à Oran.</Line>\n          <Line>Et après lecture du présent acte de naissance, le sieur</Line>\n          <Line>Luis Castaño a déclaré ne savoir écrire, les autres comparans</Line>\n          <Line>ont signé avec nous, officier de l'état civil, et le sieur Joseph</Line>\n          <Line>Salas, Interprète en cette Mairie</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Méthod Amaoz Fran. Parres Salas</Line>\n          <Line>J. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 95</Line>\n        <Line>Léonide Bertrand</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-01-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, trente Janvier, à une heure</Line>\n          <Line>trois quart du soir, devant nous Jean Felix Renaud Lebon, Maire de la</Line>\n          <Line>ville d'Oran (Algérie) officier de l'état civil, est comparu le sieur Mathias</Line>\n          <Line>Auxilles Bertrand, âgé de trente huit ans, limonadier, domicilié et</Line>\n          <Line>demeurant à Oran rue Philippe, lequel nous a déclaré que le jour</Line>\n          <Line>d'hier, à deux heures du matin, la nommée Nazarjne Eldabelh</Line>\n          <Line>Lamé, âgée dix huit ans, sans profession, sa légitime épouse,</Line>\n          <Line>est accoublée dans son domicile, d'un enfant du sexe féminin qu'il</Line>\n          <Line>nous présente, et auquel il donne le prénom de Léonide.</Line>\n          <Line>En présentation et déclaration faite en présence des sieurs Remy</Line>\n          <Line>Phelus, âgé de vingt quatre ans, chapelier, demeurant</Line>\n          <Line>dite rue Philippe, tous deux domiciliés à Oran. Et, après</Line>\n          <Line>lecture du présent acte de naissance, les</Line>\n          <Line>Comparans ont signé avec nous, officier de</Line>\n          <Line>l'état civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Bertrand Remy Phelus</Line>\n          <Line>J. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/46858567982579cfe8f4f0d5.png",
+    "sha256": "5817011e507defe1df216e3540cf89e2eb8dd8c93aa63ad05ee8d9ae7561967b",
+    "width": 2318,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.197998,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "18ab0ae5ece2cbdb0b64d0750bb45250dc0983de7d8ac42ca6bdae71286e1f76",
+    "visual_hash": "f4b54ccccf43a33d1bc89f9aff5719cb600a94bd6d5018cf305995cb68aed8fd",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.30972516600741,
+  "load_seconds": 2.109507708984893,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 935428096,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1134,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2dfdedae927327882e557368",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0114.jpg",
+    "canvas_id": "ark:/61561/5aa075ffe8d5c2a56a77e2756026113d/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5aa075ffe8d5c2a56a77e2756026113d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5aa075ffe8d5c2a56a77e2756026113d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "PARRES, JOSE"
+    },
+    "declared_width": 4477,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0114.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4477,
+    "info_height": 3104,
+    "width": 4477,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/2dfdedae927327882e557368.jpg",
+      "sha256": "b16344a29de94a9e4b5284ffd2099dae29dd5ca2ba47c88c799e0a4e0acc3e96",
+      "width": 4477,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.203003,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6dbfe32cc675697ef690f9a57d1f4650144a68ae4297aee6b912b045b698d79d",
+      "visual_hash": "71c7bfbbcaf4240262ab0414a5b6a9d5f5c8f0c32238cabe1592b5c2102f1db6",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "b16344a29de94a9e4b5284ffd2099dae29dd5ca2ba47c88c799e0a4e0acc3e96",
+    "bytes": 1252238,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/46858567982579cfe8f4f0d5.png",
+    "page_id": "46858567982579cfe8f4f0d5",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2318,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/2dfdedae927327882e557368.jpg",
+    "crop_sha256": "5817011e507defe1df216e3540cf89e2eb8dd8c93aa63ad05ee8d9ae7561967b"
+  }
+}

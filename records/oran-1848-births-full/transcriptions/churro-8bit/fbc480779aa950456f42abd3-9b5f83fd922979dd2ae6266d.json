@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "21f2687204ac8cb44ae000059be552c01525562df3303e51e272bcd6f18ebc97",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "9b5f83fd922979dd2ae6266d",
+  "page_id": "fbc480779aa950456f42abd3",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten page from a register, ink on paper.</PhysicalDescription>\n    <Description>Record of a declaration made before the notary P. Féraud Chéboz regarding the birth of a child, dated November 25, 1848, in Oran.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>19</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 884</Line>\n        <Line>Hassan Bou</Line>\n        <Line>Meddin</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>qu'il nous présente de lui déclarant et de dame</Line>\n        <Line>Maria Bidal, native de Mahon, Ile de Minorque,</Line>\n        <Line>(Espagne) âgée de vingt un ans, sans</Line>\n        <Line>profession, son épouse légitime. Le déclarant domicilié</Line>\n        <Line>à Oran, marchand de soies. Il donne à l'enfant</Line>\n        <Line>les prénoms d'Auguste Félix. La présentation</Line>\n        <Line>et déclaration faite en présence des Suivrs Auguste</Line>\n        <Line>Boussis, âgé de cinquante ans, propriétaire</Line>\n        <Line>demeurant rue Napoléon, et Frédéric Lya,</Line>\n        <Line>âgé de trente huit ans, marchand de Cristaux</Line>\n        <Line>demeurant Boulevard du Havre. tous deux</Line>\n        <Line>domiciliés à Oran. Et après lecture du présent</Line>\n        <Line>acte de naissance les comparans ont signé avec</Line>\n        <Line>Nous, Officiers de l'état civil</Line>\n        <Line>Esquidier Felix Boussis</Line>\n        <Line>Le Maire</Line>\n        <Line>P. Féraud Chéboz</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante huit le</Line>\n        <Line>vingt cinq novembre à huit heures du matin, devant</Line>\n        <Line>nous Jean Félix Renaud Libon, Maire de la ville</Line>\n        <Line>d'Oran (Algérie) (Officiers de l'état civil, en comparant</Line>\n        <Line>le Suivr Hadj Mohammed Bou Meddin, coutouglie, Nativ</Line>\n        <Line>d'Oran, âgé de trente six ans, marchand de Tabacs,</Line>\n        <Line>domicilié et demeurant à Oran, rue de la Moscovia,</Line>\n        <Line>lequel nous a déclaré, que le vingt quatre Novembre</Line>\n        <Line>avant, à deux heures du matin, qu'il nous</Line>\n        <Line>présente de lui déclarant et de dame Hadja Bedra</Line>\n        <Line>Coutouglie, native d'Oran, âgée de vingt deux ans, sans</Line>\n        <Line>profession, son épouse légitime. Il donne à l'enfant</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1848-births-full/fbc480779aa950456f42abd3.png",
+    "sha256": "21f2687204ac8cb44ae000059be552c01525562df3303e51e272bcd6f18ebc97",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.146576,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "fd7986bedc4b69f6b00016c1314e0b7d23f70913a16645f55d7fb59f106db688",
+    "visual_hash": "a081827008de7e8385c6df4448cee028047118691d29c67257e4ddd7d2418cb9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.51926770800492,
+  "load_seconds": 2.2631950409850106,
+  "peak_mlx_bytes": 6090611950,
+  "process_peak_rss_bytes": 968310784,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 812,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0a4bc639bbb68fc0246f2396",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0372.jpg",
+    "canvas_id": "ark:/61561/b79e77919f62be09adcefa7fc94b3e38/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-b79e77919f62be09adcefa7fc94b3e38/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-b79e77919f62be09adcefa7fc94b3e38",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1848",
+      "Nom principal": "AZOULAI, MOISE"
+    },
+    "declared_width": 4483,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0372.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4483,
+    "info_height": 3104,
+    "width": 4483,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1848-births-full/0a4bc639bbb68fc0246f2396.jpg",
+      "sha256": "1132b359e92e39d0c3806603c411f106adf3fcaa6824f78c07c8c5ebdad61c8b",
+      "width": 4483,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.139389,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7880bb8a35617d57654e9394fa9313509a218b4b204a768c589fca008003f5ef",
+      "visual_hash": "d41ca6ea982c2e895f7166841eddd4464357e85672d6c519fc22150458f15c8f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1132b359e92e39d0c3806603c411f106adf3fcaa6824f78c07c8c5ebdad61c8b",
+    "bytes": 1019761,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1848-births-full/fbc480779aa950456f42abd3.png",
+    "page_id": "fbc480779aa950456f42abd3",
+    "side": "right",
+    "crop_box": [
+      2161,
+      0,
+      4483,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1848-births-full/0a4bc639bbb68fc0246f2396.jpg",
+    "crop_sha256": "21f2687204ac8cb44ae000059be552c01525562df3303e51e272bcd6f18ebc97"
+  }
+}

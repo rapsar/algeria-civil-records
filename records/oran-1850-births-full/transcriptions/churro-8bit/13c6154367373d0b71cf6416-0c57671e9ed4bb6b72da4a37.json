@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "f2459a6e1c8137ec2d7820c25e73be93c38eb8229e62bfa80a62b008276058cd",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "0c57671e9ed4bb6b72da4a37",
+  "page_id": "13c6154367373d0b71cf6416",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or proceedings from a notary's repertoire.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>27</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 261.</Line>\n        <Line>Piaou</Line>\n        <Line>Prud'hom</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Conduit hier deux Cinquante et un mars à treize heures</Line>\n          <Line>de l'après midi, devant nous Charles Renard Libon, chevalier de la</Line>\n          <Line>Légion d'honneur, maire de la ville d'Oran, Algérie, officier de l'Etat-Major,</Line>\n          <Line>et Prosper Schababi Darmon, notaire d'Oran, régiéant</Line>\n          <Line>âgé de vingt et un ans, domicilié à Oran, rue de Mustapha, et M. Béz</Line>\n          <Line>lequel nous a déclaré qu'il était né à Oran le dix huit octobre 1848 et</Line>\n          <Line>né dans son habitat en ayant dix-neuf mois environ, et il nous a prié</Line>\n          <Line>de lui déclarer qu'il est demeuré à Alger, âgé de vingt Deux ans, sans profession, sans époque, âgé de deux ans</Line>\n          <Line>mois, il déclare avoir donné à l'enfant le prénom Léon ; a présenté</Line>\n          <Line>et déclaré ne faire aucun parent de science, et a déclaré ne pas</Line>\n          <Line>étudier, âgé de trente trois ans, demeurant rue de Batelbume, à</Line>\n          <Line>Oran, et habitant à Oran, âgé de vingt et un ans, demeurant</Line>\n          <Line>rue de Naples, tous deux domiciliés à Oran, et lecteur de</Line>\n          <Line>premier acte de mariage, les Comparans par leur frère</Line>\n          <Line>Signé avec nous officier de l'Etat civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le père</Line>\n          <Line>Joseph</Line>\n          <Line>Barbier</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le notaire</Line>\n          <Line>J. Salons</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 262.</Line>\n        <Line>Joseph Jean</Line>\n        <Line>Joachim</Line>\n        <Line>Gagnol</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Conduit deux Cinquante et un mars à treize heures</Line>\n          <Line>huit minutes de l'après midi, devant nous Charles Renard</Line>\n          <Line>Libon, chevalier de la Légion d'honneur, maire de la ville d'Oran,</Line>\n          <Line>Algérie, officier de l'Etat-Major, et Prosper Schababi Darmon,</Line>\n          <Line>notaire d'Oran, régiéant, âgé de vingt et un ans, domicilié à Oran, rue de Mustapha, et M. Béz</Line>\n          <Line>lequel nous a déclaré qu'il était né à Oran le dix huit octobre 1848 et</Line>\n          <Line>né dans son habitat en ayant dix-neuf mois environ, et il nous a prié</Line>\n          <Line>de lui déclarer qu'il est demeuré à Alger, âgé de vingt Deux ans, sans profession, sans époque, âgé de deux ans</Line>\n          <Line>mois, il déclare avoir donné à l'enfant le prénom Léon ; a présenté</Line>\n          <Line>et déclaré ne faire aucun parent de science, et a déclaré ne pas</Line>\n          <Line>étudier, âgé de trente trois ans, demeurant rue de Batelbume, à</Line>\n          <Line>Oran, et habitant à Oran, âgé de vingt et un ans, demeurant</Line>\n          <Line>rue de Naples, tous deux domiciliés à Oran, et lecteur de</Line>\n          <Line>premier acte de mariage, les Comparans par leur frère</Line>\n          <Line>Signé avec nous officier de l'Etat civil</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le père</Line>\n          <Line>Joachim</Line>\n          <Line>Gagnol</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le notaire</Line>\n          <Line>J. Salons</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/13c6154367373d0b71cf6416.png",
+    "sha256": "f2459a6e1c8137ec2d7820c25e73be93c38eb8229e62bfa80a62b008276058cd",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.19931,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "1655eb2d2b9a7dbc2df2b23269b5a25ce1d035b007f951942b072b690accfea2",
+    "visual_hash": "06808c9e6da57d46205c5c2bc2fa21d76d414b20288af117e0e63925200e48b2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.6421648750038,
+  "load_seconds": 2.072595708996232,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2106392576,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1245,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "623ef0b53e39b69bf00181c1",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0654.jpg",
+    "canvas_id": "ark:/61561/6f0d8a794d1fc9155b3897d6a27c5a1d/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-6f0d8a794d1fc9155b3897d6a27c5a1d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-6f0d8a794d1fc9155b3897d6a27c5a1d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "DARMON, LIAOU"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0654.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/623ef0b53e39b69bf00181c1.jpg",
+      "sha256": "25745258874845601a9174da94727ac77904314b9b2eacb944c6de54269e1eb1",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.184998,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "60431b73d5de186b6ebb4ebe569fcfdc1c9f69b2685cffe2440025fd4252e867",
+      "visual_hash": "ebba61eb74adad5b7a032d41f9a3ac5bd500017479937a320ecb6e7a4964b08e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "25745258874845601a9174da94727ac77904314b9b2eacb944c6de54269e1eb1",
+    "bytes": 1491821,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/13c6154367373d0b71cf6416.png",
+    "page_id": "13c6154367373d0b71cf6416",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/623ef0b53e39b69bf00181c1.jpg",
+    "crop_sha256": "f2459a6e1c8137ec2d7820c25e73be93c38eb8229e62bfa80a62b008276058cd"
+  }
+}

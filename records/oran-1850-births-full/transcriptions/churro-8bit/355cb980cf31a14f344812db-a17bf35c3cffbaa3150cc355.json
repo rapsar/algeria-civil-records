@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ee8b44411716bae5813ed5e656bb13f7fe566c7c7b63063ec0b73e0bf80e6e93",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a17bf35c3cffbaa3150cc355",
+  "page_id": "355cb980cf31a14f344812db",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Single page from a handwritten register, ink on paper.</PhysicalDescription>\n    <Description>Record of declarations made before notary P. J. Renaud Lebon in Paris, dated March 11, 1858, concerning various individuals and their declarations.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 225.</Line>\n        <Line>Victorine</Line>\n        <Line>Thierry.</Line>\n        <Line>François</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-11\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le onze mars dudit mois</Line>\n          <Line>du matin, devant nous Jean Felix Renaud Lebon, chevalier</Line>\n          <Line>de la Légion d'honneur, maire de la ville de Paris, algérien,</Line>\n          <Line>officier de l'état civil, et Comparut le sieur Eugène Thierry,</Line>\n          <Line>entrepreneur de constructions, âgé de trente quatre ans,</Line>\n          <Line>domicilié et demeurant à Oran, rue de Midi n° 5,</Line>\n          <Line>Lequel nous avons a déclaré qu'il était Dieu mort</Line>\n          <Line>ceurant à huit heures du matin, il est né dans son</Line>\n          <Line>habitation un enfant de sexe féminin, qu'il nous</Line>\n          <Line>présente de lui déclarant que dame Louise Bergerot,</Line>\n          <Line>âgée de vingt quatre ans, sans profession, son épouse</Line>\n          <Line>légitime demeurant avec lui, il déclare vouloir donner</Line>\n          <Line>à l'enfant le prénom de Victorine, Ces présentations et</Line>\n          <Line>déclarations faites en présence de Sieurs Estime Ambroise,</Line>\n          <Line>ferblantier, âgé de trente trois ans, domicilié et demeurant à</Line>\n          <Line>Oran, place St Esber, et Louis Toulaine, entrepreneur</Line>\n          <Line>de constructions, âgé de trente cinq ans, domicilié et demeurant à Oran</Line>\n          <Line>rue St Philippe, et l'acte fut fait de présents dater ce jour, les</Line>\n          <Line>comparants ont signé avec nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>E. Thierry</Line>\n          <Line>P. J. Renaud Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 226.</Line>\n        <Line>Josephine</Line>\n        <Line>Lopez.</Line>\n        <Line>Espejo et</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-03-11\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le onze mars à huit heures dix</Line>\n          <Line>minutes du matin, devant nous Jean Felix Renaud Lebon, chevalier de la Légion d'honneur</Line>\n          <Line>maire de la ville de Paris, algérien, officier de l'état civil, et Comparut le sieur François</Line>\n          <Line>Lopez, maçon, âgé de vingt Sept ans, domicilié à Dolen, rue</Line>\n          <Line>de la Moscova, Lequel nous a déclaré qu'il est né en courant dix mois</Line>\n          <Line>vente minutes du matin, il est né dans son habitation un enfant de sexe</Line>\n          <Line>féminin, qu'il nous présente de lui déclarant que dame Victorine</Line>\n          <Line>Gabrielle, âgée de dix neuf ans, sans profession, son épouse</Line>\n          <Line>demeurant avec lui, il déclare vouloir donner à l'enfant le prénom de</Line>\n          <Line>Josephine; Ces présentations et déclarations faites en présence de</Line>\n          <Line>Sieurs François Ramos, maçon, âgé de trente quatre ans,</Line>\n          <Line>domicilié et demeurant à Oran, rue de Marcele Kebir, et Salvador</Line>\n          <Line>Ruiz, journalier, âgé de trente trois ans, domicilié et</Line>\n          <Line>demeurant même rue que le déclarant, et les actes fûtes de</Line>\n          <Line>présents dater de ce jour, les comparants par le sieur François</Line>\n          <Line>ont signé avec nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Franco Lopez</Line>\n          <Line>Jean. F. Ramos</Line>\n          <Line>Salvador Ruiz</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Stamp description=\"TIMBRE\"/>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/355cb980cf31a14f344812db.png",
+    "sha256": "ee8b44411716bae5813ed5e656bb13f7fe566c7c7b63063ec0b73e0bf80e6e93",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.242737,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "deee967a90b44473f5f6da0583ea38b3e3e78e64e1f28419e4134ea97ffc6259",
+    "visual_hash": "f09bbf4cfc2127a453144c7782081d2c5c32abaa5de2d0f099c72eb04e1670e9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.852544707999186,
+  "load_seconds": 2.12747437500002,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 2219933696,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1248,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0957dd4b464fefdb1f9e2630",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0646.jpg",
+    "canvas_id": "ark:/61561/58fadeeeb1732efdb155adb8c8cd3a00/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-58fadeeeb1732efdb155adb8c8cd3a00/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-58fadeeeb1732efdb155adb8c8cd3a00",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "THIERRY, VICTORINE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0646.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/0957dd4b464fefdb1f9e2630.jpg",
+      "sha256": "1e709fec58376804fbf1d222a56940881f56ce05f6a8142a584369a4f5019850",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.167542,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "d25351769cf4830a95951671b92d48f269672a9918177cc936947b6eb7d7638a",
+      "visual_hash": "742b5ccc97bb4a21be7e8b5d0ecd232202acf9b41380660ce486efcdae6d60c1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1e709fec58376804fbf1d222a56940881f56ce05f6a8142a584369a4f5019850",
+    "bytes": 1441657,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/355cb980cf31a14f344812db.png",
+    "page_id": "355cb980cf31a14f344812db",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/0957dd4b464fefdb1f9e2630.jpg",
+    "crop_sha256": "ee8b44411716bae5813ed5e656bb13f7fe566c7c7b63063ec0b73e0bf80e6e93"
+  }
+}

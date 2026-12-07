@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "58b171ce5d37a946d8cb7be4cd52e7fdc685700d1edb81045510e66c316dd039",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "8fe789c25ff63f0e07b459cc",
+  "page_id": "7b8fc6e99559896d44d584dd",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a French civil register, dated 1849, concerning declarations of birth or parentage.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 448</Line>\n        <Line>Joaquin</Line>\n        <Line>Molina</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-05-31\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le trente un Mai, à</Line>\n          <Line>Deux heures un quart du soir, devant nous Jean Felix Renaud</Line>\n          <Line>Libon, Maire de la ville d'Oran (Algérie) officier de l'état civil,</Line>\n          <Line>a comparu le sieur Joaquin Molina, journalier, âgé de vingt</Line>\n          <Line>quatre ans, domicilié et demeurant à Oran rue d'Alhmaïr,</Line>\n          <Line>lequel nous a déclaré qu'hier trente Mai, à dix heures du soir, il</Line>\n          <Line>est né en son domicile un enfant du sexe masculin qu'il nous</Line>\n          <Line>présente et auquel il déclare vouloir donner le prénom de</Line>\n          <Line>Joaquin, déclarant l'avoir eu de dame Esther Navarro,</Line>\n          <Line>ménagère, âgée de vingt deux ans, Son épouse, demeurant</Line>\n          <Line>avec lui; les dites présentation et déclaration faites en présence</Line>\n          <Line>des sieurs Francisco Segura, âgé de vingt deux ans, journalier</Line>\n          <Line>demeurant à Oran, rue d'Alhmaïr 1er étage, et</Line>\n          <Line>Jose Navarro, frère de l'auparavant, âgé de vingt</Line>\n          <Line>deux ans, journalier, demeurant à Oran, au même</Line>\n          <Line>lieu, tous deux y domiciliés. Et, lecture faite du présent</Line>\n          <Line>auto de naissance les comparans ont déclaré ne savoir</Line>\n          <Line>rien, nous, officier de l'état civil avons signé avec le sieur</Line>\n          <Line>Joseph Salas, Intéressé à cette Maison.</Line>\n          <Line>J. F. Renaud (Libon)</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>No 449</Line>\n        <Line>Timée Françoise</Line>\n        <Line>Chatail</Line>\n        <Line>Français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-05-31\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le</Line>\n          <Line>sept heures et demie du matin, devant Nous Jean Felix Renaud</Line>\n          <Line>Libon, Maire de la ville d'Oran (Algérie) officier de l'état civil, a comparu le</Line>\n          <Line>sieur Jean Joseph François Chatail, tonnelier, âgé de trente six ans</Line>\n          <Line>domicilié et demeurant à Oran, rue d'Orléans, lequel nous a déclaré qu'il</Line>\n          <Line>veut neuf Mai dernier, à quatre heures du soir, il est né en son domicile</Line>\n          <Line>un enfant du sexe féminin, qu'il nous présente, et auquel il déclare</Line>\n          <Line>vouloir donner le prénom de Timée Françoise, déclarant l'avoir</Line>\n          <Line>eu de dame Lilla Dodero, ménagère, âgée de vingt</Line>\n          <Line>trois ans, Son épouse, demeurant avec lui; les dites présentation et</Line>\n          <Line>déclaration faites en présence des sieurs Antoine Scialcigas, âgé de trente</Line>\n          <Line>quatre ans, surveillant des cimetières, demeurant 4 bis, rue</Line>\n          <Line>Philippe, tous deux y domiciliés. Et, lecture faite du présent</Line>\n          <Line>auto de naissance les comparans ont signé avec Nous, officier de</Line>\n          <Line>l'état civil.</Line>\n          <Line>J. F. Renaud (Libon)</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/7b8fc6e99559896d44d584dd.png",
+    "sha256": "58b171ce5d37a946d8cb7be4cd52e7fdc685700d1edb81045510e66c316dd039",
+    "width": 2319,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.183182,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "051c853fa1bcd063f94c433517159d57418e45ab4a3f80609eefcac3101a3775",
+    "visual_hash": "5d6a37612a3cd4e79bdb401a7a0b3ecfc6a99d4cc300acabbf6975eee4a10930",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.20885991700925,
+  "load_seconds": 2.1185493750381283,
+  "peak_mlx_bytes": 6090294753,
+  "process_peak_rss_bytes": 924221440,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1186,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ae855eead90d876e9e9a57fd",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0207.jpg",
+    "canvas_id": "ark:/61561/a81f90ea7639e594fc4e685994a374d6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a81f90ea7639e594fc4e685994a374d6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a81f90ea7639e594fc4e685994a374d6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "CHATAIL, AIMEE, FRANCOISE"
+    },
+    "declared_width": 4478,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0207.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4478,
+    "info_height": 3104,
+    "width": 4478,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/ae855eead90d876e9e9a57fd.jpg",
+      "sha256": "5199bccd4effa5751c2fff5c38cb47ac58897c4cb412a126670489668ff82e4a",
+      "width": 4478,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.165237,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "c72ea27fa5632153bcb3d5850190e8d205b32d36918413e72ce893605ca1f2c1",
+      "visual_hash": "968d480ec682d059c6e8a9f53b4890042b0acbbb059a0f175da148b2fd073c93",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5199bccd4effa5751c2fff5c38cb47ac58897c4cb412a126670489668ff82e4a",
+    "bytes": 1230744,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/7b8fc6e99559896d44d584dd.png",
+    "page_id": "7b8fc6e99559896d44d584dd",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2319,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/ae855eead90d876e9e9a57fd.jpg",
+    "crop_sha256": "58b171ce5d37a946d8cb7be4cd52e7fdc685700d1edb81045510e66c316dd039"
+  }
+}

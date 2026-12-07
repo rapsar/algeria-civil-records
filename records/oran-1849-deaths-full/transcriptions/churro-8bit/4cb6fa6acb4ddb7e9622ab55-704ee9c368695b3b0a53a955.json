@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "97e93cf71ef20021afd1114543fd4f42c31947984bc3d7ebb9c46b37cdf509c4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "704ee9c368695b3b0a53a955",
+  "page_id": "4cb6fa6acb4ddb7e9622ab55",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated December 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 2261.</Line>\n        <Line>=</Line>\n        <Line>Emsalem</Line>\n        <Line>=</Line>\n        <Line>Israëlite</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-12-22\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante neuf le vingt Sept Décembre,</Line>\n          <Line>à une heure de relevée, Devant nous Jean Felix Benoît, <Emphasis type=\"underline\">E</Emphasis>mb.</Line>\n          <Line>Maire de la Ville d'Oran, Algérie, officier de l'Etat civil, sont</Line>\n          <Line>comparus les Sieurs, Maclouf Emsalem, bijoutier, âgé de</Line>\n          <Line>Vingt trois ans, domicilié et demeurant à Oran, quartier de la</Line>\n          <Line>place Blanche ; Mimoun Jaich, bijoutier, âgé de Vingt deux</Line>\n          <Line>ans, domicilié et demeurant à Oran, rue d'Austerlitz, lesquels parleant</Line>\n          <Line>français nous ont déclaré, que le jour d'hier Vingt Six Décembre</Line>\n          <Line>auvent à cinq heures du Soir, la nommée Ramra Emsalem épouse</Line>\n          <Line>légitime de Joseph Liziza, Cardeur, est décidée au 290.</Line>\n          <Line>meille conjugal à l'age de quarante huit ans, rue d'Austerlitz</Line>\n          <Line>à Oran ; Et l'acte du présent acte dédiés, le premier déclarant à</Line>\n          <Line>lui signé avec nous officier de l'Etat civil, le second ayant</Line>\n          <Line>déclaré ne savoir écrire. =</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Lefebvre</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 2262.</Line>\n        <Line>=</Line>\n        <Line>Josefa</Line>\n        <Line>Rodriguez</Line>\n        <Line>Sanchez</Line>\n        <Line>=</Line>\n        <Line>Espagnol</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-12-22\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante neuf le vingt Sept</Line>\n          <Line>Décembre à deux heures de relevée ; Devant nous Jean Felix</Line>\n          <Line>Benoît, Emb. Maire de la Ville d'Oran, Algérie, officier de l'Etat</Line>\n          <Line>civil sont comparus les Sieurs Louis Bottée, Commiss Courtier, âgé</Line>\n          <Line>de Vingt deux ans, domicilié et demeurant à Oran, rue de l'arsenal ; et</Line>\n          <Line>Antonio Ochérès, Tourneur, âgé de trente quatre ans, domicilié et de-</Line>\n          <Line>meurant à Oran rue Mustapha, lesquels parlant français, nous</Line>\n          <Line>ont déclaré, que le jour d'hier Vingt Six Décembre auvent à cinq</Line>\n          <Line>heures du Soir, la nommée Josefa Rodriguez Sanchez, Veuve de</Line>\n          <Line>Manuel Sanchez, Vignaire de Antigua (Province de Gamade)</Line>\n          <Line>Espagne, est décidée à l'age de Soixante Quatorze ans, en son domicile</Line>\n          <Line>rue de l'arsenal, et l'acte du présent acte dédiés, le premier</Line>\n          <Line>comparant a lui signé avec nous officier de l'Etat civil, le</Line>\n          <Line>second ayant dit ne savoir écrire. =</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L Bottée</Line>\n          <Line>P. g. Benoît (R.Bou)</Line>\n          <Line>Le Maire</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/4cb6fa6acb4ddb7e9622ab55.png",
+    "sha256": "97e93cf71ef20021afd1114543fd4f42c31947984bc3d7ebb9c46b37cdf509c4",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.156723,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b9437a8010a2214139ca2479d694f1896723425fdb977c62ce7a1eb3ffed4764",
+    "visual_hash": "16aab120b058dd5ab7b1a9a880d792bcd171bd700b0674ba5e5da6dd0c2e235d",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.674678250041325,
+  "load_seconds": 2.086088915995788,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2116632576,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1148,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e5e4f594cb7bcc9ee23c6723",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0154.jpg",
+    "canvas_id": "ark:/61561/a4dfc69b9d08d2d4e9ae465771aaa5d8/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a4dfc69b9d08d2d4e9ae465771aaa5d8/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a4dfc69b9d08d2d4e9ae465771aaa5d8",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BISSOL, PHILIBERT"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0154.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/e5e4f594cb7bcc9ee23c6723.jpg",
+      "sha256": "c6d8f80ccee37f47e16e39d3d9d2d020fa92390b2548d91ff09df62245082cde",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.140762,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "43c91d6abcde0c89c9a606cfcd62c70c672ce53634239ae1552f1b3f8d682369",
+      "visual_hash": "6d9802ba91436caa38dc4dd66d27e789806995b3afc41ce6d45645a590f43eb5",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "c6d8f80ccee37f47e16e39d3d9d2d020fa92390b2548d91ff09df62245082cde",
+    "bytes": 968314,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/4cb6fa6acb4ddb7e9622ab55.png",
+    "page_id": "4cb6fa6acb4ddb7e9622ab55",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/e5e4f594cb7bcc9ee23c6723.jpg",
+    "crop_sha256": "97e93cf71ef20021afd1114543fd4f42c31947984bc3d7ebb9c46b37cdf509c4"
+  }
+}

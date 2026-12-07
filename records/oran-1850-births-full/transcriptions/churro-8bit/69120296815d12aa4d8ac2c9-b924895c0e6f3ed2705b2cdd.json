@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "8d485020e664dd8a224486fa6aca9f1db0f716bd86f5c2d96061b45853508151",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "b924895c0e6f3ed2705b2cdd",
+  "page_id": "69120296815d12aa4d8ac2c9",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or proceedings from the Prud'hommes Court, Paris, dated 1878.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>115</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 440.</Line>\n        <Line>Antonia</Line>\n        <Line>Maria</Line>\n        <Line>Francisca</Line>\n        <Line>Marisez</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-06-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante huit le vingt huit mai à huit heures demain</Line>\n          <Line>devant nous François Renaud Libraire et avoué de la légion d'honneur maire</Line>\n          <Line>de la ville d'Oran, algérie, officier de l'ordre civil, et comparut devant Vicente</Line>\n          <Line>Martinez, notaire de ce même lieu (Egyp) âgé de vingt ans, cultivateur,</Line>\n          <Line>domicilié à Oran, demeurant à Constantine d'Oran, lequel nous a dit avoir vu le jour</Line>\n          <Line>d'hier à dix heures du matin, il est né dans son habitation en sa faveur</Line>\n          <Line>en son foyer, qu'il nous présente de lui dilatant et de dame Antonia</Line>\n          <Line>Perez, née en Algérie le même jour, âgé de vingt sept ans, sans</Line>\n          <Line>profession, et pour témoins donnant avec lui il dit avoir donné à</Line>\n          <Line>l'enfant les prénoms de Antonia Maria Francisca, en présence</Line>\n          <Line>desdits déclarations faites en présence de notre secrétaire, jardin, âgé de</Line>\n          <Line>cinquante huit ans, portefeuille, domicilié et demeurant à Oran rue de son coffre</Line>\n          <Line>à Francisco Garcia, âgé de vingt et un ans, journalier, domicilié et demeurant</Line>\n          <Line>à Oran même rue que le président Pinguin, et lui a fait en présence cette</Line>\n          <Line>deuxième femme, la comparant avec dit en son écrire, nous affirme de</Line>\n          <Line>l'état civil et en signé avec le sieur Joseph Salas, inspecteur de l'état civil</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Guenay (Lecuyer)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 441.</Line>\n        <Line>David</Line>\n        <Line>Escali.</Line>\n        <Line>prônit</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1878-06-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le vingt huit mai à huit heures</Line>\n          <Line>et demie du matin, devant nous François Renaud Libraire et</Line>\n          <Line>de la légion d'honneur, maire de la ville d'Oran, algérie, officier de l'ordre</Line>\n          <Line>civil, et comparu le sieur Jacob Ochon, notaire d'Oran,</Line>\n          <Line>âgé de trente six ans, propriétaire, domicilié et demeurant à Oran,</Line>\n          <Line>rue d'Egypte, laquelle a déclaré que le dit neuf mois aura vu</Line>\n          <Line>à cinze heures du soir, il est né dans son habitation en sa faveur</Line>\n          <Line>du dixième mois qu'il nous présente de lui dilatant et de dame</Line>\n          <Line>Elkier Thaïen, née de moustagasse, province d'Oran, âgé de vingt</Line>\n          <Line>deux ans, sans profession, sans profession demeurant avec lui</Line>\n          <Line>et désirant vouloir donner à l'enfant les prénoms de David Djibo, âgé de</Line>\n          <Line>deux ans et dix mois, et en présence desdits déclarations faites en présence de notre secrétaire</Line>\n          <Line>et de son secrétaire, le dit avec lui a fait en son écrire, nous affirme de</Line>\n          <Line>l'état civil et en signé avec le sieur Joseph Salas, inspecteur de l'état civil.</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Guenay (Lecuyer)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n    <Footer>\n      <Heading type=\"other\">\n        <Line>110 211</Line>\n      </Heading>\n    </Footer>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/69120296815d12aa4d8ac2c9.png",
+    "sha256": "8d485020e664dd8a224486fa6aca9f1db0f716bd86f5c2d96061b45853508151",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.185654,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a4cf777e97de297980d54dbf62f57edae9e0e9b8b17efa39515a40a493af4b99",
+    "visual_hash": "90dea52e5e134a23868a6a3f8ec9a659b266c0e2effbf8daeea888703b12fb08",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 120.30404945900227,
+  "load_seconds": 2.1173975830024574,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2670968832,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1250,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "87066d720d12e7f0190159e3",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0703.jpg",
+    "canvas_id": "ark:/61561/c175e75e61afe8db36ef28b563216f3b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-c175e75e61afe8db36ef28b563216f3b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-c175e75e61afe8db36ef28b563216f3b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "LEROUX, MARIE, GENEVIEVE"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0703.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/87066d720d12e7f0190159e3.jpg",
+      "sha256": "0c5636a3cd1f0bdcb11fd017c42a44144dc50148997ec4ceb2fd4005eaab78e1",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.173676,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "6afe235dd8691c368c9bdc1eb91c77005ac6ca73d20b5bddb114f2aa0f6f749b",
+      "visual_hash": "c6b04874e93ab32161b5cf457565ef9f38c879206e2add1b4046fa5c1aeb314c",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "0c5636a3cd1f0bdcb11fd017c42a44144dc50148997ec4ceb2fd4005eaab78e1",
+    "bytes": 1287028,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/69120296815d12aa4d8ac2c9.png",
+    "page_id": "69120296815d12aa4d8ac2c9",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/87066d720d12e7f0190159e3.jpg",
+    "crop_sha256": "8d485020e664dd8a224486fa6aca9f1db0f716bd86f5c2d96061b45853508151"
+  }
+}

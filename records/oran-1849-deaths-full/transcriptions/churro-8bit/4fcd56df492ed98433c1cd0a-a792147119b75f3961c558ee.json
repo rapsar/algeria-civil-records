@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "fc11325a9d98d336fa6d7db04ebbaf80505139815083b7485bbe954209ceaad2",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a792147119b75f3961c558ee",
+  "page_id": "4fcd56df492ed98433c1cd0a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of marriage applications from Paris, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <FolioNumber>f. 38 recto</FolioNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°2027.</Line>\n        <Line>Luisa</Line>\n        <Line>Liminana</Line>\n        <Line>Espagnole</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-21\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le vingt un</Line>\n          <Line>Novembre, à midi quarante minutes du matin, Devant</Line>\n          <Line>nous Jean félix, Renard Lebon, maire de la Ville</Line>\n          <Line>d'Oran en Algérie, officier de l'Etat-civil, Sont comparus</Line>\n          <Line>les Jeunes Isidoro Garcia, menuisier, âgé de trente neuf</Line>\n          <Line>ans, domicilié et demeurant à Oran, rue Monthabor ; et</Line>\n          <Line>Joseph Gomez, marin, âgé de quarante huit ans,</Line>\n          <Line>domicilié et demeurant à Oran, rue de la marine</Line>\n          <Line>lesquels parlant français, nous ont déclaré que la</Line>\n          <Line>Nommée Luisa Liminana, née à Monfort en Espagne</Line>\n          <Line>épouse legitime de antonio Gomez, est décédée aujourd'hui</Line>\n          <Line>Vingt un Novembre à sept heures du matin, à l'age</Line>\n          <Line>de trente trois ans, au domicile de son mari, rue Monthabor ; et</Line>\n          <Line>leune faute du présent acte et déçu, le premier Comparant à seul signé avec</Line>\n          <Line>nous officier de l'Etat civil, le second comparant ayant déclaré ne savoir le faire de</Line>\n          <Line>ce interpellé. Le Maire J. F. Renard Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°2028.</Line>\n        <Line>Mouchi</Line>\n        <Line>dray.</Line>\n        <Line>Israëlite</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-21\">\n        <Paragraph>\n          <Line>Isidoro Garcia</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit cent quinze neuf, le vingt et un Novembre</Line>\n          <Line>à midi cinquante minutes, devant nous, Jean félix</Line>\n          <Line>Renard Lebon, maire de la Ville d'Oran, en Algérie, officier</Line>\n          <Line>de l'Etat-civil, Sont comparus les Jeunes Léon ben Said,</Line>\n          <Line>coupeur de tabac, âgé de vingt sept ans, domicilié et</Line>\n          <Line>demeurant à Oran, impasse fleury ; et Aaron ahidach, marchand</Line>\n          <Line>quincaille, âgé de vingt cinq ans, domicilié et demeurant</Line>\n          <Line>à Oran rue de Vienne, lesquels parlant français</Line>\n          <Line>nous ont déclaré que le Nommé Mouchi dray,</Line>\n          <Line>sans profession, né à Oran, fils legitime de Joseph dray, et de</Line>\n          <Line>feu Esther ben Said, âgé de vingt cinq ans, est décédé, à l'age de</Line>\n          <Line>21, aujourd'hui vingt et un Novembre, couchant à cinq</Line>\n          <Line>heures du matin, en son domicile, rue de la</Line>\n          <Line>place Blanche, et lecture faite du présent</Line>\n          <Line>acte de décès, le premier Comparant à seul</Line>\n          <Line>signé avec nous officier de l'Etat-civil, le second ayant</Line>\n          <Line>déclaré ne savoir le faire de ce interpellé. Un mot paré</Line>\n          <Line>mil gré.</Line>\n          <Line>Le Maire J. F. Renard (Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/4fcd56df492ed98433c1cd0a.png",
+    "sha256": "fc11325a9d98d336fa6d7db04ebbaf80505139815083b7485bbe954209ceaad2",
+    "width": 2237,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.137848,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c0045f25f6216c15282659008240aa52c8ef87516b24ad3946ab1892ff7df6d5",
+    "visual_hash": "7b36d03f317f2570ee1887c6f61b1c6a9e4f4ef3cc4bf2187cb00b6c87980afb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.023976832977496,
+  "load_seconds": 2.156018999987282,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1007370240,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1157,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "2df0849f376e4312085c1a76",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0093.jpg",
+    "canvas_id": "ark:/61561/4adb5d5c1e4b482fb17d18e4a86e190a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4adb5d5c1e4b482fb17d18e4a86e190a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4adb5d5c1e4b482fb17d18e4a86e190a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "DRAY, MOUCHI"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0093.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/2df0849f376e4312085c1a76.jpg",
+      "sha256": "1208e6a7a0ddeac7966cb3b425a3bdf4e65d6db4b093a4df4258a82e80336461",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.152374,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ddd32004d7b532e2239046d1239032edb05accfc55982371312e458777c2ecbd",
+      "visual_hash": "8bb5cf2af88dec67f0e757ea96b148b9c9c2a0c0cc3792c876c57351687b3e7f",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1208e6a7a0ddeac7966cb3b425a3bdf4e65d6db4b093a4df4258a82e80336461",
+    "bytes": 1044889,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/4fcd56df492ed98433c1cd0a.png",
+    "page_id": "4fcd56df492ed98433c1cd0a",
+    "side": "right",
+    "crop_box": [
+      2076,
+      0,
+      4313,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/2df0849f376e4312085c1a76.jpg",
+    "crop_sha256": "fc11325a9d98d336fa6d7db04ebbaf80505139815083b7485bbe954209ceaad2"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6fb64787c387165b21815a0e353d418a03e0bc0e49266389fe7362c461d48f18",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "ade17bcb18fb54193b3a71a9",
+  "page_id": "8486b8e755e29e90ef42fad9",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Page from a marriage register, likely from Oran, Algeria, dated February 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>16</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 140</Line>\n        <Line>Mouchi</Line>\n        <Line>Darmon</Line>\n        <Line>Israélite Indigène</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-02-10\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le dix Février, à</Line>\n          <Line>une heure et demie après midi, devant nous, Jean Félix Renaud</Line>\n          <Line>(Lebon) Maire de la ville d'oran (Algérie) officier de l'état-civil</Line>\n          <Line>en comparu le sieur Josef Darmon, âgé de trente ans,</Line>\n          <Line>menuisier, domicilié et demeurant à Oran, rue de Zurich n°10,</Line>\n          <Line>lequel nous a déclaré qu'il jour d'hier, à quatre heures du</Line>\n          <Line>matin, la nommée Henra Lashkar, âgée de vingt ans, sans</Line>\n          <Line>profession, sa légitime épouse, et couchée dans son</Line>\n          <Line>domicile d'un enfant du sexe masculin, qu'il nous présente</Line>\n          <Line>et auquel il donne le prénom de Mouchi. A présentation</Line>\n          <Line>de déclaration faite en présence des sieurs Mouchi Caddi,</Line>\n          <Line>âgé de trente deux ans, menuisier, demeurant rue d'antartique</Line>\n          <Line>n°45. et Smouil Evati, âgé de trente ans, porteur d'eau</Line>\n          <Line>demeurant impasse Quatre Bras, tous deux domiciliés à</Line>\n          <Line>Oran. Et, après lecture du présent acte de naissance, les</Line>\n          <Line>comparans ont déclaré ne pouvoir signer, à cause du jour</Line>\n          <Line>Susabbat, nous officier de l'état civil avons signé avec le</Line>\n          <Line>sieur Joseph Salas, Interpellé en cette Mauric.</Line>\n          <Line>SALAS</Line>\n          <Line>J. F. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 141</Line>\n        <Line>Dolors</Line>\n        <Line>Martinez</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-02-10\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf, le dix Février à</Line>\n          <Line>une heure trois quarts du soir, devant nous Jean Félix</Line>\n          <Line>Renaud (Lebon) Maire de la ville d'oran (Algérie) officier de</Line>\n          <Line>l'état civil, en comparu le sieur Juan Martinez, âgé de</Line>\n          <Line>trente cinq ans, journalier, domicilié et demeurant à</Line>\n          <Line>la rue Faubourg d'Oran, lequel nous a déclaré qu'il jour d'hier, à six</Line>\n          <Line>heures du matin, la nommée Melchiora Martinez, âgée de</Line>\n          <Line>vingt cinq ans, sans profession, sa légitime épouse, est couchée</Line>\n          <Line>dans son domicile, d'un enfant du sexe féminin, qu'il nous présente</Line>\n          <Line>et auquel il donne le prénom de Dolors. A présentation et</Line>\n          <Line>déclaration faite en présence des sieurs Juan Perez, âgé de</Line>\n          <Line>trente deux ans, journalier, demeurant place d'ordure, et</Line>\n          <Line>François Cremadg, âgé de vingt huit ans, fabricant de</Line>\n          <Line>charpentes, demeurant en même lieu, tous deux domiciliés</Line>\n          <Line>à Oran. Et, après lecture du présent acte de naissance, les comparans</Line>\n          <Line>partant français ont déclaré ne savoir écrire. à l'exception</Line>\n          <Line>du déclarant qui a signé avec nous, officier de l'état civil.</Line>\n          <Line>Juan Martinez</Line>\n          <Line>J. F. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/8486b8e755e29e90ef42fad9.png",
+    "sha256": "6fb64787c387165b21815a0e353d418a03e0bc0e49266389fe7362c461d48f18",
+    "width": 2322,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.182297,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "689f549c9c3adda2b78ba84929dc986043ff6bd6371971f210f3757e51d285cf",
+    "visual_hash": "43af5945281f3ea88b11d13a3808d99a62bbc3095f35ba463e1aed5d72fd8fe7",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.644834415987134,
+  "load_seconds": 2.2179281669668853,
+  "peak_mlx_bytes": 6090612028,
+  "process_peak_rss_bytes": 2120122368,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1217,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "cf61a926af7c062fba75f7ec",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0126.jpg",
+    "canvas_id": "ark:/61561/eb08e6e03f7f0ee47b89d35d4d6e85c2/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-eb08e6e03f7f0ee47b89d35d4d6e85c2/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-eb08e6e03f7f0ee47b89d35d4d6e85c2",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "FERRIER, MARIE, EUGENIE, ERNESTINE"
+    },
+    "declared_width": 4484,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0126.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4484,
+    "info_height": 3104,
+    "width": 4484,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/cf61a926af7c062fba75f7ec.jpg",
+      "sha256": "e79941ed0b9ab1faf29eea0eb64130bae1559d9a7b0a6cd0432fd417bc81a71c",
+      "width": 4484,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.21463,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "0b2398de449e8d231b7422c56971fb35a1ac8397edc1e6c3a4507d37ad6fdcfc",
+      "visual_hash": "63d2dea6f2ddd483fbb101186c73abf688da17cd8038041ca108c412e8d01de1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "e79941ed0b9ab1faf29eea0eb64130bae1559d9a7b0a6cd0432fd417bc81a71c",
+    "bytes": 1271490,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/8486b8e755e29e90ef42fad9.png",
+    "page_id": "8486b8e755e29e90ef42fad9",
+    "side": "right",
+    "crop_box": [
+      2162,
+      0,
+      4484,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/cf61a926af7c062fba75f7ec.jpg",
+    "crop_sha256": "6fb64787c387165b21815a0e353d418a03e0bc0e49266389fe7362c461d48f18"
+  }
+}

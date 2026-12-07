@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "11e9a9646ecb2bfa265c543bc103ec165de3f4287e108be413cd9d2e8c031415",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "97a06f69a4a4a58c0d63f45f",
+  "page_id": "af073c4c43c55af1b21e5acb",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, likely from Oran, Algeria, dated around 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>864</Line>\n        <Line>Eugène hyacinthe</Line>\n        <Line>Sauvé</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Oran, plateau de l'arsenal; lequel nous a déclaré, que ce</Line>\n          <Line>jour d'hier dix-neuf Novembre à onze heures du matin</Line>\n          <Line>il est né dans son habitation un enfant du sexe</Line>\n          <Line>masculin qu'il nous présente de lui déclarer, et de dame</Line>\n          <Line>Encarnacion Ruiz âgée de vingt huit ans, couturière son</Line>\n          <Line>épouse légitime demeurant avec lui. Il déclare vouloir</Line>\n          <Line>donner à l'enfant le prénom de Jose. Ces présentation</Line>\n          <Line>et déclaration faites en présence des Sieurs Jose</Line>\n          <Line>Mendes, âgé de vingt trois ans, Cordonnier, demeurant</Line>\n          <Line>rue de Madrid et Francisco Gonzalez, âgé de</Line>\n          <Line>trente-cinq ans, journalier, demeurant rue d'aristitiz, tous</Line>\n          <Line>deux domiciliés à Oran. Et lecture faite du présent acte</Line>\n          <Line>de naissance les Comparans, parlant français, ont</Line>\n          <Line>dit ne savoir écrire, nous officier de l'etat-civil avons</Line>\n          <Line>signé. Approuvé la rupture d'un mot.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>D. F. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>ans</Line>\n        <Line>naissance</Line>\n        <Line>Reyquer</Line>\n        <Line>Mazeirat</Line>\n        <Line>Condomines</Line>\n        <Line>Le Maire</Line>\n        <Line>D. F. Renaud (Lebon)</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>En mil huit cent quarante neuf le vingt Novembre</Line>\n          <Line>à une heure du soir, devant nous Jean Felix Renaud</Line>\n          <Line>Lebon, maire de la ville d'oran (Algérie) officier de l'état-</Line>\n          <Line>-civil, est comparu, le Sieur Joseph Bernauer, âgé de</Line>\n          <Line>trente-cinq ans, menuisier domicilié et demeurant à Oran</Line>\n          <Line>rue horscoot, lequel nous a déclaré que ce jour d'hui vingt</Line>\n          <Line>Novembre à sept heures du matin madelaine Thomass</Line>\n          <Line>âgée de trente huit ans, sans profession épouse légitime du</Line>\n          <Line>Sieur hyacinthe Sauvé âgé de trente-neuf <Addition>ans</Addition> peintre décorateur</Line>\n          <Line>domicilié et demeurant à Oran rue philippe; est accouchée</Line>\n          <Line>au domicile Conjugal d'un enfant du sexe masculin qui nous</Line>\n          <Line>est présenté, auquel ont donné les prénoms de Eugène hyacinthe</Line>\n          <Line>Ces présentation et déclaration faites en présence des Sieurs</Line>\n          <Line>Pierre Dupré Mazeirat, âgé de trente-huit ans, menuisier</Line>\n          <Line>demeurant impasse philippe, et Jean Jacques Condomines</Line>\n          <Line>âgé de trente-cinq ans, tailleur d'habits, demeurant rue philippe</Line>\n          <Line>tous deux domiciliés à Oran. Et lecture faite du présent</Line>\n          <Line>acte de<Addition>ces</Addition> les déclarans ont signé avec nous officier</Line>\n          <Line>de l'état civil. Approuvé la rupture d'un mot.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Reyquer - Mazeirat Condomines Le Maire</Line>\n          <Line>D. F. Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/af073c4c43c55af1b21e5acb.png",
+    "sha256": "11e9a9646ecb2bfa265c543bc103ec165de3f4287e108be413cd9d2e8c031415",
+    "width": 2321,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.118042,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b1807439c475e05289c3509ab2b8d1aba865c997a4d370a1c49cbc2f8c9d85e3",
+    "visual_hash": "b2c3bb34c22dd80c04d5cb883f0cf5a4f99f225f7abf72a54bd834caa50b64bf",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.23625149996951,
+  "load_seconds": 2.4304822919657454,
+  "peak_mlx_bytes": 6090294675,
+  "process_peak_rss_bytes": 916062208,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1166,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "185c1199a017a5ce85253c37",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0321.jpg",
+    "canvas_id": "ark:/61561/a6745aa410aa3bb0e60f0d7afc84d439/canvas/1/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a6745aa410aa3bb0e60f0d7afc84d439/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a6745aa410aa3bb0e60f0d7afc84d439",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "SELVA, JOSE"
+    },
+    "declared_width": 4482,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0321.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4482,
+    "info_height": 3104,
+    "width": 4482,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/185c1199a017a5ce85253c37.jpg",
+      "sha256": "fccd0c93592508b8c7576e98a0de665b97303a19aceb840bd8c467853cbe0cfe",
+      "width": 4482,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.119873,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "85f5771a10c7f5aa30b01f9c030faa8ddb3892dd286a3cb35cc49a1b664cb17d",
+      "visual_hash": "50ab79e91ce3023b6ff4e1e7a38a5a2f65c36dbef37f4e427fac167a59a1c2ca",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "fccd0c93592508b8c7576e98a0de665b97303a19aceb840bd8c467853cbe0cfe",
+    "bytes": 1065546,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/af073c4c43c55af1b21e5acb.png",
+    "page_id": "af073c4c43c55af1b21e5acb",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2321,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/185c1199a017a5ce85253c37.jpg",
+    "crop_sha256": "11e9a9646ecb2bfa265c543bc103ec165de3f4287e108be413cd9d2e8c031415"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "4fa0434fcc20d32dd4cd0845c860438f88b28e8c1560c7d7928aa694254666a8",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "465cac08e150fa58a94bf44f",
+  "page_id": "dda7f6be5151ee43bd8ca602",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of a marriage ceremony from Oran, Algeria, dated October 31, 1848, and a related entry from October 30, 1848.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>41</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c OUDJDA 1848\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>n° 1653</Line>\n        <Line>Andres</Line>\n        <Line>Soler</Line>\n        <Line>espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-10-31\">\n        <Paragraph>\n          <Line>En mil huit cent quarante neuf, trente un</Line>\n          <Line>octobre, à une heure quarante minutes du soir, devant</Line>\n          <Line>nous Jean felix Renaud maire de la ville d'Oran</Line>\n          <Line>algerie officier de l'Etat civil, sont comparus les sieurs</Line>\n          <Line>Gaspar Soler âgé de quarante ans journalier, demeurant</Line>\n          <Line>à la marine et Diego Sélva, âgé de quarante deux</Line>\n          <Line>ans, domicilié à Oran, plateau de l'Alsaçon journalier,</Line>\n          <Line>laquels nous ont déclaré que le jour d'hier à</Line>\n          <Line>onze heures du soir l'homme andres Soler,</Line>\n          <Line>né à Elche province d'alicante Espagne, fils du</Line>\n          <Line>premier déclarant et de Josefa, alonso, en deuil</Line>\n          <Line>au domicile de ses auteurs à l'age de douze</Line>\n          <Line>ans. Et la femme Gaspar du present acte de divorce</Line>\n          <Line>les secrant ont dit ne savoir écrire. Nous</Line>\n          <Line>officiers de l'Etat civil avons signés. Le Maire</Line>\n          <Line>P. F. Renaud (Clerc)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>n° 1654</Line>\n        <Line>Andrienne</Line>\n        <Line>Nicolay</Line>\n        <Line>francaise</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1848-10-30\">\n        <Paragraph>\n          <Line>En mil huit cent quarante neuf trente un Octobre</Line>\n          <Line>à trois heures de soirée. Devant nous Jean felix</Line>\n          <Line>Renaud (Clerc) maire de la ville d'Oran (Algérie) officier</Line>\n          <Line>de l'Etat civil sont comparus, les sieurs Jose Lopez</Line>\n          <Line>âgé de vingt quatre ans, journalier domicilié et</Line>\n          <Line>demeurant à Oran, et Antonio Martinez âgé de</Line>\n          <Line>trente ans, journalier, domicilié et demeurant à</Line>\n          <Line>Oran rue Desquesne, Lesquels nous ont déclaré,</Line>\n          <Line>que la nommée Andrienne Nicolay, âgée de</Line>\n          <Line>trois ans, fille de Jean pierre et de dame Rose</Line>\n          <Line>L'Eglise, âgée de trente neuf ans, sans profession,</Line>\n          <Line>née à Oran, est décédée ce jour d'hier à une heure du</Line>\n          <Line>matin au domicile paternel. Et l'état civil du</Line>\n          <Line>present acte de divorce les secrant parlant français ont</Line>\n          <Line>dit ne savoir écrire. Nous officiers de l'Etat civil avons</Line>\n          <Line>signé</Line>\n          <Line>J. F. Renaud (Clerc)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/dda7f6be5151ee43bd8ca602.png",
+    "sha256": "4fa0434fcc20d32dd4cd0845c860438f88b28e8c1560c7d7928aa694254666a8",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.131073,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "fd3b947317fa22ef62ba592aab60ba09144563d5188d3478283e0414f33fde11",
+    "visual_hash": "d4dcaf0802f7efae1fdc34dbada094dd7b404c595f5a6e8b27661a89e346be81",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.29648341698339,
+  "load_seconds": 2.11570533295162,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 900874240,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1042,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "4b3ff7f221803c6b3fcd50ba",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0685.jpg",
+    "canvas_id": "ark:/61561/91d708293cda1364e40eb574839dd21a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-91d708293cda1364e40eb574839dd21a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-91d708293cda1364e40eb574839dd21a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "PRUNIAUX, JEAN, BAPTISTE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0685.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/4b3ff7f221803c6b3fcd50ba.jpg",
+      "sha256": "d576abf1051fefd46b0ba7ca04d17cded7ef93ca189509b0d896bd78b961c0a2",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.141342,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "15ccba5e3af2ecd7a91ff55f0bd118254246eadb8288aafe60826970f64de279",
+      "visual_hash": "97ea121addb84f11de6a91e2da3ef932e8c6f26bbc78e31650c11bf322ac227b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d576abf1051fefd46b0ba7ca04d17cded7ef93ca189509b0d896bd78b961c0a2",
+    "bytes": 1053865,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/dda7f6be5151ee43bd8ca602.png",
+    "page_id": "dda7f6be5151ee43bd8ca602",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/4b3ff7f221803c6b3fcd50ba.jpg",
+    "crop_sha256": "4fa0434fcc20d32dd4cd0845c860438f88b28e8c1560c7d7928aa694254666a8"
+  }
+}

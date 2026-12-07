@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "a968fe6cf3b0a7ad8469dd398f4cfd96269f6902ebc18a09685287f3c8e1ecc4",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "85ed5482477da0ec1ea62f74",
+  "page_id": "5a6ab00911d6dfde9409e6d9",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or entries from Oyonnax, dated 1851.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1398</Line>\n        <Line>François Estape</Line>\n        <Line>espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1851-12-06\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante six</Line>\n          <Line>Quinze à neuf heures et quart du matin</Line>\n          <Line>Devant nous Pierre Nicolas Edouard David</Line>\n          <Line>Adjoint délégué pour remplir les fonctions de</Line>\n          <Line>maire a l'officier de l'état civil de la ville</Line>\n          <Line>d'Oyonnax, sont comparus les Sieurs Auguste</Line>\n          <Line>Désiré Sguroli, âgé de trente un ans, domicilié</Line>\n          <Line>et demeurant à Oyonnax rue Philippe, et</Line>\n          <Line>Jacques Léopold Ferdinand Thierry, âgé de</Line>\n          <Line>Vingt Sept ans, tous deux employés à l'hôpi-</Line>\n          <Line>tal civil d'Oyonnax, le Second y demeurant ; les</Line>\n          <Line>quels nous ont déclaré que le nommé François</Line>\n          <Line>Estape, âgé de trente ans, Journalier, ma-</Line>\n          <Line>rié, fils de Francisco, et de Maria Garcia, né</Line>\n          <Line>à Bartholomé / Espagne / est décédé aujour-</Line>\n          <Line>d'hui à Une heure du matin au dit l'Hôpital.</Line>\n          <Line>Lecture faite, les comparants ont signé avec</Line>\n          <Line>nous officier de l'état civil.</Line>\n          <Line>A. Sguroli J. Thierry</Line>\n          <Line>L'adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1399</Line>\n        <Line>Raymond Dumort-</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1851-12-06\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante, six</Line>\n          <Line>Quinze à neuf heures et demie du matin,</Line>\n          <Line>Devant nous Pierre Nicolas Edouard David,</Line>\n          <Line>Adjoint délégué pour remplir les fonctions</Line>\n          <Line>de maire à l'officier de l'état civil de la</Line>\n          <Line>ville d'Oyonnax, sont comparus les Sieurs</Line>\n          <Line>Auguste Désiré Sguroli, âgé de trente un</Line>\n          <Line>ans, domicilié et demeurant à Oyonnax rue</Line>\n          <Line>Philippe, et Jacques Léopold Ferdinand Thierry,</Line>\n          <Line>âgé de Vingt Sept ans, tous deux employés</Line>\n          <Line>à l'hôpital civil d'Oyonnax, le Second y demeu-</Line>\n          <Line>rant, lesquels nous ont déclaré, que le</Line>\n          <Line>nommé Raymond Dumort, Boulangier,</Line>\n          <Line>délibataire, âgé de Dix huit ans, natif de</Line>\n          <Line>Italins / Eaux / fils d'Antoine et de Rose Dar-</Line>\n          <Line>rault, est décédé aujourd'hui à deux heures</Line>\n          <Line>du matin, à l'hôpital susdit. Et lecture</Line>\n          <Line>faite, les comparants ont signé avec nous</Line>\n          <Line>Officier de l'état civil. L'adjoint délégué</Line>\n          <Line>A. Sguroli J. Thierry</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/5a6ab00911d6dfde9409e6d9.png",
+    "sha256": "a968fe6cf3b0a7ad8469dd398f4cfd96269f6902ebc18a09685287f3c8e1ecc4",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.162903,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3e57cf153d6cb1f13e93577ced176f0abad26d7a569c8983dcd935f0aeaf4bd4",
+    "visual_hash": "ae7a57997e88b59b60af897100d3c548b268b0e7c26536097c115f03e2c240cb",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.3332243750001,
+  "load_seconds": 2.0504915420006,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2926133248,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1061,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "29083e2537a9ab4aa1f9a34e",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0017.jpg",
+    "canvas_id": "ark:/61561/f06e1a4c1a4463f828c9e686f5fb44bd/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f06e1a4c1a4463f828c9e686f5fb44bd/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f06e1a4c1a4463f828c9e686f5fb44bd",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "RODIERE, MARIE, JULIE"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0017.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/29083e2537a9ab4aa1f9a34e.jpg",
+      "sha256": "865946dffe1185abd8486d3a7d8adfc5ba139f7dbbb89744295cc2cbc7921162",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.163193,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7c13cc016b256f3cdd23256038a58038eb65c802b5bab0932302f6051c4b0e32",
+      "visual_hash": "ff83f8ea15573c1005254a109479dff028f0403e9abf94be643b858bc92b4deb",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "865946dffe1185abd8486d3a7d8adfc5ba139f7dbbb89744295cc2cbc7921162",
+    "bytes": 1154379,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/5a6ab00911d6dfde9409e6d9.png",
+    "page_id": "5a6ab00911d6dfde9409e6d9",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/29083e2537a9ab4aa1f9a34e.jpg",
+    "crop_sha256": "a968fe6cf3b0a7ad8469dd398f4cfd96269f6902ebc18a09685287f3c8e1ecc4"
+  }
+}

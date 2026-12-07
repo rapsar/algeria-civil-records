@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "3d0b2c7012a6f3d0205b67a409c824b57ee87fffd9b79fb17db684d949329d14",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a091df4c2fe1b0282881f99f",
+  "page_id": "a92531b6d13706fc6f630aba",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper. Contains a fiscal stamp.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1849. Includes entries related to Jules Féret and Antonia Navarro.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>1963.</PageNumber>\n      <FolioNumber>f. 22. R</FolioNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>Jules</Line>\n        <Line>Ferré</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-18\">\n        <Paragraph>\n          <Line>L'An Mil huit Cent quarante neuf, le quatorze</Line>\n          <Line>Novembre, à huit heures trente minutes du matin,</Line>\n          <Line>devant Nous Jean Félix Renaud (Libon) Maire de la</Line>\n          <Line>Ville, à Oran (Algérie). Officier de l'état Civil, Sous</Line>\n          <Line>compains, les Suivs François Hubert, Charretier, âgé de</Line>\n          <Line>quarante deux ans, domicilié et demeurant à Kergantaz;</Line>\n          <Line>et André Robinaux, Journalier, âgé de trente Cinq ans,</Line>\n          <Line>domicilié et demeurant au même lieu que le précédent;</Line>\n          <Line>Lesquels nous ont déclaré que le nommé Jules Féret,</Line>\n          <Line>originaire de Kergantaz faubourg d'Oran, fils légitime</Line>\n          <Line>de Ignace Féret, boulanger, et de dame Marie Rey, Son</Line>\n          <Line>épouse, Sans profession, est décédé hier treize Novembre ce matin</Line>\n          <Line>à l'âge de onze mois, à onze heures du soir, au domicile des soi</Line>\n          <Line>à Kergantaz. Et Lecture faite du présent acte de décès, les comparans</Line>\n          <Line>ont démis avoir écrié, Nous Officier de l'état civil avons Signé</Line>\n          <Line>de Maire</Line>\n          <Line>J F Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N°1964.</Line>\n        <Line>Antonia</Line>\n        <Line>Navarro</Line>\n        <Line>Espagnole</Line>\n        <Line>-</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-11-18\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante neuf le quatorze novembre</Line>\n          <Line>à midi devant nous Jean Felix Renaud, maire</Line>\n          <Line>de la Ville d'Oran, algérien, officier de l'état Civil, Sous Compains,</Line>\n          <Line>Les Suivs Nicolas Sobrero, cocher de fiacre, âgé de trente ans,</Line>\n          <Line>domicilié à Oran rue de la marine, et Vincente Corsi, journalier,</Line>\n          <Line>âgé de vingt et un ans, prof Domicilié à Oran</Line>\n          <Line>rue Monthabor, Les quels parlant de français, nous ont déclaré</Line>\n          <Line>que la nommée Antonia Navarro, fille de feu Manuel</Line>\n          <Line>Gonzales et de dame Antonia Navares, née décédée</Line>\n          <Line>hier treize <Deletion>et</Deletion> <Addition>le</Addition> courant à l'âge de deux jours, au</Line>\n          <Line>domicile de sa mère rue Bourgott, à Oran, et la suite</Line>\n          <Line>faite du présent acte de décès, les comparans interpellés</Line>\n          <Line>de le signer avec nous officier de l'état Civil nous</Line>\n          <Line>déclaie ne savoir écrire, en Conséquence, nous avons</Line>\n          <Line>seul rempli cette formalité. approuvé laroteule</Line>\n          <Line>d'un mot copié comme Mat. 18 Novembre, ainsi qu'un</Line>\n          <Line>second.</Line>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud (Libon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/a92531b6d13706fc6f630aba.png",
+    "sha256": "3d0b2c7012a6f3d0205b67a409c824b57ee87fffd9b79fb17db684d949329d14",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.177399,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "4d3456c13d32daaaf7cd2e98c5e3a015010ba68050b4f3e927e6170e8d2332bd",
+    "visual_hash": "8ab08500a9a786a8717a84e67e7ba9b0d8b59087b69d752f6b8b8ca3084554c7",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.27040133398259,
+  "load_seconds": 2.1688381250132807,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1179254784,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1157,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7349a856c835b259ca47826c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0077.jpg",
+    "canvas_id": "ark:/61561/3e1fadbc91fe5d8ceeef9d6d5ff5f0dc/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3e1fadbc91fe5d8ceeef9d6d5ff5f0dc/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3e1fadbc91fe5d8ceeef9d6d5ff5f0dc",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "NAVARRO, ANTONIA"
+    },
+    "declared_width": 4310,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0077.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4310,
+    "info_height": 3168,
+    "width": 4310,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/7349a856c835b259ca47826c.jpg",
+      "sha256": "6686bc47394f3af346ea5eccb428b55380e29b4fb74a3083f1c1b8beda8dc458",
+      "width": 4310,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.177139,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "7924f83ebef98f72d707af84ba1f28e9becbecd512c52e5343765361ed79af0e",
+      "visual_hash": "8155abd92ba80906ac29322307d4b3734cf358b330d388fba4f4b14a5a6f81e0",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "6686bc47394f3af346ea5eccb428b55380e29b4fb74a3083f1c1b8beda8dc458",
+    "bytes": 1148847,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/a92531b6d13706fc6f630aba.png",
+    "page_id": "a92531b6d13706fc6f630aba",
+    "side": "right",
+    "crop_box": [
+      2075,
+      0,
+      4310,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/7349a856c835b259ca47826c.jpg",
+    "crop_sha256": "3d0b2c7012a6f3d0205b67a409c824b57ee87fffd9b79fb17db684d949329d14"
+  }
+}

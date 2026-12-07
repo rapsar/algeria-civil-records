@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ab756d3f6320d3a3832871e35f5d4854a1b7614ecfccd9f572ef797cb15d2a8f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "29fb6a1ff5e5eda0c1da3a2a",
+  "page_id": "9bcd04c05adff01ba635a966",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a bound register. Page from a notarial register.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1849. Includes entries for the death of Pierre Augustin Leroux and the declaration of Youssef ben Mohammed.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>62,</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 1F 25c REPUBLIQUE FRANCAISE\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 310</Line>\n        <Line>François</Line>\n        <Line>Leroux</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-04-09\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le neuf avril à deux</Line>\n          <Line>heures du soir, Devant nous Jean Felix Renard, chebon,</Line>\n          <Line>maire de la ville d'Oran (algérie) officier de l'état</Line>\n          <Line>civil, sont comparus, les sieurs Pierre Buffeteau</Line>\n          <Line>Elève d'administration à l'hôpital militaire y</Line>\n          <Line>demeurant, et Pierre augustin Leroux âgé de vingt sept</Line>\n          <Line>ans, sergent Infirmier Major à l'hôpital militaire</Line>\n          <Line>d'Oran ; Lesquels nous ont déclaré que le trois avril</Line>\n          <Line>courant à onze heures du soir le nommé François</Line>\n          <Line>Leroux, né à Gravant Canton de vermanton, depor=</Line>\n          <Line>=tement de l'Yonne, deuxième Cavalier à la Deuxi=</Line>\n          <Line>=ème Compagnie active du deuxième Escadron du train</Line>\n          <Line>des Equipages militaires fils de Jean Evangeliste et de</Line>\n          <Line>Suzanne Bertault; est Décédé à l'hôpital militaire</Line>\n          <Line>d'Oran à l'âge de vingt six ans onze mois. Et lecture</Line>\n          <Line>faite du présent acte de décès les déclarans ont signé</Line>\n          <Line>avec nous officier de l'état civil. + âgé de trente trois</Line>\n          <Line>ans. + y demeurant.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Buffeteau</Line>\n          <Line>Le Maire</Line>\n          <Line>J. Renard (Leroux)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 311</Line>\n        <Line>youb ben</Line>\n        <Line>Mohammed</Line>\n        <Line>Coulouglis</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-04-10\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le Dix avril</Line>\n          <Line>à neuf heures du matin, devant nous Jean Felix</Line>\n          <Line>Renard chebon, maire de la ville d'Oran (algérie)</Line>\n          <Line>officier de l'état civil, sont comparus les sieurs</Line>\n          <Line>Mohammed ben Omar, âgé de vingt cinq ans,</Line>\n          <Line>Jardinier, domicilié et demeurant à Oran rue Mustapha,</Line>\n          <Line>et Hameux, ben hammed, âgé de cinquante ans</Line>\n          <Line>Chaoux du Musti, domicilié et demeurant à Oran</Line>\n          <Line>rue de Dresde ; Lesquels nous ont déclaré que hier</Line>\n          <Line>neuf avril à onze heures du matin le nommé Youb.</Line>\n          <Line>ben Mohammed, fils de Mohammed, âgé de trente ans,</Line>\n          <Line>Jardinier, domicilié et demeurant à Oran rue Mustapha</Line>\n          <Line>et de Beera ben Adjati, âgée de vingt deux ans,</Line>\n          <Line>son épouse, est décédé au domicile de ses père et mère</Line>\n          <Line>à l'âge de un an. Et lecture faite du présent acte</Line>\n          <Line>de décès les déclarans ont dit ne savoir écrire nous officier</Line>\n          <Line>de l'état civil avons signé avec le sieur Joseph Salas interprète</Line>\n          <Line>en cette mairie. + né à Oran.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Salas</Line>\n          <Line>Le Maire</Line>\n          <Line>J. Renard (Leroux)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/9bcd04c05adff01ba635a966.png",
+    "sha256": "ab756d3f6320d3a3832871e35f5d4854a1b7614ecfccd9f572ef797cb15d2a8f",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.139069,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "95cffb1595af12d00c6a9e368459544aeadc05f9a6796c1cb8dba92c917b07c1",
+    "visual_hash": "0be786f7112ddf3a2ade109613c1377056823ab1dc0f370939da74246a359e48",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.60213429201394,
+  "load_seconds": 2.045720792026259,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 1217200128,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1217,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "cd8cc37a2509fac04bb7805a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0492.jpg",
+    "canvas_id": "ark:/61561/59e283b4cc2452e73b874f6b34b9db2d/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-59e283b4cc2452e73b874f6b34b9db2d/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-59e283b4cc2452e73b874f6b34b9db2d",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "CAUQUIL, JOSEPH"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0492.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/cd8cc37a2509fac04bb7805a.jpg",
+      "sha256": "1f1b3125e3b77a0c188c765ef8d647f3410cd896905b3eb628243761d1d5d538",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.134842,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "b3cb3095c1155a2e5f8f0f1d14aa8f577849370fc90f1d071b336d4c8fd8cf22",
+      "visual_hash": "5d1fc1f02c6ddcf18eea0e53e26a446cbb7256caeddbbab0fea1338b4377b06d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1f1b3125e3b77a0c188c765ef8d647f3410cd896905b3eb628243761d1d5d538",
+    "bytes": 1040174,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/9bcd04c05adff01ba635a966.png",
+    "page_id": "9bcd04c05adff01ba635a966",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4306,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/cd8cc37a2509fac04bb7805a.jpg",
+    "crop_sha256": "ab756d3f6320d3a3832871e35f5d4854a1b7614ecfccd9f572ef797cb15d2a8f"
+  }
+}

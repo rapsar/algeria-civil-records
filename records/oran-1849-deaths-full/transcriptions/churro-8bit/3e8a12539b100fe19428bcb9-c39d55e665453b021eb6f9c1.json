@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "43d0dc9c46dd329b62d5ae02e6bbb721af811c99edd8861736098569c88df976",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c39d55e665453b021eb6f9c1",
+  "page_id": "3e8a12539b100fe19428bcb9",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book, ink on paper.</PhysicalDescription>\n    <Description>Page from a French notarial register from Oran, Algeria, dated 1841, detailing marriage applications and other civil records.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>88e f°</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c OFFICE DE SARTHE\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1841.</Line>\n        <Line>Moïse</Line>\n        <Line>Barmon</Line>\n        <Line>Israëlite</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1841-11-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le cinq Novembre à</Line>\n          <Line>midi quarante minutes, devant nous Jean Felix Renaud, Lebon</Line>\n          <Line>Maire de la Ville d'Oran (Algérie) officier de l'Etat civil, sont compa-</Line>\n          <Line>rus les Sieurs Israël ben Saïd, Cigareur demeurant à Oran,</Line>\n          <Line>rue du Rempart, et Zacharie ben Jehou, Jonquier âgé de</Line>\n          <Line>trente ans, demeurant à Oran, rue de molen, lesquels parlant</Line>\n          <Line>français, ont déclaré, que le nommé Moïse</Line>\n          <Line>Barmon, âgé de sept ans, fils légitime de David</Line>\n          <Line>Barmon et de Meïla, est décédé ce jour du</Line>\n          <Line>cinq Couvant à sept heures du matin au Domicile de ses Père et Mère, Place Blanche ;</Line>\n          <Line>Et, Lecture faite du présent acte de décès, les déclarants</Line>\n          <Line>ont dit ne savoir écrire, en conséquence, nous officier de</Line>\n          <Line>l'Etat civil avons seul Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J F Renaud (Chibou)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1842</Line>\n        <Line>Mohamed</Line>\n        <Line>ben</Line>\n        <Line>Ratto.</Line>\n        <Line>Musulman</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1841-11-29\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le cinq Novembre à midi</Line>\n          <Line>cinquante minutes. Devant nous Jean Felix Renaud</Line>\n          <Line>(Lebon) Maire de la ville d'Oran (Algérie) officier de l'Etat</Line>\n          <Line>Civil. Sont comparus les sieurs Radour Moharraoui</Line>\n          <Line>âgé de trente, Uhaous Morocain, domicilié et demeurant</Line>\n          <Line>à Oran, et Ali Mohamed, âgé de trente deux ans,</Line>\n          <Line>journalier domicilié et demeurant en cette ville rue Bouteflika</Line>\n          <Line>Lesquels parlant français, nous ont déclaré que le</Line>\n          <Line>nommé Mohamed ben Ratto, âgé de huit ans</Line>\n          <Line>né à Relaia (Maroc), fils légitime de Mohamed</Line>\n          <Line>et de dame Salma Ali, sans autres renseignements</Line>\n          <Line>est décédé hier à six heures du soir à son domicile.</Line>\n          <Line>Et Lecture faite du présent acte de décès les déclarants</Line>\n          <Line>ont dit ne savoir écrire Nous officier de l'Etat civil</Line>\n          <Line>avons signé. Approuvé le nom Moharraoui inexacté.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud (Chibou)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/3e8a12539b100fe19428bcb9.png",
+    "sha256": "43d0dc9c46dd329b62d5ae02e6bbb721af811c99edd8861736098569c88df976",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.15509,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "be0654c983d947ba216f4841cbee86682b802fe9c7a91d45cc12295b28279054",
+    "visual_hash": "fe2f389b9867b2369932e6cb0c66617de810fc7ccd57c03966cd679b55caf2c8",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.66364149999572,
+  "load_seconds": 2.036610290990211,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 987463680,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1057,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7cb3c4e80f72673befcf7709",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0046.jpg",
+    "canvas_id": "ark:/61561/7565e05ed8cc9aadc5ea49413b6c5ed3/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7565e05ed8cc9aadc5ea49413b6c5ed3/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7565e05ed8cc9aadc5ea49413b6c5ed3",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "ROPERO, [SANS]"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0046.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/7cb3c4e80f72673befcf7709.jpg",
+      "sha256": "646059385d51289755da66f1a583d57d3f0b76c8a2f45fe815d235bea8f07acb",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.179504,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "024006ab7a93fdfc469f40cfdeed28472ddb311ef5e13e77a891c3e1e73c1836",
+      "visual_hash": "b5a1069ce5bb6bcd851c4244734e9753462d3e8030a82036c3134b69e3f6660d",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "646059385d51289755da66f1a583d57d3f0b76c8a2f45fe815d235bea8f07acb",
+    "bytes": 1108201,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/3e8a12539b100fe19428bcb9.png",
+    "page_id": "3e8a12539b100fe19428bcb9",
+    "side": "right",
+    "crop_box": [
+      2072,
+      0,
+      4304,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/7cb3c4e80f72673befcf7709.jpg",
+    "crop_sha256": "43d0dc9c46dd329b62d5ae02e6bbb721af811c99edd8861736098569c88df976"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d3f64f8a64508ce0782f128b059de8d5100caac8e5691767696cb6e1e1c6b5c7",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "aacdf2f74d6a52ca00ed280d",
+  "page_id": "8518c3801656e2b0c2a28f87",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a register, likely from Oran, Algeria, dated 1849, concerning military personnel and declarations of death.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 320</Line>\n        <Line>Guillaume</Line>\n        <Line>Baril</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-04-12\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le douze avril</Line>\n          <Line>à deux heures du soir, devant nous Jean Felix Renaud</Line>\n          <Line>Lebon, maire de la ville d'Oran (Algérie) officier</Line>\n          <Line>de l'état civil, sont comparus les sieurs Pierre</Line>\n          <Line>Buffeteau agé de trente-trois ans, Elève d'administration</Line>\n          <Line>à l'hôpital militaire d'Oran y demeurant, et Pierre Augustin</Line>\n          <Line>Leroux, agé de vingt sept ans, sergent Infirmier Major</Line>\n          <Line>à l'hôpital militaire d'Oran y demeurant; lesquels</Line>\n          <Line>nous ont déclaré que le six avril courant à onze</Line>\n          <Line>heures du soir le nommé Guillaume Baril, né à Allas</Line>\n          <Line>= sac Canton de Monzenac, département de la Corrèze,</Line>\n          <Line>Chasseur à la <Deletion>cinquième</Deletion> Compagnie du huitième</Line>\n          <Line>bataillon de Chasseurs à pied, fils de Jean et de Madeleine</Line>\n          <Line>Laguerie, est décédé à l'hôpital militaire d'Oran à l'âge de</Line>\n          <Line>trente deux ans. Et lecture faite du présent acte de décès</Line>\n          <Line>les déclarans ont signé avec nous officier de l'état civil</Line>\n          <Line>Approuvé un mot rayé nul.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Buffeteau</Line>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 321</Line>\n        <Line>François</Line>\n        <Line>Koenig</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-04-12\">\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le douze avril</Line>\n          <Line>à deux heures un quart du soir, devant nous Jean Felix</Line>\n          <Line>Renaud Lebon, maire de la ville d'Oran (Algérie) officier</Line>\n          <Line>de l'état civil, sont comparus les sieurs Pierre Buffeteau</Line>\n          <Line>agé de trente trois ans, Elève d'administration à l'hôpital</Line>\n          <Line>militaire d'Oran y demeurant et Pierre Augustin Leroux</Line>\n          <Line>agé de vingt sept ans, sergent Infirmier Major à</Line>\n          <Line>l'hôpital militaire d'Oran y demeurant; lesquels nous</Line>\n          <Line>ont déclaré que le huit avril courant à une heure du</Line>\n          <Line>matin le nommé François Koenig, né à Hotterwiller</Line>\n          <Line>Canton de Valmunster, département de la Moselle, deuxième</Line>\n          <Line>Cavalier à la deuxième Compagnie temporaire du deuxième</Line>\n          <Line>Escadron du train des équipages Militaires, fils de Jean</Line>\n          <Line>et de Catherine List, est décédé à l'hôpital militaire d'Oran</Line>\n          <Line>à l'âge de trente six ans. Et lecture faite du présent</Line>\n          <Line>acte de décès les déclarans ont signé avec nous officier</Line>\n          <Line>de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>P. Buffeteau</Line>\n          <Line>Le Maire</Line>\n          <Line>J F Renaud (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8518c3801656e2b0c2a28f87.png",
+    "sha256": "d3f64f8a64508ce0782f128b059de8d5100caac8e5691767696cb6e1e1c6b5c7",
+    "width": 2229,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.111526,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "123d01dfa3a561f4b55d39d6b81e09959457e822cb2fb59e3ac3dffd0b3f8a6f",
+    "visual_hash": "7ffd43879d796fd8fbbd7135560d5550472fa2bd4856ceccb1db88ca6f368973",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.2138337919605,
+  "load_seconds": 2.141827874991577,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2406612992,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1135,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "fd9c03ed421d3b5165abce2c",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0495.jpg",
+    "canvas_id": "ark:/61561/f70f52221bfd8cb0eb4a6c71088d500a/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f70f52221bfd8cb0eb4a6c71088d500a/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f70f52221bfd8cb0eb4a6c71088d500a",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "KOENIG, FRANCOIS"
+    },
+    "declared_width": 4299,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0495.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4299,
+    "info_height": 3168,
+    "width": 4299,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/fd9c03ed421d3b5165abce2c.jpg",
+      "sha256": "4b0607e620e4667bd49991b80fbc20893eab6088d8ec5019fddcc9fdb1b76378",
+      "width": 4299,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.119492,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "fe6431ce6afb4994a98e86eb2380c257bc92620a5fb8d9d13d3c7a60ea4ba74a",
+      "visual_hash": "6d91fe0b0ffa12320397ce37d96f51b5966a4f4ffc95ab050e254127b9e2f4a9",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4b0607e620e4667bd49991b80fbc20893eab6088d8ec5019fddcc9fdb1b76378",
+    "bytes": 1003007,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/8518c3801656e2b0c2a28f87.png",
+    "page_id": "8518c3801656e2b0c2a28f87",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2229,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/fd9c03ed421d3b5165abce2c.jpg",
+    "crop_sha256": "d3f64f8a64508ce0782f128b059de8d5100caac8e5691767696cb6e1e1c6b5c7"
+  }
+}

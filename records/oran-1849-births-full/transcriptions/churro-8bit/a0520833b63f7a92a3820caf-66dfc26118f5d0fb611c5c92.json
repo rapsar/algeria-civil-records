@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "012bbd3572ae2800744327b1479ab5acd9f2a117c2dae9be5c77e2e61dca5df2",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "66dfc26118f5d0fb611c5c92",
+  "page_id": "a0520833b63f7a92a3820caf",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of a declaration made by Adolphe Sébastien Renard regarding his son Adolphe-Sébastien, dated January 1871.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <Heading type=\"other\">\n        <Line>N°1</Line>\n      </Heading>\n    </Header>\n    <Body>\n      <Paragraph>\n        <Line>Adolphe Sébastien</Line>\n        <Line>Renard</Line>\n      </Paragraph>\n      <RecordEntry date=\"1871-01-18\">\n        <Paragraph>\n          <Line>L'an mil huit cent</Line>\n          <Line>sept janvier, a neuf heures du</Line>\n          <Line>matin, Félix Renard (Lébon)</Line>\n          <Line>(Algérie) officier de l'état</Line>\n          <Line>militaire et demeurant à Oran hors</Line>\n          <Line>lequel nous a déclaré que</Line>\n          <Line>dernier a onze heures du</Line>\n          <Line>matin à l'habitation un enfant de</Line>\n          <Line>sept ans, sans profession</Line>\n          <Line>à l'enfant, qui nous a</Line>\n          <Line>reconnu Adolphe-Sébastien</Line>\n          <Line>claration faites en présence</Line>\n          <Line>de l'enfant, qui nous a</Line>\n          <Line>domicilié et demeurant</Line>\n          <Line>ravin vert, oncle de l'enfant</Line>\n          <Line>André, âgé de trente ans,</Line>\n          <Line>Maurit, domicilié et demeurant</Line>\n          <Line>l'Ardenal. Et, lecture</Line>\n          <Line>naissance les comparans en présence</Line>\n          <Line>de l'Etat-civil. Approuvé</Line>\n          <Line>Fleury</Line>\n          <Line>Somme</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-births-full/a0520833b63f7a92a3820caf.png",
+    "sha256": "012bbd3572ae2800744327b1479ab5acd9f2a117c2dae9be5c77e2e61dca5df2",
+    "width": 3086,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.500198,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "c0e189d6401c3df46de009a28515ebd06eae5e6395bf499f90d56ad7a7b910a8",
+    "visual_hash": "b0509f924ea704587c4e174eb8647ad15aa435dbecb5d7140bf1285ddf0f1a85",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 30.991448707995005,
+  "load_seconds": 2.9399228749680333,
+  "peak_mlx_bytes": 6101746974,
+  "process_peak_rss_bytes": 732872704,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 540,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "d14fb1b426f9bdb9411d696f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0081.jpg",
+    "canvas_id": "ark:/61561/306c9301c75b4bbcc45377a48aedb4ad/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-306c9301c75b4bbcc45377a48aedb4ad/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-306c9301c75b4bbcc45377a48aedb4ad",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1849",
+      "Nom principal": "RENAUD, ADOLPHE, SEBASTIEN"
+    },
+    "declared_width": 6012,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0081.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 6012,
+    "info_height": 3104,
+    "width": 6012,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-births-full/d14fb1b426f9bdb9411d696f.jpg",
+      "sha256": "1d5e94c38beb0a1b8766aea1a67ae77a4357207be6ba5b3a770a216d2edd1e89",
+      "width": 6012,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.721207,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "74ed01a06ec84d99e569ada6cde8ee045862ea3fd69a31f9396be2f168dcbc13",
+      "visual_hash": "d3f0dee7a32cc12988fa43808746717213715a5d9f6c1865a57f2e0f0a012389",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1d5e94c38beb0a1b8766aea1a67ae77a4357207be6ba5b3a770a216d2edd1e89",
+    "bytes": 1496844,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-births-full/a0520833b63f7a92a3820caf.png",
+    "page_id": "a0520833b63f7a92a3820caf",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      3086,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-births-full/d14fb1b426f9bdb9411d696f.jpg",
+    "crop_sha256": "012bbd3572ae2800744327b1479ab5acd9f2a117c2dae9be5c77e2e61dca5df2"
+  }
+}

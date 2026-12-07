@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "62dd88dab5ea44d1c0215067673b5b6627f2042d623ad6e03ae551cbe94f958b",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5ae39886478312ae755f44ec",
+  "page_id": "a990415e7e6a1a9e2d3b5c6e",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a French notarial or administrative register, dated December 1854.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1390</Line>\n        <Line>Jean Benoit françois</Line>\n        <Line>De Coster</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1854-12-24\">\n        <Paragraph>\n          <Line>L'An mil huit cent cinquante et le Vingt</Line>\n          <Line>quatre Decembre à une heure après midi,</Line>\n          <Line>Devant nous Pierre Nicolas Edouard Paris</Line>\n          <Line>Adjoint délégué pour remplir les fonctions</Line>\n          <Line>de maire et d'officier de l'Etat civil de la Ville</Line>\n          <Line>d'Oran, sont comparus les Sieurs Auguste Le</Line>\n          <Line>siré Tiquioli, âgé de trente Un ans, domicilié</Line>\n          <Line>demeurant à Oran, rue Philippe, et Jacques</Line>\n          <Line>Léopold Ferdinand Thiery, âgé de vingt sept</Line>\n          <Line>ans, tous deux employés à l'hôpital civil d'</Line>\n          <Line>Oran le second y demeurant, lesquels nous</Line>\n          <Line>ont déclaré, que le nommé Jean Benoit françois</Line>\n          <Line>De Coster, âgé de cinquante trois ans, Colon,</Line>\n          <Line>Marie Julie Jean Baptiste et Isabelle Thérèse Suygedoux,</Line>\n          <Line>Natif de Mexyco de Nord, est décédé aujourd'hui à sept</Line>\n          <Line>heures du matin, à l'hôpital susdit. Lecture faite,</Line>\n          <Line>les comparants ont signé avec nous officier de</Line>\n          <Line>l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Adjoint délégué</Line>\n          <Line>P. Thiery</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1391</Line>\n        <Line>Enfant mort né</Line>\n        <Line>masculin</Line>\n        <Line>Guillen</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1854-12-24\">\n        <Paragraph>\n          <Line>L'An mil huit cent cinquante et le Vingt</Line>\n          <Line>quatre Decembre à deux heures après midi, Devant</Line>\n          <Line>nous Pierre Nicolas Edouard Paris, Adjoint</Line>\n          <Line>délégué pour remplir les fonctions de maire et</Line>\n          <Line>d'officier de l'Etat civil de la Ville d'Oran,</Line>\n          <Line>sont comparus les nommés Vicente Morand</Line>\n          <Line>âgé de cinquante quatre ans, Jardinier, domicilié</Line>\n          <Line>demeurant à Oran, quartier d'Il, Vieux</Line>\n          <Line>Vieux, et Jean Baptiste Cabana, âgé de trente</Line>\n          <Line>huit ans Jardinier, demeurant à Oran, rue</Line>\n          <Line>Houscost; lesquels nous ont déclaré que la</Line>\n          <Line>nommée Anna Berez Epouse légitime de</Line>\n          <Line>Gasqual Guillen, Matelot, actuellement en</Line>\n          <Line>voyage, demeurant à Oran, rue de fleurs, âgée</Line>\n          <Line>de trente deux ans, Nativé de Carthagène Espagne,</Line>\n          <Line>est accouchée cette nuit à minuit d'un garçon mort</Line>\n          <Line>né. Et lecture faite, les comparants ayant dit</Line>\n          <Line>ne savoir signer, Nous officier de l'Etat Civil</Line>\n          <Line>avons signé avec l'Interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Adjoint délégué</Line>\n          <Line>P. Thiery</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/a990415e7e6a1a9e2d3b5c6e.png",
+    "sha256": "62dd88dab5ea44d1c0215067673b5b6627f2042d623ad6e03ae551cbe94f958b",
+    "width": 2233,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.154724,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "eba2b66fd14acd1df9ee7155d2fd3044663af7113e193e02f3cac914e9752698",
+    "visual_hash": "1aae5396da190eba31cb9d2e9498ed98072e066e86bc83d9546d3233df1277c3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.15229616700071,
+  "load_seconds": 2.040109625000696,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2775728128,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1104,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7f29e7bc440e6042a6d97a82",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0015.jpg",
+    "canvas_id": "ark:/61561/98097709d768d5d367ea5b90724f52b4/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-98097709d768d5d367ea5b90724f52b4/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-98097709d768d5d367ea5b90724f52b4",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "REIGNER, PIERRE"
+    },
+    "declared_width": 4306,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0015.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4306,
+    "info_height": 3168,
+    "width": 4306,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/7f29e7bc440e6042a6d97a82.jpg",
+      "sha256": "4089f18eb8fe667351e17515e80c8566391172344387090b71df124d02f88127",
+      "width": 4306,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.150436,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "67368c677d3999fd68cb06d9f3f5b1b15774af572c80e3f0537ffa2c72d71d6d",
+      "visual_hash": "026aba9e5d7d1e5158e3675ff6675592c9a63d153ec1e18d7c974b64f5fc76ce",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "4089f18eb8fe667351e17515e80c8566391172344387090b71df124d02f88127",
+    "bytes": 1121698,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/a990415e7e6a1a9e2d3b5c6e.png",
+    "page_id": "a990415e7e6a1a9e2d3b5c6e",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2233,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/7f29e7bc440e6042a6d97a82.jpg",
+    "crop_sha256": "62dd88dab5ea44d1c0215067673b5b6627f2042d623ad6e03ae551cbe94f958b"
+  }
+}

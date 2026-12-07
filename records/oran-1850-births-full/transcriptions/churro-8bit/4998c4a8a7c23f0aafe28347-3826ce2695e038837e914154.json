@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "ff14feaf59055a13935b049dc4afe8bc640bd52bdaee1bd98b25dafd45ee2a90",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3826ce2695e038837e914154",
+  "page_id": "4998c4a8a7c23f0aafe28347",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Two declarations recorded in a French court register, dated April 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>82</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 313</Line>\n        <Line>Francisco</Line>\n        <Line>Vera</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-15\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante le dix huit Avril à midi</Line>\n          <Line>devant nous Jean Felix Remond Lebou, chevalier de la Légion</Line>\n          <Line>d'honneur, maire de la ville d'Oran, Algérie, officier de l'Etat civil et</Line>\n          <Line>Comparant les noms de Francisco Vera, natif de Elba,</Line>\n          <Line>province d'Algerie (Espagnol) journalier, âgé de vingt trois ans</Line>\n          <Line>domicilié à Oran, place blanche, laquelle nous a</Line>\n          <Line>declaré que le trois avril courant a entendu au dit jour, elle en</Line>\n          <Line>avouait ne pas connaître d'enfant d'aucune mère dont elle</Line>\n          <Line>eût pris de son depart aucun; Et auquel elle dit avoir donné</Line>\n          <Line>le nom de Francisco; en presence de l'Etat civil</Line>\n          <Line>faites en presence du sieur Tosi Antonio Escudero, journalier, âgé</Line>\n          <Line>de vingt six ans, domicilié à Oran, rue des guerres, le dit jour</Line>\n          <Line>et demeurant à Oran comme l'enfant de la précédente; Et l'enfant</Line>\n          <Line>faite de premiere avec maigreur, la declare avoir été l'enfant</Line>\n          <Line>de Père et mère inconnus, nous, officier de l'Etat civil avons signifié</Line>\n          <Line>le sieur Joseph Salas inscripteur municipal</Line>\n          <Line>J. F. Remond Lebou</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N. 314.</Line>\n        <Line>Vicente</Line>\n        <Line>Dios.</Line>\n        <Line>Espagnol</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-04-15\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante le huit avril, à neuf heures</Line>\n          <Line>du matin, devant nous Jean Felix Remond Lebou, chevalier de la Légion</Line>\n          <Line>d'honneur, maire de la ville d'Oran, Algérie, officier de l'Etat civil</Line>\n          <Line>et Comparant le sieur Dios Antonio, notaire d'Oran,</Line>\n          <Line>province d'Algerie (Espagnol) journalier, âgé de trente et un ans, domicilié</Line>\n          <Line>à Oran rue Montclar, lequel nous a declare qu'il</Line>\n          <Line>avait d'huit huit mois environ à trois mois du present, il est devenu</Line>\n          <Line>par substitution au defunt du sieur manuel qui est decedé</Line>\n          <Line>dans la maison de ses parents, et demeurant à Oran rue de la Paix (Espagnol)</Line>\n          <Line>âgé de trente et un ans, sans profession, sans parenté, demeurant</Line>\n          <Line>à Oran rue de la Paix, lequel nous a declare qu'il</Line>\n          <Line>est devenu journalier à l'insu du sieur l'agent de</Line>\n          <Line>Vicente, et en presence de l'Etat civil faites en presence du sieur</Line>\n          <Line>Pedro Molina, journalier, âgé de quarante ans, domicilié à Oran rue de la Paix,</Line>\n          <Line>et demeurant à Oran rue de la Paix, lequel nous a signifié</Line>\n          <Line>que le defunt de la précédente avait été son fils, et que le present</Line>\n          <Line>en est le seul fils, et que le present en est le seul parent</Line>\n          <Line>en cette maison</Line>\n          <Line>J. F. Remond Lebou</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/4998c4a8a7c23f0aafe28347.png",
+    "sha256": "ff14feaf59055a13935b049dc4afe8bc640bd52bdaee1bd98b25dafd45ee2a90",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.190796,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "06d35263beae8aa6e67d47ef84b8c5c472854275de9071ad1da2916ee0394c37",
+    "visual_hash": "71f9df41b4693986017af6a803e2d5b2c4566462a017e693f119753fa8b3431b",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.06564029200308,
+  "load_seconds": 2.0620044579991372,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2529116160,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1180,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ff443442f21cd8f949fa2835",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0668.jpg",
+    "canvas_id": "ark:/61561/f7c376bb865b417c52e0ed29305c709b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-f7c376bb865b417c52e0ed29305c709b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-f7c376bb865b417c52e0ed29305c709b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "BOTELLA, FELIPE"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0668.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/ff443442f21cd8f949fa2835.jpg",
+      "sha256": "17df8dcdfd30a54c3f00a142905af66bf8438cbbe8c5b9c6d37032b88c145277",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.202408,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e8a371f3252a6710ea9a1c90794611dcedd1e45b720ab1c9ae5d58dd52b011ce",
+      "visual_hash": "64b37f169e379dd7819282fd295777e7a590bef0b92020da6551f60475114495",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "17df8dcdfd30a54c3f00a142905af66bf8438cbbe8c5b9c6d37032b88c145277",
+    "bytes": 1407568,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/4998c4a8a7c23f0aafe28347.png",
+    "page_id": "4998c4a8a7c23f0aafe28347",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/ff443442f21cd8f949fa2835.jpg",
+    "crop_sha256": "ff14feaf59055a13935b049dc4afe8bc640bd52bdaee1bd98b25dafd45ee2a90"
+  }
+}

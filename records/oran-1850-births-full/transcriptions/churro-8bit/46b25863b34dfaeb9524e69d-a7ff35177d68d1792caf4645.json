@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "103a689ad70aa9b00ef87151abccdf176d904f8ccce873a230f0b8c655ae3819",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "a7ff35177d68d1792caf4645",
+  "page_id": "46b25863b34dfaeb9524e69d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, concerning Charles Joseph Poincaré and Francisco Sala.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>78</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>90.298.</Line>\n        <Line>Oullana</Line>\n        <Line>Sebban</Line>\n        <Line>Joëlito</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Charles Joseph Poincaré, âgé quarante treize ans, agé de</Line>\n          <Line>Paris, domicilié 8, demeurant à Creil, employé secrétaire, à</Line>\n          <Line>Joseph Salas, âgé de vingt six ans, interprète de recrue</Line>\n          <Line>y demeurant, en lutte faite en présent acte de recours</Line>\n          <Line>la comparant et signé avec nous officier de l'étude civil.</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Revolz</Line>\n          <Line>J. Duvoux (Rebro)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante et un avril, au cours</Line>\n          <Line>heures trente minutes du matin, devant nous François</Line>\n          <Line>Renaud Lebon, chevalier de la Légion d'honneur, maire de</Line>\n          <Line>la ville d'Oran, algérien, officier de l'état civil, et comparant</Line>\n          <Line>le sieur Mouche Sebban, notaire d'Oran, âgé de soixante deux</Line>\n          <Line>ans, domicilié à Oran, rue de Waguen</Line>\n          <Line>N° 2, lequel nous a déclaré que le trente et un mars dernier à</Line>\n          <Line>midi, il avait dans son habitation vu enfoui en son</Line>\n          <Line>fenaison, qu'il avait présenté de lui déclarant le dame</Line>\n          <Line>Zina Lévi, autre dame, âgée de trente six ans, sans profession,</Line>\n          <Line>son épouse légitime demeurant à Paris, il déclare vouloir donner</Line>\n          <Line>à l'enfant la personne de Oullana ; en présentation de</Line>\n          <Line>déclarations faites auprès du sieur Messaoud Bouanini,</Line>\n          <Line>marinard pêcheur, âgé de vingt trois ans, domicilié</Line>\n          <Line>à Oran, même lieu que le déclarant ;</Line>\n          <Line>et Messaoud Verès, pêcheur aviflier, âgé de</Line>\n          <Line>vingt quatre ans, domicilié à Oran, et</Line>\n          <Line>plan blanche et la Parfaite du présent Paris de</Line>\n          <Line>maison de commerce jurant de ne pas</Line>\n          <Line>ressaisir aucune de l'enquête du déclarant qui a signé</Line>\n          <Line>avec nous officier de l'étude civil.</Line>\n          <Line>Le Maire</Line>\n          <Line>P. Revolz</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 299.</Line>\n        <Line>Franisco</Line>\n        <Line>Sala</Line>\n        <Line>Espejo</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>Le maire Louis Poincaré, trente et un avril à onze heures du matin</Line>\n          <Line>devant nous François Renaud Lebon, chevalier de la Légion d'honneur, maire</Line>\n          <Line>de la ville d'Oran, algérien, officier de l'état civil, et comparant, seigneur français</Line>\n          <Line>Sala, natif de monte Espeque, journalier, âgé de vingt huit ans, domicilié</Line>\n          <Line>à Oran, rue de la mosquée du Marquentat, par le nom d'Oran, lequel nous a</Line>\n          <Line>déclaré que le jour d'hier, premièrement à quatre heures du matin</Line>\n          <Line>se trouvait dans son habitation un enfant de onze mois et demi, qu'il n'a pas pu</Line>\n          <Line>reconnaître et de dame Josefa Sellier, autre dame, à Oran</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/46b25863b34dfaeb9524e69d.png",
+    "sha256": "103a689ad70aa9b00ef87151abccdf176d904f8ccce873a230f0b8c655ae3819",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.19664,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "736fa5a8a57c36d60af53373c697d14e73a451a7f57246fa9d744017352c8999",
+    "visual_hash": "71a807768e1ce3eb0b04c408c3aa8f4dee2599ee230f216942f03bbd8707aca9",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 45.588459165999666,
+  "load_seconds": 2.2177207920030924,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2149171200,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1201,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "7d2251ad41ad1644a4f32894",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0663.jpg",
+    "canvas_id": "ark:/61561/26e9bed610ad908a750ff54d4f63f7a9/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-26e9bed610ad908a750ff54d4f63f7a9/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-26e9bed610ad908a750ff54d4f63f7a9",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "MOUTY, NESSIM"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0663.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/7d2251ad41ad1644a4f32894.jpg",
+      "sha256": "d2bbf4453d8275ea9cf89613580a85e99e3ddd559192b46d1f6e6a33f5cd5eed",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.193207,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "04bbdc920274f3f3ca9c03fd989c236d779bc107a7b1bfa077bb70e7fb7b9e3d",
+      "visual_hash": "bb7d5129360335725bcae88f0f33ac213279870c4dd4c848eb59e96b9e29201e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d2bbf4453d8275ea9cf89613580a85e99e3ddd559192b46d1f6e6a33f5cd5eed",
+    "bytes": 1492244,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/46b25863b34dfaeb9524e69d.png",
+    "page_id": "46b25863b34dfaeb9524e69d",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/7d2251ad41ad1644a4f32894.jpg",
+    "crop_sha256": "103a689ad70aa9b00ef87151abccdf176d904f8ccce873a230f0b8c655ae3819"
+  }
+}

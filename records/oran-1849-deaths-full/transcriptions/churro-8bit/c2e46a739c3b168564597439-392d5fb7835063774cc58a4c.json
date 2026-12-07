@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5fa0fef558e61ef06f44612c770ea29cf34468a7aaf7b64119a8e598d7b6a075",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "392d5fb7835063774cc58a4c",
+  "page_id": "c2e46a739c3b168564597439",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, 1 page.</PhysicalDescription>\n    <Description>Notarial deed from Oran, Algeria, dated October 29, 1849, concerning a declaration by Antonio Aznar.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1499</Line>\n        <Line>Antonio Aznar</Line>\n        <Line>veuf de Maria</Line>\n        <Line>Carasco.</Line>\n        <Line>espagnol</Line>\n        <Line>Le jugement du Tribunal</Line>\n        <Line>civil de première instance rendu</Line>\n        <Line>le premier octobre mil huit cent</Line>\n        <Line>quarante neuf en date du</Line>\n        <Line>jour et à la même heure, par le</Line>\n        <Line>Président de la dite instance, en date du</Line>\n        <Line>onze octobre même mois, il a été</Line>\n        <Line>prononcé que dans l'acte d'adoption</Line>\n        <Line>d'Antonio Aznar, le nom</Line>\n        <Line>de Manuela Roman sera</Line>\n        <Line>substitué à celui de Maria</Line>\n        <Line>Carasco, qui dans le dit acte</Line>\n        <Line>a été par erreur donné à</Line>\n        <Line>L'espouse du dit défunt.</Line>\n        <Line>L'adjoint délégué</Line>\n        <Line>Edouard Leclerc</Line>\n        <Line>N° 1500.</Line>\n        <Line>François Xavier</Line>\n        <Line>Bardieu.</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>L'an mil huit cent quarante neuf, le vingt</Line>\n        <Line>neuf octobre, à midi et vingt cinq minutes,</Line>\n        <Line>devant nous Jean Felix Renaud, Libraire Maire</Line>\n        <Line>de la ville d'Oran (Algérie) officier de l'état civil, sont</Line>\n        <Line>comparus, les Sieurs Bartolome Cortes, âgé dix</Line>\n        <Line>quarante ans, journalier, domicilié et demeurant à Oran,</Line>\n        <Line>rue de la Marinerie; et Francisco Garcia, âgé de quarante</Line>\n        <Line>ans, tailleur d'habits, domicilié et demeurant à Oran</Line>\n        <Line>Rompe de Madrid; lesquels, par l'acte de</Line>\n        <Line>matin, le nommé Antonio Aznar, né à Elche</Line>\n        <Line>(Espagne) journalier, domicilié et demeurant à Oran,</Line>\n        <Line>rue d'Alhambra, époque légitimes de feu Maria Carasco, en</Line>\n        <Line>décidé en son domicile à l'âge de cinquante trois ans. Et lecture</Line>\n        <Line>faite du présent acte de décès, lesdits ont déclaré avoir</Line>\n        <Line>écrit, nom officier de l'état civil, avoué <Addition>le sieur</Addition> <Deletion>Recaul</Deletion> <Addition>Leclerc</Addition> (Oran).</Line>\n        <Line>L'an mil huit cent quarante neuf le vingt neuf octobre</Line>\n        <Line>à midi trente cinq minutes, devant nous Jean Felix Renaud</Line>\n        <Line>(Libraire) maire de la ville d'Oran (Algérie) officier de l'état</Line>\n        <Line>civil sont comparus, les sieurs Cavalla, âgé de vingt huit</Line>\n        <Line>ans, mineur, domicilié et demeurant à Oran rue d'Austerlitz,</Line>\n        <Line>et le sieur Antonio Sanchez, âgé de trente cinq ans, journalier,</Line>\n        <Line>domicilié et demeurant à Oran rue de Moscou. Lesquels</Line>\n        <Line>ont déclaré que le nommé François Xavier Bardieu,</Line>\n        <Line>notaire de Souillac (D'Uzot), tailleur de pierres, sans</Line>\n        <Line>autres renseignements est décédé au domicile de ses parents</Line>\n        <Line>hier vingt huit du courant à quatre heures du soir</Line>\n        <Line>à l'âge de quarante cinq ans. Et lecture faite</Line>\n        <Line>du présent acte de décès les déclarant, par l'acte</Line>\n        <Line>juré, ont signé avec Nous officier de l'état civil.</Line>\n        <Line>Et pour légitime de Claude Francoise Paillet.</Line>\n        <Line>(Caserne) par Antonio Sanchez</Line>\n        <Line>Le Maire</Line>\n        <Line>J. F. Renaud</Line>\n        <Line>Leclerc</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c2e46a739c3b168564597439.png",
+    "sha256": "5fa0fef558e61ef06f44612c770ea29cf34468a7aaf7b64119a8e598d7b6a075",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.174377,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "d6b092c7d6ba8b16652c14fd20979288e736e0627cb555c8232baf2d0c8e8418",
+    "visual_hash": "7483f36a358b11f5e4e7b535b6e84de4cbf4a6fba4299bc68a17214411a2acdc",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 47.219906665966846,
+  "load_seconds": 2.1083841250510886,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 2415263744,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1267,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "af6af1f837e784f69b916389",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0647.jpg",
+    "canvas_id": "ark:/61561/efcfcccdb75686cc018e12d7daea45ef/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-efcfcccdb75686cc018e12d7daea45ef/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-efcfcccdb75686cc018e12d7daea45ef",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BOTELLA, JOSE"
+    },
+    "declared_width": 4311,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0647.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4311,
+    "info_height": 3168,
+    "width": 4311,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/af6af1f837e784f69b916389.jpg",
+      "sha256": "0c013ea2f4dd399e58fa02a3079bbb343cb1eb3f9e75a5e0e6a5b105eda98a61",
+      "width": 4311,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.184326,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "862f6af2297193894c52714440b4789ebf084338ef93f6a8f979170c4b165305",
+      "visual_hash": "47a4673bb7a7136bf6d96d86d93ff1b9cc0271245a004de67a85c1cc97936ee3",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "0c013ea2f4dd399e58fa02a3079bbb343cb1eb3f9e75a5e0e6a5b105eda98a61",
+    "bytes": 1194315,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c2e46a739c3b168564597439.png",
+    "page_id": "c2e46a739c3b168564597439",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2235,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/af6af1f837e784f69b916389.jpg",
+    "crop_sha256": "5fa0fef558e61ef06f44612c770ea29cf34468a7aaf7b64119a8e598d7b6a075"
+  }
+}

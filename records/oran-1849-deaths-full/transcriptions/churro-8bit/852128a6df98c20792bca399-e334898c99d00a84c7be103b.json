@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "d82f7c0e2666773166b8e1573c857158aea5ad5b2ea7c2a388d8a8920797be8f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "e334898c99d00a84c7be103b",
+  "page_id": "852128a6df98c20792bca399",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book. Ink on paper.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated October 1849. Includes a stamp from the French colonial administration.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1463.</Line>\n        <Line>Josefa</Line>\n        <Line>Soto</Line>\n        <Line>Espagnole</Line>\n        <Line>—</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-21\">\n        <Paragraph>\n          <Line>L'An mil huit Cent quarante neuf le vingt</Line>\n          <Line>un Octobre, à deux heures et demie du soir</Line>\n          <Line>devant nous Jean Felix Renaud (Labon) Maire</Line>\n          <Line>de la ville d'Oran (Algérie) officier de l'état civil</Line>\n          <Line>Sont Comparus, les Sieurs Tomas Soto, âgé</Line>\n          <Line>de trente Six ans, journalier, domicilié et demeu-</Line>\n          <Line>rant à Oran, rue de Berlin; et Jules Amoros-</Line>\n          <Line>âgé de trente ans journalier, domicilié et</Line>\n          <Line>Demeurant à Oran rue de Touscoot, lesquels</Line>\n          <Line>nous ont déclaré, que ce jour d'hui Vingt huit</Line>\n          <Line>Octobre, à neuf heures du matin, la nommée</Line>\n          <Line>Josefa Soto, née à Elche (Espagne) fille</Line>\n          <Line>legitime du premier déclarant et de dame</Line>\n          <Line>Cerdan, Sans profession Son épouse, est décédée</Line>\n          <Line>au domicile de ses parents, âgé de onze</Line>\n          <Line>ans. Et lettres faites du présent acte déclarons</Line>\n          <Line>les déclarants ont dû mes avoir écrir, nous</Line>\n          <Line>officier de l'état civil avons Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud (Labon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1464.</Line>\n        <Line>Charles</Line>\n        <Line>Berton</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-28\">\n        <Paragraph>\n          <Line>L'An mil huit Cent quarante neuf, le</Line>\n          <Line>Vingt huit Octobre à deux heures trois quarts, Devant</Line>\n          <Line>nous Jean Felix Renaud (Labon) officier</Line>\n          <Line>de l'état civil, Maire d'Oran, Sont comparus,</Line>\n          <Line>les Sieurs Charles Berton, âgé de Trente huit ans,</Line>\n          <Line>Officier d'administration des hôpitaux Militaires</Line>\n          <Line>domicilié à Oran, et Etienne Ambroise, âgé de Trente</Line>\n          <Line>trois ans, Perbantier, domicilié et demeurant à Oran,</Line>\n          <Line>Place de l'Elder, lesquels nous ont déclaré, qu'aujour-</Line>\n          <Line>d'hui Vingt huit Octobre, le nommé Charles</Line>\n          <Line>Berton, âgé de Trente Un ans, né à Thionville,</Line>\n          <Line>département de la Moselle officier d'ad-</Line>\n          <Line>ministration des hôpitaux, célibataire (sans</Line>\n          <Line>autres renseignements) est décédé à son domicile</Line>\n          <Line>Place de l'hôpital. Et lettres faites du</Line>\n          <Line>présent acte dédiés, les déclarants ont Signé avec</Line>\n          <Line>nous officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Etienne Ambroise</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud (Labon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Stamp description=\"TIMBRE 25c\"/>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/852128a6df98c20792bca399.png",
+    "sha256": "d82f7c0e2666773166b8e1573c857158aea5ad5b2ea7c2a388d8a8920797be8f",
+    "width": 2230,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.207336,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "03b9b7e4fefa07cc9832178bb37dc9ca2101ff373b3c1f43749a7f112642ad7a",
+    "visual_hash": "b00a8fdbb278d2080a622a3e73f2b25b3d61a28e07ea8363969ca48c671b85a3",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.94250095798634,
+  "load_seconds": 2.0347266659955494,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1910341632,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1112,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "b436c20ed1381b1966eaffe4",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0424.jpg",
+    "canvas_id": "ark:/61561/2d411505b29fc1be6017eafcf7cb68c0/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-2d411505b29fc1be6017eafcf7cb68c0/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-2d411505b29fc1be6017eafcf7cb68c0",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "BERTON, CHARLES"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0424.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4301,
+    "info_height": 3168,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/b436c20ed1381b1966eaffe4.jpg",
+      "sha256": "26a54836335df070c8c994278e4f3d1b2b763ab9141479741685d7c1745a0f0d",
+      "width": 4301,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.207489,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "ca1c2f93c59acab8a60d578d8336d9a0f13408800b80b057a784c3977856be3a",
+      "visual_hash": "9fbb2748281a0180086e2ae257609efdfa42edb641a834bc9093240a515ae664",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "26a54836335df070c8c994278e4f3d1b2b763ab9141479741685d7c1745a0f0d",
+    "bytes": 1250409,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/852128a6df98c20792bca399.png",
+    "page_id": "852128a6df98c20792bca399",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2230,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/b436c20ed1381b1966eaffe4.jpg",
+    "crop_sha256": "d82f7c0e2666773166b8e1573c857158aea5ad5b2ea7c2a388d8a8920797be8f"
+  }
+}

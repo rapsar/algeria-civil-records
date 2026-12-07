@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "052447743b9d1c5c50e87f965f7c02021f2087d59ba6fbcca69439b1b0b9ed1d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "be08282b3ad630ccbdb95b1e",
+  "page_id": "d1bf6e4f4fde563ea4775a1a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>30</PageNumber>\n    </Header>\n    <Body>\n      <RecordEntry date=\"1857-11-27\">\n        <Heading type=\"other\">\n          <Line>N° 1281</Line>\n          <Line>Claude Deux</Line>\n          <Line>=</Line>\n          <Line>français</Line>\n          <Line>=</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L’an mil huit Cent cinquante le Vingt Sept Novem-</Line>\n          <Line>bre à quatre heures et demie de relevée, devant Nous</Line>\n          <Line>Pierre Nicolas Edouard David, Adjoint délégué pour</Line>\n          <Line>remplir les fonctions de Maire et d’officier de l’Etat</Line>\n          <Line>civil de la Ville d’Oran, sont comparus les Sieurs</Line>\n          <Line>Antoine Boumi, âgé de Vingt cinq ans, Sergent</Line>\n          <Line>Infirmier major à l’hôpital militaire d’Oran,</Line>\n          <Line>et Georges Victor Bonastre, âgé de Vingt quatre ans</Line>\n          <Line>Cajoual Infirmier major au dit hôpital, tous</Line>\n          <Line>deux y demeurant lesquels nous ont déclaré que</Line>\n          <Line>le nommé Claude Deux, âgé de Vingt trois ans</Line>\n          <Line>natté de Breuix (Loire) fils de Pierre, et de Marie</Line>\n          <Line>Louelle, premier Camionier Servant au 9me Régiment</Line>\n          <Line>d’artillerie, 15me Batterie, est décédé hier à cinq heures</Line>\n          <Line>du matin, au dit hôpital. Et lecture faite du</Line>\n          <Line>présent acte de décès, les comparants ont signé avec</Line>\n          <Line>nous officier de l’Etat civil.</Line>\n          <Line>L’adjoint délégué.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Bonastre</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry date=\"1857-11-28\">\n        <Heading type=\"other\">\n          <Line>N° 1282</Line>\n          <Line>Fathma bent Si</Line>\n          <Line>Mohammed Bel</Line>\n          <Line>Achemi</Line>\n          <Line>=</Line>\n          <Line>Musulman</Line>\n          <Line>=</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L’an mil huit Cent cinquante le Vingt huit Novembre</Line>\n          <Line>à huit heures du matin, devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, Adjoint délégué pour remplir les</Line>\n          <Line>fonctions de Maire et d’officier de l’Etat civil de la</Line>\n          <Line>Ville d’Oran, sont comparus les nommés Mohammed</Line>\n          <Line>Bel Achemi, âgé de trente cinq ans Tailleur et Miloud</Line>\n          <Line>Bel Kafour, âgé de trente cinq ans, Poste fixe, tous</Line>\n          <Line>deux domiciliés et demeurant à Oran, au Village</Line>\n          <Line>Nègre ; lesquels nous ont déclaré que la nommée</Line>\n          <Line>Fathma Bent Si Mohammed Bel Achemi</Line>\n          <Line>âgée de Dix huit mois, Musulmane née à Oran,</Line>\n          <Line>fille du premier déclarant et de Khira bent Bada</Line>\n          <Line>son épouse demeurant avec lui, est décédée hier</Line>\n          <Line>à deux heures de relevée au domicile de ses auteurs.</Line>\n          <Line>Et lecture faite du présent acte de décès, les com-</Line>\n          <Line>parants ayant dit ne savoir signer, Nous officier</Line>\n          <Line>de l’Etat civil avons signé avec l’Interprète.</Line>\n          <Line>L’adjoint délégué.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>M Valentin</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/d1bf6e4f4fde563ea4775a1a.png",
+    "sha256": "052447743b9d1c5c50e87f965f7c02021f2087d59ba6fbcca69439b1b0b9ed1d",
+    "width": 2235,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.209106,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "15bf3541d997e23506dc3134075c2e1b70c95932b93ed180364be53f85767b23",
+    "visual_hash": "65fa5ff1d74f9df4b7cfc8890fd7e56a85b161117bb6066270d7467c58ee22a1",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.48801908299993,
+  "load_seconds": 2.0920162500001425,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2606858240,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1148,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "4f4e237537264b2ab868c64a",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0667.jpg",
+    "canvas_id": "ark:/61561/db78fc8763b33ab622b60721282af3e8/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-db78fc8763b33ab622b60721282af3e8/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-db78fc8763b33ab622b60721282af3e8",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "CASTEL, JEAN"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0667.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/4f4e237537264b2ab868c64a.jpg",
+      "sha256": "ef21d491ff22fa02510284f5d545ae590ed91f9dc9e548e152479801a5af7d8d",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.216599,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e40cda900a5a1a4ce6f18e033ecc327394dbb93604e1c1c5064d95f0d97b662c",
+      "visual_hash": "f9203afc842dfc6e6541f7215e2747843f4ec1db718562628cfad811ab6ff937",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "ef21d491ff22fa02510284f5d545ae590ed91f9dc9e548e152479801a5af7d8d",
+    "bytes": 1249277,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/d1bf6e4f4fde563ea4775a1a.png",
+    "page_id": "d1bf6e4f4fde563ea4775a1a",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4309,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/4f4e237537264b2ab868c64a.jpg",
+    "crop_sha256": "052447743b9d1c5c50e87f965f7c02021f2087d59ba6fbcca69439b1b0b9ed1d"
+  }
+}

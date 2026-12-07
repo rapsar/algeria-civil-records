@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "5df3d224dadc1139351db7f69958aff9b736d4ce3243ffe5a08de625ff44f41e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5479015d72e34347ec303c69",
+  "page_id": "b5b7c81d7373e60b6ffc964b",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal declarations or testimonies from Oran, Algeria, dated November 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>9</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1197</Line>\n        <Line>Claude françois</Line>\n        <Line>Baly</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-11-18\">\n        <Paragraph>\n          <Line>L’an mil huit Cent cinquante à Vingt Novem-</Line>\n          <Line>bre à neuf heures du matin. Devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, Adjoint délégué pour remplir les fonc-</Line>\n          <Line>tions de Maire d’Etat civil de la Ville</Line>\n          <Line>d’Oran, sont comparus les Suivrs Antoine Benoui, âgé</Line>\n          <Line>de Vingt cinq Ans, sergent Infirmer Major à l’Ho-</Line>\n          <Line>pital Militaire d’Oran, et Georges Victor Bonarthe</Line>\n          <Line>âgé de Vingt quatre ans, Caporal Infirmer Major</Line>\n          <Line>au dit Hôpital, tous deux y demeurant, lesquels nous</Line>\n          <Line>ont déclaré que le nommé Claude françois Baly</Line>\n          <Line>âgé de Vingt cinq ans, natif d’Oran (Père)</Line>\n          <Line>fils de Jean Baptiste, et de Thérèse Jacquier, fusil-</Line>\n          <Line>lier au Soixante huitième de ligne, Deuxième Ba-</Line>\n          <Line>taillon, Deuxième Compagnie, est décédé le dix</Line>\n          <Line>huit courant à neuf heures du soir, au dit</Line>\n          <Line>Hôpital militaire. Et lecture faite du présent</Line>\n          <Line>acte de décès, les Comparants ont signé avec</Line>\n          <Line>nous officier de l’Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’Adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1198</Line>\n        <Line>Pierre Seblou</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-11-18\">\n        <Paragraph>\n          <Line>L’an mil huit Cent cinquante, le Vingt Novembre à</Line>\n          <Line>neuf heures du matin, devant nous Pierre Nicolas</Line>\n          <Line>Edouard David, Adjoint délégué pour remplir les fonctions</Line>\n          <Line>de Maire d’Etat civil de la Ville d’Oran, sont</Line>\n          <Line>comparus les Suivrs Antoine Benoui, âgé de Vingt</Line>\n          <Line>cinq Ans, sergent Infirmer Major à l’Hôpital militaire</Line>\n          <Line>d’Oran, et Georges Victor Bonarthe, âgé de Vingt quatre</Line>\n          <Line>ans, Caporal Infirmer Major au dit Hôpital, tous</Line>\n          <Line>deux y demeurant, lesquels nous ont déclaré que</Line>\n          <Line>le nommé Pierre Seblou, âgé de trente trois</Line>\n          <Line>ans, natif de Lyon (Rhône) fils de Pierre et</Line>\n          <Line>Mère inconnus, fusilier au Soixante huitième de</Line>\n          <Line>ligne, troisième Bataillon, Deuxième Compagnie,</Line>\n          <Line>est décédé le dix huit Novembre courant à Dix</Line>\n          <Line>heures du soir, au dit Hôpital militaire. Et</Line>\n          <Line>lecture faite du présent acte de décès les comparants</Line>\n          <Line>ont signé avec nous officier de l’Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L’Adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <Paragraph>\n        <Line>Bonarthe M. Benoui</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>Bonarthe M. Benoui</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/b5b7c81d7373e60b6ffc964b.png",
+    "sha256": "5df3d224dadc1139351db7f69958aff9b736d4ce3243ffe5a08de625ff44f41e",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.168808,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "b6b5370fa423a5aca7ed291ffdb6b630877131779abd23806e697947c5fbcb22",
+    "visual_hash": "f2f8bc4538ce7b4e67e0c50c1a750576297c7bf5c374946ceddba8a8056f94a1",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.08036483300384,
+  "load_seconds": 2.205085624998901,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2117763072,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1175,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "da1ced4b4618147503df5c36",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0646.jpg",
+    "canvas_id": "ark:/61561/3218a4e586366b97eace75a174ac6d29/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-3218a4e586366b97eace75a174ac6d29/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-3218a4e586366b97eace75a174ac6d29",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "LECOMTE, EUGENE, JEAN"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0646.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/da1ced4b4618147503df5c36.jpg",
+      "sha256": "d91e870613dea4bd3e34f7e41c486a274c7033869e830fb9c8614c974de99766",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.155151,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "2625b2df3a6f6cb8dfcac13ca00a64ed26e57d3ef54c36e1cc024f08d560bfc4",
+      "visual_hash": "1df8d4e77dbd7bd6c815d606e0852de3ecc05cf46efa93ddf224722b4ade9e9b",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "d91e870613dea4bd3e34f7e41c486a274c7033869e830fb9c8614c974de99766",
+    "bytes": 1140653,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/b5b7c81d7373e60b6ffc964b.png",
+    "page_id": "b5b7c81d7373e60b6ffc964b",
+    "side": "right",
+    "crop_box": [
+      2074,
+      0,
+      4308,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/da1ced4b4618147503df5c36.jpg",
+    "crop_sha256": "5df3d224dadc1139351db7f69958aff9b736d4ce3243ffe5a08de625ff44f41e"
+  }
+}

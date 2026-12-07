@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "41ae2bdec562dd45526e9e5f7901e6d8128a12dff77ea5ae05e74dcafd332087",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "021e6369e072810ec5b4cd6a",
+  "page_id": "231daa2862b0256507c2c736",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of marriage declarations from a 19th-century French marriage register.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>N° 1679.</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1680.</Line>\n        <Line>Maria Torel</Line>\n        <Line>~</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit Cent quarante neuf, le premier</Line>\n          <Line>Novembre, a neuf heures et moit minuit du</Line>\n          <Line>matin, Devant nous Jean Felix Renaud Robon</Line>\n          <Line>Maire de la Ville d'Oran Algérie, officier de l'état</Line>\n          <Line>Civil, Sous-Compaus, les Suivs Ecos Carauva, agé de</Line>\n          <Line>cinquante ans; et Francoise Garuée, agé de vingt</Line>\n          <Line>quatre ans, lesquels nous ont déclaré, qu'ils</Line>\n          <Line>nommée Margarita Yoreano, agée de deux ans,</Line>\n          <Line>née à Oran, en Decembre le trente et un Octobre</Line>\n          <Line>à trois heures de l'après midi, au Domicile</Line>\n          <Line>du Suivs Ecos Carauva. Et Lecture faite, le Suiv</Line>\n          <Line>Francoise Garuée a seul signé, le Suiv Ecos Carauva</Line>\n          <Line>ayant déclaré ne savoir le faire De ce interpellé</Line>\n          <Line>nous nom Francoise de l'état Civil,</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. Garin</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud (Robon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Paragraph>\n          <Line>L'an mil huit cent quarante neuf le premier novembre</Line>\n          <Line>a neuf heures vingt cinq minutes, demain nous, Jean</Line>\n          <Line>Felix Renaud Robon, maire de l'Etat Civil, sous</Line>\n          <Line>Compaus les Suivs Francoise Garuée agée de vingt trois</Line>\n          <Line>ans, Evidonneur, domicilié et demeurant à Oran</Line>\n          <Line>et Antonio antoni agé de huit Systans, journalier, domicilié</Line>\n          <Line>et demeurant à Oran rue Jouber, lesquels par leur</Line>\n          <Line>renoncement à la nommée Torel Maria, agée de</Line>\n          <Line>seule Systans, veuve du Suiv Jean Carat mort en Espagne</Line>\n          <Line>profession de journalier, et de vingt deux la Jeunesse trente</Line>\n          <Line>une Octobre a quatre heures du soir dans le Domicile du</Line>\n          <Line>Second déclarant. le premier déclarant, sachant, comme</Line>\n          <Line>après lecture faite du prenez, a été déclaré, a signé avec</Line>\n          <Line>leur nom l'officier de l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. Garin</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renaud (Robon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/231daa2862b0256507c2c736.png",
+    "sha256": "41ae2bdec562dd45526e9e5f7901e6d8128a12dff77ea5ae05e74dcafd332087",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.182007,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "ef9f228cef33a3edaafeb7c02aa10bb6cacd35eb3e326989d032516734c8dab4",
+    "visual_hash": "bd57891eeee6ce699979aae85d2e7a188b085582fc96a390eb677c574b868953",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 40.712717916001566,
+  "load_seconds": 2.58590450003976,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1044561920,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 936,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "ed483fcbcd3bcc5d802895b0",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0006.jpg",
+    "canvas_id": "ark:/61561/db28fd7eed6e2794f5baa84304faeda5/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-db28fd7eed6e2794f5baa84304faeda5/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-db28fd7eed6e2794f5baa84304faeda5",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "LLEDA, LORENSO"
+    },
+    "declared_width": 4308,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0006.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4308,
+    "info_height": 3168,
+    "width": 4308,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/ed483fcbcd3bcc5d802895b0.jpg",
+      "sha256": "2b2ee6db4c43fa66d85c2291f8474d7bc706ddfe49267ea8ab30e7b6a18f9a01",
+      "width": 4308,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.171829,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "eef812458a72c9b6727cbf3e6cc68e9962abacd6912a5b025111c5e37de6dfde",
+      "visual_hash": "67ca00d4961ec3276735540744d0a146f3477d5221189335d0dea908d8615be1",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "2b2ee6db4c43fa66d85c2291f8474d7bc706ddfe49267ea8ab30e7b6a18f9a01",
+    "bytes": 1120551,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/231daa2862b0256507c2c736.png",
+    "page_id": "231daa2862b0256507c2c736",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/ed483fcbcd3bcc5d802895b0.jpg",
+    "crop_sha256": "41ae2bdec562dd45526e9e5f7901e6d8128a12dff77ea5ae05e74dcafd332087"
+  }
+}

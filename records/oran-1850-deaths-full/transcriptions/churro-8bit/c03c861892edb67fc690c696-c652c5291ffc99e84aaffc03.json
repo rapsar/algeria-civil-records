@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "69724e38066292d8e4b8cfa4e4b17843f8a61dc842ee7de8b2d214fb3f365d3f",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "c652c5291ffc99e84aaffc03",
+  "page_id": "c03c861892edb67fc690c696",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two entries from a notarial or administrative register, likely from Oran, Algeria, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <RecordEntry>\n        <Heading type=\"other\">\n          <Line>N° 1243</Line>\n          <Line>José Abat</Line>\n          <Line>Espagnol</Line>\n        </Heading>\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante, le Vingt</Line>\n          <Line>cinq Novembre à Sept heures du matin, devant</Line>\n          <Line>nous Pierre Nicolas Edouard David, adjoint délégué</Line>\n          <Line>pour remplir les fonctions de Maire à d'officier</Line>\n          <Line>de l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les Sieurs Francisco Abat, âgé de Vingt neuf ans,</Line>\n          <Line>Charetier, et Juan tras Journalier, âgé de</Line>\n          <Line>Quinze cinq ans, tous deux domiciliés et demeu-</Line>\n          <Line>rant à Karguentah faubourg d'Oran, lesquels nous</Line>\n          <Line>ont déclaré que le nommé José Abat, âgé</Line>\n          <Line>de six mois, natif d'Oran, fils du premier</Line>\n          <Line>déclarant, et de Son Epouse Vicenta Pastor,</Line>\n          <Line>demeurant avec lui, est décédé le Vingt quatre</Line>\n          <Line>courant à Six heures du matin au Sud du</Line>\n          <Line>Domicile paternel. Lecture faite, les compa-</Line>\n          <Line>rants ayant dit ne savoir Signer, nous Offi-</Line>\n          <Line>cier de l'Etat civil avons Signé avec l'Inter-</Line>\n          <Line>prète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'Adjoint délégué</Line>\n        </Paragraph>\n      </RecordEntry>\n      <RecordEntry>\n        <Heading type=\"other\">\n          <Line>N° 1244</Line>\n          <Line>Antonio Galindo</Line>\n          <Line>Espagnol</Line>\n        </Heading>\n        <Paragraph>\n          <Line>Domiciliés et demeurant</Line>\n          <Line>à Karguentah, faubourg</Line>\n          <Line>d'Oran.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante, le Vingt</Line>\n          <Line>cinq Novembre, à Sept heures et demie du matin,</Line>\n          <Line>devant nous Pierre Nicolas Edouard David, Ad-</Line>\n          <Line>joint délégué pour remplir les fonctions de Maire</Line>\n          <Line>et d'officier de l'Etat civil de la Ville d'Oran,</Line>\n          <Line>sont comparus les nommés Francisco Galindo,</Line>\n          <Line>âgé de trente trois ans, et Antonio Clarion, âgé</Line>\n          <Line>de quarante huit ans, tous deux Journaliers,</Line>\n          <Line>lesquels nous ont déclaré que le nommé An-</Line>\n          <Line>tonio Galindo, âgé de treize mois, Natif</Line>\n          <Line>d'Oran, fils du premier déclarant et de Son</Line>\n          <Line>Epouse Josefa Gea, demeurant avec lui,</Line>\n          <Line>est décédé, hier Vingt quatre courant</Line>\n          <Line>à Sept heures du matin au domicile de</Line>\n          <Line>ses auteurs. Et lecture faite du présent</Line>\n          <Line>Acte de décès, les comparants ayant dit ne</Line>\n          <Line>savoir Signer, nous officier de l'Etat civil</Line>\n          <Line>avons Signé avec l'Interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/c03c861892edb67fc690c696.png",
+    "sha256": "69724e38066292d8e4b8cfa4e4b17843f8a61dc842ee7de8b2d214fb3f365d3f",
+    "width": 2238,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.186569,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "074cf5ff63a87b3325f7bfefed57d4c0303427aa6425f26e55f019ae17620c59",
+    "visual_hash": "7bf7318f6c43c4a8f0cc78d8a46a5ed2bd4da75ceec8938000331b6b9a6ab884",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.66184316700003,
+  "load_seconds": 2.447530625000013,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 3050242048,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1082,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "9d97c0cc505f7bf43ec2d26f",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0658.jpg",
+    "canvas_id": "ark:/61561/0996ef76ef54028b1569389460f50b84/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-0996ef76ef54028b1569389460f50b84/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-0996ef76ef54028b1569389460f50b84",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "GALINDO, ANTONIO"
+    },
+    "declared_width": 4317,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S227/DAFANCAOM02_ALGEC00S227_0658.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4317,
+    "info_height": 3168,
+    "width": 4317,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/9d97c0cc505f7bf43ec2d26f.jpg",
+      "sha256": "64b4f21e9de512135807db71141a8c59f7276f78f1728fef789b28e272a41c68",
+      "width": 4317,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.202362,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "541ab7db48cca643346f07412fca47589ffabf8e1d0266b088e1954919b6b8c2",
+      "visual_hash": "c83eff45cbe5acb5c585b229c76bd910a4a1b8493209cb0dbda9c1227d9fa72e",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "64b4f21e9de512135807db71141a8c59f7276f78f1728fef789b28e272a41c68",
+    "bytes": 1266762,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/c03c861892edb67fc690c696.png",
+    "page_id": "c03c861892edb67fc690c696",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2238,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/9d97c0cc505f7bf43ec2d26f.jpg",
+    "crop_sha256": "69724e38066292d8e4b8cfa4e4b17843f8a61dc842ee7de8b2d214fb3f365d3f"
+  }
+}

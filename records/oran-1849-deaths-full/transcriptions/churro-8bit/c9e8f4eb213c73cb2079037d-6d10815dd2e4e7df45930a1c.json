@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "96687053854f8df8face9f67c08022e31b9df78e7b2ad6d7688ffdf6274e0ef3",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "6d10815dd2e4e7df45930a1c",
+  "page_id": "c9e8f4eb213c73cb2079037d",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Two marriage records from Oran, Algeria, dated October 12, 1849.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 943.</Line>\n        <Line>François Xavier</Line>\n        <Line>Charno.</Line>\n        <Line>français.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-12\">\n        <Paragraph>\n          <Line>L'An mil huit Cent quarante neuf, le douze</Line>\n          <Line>Octobre, à trois heures du soir, devant nous Jean Félix</Line>\n          <Line>Renard (Lebon) Maire de la ville d'Oran (Algérie)</Line>\n          <Line>Officier de l'état Civil, Sont Comparus, les Dames Antoine</Line>\n          <Line>Pérez, âgée de vingt Six ans, devenue plattau de</Line>\n          <Line>l'arsenal; et José Garniès, âgé de trente ans demeurant</Line>\n          <Line>rue de Turin, tous deux domiciliés en cette ville</Line>\n          <Line>Lesquels parlant français, nous ont déclaré que</Line>\n          <Line>le neuf octobre courant, à cinq heures du matin,</Line>\n          <Line>le nommé François Xavier Charon, né à Oran</Line>\n          <Line>fils de Pierre monsieur, et de Hélène Charon, céliba-</Line>\n          <Line>taire, couturière, domiciliés à Oran, rue</Line>\n          <Line>Napoléon, est décédé à l'hôpital civil d'Oran</Line>\n          <Line>à l'âge de treize jours. Et toutes faites du</Line>\n          <Line>présent acte de deuil, les déclarans ont dit ne</Line>\n          <Line>savoir écrire, Nous Officier de l'état civil avons</Line>\n          <Line>Signé.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>J. F. Renard (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 944.</Line>\n        <Line>Jean Jacques</Line>\n        <Line>Salvat.</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1849-10-12\">\n        <Paragraph>\n          <Line>L'An mil huit Cent quarante neuf, le douze</Line>\n          <Line>Octobre, à trois heures et demie du soir, devant nous</Line>\n          <Line>Jean Félix Renard (Lebon) Maire de la Ville d'Oran (Algérie)</Line>\n          <Line>Officier de l'état Civil Sont Comparus les Dames Pierre</Line>\n          <Line>Buffeteau, âgée de trente trois ans, élève d'administration</Line>\n          <Line>à l'hôpital militaire d'Oran; et Pierre Augustin Leroux</Line>\n          <Line>âgé de vingt Sept ans, Sergent Infanterie Major, au</Line>\n          <Line>dit hôpital, tous deux domiciliés à Oran, rue</Line>\n          <Line>Chassériau, à la Croix des Pyrénées, au 1er</Line>\n          <Line>Canton d'Olette, département des Pyrénées Orientales,</Line>\n          <Line>chasseur à la 3e Compagnie, du 81e d'infanterie</Line>\n          <Line>bataillon du 1er Corps d'armée, et de</Line>\n          <Line>Roy Tronjo, est décédé à l'hôpital militaire</Line>\n          <Line>d'Oran, à l'âge de vingt neuf ans trois mois.</Line>\n          <Line>Et toutes faites du présent acte de deuil, les</Line>\n          <Line>déclarans ont Signé avec Nous Officier de</Line>\n          <Line>l'état civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Jean Leroux</Line>\n          <Line>J. F. Renard (Lebon)</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c9e8f4eb213c73cb2079037d.png",
+    "sha256": "96687053854f8df8face9f67c08022e31b9df78e7b2ad6d7688ffdf6274e0ef3",
+    "width": 2236,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.21727,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "825f56e563a05158632b6e38182dab11a2e80ad98b587bb34fa8cd3c011401a3",
+    "visual_hash": "d2531d2dd242578ccba09a3711a0c3c5866bd9bcc5fb43f3586aadf62efbc54f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 43.523683417006396,
+  "load_seconds": 2.0611350829713047,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 1747140608,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1098,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "0ec36c65b0a25fd8d55f9e01",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0292.jpg",
+    "canvas_id": "ark:/61561/a2279ada81c26635a501170955a6fe81/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-a2279ada81c26635a501170955a6fe81/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-a2279ada81c26635a501170955a6fe81",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "HERNANDEZ, JUAN, PEDRO, ANTONIO"
+    },
+    "declared_width": 4313,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0292.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4313,
+    "info_height": 3168,
+    "width": 4313,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/0ec36c65b0a25fd8d55f9e01.jpg",
+      "sha256": "8ad07ed57a1093c82e1047a2a105ded0b5ce22434715cf7463bb377fb854934c",
+      "width": 4313,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.231674,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "8f9cd9c50e8e396d43763ec6b84a1530a99916b043c160175643d3cf9105aeee",
+      "visual_hash": "433aba0118f76c1ebe850d54a7d4c6cd992063c05b2204c0fe9febb177ebc772",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "8ad07ed57a1093c82e1047a2a105ded0b5ce22434715cf7463bb377fb854934c",
+    "bytes": 1448023,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/c9e8f4eb213c73cb2079037d.png",
+    "page_id": "c9e8f4eb213c73cb2079037d",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2236,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/0ec36c65b0a25fd8d55f9e01.jpg",
+    "crop_sha256": "96687053854f8df8face9f67c08022e31b9df78e7b2ad6d7688ffdf6274e0ef3"
+  }
+}

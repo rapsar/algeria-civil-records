@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "b2ae013521c8ff83f056e4e46f1f0fe11f845e30c143eb5fb89bf0b51f96de1d",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "2205d870dafd08877c9e2c99",
+  "page_id": "72af872db0061fc04f028145",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Marriage records from Oran, Algeria, dated 1858.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>46</PageNumber>\n      <FolioNumber>49</FolioNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 171</Line>\n        <Line>Maria Josefa</Line>\n        <Line>Davo.</Line>\n        <Line>Expagnote</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-02-22\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante deux neuf fevrier à dix neuf heures</Line>\n          <Line>du matin en la rue du premier, devant nous François Romain Libon</Line>\n          <Line>chancelier de la religion d'hermance, maire de la ville d'Oran, algérie,</Line>\n          <Line>officier de l'etat civil, est comparu le sieur Jose Davo, jeune homme,</Line>\n          <Line>âgé de vingt ans, demeurant à Oran rue de la</Line>\n          <Line>Marine, lequel nous a déclaré que le dit sept fevrier censé</Line>\n          <Line>quatre heures du matin, il est né dans son habitation un enfant</Line>\n          <Line>de sexe feminin, qu'il nous présente de lui déclarant être dame</Line>\n          <Line>Joséfa Carregos, son épouse legitime et sans proche parent,</Line>\n          <Line>âgé de vingt huit ans, demeurant aoutre il déclare demeurant</Line>\n          <Line>à l'enfant de la premiere de Maria Josefa, en présentant</Line>\n          <Line>et déclarant faire en présence du sieur François Remy,</Line>\n          <Line>merciés, âgé de cinquante ans, domicilié et demeurant</Line>\n          <Line>à Oran rue d'Orleans, et Vincent Pibert, porte feuil,</Line>\n          <Line>domicilié et demeurant à Oran rue de l'arsenal, âgé de vingt</Line>\n          <Line>seize ans, et tous deux faits du présent acte de naissance,</Line>\n          <Line>le comparant parler et prouver ont dit ne savoir écrire</Line>\n          <Line>pour officier de l'etat civil a enregistrer et signer</Line>\n          <Line>Le Maire</Line>\n          <Line>P. F. Romain Libon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 172.</Line>\n        <Line>Isaac</Line>\n        <Line>Szabouï</Line>\n        <Line>Israélite.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1858-02-23\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante deux du neuf fevrier, à trois heures</Line>\n          <Line>du soir, en présence de nous François Romain Libon, chancelier</Line>\n          <Line>de la religion d'hermance, maire de la Ville d'Oran, algérie, officier de</Line>\n          <Line>l'etat civil, et comparus le sieur Omor Szabouï, negrier,</Line>\n          <Line>âgé de trente quatre ans, domicilié et demeurant à Oran place</Line>\n          <Line>Blanche, lequel nous a déclaré que le jour d'hier dix huit</Line>\n          <Line>fevrier censé, à onze heures du soir, il est né dans son</Line>\n          <Line>habitation en enfant du sexe masculin, qu'il nous</Line>\n          <Line>présente de lui déclarant être dame Rachel Mokh, âgée de</Line>\n          <Line>vingt quatre ans, sans profession, son épouse legitime, demeurant</Line>\n          <Line>aoutre lui, il déclare demeurant à l'enfant de son nom de</Line>\n          <Line>Isaac, en présant faire et déclaration a declarer et faire en</Line>\n          <Line>présence du sieur Isaac Ben. Thorez, marchand, âgé de</Line>\n          <Line>trente trois ans, domicilié et demeurant à Oran, rue napoléon</Line>\n          <Line>N° 73, et Isaac Haazera, marchand de fruits, âgé de vingt et un</Line>\n          <Line>ans, domicilié et demeurant à Oran, place Blanche, et</Line>\n          <Line>lecture faite des serment de nos feuille, les déclarons par tous et</Line>\n          <Line>ayant déclaré ne savoir le faire</Line>\n          <Line>Le Maire</Line>\n          <Line>P. F. Romain Libon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/72af872db0061fc04f028145.png",
+    "sha256": "b2ae013521c8ff83f056e4e46f1f0fe11f845e30c143eb5fb89bf0b51f96de1d",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.193008,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "3aaa3feeaa97c8227f0e16130cd55bbd63131a3ec106e45bf398c6b1dd1fb7af",
+    "visual_hash": "ef72adac7b51b1c68e58ad1a82505d3407006ed56b286138fd035ddcfca4c1ce",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 53.70240383399869,
+  "load_seconds": 2.7261150419999467,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2317533184,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1257,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "09a49f78065b5e69e588f593",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0631.jpg",
+    "canvas_id": "ark:/61561/ba2b56a1e658f6f60d52be8eb7e82d8b/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-ba2b56a1e658f6f60d52be8eb7e82d8b/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-ba2b56a1e658f6f60d52be8eb7e82d8b",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "SEMON, ABRAHAM"
+    },
+    "declared_width": 4307,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S137/DAFANCAOM02_ALGEC00S137_0631.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4307,
+    "info_height": 3168,
+    "width": 4307,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/09a49f78065b5e69e588f593.jpg",
+      "sha256": "1a4f8a894fc0cdce2b915a1397db6166bf9e272311ac530b514990bd4049b0c4",
+      "width": 4307,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.180328,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "9b2c5e791780053d91fbc3cd968a157761cf41ad54b5c42a231609919f525fa7",
+      "visual_hash": "ec82436232c6c0ae477075745b4bcc85ee2827d71f2a5ea3a7b3d205fe726021",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "1a4f8a894fc0cdce2b915a1397db6166bf9e272311ac530b514990bd4049b0c4",
+    "bytes": 1416911,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/72af872db0061fc04f028145.png",
+    "page_id": "72af872db0061fc04f028145",
+    "side": "right",
+    "crop_box": [
+      2073,
+      0,
+      4307,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/09a49f78065b5e69e588f593.jpg",
+    "crop_sha256": "b2ae013521c8ff83f056e4e46f1f0fe11f845e30c143eb5fb89bf0b51f96de1d"
+  }
+}

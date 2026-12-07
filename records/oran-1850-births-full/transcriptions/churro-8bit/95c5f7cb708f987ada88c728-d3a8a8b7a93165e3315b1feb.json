@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "af14a7217837b3961bc18b18e1f68596bc9d3bd21418f87e0170d08314d66c9e",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "d3a8a8b7a93165e3315b1feb",
+  "page_id": "95c5f7cb708f987ada88c728",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page with official stamps and signatures.</PhysicalDescription>\n    <Description>Record of legal proceedings from the Prud'hommes Court, Paris, dated September 28, 1875.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>185</PageNumber>\n    </Header>\n    <Body>\n      <Stamp description=\"TIMBRE 25c QUINZE RUE SAINT HONORÉ\"/>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 722</Line>\n        <Line>Pedro Bustachio</Line>\n        <Line>Franco.</Line>\n        <Line>Martiniz.</Line>\n        <Line>Espagnois.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1875-09-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante et vingt huit, à deux heures</Line>\n          <Line>du matin, devant nous Pierre Nicolas Edouard David, adjoint au maire</Line>\n          <Line>de la ville d'Oran, délégué pour remplir les fonctions d'officier de</Line>\n          <Line>l'ordre, par emplacement du service, et comparut le sieur Jose</Line>\n          <Line>Martiniz, natif de Regalis, Espagne, âgé de vingt huit ans, menuisier,</Line>\n          <Line>domicilié, demeurant à Oran rue du Bonnetier, lequel nous a déclaré</Line>\n          <Line>que le jour d'hier, vingt septbre courant deux heures du matin, qu'il nous présentait</Line>\n          <Line>dans son habitation un enfant du sexe masculin, qu'il nous présente</Line>\n          <Line>comme son fils, âgé de vingt quatre ans, journalier, demeurant à Oran</Line>\n          <Line>rue d'Arzewel, et Ninette Falcon, âgée de vingt six ans, maison</Line>\n          <Line>domiciliée, demeurant à la mosquée de Kalgoumeh, faubourg d'Oran,</Line>\n          <Line>et lui en a fait la déclaration faite en présence de feu M. Pottevare,</Line>\n          <Line>notaire de l'Etat civil, et de Mme. L. Doyen, interprète en cette ville.</Line>\n          <Line>M. Wleminq</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 723.</Line>\n        <Line>Mona</Line>\n        <Line>Roubillo.</Line>\n        <Line>Interprète.</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1875-09-28\">\n        <Paragraph>\n          <Line>L'an mil huit cent cinquante le vingt huit septembre à trois heures du soir,</Line>\n          <Line>devant nous Pierre Nicolas Edouard David, adjoint au maire de la ville</Line>\n          <Line>d'Oran, délégué pour remplir les fonctions d'officier de l'ordre,</Line>\n          <Line>et comparut le sieur Abraham Roubillo, natif d'Oran, âgé</Line>\n          <Line>de vingt ans, marchand de bœufs, demeurant à Oran rue d'antibes,</Line>\n          <Line>lequel nous a déclaré que le jour d'hier, à cinq heures du matin, il nous</Line>\n          <Line>dans son habitation un enfant du sexe masculin, qu'il nous présente</Line>\n          <Line>comme son fils, âgé de vingt six ans, marchand d'effets, demeurant à Oran</Line>\n          <Line>rue de l'avenue, et lui en a fait la déclaration faite en présence de feu M. Pottevare,</Line>\n          <Line>notaire de l'Etat civil, et de Mme. L. Doyen, interprète en cette ville.</Line>\n          <Line>L'adjoint délégué,</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-births-full/95c5f7cb708f987ada88c728.png",
+    "sha256": "af14a7217837b3961bc18b18e1f68596bc9d3bd21418f87e0170d08314d66c9e",
+    "width": 2320,
+    "height": 3104,
+    "format": "PNG",
+    "ink_fraction": 0.059998,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "91ba5e72ba920ecbc05f87c3d4b3f8e4b6c72b205deac4446063cc1e66b6a78c",
+    "visual_hash": "79bbfd38435c3f84e2200745301b5b534747d349d1156dc9ba97ae3ae5426e4f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 41.48639629199897,
+  "load_seconds": 2.216191749997961,
+  "peak_mlx_bytes": 6090606049,
+  "process_peak_rss_bytes": 1442856960,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1059,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "8343903872b9a7eea90d78b8",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0063.jpg",
+    "canvas_id": "ark:/61561/5d563a3bd40f3ff282fa2065a4ae06e6/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-5d563a3bd40f3ff282fa2065a4ae06e6/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-5d563a3bd40f3ff282fa2065a4ae06e6",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Naissance",
+      "Date du registre": "1850",
+      "Nom principal": "MEZEGUER, MANUEL"
+    },
+    "declared_width": 4479,
+    "declared_height": 3104,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S138/DAFANCAOM02_ALGEC00S138_0063.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4479,
+    "info_height": 3104,
+    "width": 4479,
+    "height": 3104,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-births-full/8343903872b9a7eea90d78b8.jpg",
+      "sha256": "5c6f87fbcdf00469df50d5f7b8c7b9406aa147fcc4dc5e28fdb9971e1fb6b659",
+      "width": 4479,
+      "height": 3104,
+      "format": "JPEG",
+      "ink_fraction": 0.059021,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "e328f7b121cccc4caf0e6c8c6fc9bcb154bd224fc0a68347941865248f654ee0",
+      "visual_hash": "459e59ad9f5d44f75388e9311fd51526b7b1dd2c84790f0c295849a49be8ade6",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "5c6f87fbcdf00469df50d5f7b8c7b9406aa147fcc4dc5e28fdb9971e1fb6b659",
+    "bytes": 749404,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-births-full/95c5f7cb708f987ada88c728.png",
+    "page_id": "95c5f7cb708f987ada88c728",
+    "side": "right",
+    "crop_box": [
+      2159,
+      0,
+      4479,
+      3104
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-births-full/8343903872b9a7eea90d78b8.jpg",
+    "crop_sha256": "af14a7217837b3961bc18b18e1f68596bc9d3bd21418f87e0170d08314d66c9e"
+  }
+}

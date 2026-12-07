@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "6002d53af3ff6785d3d4692ad0325dfc2a21bb87305411a472fb657e98d76ba5",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "3e516a08fc2924dde0af0c5e",
+  "page_id": "f6bd0b618553de847ba2e92f",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten register page, ink on paper.</PhysicalDescription>\n    <Description>Record of legal proceedings or declarations from Oran, dated 1857.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Header>\n      <PageNumber>49</PageNumber>\n    </Header>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1357</Line>\n        <Line>Antoine Bachin</Line>\n        <Line>=</Line>\n        <Line>français</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-12-18\">\n        <Paragraph>\n          <Line>L'an mil huit Cent Cinquante et quinze</Line>\n          <Line>Decembre à neuf heures trois quarts du matin,</Line>\n          <Line>devant nous Pierre Nicolas Edouard David, Ad-</Line>\n          <Line>joint délégué pour remplir les fonctions de Maire</Line>\n          <Line>et d'officier de l'Etat civil de la Ville d'Oran, sont</Line>\n          <Line>comparus les Sieurs Auguste Lévisé Agé</Line>\n          <Line>de trente un ans, domicilié à Oran,</Line>\n          <Line>que Philippe, et Jacques Léopold Jadinard Thiers,</Line>\n          <Line>agé de Vingt sept ans, tous deux employés à l'hopi-</Line>\n          <Line>tal civil d'Oran, le second y demeurant, lesquels</Line>\n          <Line>nous ont déclaré que le nommé Antoine Bachin,</Line>\n          <Line>Boucher, marié, âgé de trente huit ans, natif de</Line>\n          <Line>Secy / Saône et Loire / fils de Philibert et de Cathe-</Line>\n          <Line>rine Paule, est décédé hier quatorze Decembre courant</Line>\n          <Line>à cinq heures du soir à l'hôpital civil de S. Lazare</Line>\n          <Line>d'Oran; Et lecture faite du présent acte de décès,</Line>\n          <Line>les comparants ont signé avec nous officier de</Line>\n          <Line>l'Etat civil.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué</Line>\n          <Line>P. Thierry</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1358</Line>\n        <Line>Quali ben</Line>\n        <Line>Abdelkader</Line>\n        <Line>=</Line>\n        <Line>Indigène</Line>\n        <Line>=</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1857-12-18\">\n        <Paragraph>\n          <Line>L'an mil huit Cent cinquante, le seize Decem-</Line>\n          <Line>bre à neuf heures du matin, devant nous Pierre</Line>\n          <Line>Nicolas Edouard David, adjoint délégué pour</Line>\n          <Line>remplir les fonctions de maire et d'officier de</Line>\n          <Line>l'Etat civil de la Ville d'Oran, sont comparus</Line>\n          <Line>les nommés Mohammed ben Ahmed, âgé de trente</Line>\n          <Line>ans, Garçon Cafetier, domicilié à Oran, Place Napoléon, et Abdelkader Ben Mus-</Line>\n          <Line>tapha, âgé de Vingt quatre ans, marchand de</Line>\n          <Line>Saines, domicilié à Oran, Place Napoléon, lesquels nous ont déclaré que la nommée</Line>\n          <Line>Quali ben Abdelkader, âgée de trois mois</Line>\n          <Line>native de mascara / Algérie / fille d'Abdelkader</Line>\n          <Line>ben el Hadj, Porteur d'Eau de son Epouse Khadidja</Line>\n          <Line>ben Enhammed, est décédé hier quinze</Line>\n          <Line>courant à quatre heures du soir, au domicile du premier</Line>\n          <Line>déclarant. Lecture faite, les comparants ayant dit</Line>\n          <Line>en savoir signer, nous officier de l'Etat civil avons</Line>\n          <Line>signé avec l'Interprète.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>L'adjoint délégué.</Line>\n          <Line>Edouard David</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/f6bd0b618553de847ba2e92f.png",
+    "sha256": "6002d53af3ff6785d3d4692ad0325dfc2a21bb87305411a472fb657e98d76ba5",
+    "width": 2231,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.172516,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "f9b4ecc5028b6e4a471a9f17e5b1137cba716b382aa1726d397be449bea314b2",
+    "visual_hash": "73ad67582741538f83ccb20a8f8299587bb385d7d71cd0f784fcf720fa545b84",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 46.87925675000042,
+  "load_seconds": 2.077334999999948,
+  "peak_mlx_bytes": 6067200174,
+  "process_peak_rss_bytes": 2350530560,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1160,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "e3d669342cc0c5f527777534",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0006.jpg",
+    "canvas_id": "ark:/61561/4422f849cc1f428fc03dbb083bf1ad07/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-4422f849cc1f428fc03dbb083bf1ad07/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-4422f849cc1f428fc03dbb083bf1ad07",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1850",
+      "Nom principal": "OUALI BENT ABDELKADER, [SANS]"
+    },
+    "declared_width": 4301,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S228/DAFANCAOM02_ALGEC00S228_0006.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4301,
+    "info_height": 3168,
+    "width": 4301,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1850-deaths-full/e3d669342cc0c5f527777534.jpg",
+      "sha256": "49eea225f574f5b66734b945e08e1eba5ab98efbcad5ca0359f043956e5f8e21",
+      "width": 4301,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.153061,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "4d6fa1c6d482b98f1cad83caec694b872a8e6bf2021244aab85adc4fcd731e66",
+      "visual_hash": "9193b634d44b9cb5ee46980da0f1f792d05723fda1580e0ab71ad9939e18cd44",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "49eea225f574f5b66734b945e08e1eba5ab98efbcad5ca0359f043956e5f8e21",
+    "bytes": 1140374,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1850-deaths-full/f6bd0b618553de847ba2e92f.png",
+    "page_id": "f6bd0b618553de847ba2e92f",
+    "side": "right",
+    "crop_box": [
+      2070,
+      0,
+      4301,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1850-deaths-full/e3d669342cc0c5f527777534.jpg",
+    "crop_sha256": "6002d53af3ff6785d3d4692ad0325dfc2a21bb87305411a472fb657e98d76ba5"
+  }
+}

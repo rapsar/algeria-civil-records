@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "86b387bb823b32fad6d63f28c1a72176081bc8d70c573c45988b2104a1cf7921",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "1ea5f730c89aeac3845c1c0f",
+  "page_id": "382e4dd2fdf72387e6c12e2a",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten document on paper, single page.</PhysicalDescription>\n    <Description>Record of declarations made in Oran, Algeria, concerning the death of Jean Valeinden and the birth of François Segond.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 2311.</Line>\n        <Line>François</Line>\n        <Line>Segond.</Line>\n        <Line>français</Line>\n      </MarginalNote>\n      <Paragraph>\n        <Line>Squiroli, âgé de Trente Un Ans, Employé, do-</Line>\n        <Line>micilié et demeurant à Oran, Rue Philippe, les-</Line>\n        <Line>quels nous ont déclaré, que le Vingt trois Oc-</Line>\n        <Line>tobre dernier, à Sept heures du Soir, le nommé</Line>\n        <Line>Jean Valeinden, né à Vianen, Hollande,</Line>\n        <Line>menuisier, Epoux de jeune Josephine Mayer,</Line>\n        <Line>est décédé à l'Hôpital civil de cette Ville à l'âge</Line>\n        <Line>de Soixante deux Ans, Sans autres renseignements.</Line>\n        <Line>Et lecture faite du présent acte de Décès, les</Line>\n        <Line>Déclarants ont Signé avec nous, officier de</Line>\n        <Line>l'Etat civil. -</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>J Souday</Line>\n        <Line>Leg Maige</Line>\n        <Line>F. J. Reaux</Line>\n        <Line>Dubourg</Line>\n      </Paragraph>\n      <Paragraph>\n        <Line>L'an mil huit Cent Quarante neuf</Line>\n        <Line>le trente un Octobre à Quatre heures Quarante</Line>\n        <Line>vingt Minutes du Soir, Devant nous Jean</Line>\n        <Line>Félix Renaud Lebon, Maire de la Ville d'Oran,</Line>\n        <Line>Algérie, officier de l'Etat civil, sont comparus</Line>\n        <Line>les Sieurs François Marie Souday, âgé de</Line>\n        <Line>Trente Sept Ans, Employé, domicilié et</Line>\n        <Line>demeurant à Oran, à l'hôpital civil; et</Line>\n        <Line>Auguste Désiré Squiroli, âgé de Trente Un</Line>\n        <Line>Ans, Employé, domicilié et demeurant à</Line>\n        <Line>Oran, Rue Philippe, lesquels nous ont</Line>\n        <Line>déclaré, que le deux Novembre dernier, à</Line>\n        <Line>Quatre heures du matin, le nommé</Line>\n        <Line>François Segond, né à Rhodes, Dépar-</Line>\n        <Line>tement de Tarente, Entrepreneur de Cons-</Line>\n        <Line>tructions, domicilié et demeurant à Oran, à</Line>\n        <Line>l'âge de Quarante cinq Ans, Marié, Sans</Line>\n      </Paragraph>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/382e4dd2fdf72387e6c12e2a.png",
+    "sha256": "86b387bb823b32fad6d63f28c1a72176081bc8d70c573c45988b2104a1cf7921",
+    "width": 2234,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.152496,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "34e0aaf3c6b3d9c64d9991043f968a680464891109ccb5fb7e0e4fbc241226fa",
+    "visual_hash": "aa79b868ccb2694b988fa647605c3d141f04f738aaff3fe2b5ec397def0619b2",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 36.489480249991175,
+  "load_seconds": 2.0987557920161635,
+  "peak_mlx_bytes": 6066883253,
+  "process_peak_rss_bytes": 924745728,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 795,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "a8e01393995cf95a600e7587",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0169.jpg",
+    "canvas_id": "ark:/61561/79b936a4b28d8ed141aab1d22baf8129/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-79b936a4b28d8ed141aab1d22baf8129/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-79b936a4b28d8ed141aab1d22baf8129",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "WATEL, SIDOME, LISA"
+    },
+    "declared_width": 4309,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0169.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4309,
+    "info_height": 3168,
+    "width": 4309,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/a8e01393995cf95a600e7587.jpg",
+      "sha256": "a3140553b9f64403b164fd3fe019cf471a2f2277ce935dbf611ae622b272bd95",
+      "width": 4309,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.147034,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "db73595bb84bcc6e19d83f8692d845de2ea94fd88a7d9be591acd8e3f3d25158",
+      "visual_hash": "a43b358884e2887e0e40d86e713e2dffbcbfe8902b4c34836101f53706dba6d0",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "a3140553b9f64403b164fd3fe019cf471a2f2277ce935dbf611ae622b272bd95",
+    "bytes": 1031778,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/382e4dd2fdf72387e6c12e2a.png",
+    "page_id": "382e4dd2fdf72387e6c12e2a",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2234,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/a8e01393995cf95a600e7587.jpg",
+    "crop_sha256": "86b387bb823b32fad6d63f28c1a72176081bc8d70c573c45988b2104a1cf7921"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_id": "stanford-oval/churro-3B",
+  "revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "requested_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+  "prompt": "",
+  "max_tokens": 8192,
+  "temperature": 0.0,
+  "library_versions": {
+    "mlx": "0.32.5",
+    "mlx-vlm": "0.8.1",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0"
+  },
+  "image_sha256": "7057ec2c5484aa729fd116774621b34d508f48e3b1122f440ae0b8f0bf1473c9",
+  "system_prompt": "Transcribe the entirety of this historical document to XML format.",
+  "output_format": "xml",
+  "image_preprocessing": {
+    "min_pixels": 401408,
+    "max_pixels": 4014080
+  },
+  "conversion": {
+    "source_model": "stanford-oval/churro-3B",
+    "source_revision": "ca2150ea465d5a3d67818c50e234b9422619c75d",
+    "bits": 8,
+    "group_size": 64,
+    "mode": "affine",
+    "adapter_version": 1,
+    "mlx_vlm_version": "0.8.1"
+  },
+  "run_id": "5a08141f622fd61b9458e653",
+  "page_id": "99003a14174a3242a2d29cad",
+  "text": "<HistoricalDocument xmlns=\"http://example.com/historicaldocument\">\n  <Metadata>\n    <Language>French</Language>\n    <WritingDirection>ltr</WritingDirection>\n    <PhysicalDescription>Handwritten entries in a register book.</PhysicalDescription>\n    <Description>Notarial records from Oran, Algeria, dated 1859.</Description>\n    <Script>Latin</Script>\n  </Metadata>\n  <Page>\n    <Body>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1719.</Line>\n        <Line>Bose Joséphine</Line>\n        <Line>Cassignol.</Line>\n        <Line>Epouse de</Line>\n        <Line>Joseph Cassignol</Line>\n        <Line>française</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-08\">\n        <Paragraph>\n          <Line>L'an mil huit Cent quinante neuf et le huit</Line>\n          <Line>Novembre à huit heures du matin, devant nous Jean</Line>\n          <Line>Félix Renaud Lebon, Maire de la Ville d'Oran (Algérie)</Line>\n          <Line>Officier de l'Etat civil, ont comparu, les Sieurs Jean</Line>\n          <Line>Baptiste Santouil, forgeron, âgé de quatorze ans, demeu-</Line>\n          <Line>rant à Oran, rue de la marine, et Francisco Garcia, employé</Line>\n          <Line>de la marine, âgé de vingt deux ans, demeurant également à</Line>\n          <Line>Oran, lesquels ont déclaré que la nommée Bose José-</Line>\n          <Line>phine Cassignol, Epouse légitime de Joseph Cassi-</Line>\n          <Line>gnol, Chef d'atelier aux Ponts et Chaussées, est décédée, par</Line>\n          <Line>Tuile du choléra au Domicile de son mari, rue de la</Line>\n          <Line>Marine, le premier Novembre à neuf heures, à l'âge de qua-</Line>\n          <Line>ranté deux ans, et l'etre faite, les Comparants ont</Line>\n          <Line>signé avec nous officier de l'Etat civil. =</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Santouil</Line>\n          <Line>J F Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n      <MarginalNote placement=\"left_margin\">\n        <Line>N° 1720.</Line>\n        <Line>Joaquina</Line>\n        <Line>Antoniette</Line>\n        <Line>Epouse de Blas</Line>\n        <Line>Espagnole</Line>\n      </MarginalNote>\n      <RecordEntry date=\"1859-11-08\">\n        <Paragraph>\n          <Line>L'an mil huit cent quinante neuf le deux Novembre</Line>\n          <Line>huit heures cinq minutes du matin Devant nous, —</Line>\n          <Line>Jean Félix Renaud Lebon, Maire de la ville d'Oran —</Line>\n          <Line>(Algérie) Sont comparus, les Sieurs Manuel Gomez —</Line>\n          <Line>âgé de trente ans, voitureur domicilié et demeurant à Oran, —</Line>\n          <Line>rue de Dresde, et Antonio Martinez âgé de vingt —</Line>\n          <Line>trois ans, domicilié et demeurant à Oran rue de Rivoli. —</Line>\n          <Line>Lesquels nous ont déclaré que la nommée Joaquina, +</Line>\n          <Line>âgée de trente cinq ans, née à Correviça, fille —</Line>\n          <Line>Légitime de Pépé et de Francisca Martinez, Epouse —</Line>\n          <Line>de Blas est décédé hier à dix heures du soir au</Line>\n          <Line>Domicile conjugal. Et l'etre faite du présent —</Line>\n          <Line>acte de décès. Les declarants, pourtant français, ont dit</Line>\n          <Line>ne savoir écrire Nous officier de l'Etat Civil avons signé</Line>\n          <Line>Antémienle.</Line>\n        </Paragraph>\n        <Paragraph>\n          <Line>Le Maire</Line>\n          <Line>J. F. Lebon</Line>\n        </Paragraph>\n      </RecordEntry>\n    </Body>\n  </Page>\n</HistoricalDocument>",
+  "input_image_validation": {
+    "validation_version": 1,
+    "issues": [],
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/99003a14174a3242a2d29cad.png",
+    "sha256": "7057ec2c5484aa729fd116774621b34d508f48e3b1122f440ae0b8f0bf1473c9",
+    "width": 2232,
+    "height": 3168,
+    "format": "PNG",
+    "ink_fraction": 0.179886,
+    "ink_bbox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "pixel_sha256": "a416281e777da16fc62de10938f361d94594a4d523c8ede048d5742d364c6955",
+    "visual_hash": "b79353970c1a11cf1fb8ba194bafc9713ac6e4e14abbee8992a068e473277d6f",
+    "error_text_check": {
+      "status": "unavailable",
+      "text": ""
+    },
+    "status": "passed_heuristics"
+  },
+  "elapsed_seconds": 44.092430915974546,
+  "load_seconds": 2.255181500047911,
+  "peak_mlx_bytes": 6066882881,
+  "process_peak_rss_bytes": 1127890944,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generation_tokens": 1052,
+  "possibly_truncated": false,
+  "verification_status": "unverified",
+  "source": {
+    "image_id": "341b049d98da165fc5a2a8d7",
+    "service_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0016.jpg",
+    "canvas_id": "ark:/61561/7dc764d810addb1a05f48671de8fe8bc/canvas/0/1",
+    "manifest_url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/manifest/ark--61561-7dc764d810addb1a05f48671de8fe8bc/manifest",
+    "archival_metadata": {
+      "Identifiant ARK": "ark--61561-7dc764d810addb1a05f48671de8fe8bc",
+      "Territoire": "ALGERIE",
+      "Commune": "ORAN",
+      "Type d'acte": "Décès",
+      "Date du registre": "1849",
+      "Nom principal": "CASSIGNOL, ROSE, JOSEPHINE"
+    },
+    "declared_width": 4304,
+    "declared_height": 3168,
+    "source_url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL/ETAT_CIVIL/ALGERIE/00S229/DAFANCAOM02_ALGEC00S229_0016.jpg/full/max/0/default.jpg",
+    "image_metadata_status": "resolved",
+    "image_api_version": 3,
+    "info_width": 4304,
+    "info_height": 3168,
+    "width": 4304,
+    "height": 3168,
+    "format": "JPEG",
+    "image_validation": {
+      "validation_version": 1,
+      "issues": [],
+      "path": "workspace/temporary/images/oran-1849-deaths-full/341b049d98da165fc5a2a8d7.jpg",
+      "sha256": "79af8df6b7d9dc9a9ecbf87617ca73fad6de401316afecd68844ee7498fe7668",
+      "width": 4304,
+      "height": 3168,
+      "format": "JPEG",
+      "ink_fraction": 0.173782,
+      "ink_bbox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "pixel_sha256": "5822d34426457c4c94e29e86ef31a2f2f43fbd040df2f75c64a9dc57d57d0f7f",
+      "visual_hash": "6322baf3772a144cc180ca4e0f7df2d99acaeb7ad1fdace533f7f446307d3f09",
+      "error_text_check": {
+        "status": "unavailable",
+        "text": ""
+      },
+      "status": "passed_heuristics"
+    },
+    "sha256": "79af8df6b7d9dc9a9ecbf87617ca73fad6de401316afecd68844ee7498fe7668",
+    "bytes": 1077320,
+    "cached": false,
+    "resumed": false,
+    "path": "workspace/temporary/crops/oran-1849-deaths-full/99003a14174a3242a2d29cad.png",
+    "page_id": "99003a14174a3242a2d29cad",
+    "side": "left",
+    "crop_box": [
+      0,
+      0,
+      2232,
+      3168
+    ],
+    "coordinate_system": "pixels after EXIF transpose",
+    "exif_orientation": 1,
+    "original_path": "workspace/temporary/images/oran-1849-deaths-full/341b049d98da165fc5a2a8d7.jpg",
+    "crop_sha256": "7057ec2c5484aa729fd116774621b34d508f48e3b1122f440ae0b8f0bf1473c9"
+  }
+}
